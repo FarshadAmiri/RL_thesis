@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with palpitations, exertional dyspnoea, and mild oedema of the lower extremities.
+
+**Medical History:**
+The patient has a history of a soft pulmonary mid-systolic flow murmur noted during childhood, with no prior hospital admissions since that time. She reported no episodes of chest discomfort, palpitations, or exertional dyspnoea until recently.
+
+**Diagnosis:**
+Upon evaluation, the patient was diagnosed with acute heart failure. Initial laboratory results indicated a serum B-type natriuretic peptide (BNP) level of 1333 pg/mL, and arterial saturation was 90% on room air.
+
+**Investigations:**
+- **Echocardiography:** Transthoracic and transoesophageal echocardiography revealed:
+  1. Large atrial septal defect (ASD) measuring 2.9 cm with left-to-right shunt (Qp/Qs=5.99).
+  2. Anomalous common pulmonary vein draining into the right atrium.
+  3. Coronary sinus draining into a dilated right atrium (77.8×94.8 mm).
+  4. Severe tricuspid regurgitation.
+  5. Moderate pulmonary valve regurgitation and stenosis.
+  6. Pulmonary hypertension (systolic pulmonary artery pressure: 51 mm Hg, mean pulmonary artery pressure: 29 mm Hg, pulmonary artery wedge pressure: 24 mm Hg).
+  7. Low pulmonary artery resistance (4.0 Wood units).
+
+**Surgical Intervention:**
+The patient underwent corrective surgery for the identified anomalies. Key steps included:
+- Establishing cardiopulmonary bypass (CPB) and cross-clamping the ascending aorta.
+- Achieving cardiac arrest via antegrade cardioplegia.
+- Surgical findings included a large ASD and an anomalous common pulmonary vein opening in the right atrium.
+- A fibromuscular septum was excised, and the atrial septum was patched with autologous pericardium.
+- Tricuspid annuloplasty was performed using a 31 mm Edwards MC3 ring.
+- Postoperative echocardiography showed no residual shunt, improved pulmonary and tricuspid regurgitation.
+
+**Postoperative Course:**
+The patient had an uneventful recovery. Postoperative measurements indicated:
+- Systolic pulmonary artery pressure: 34 mm Hg
+- Mean pulmonary artery pressure: 21 mm Hg
+- Pulmonary artery wedge pressure: 12 mm Hg
+- BNP level: 308 pg/mL
+
+**Discharge Condition:**
+The patient was discharged on postoperative day 10 in stable condition, feeling energetic during her follow-up visit 1 month post-discharge.
+
+**Consent:**
+The patient provided written informed consent for the publication of her case.
+
+**Follow-Up:**
+The patient is advised to continue regular follow-up appointments to monitor her cardiac health.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

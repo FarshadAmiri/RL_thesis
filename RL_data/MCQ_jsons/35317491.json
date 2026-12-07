@@ -1,0 +1,100 @@
+{
+  "document_id": "35317491",
+  "source_text_file": "35317491_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Doxorubicin",
+      "intravenous Furosemide"
+    ],
+    "prescribed_cuis": [
+      "C0013089",
+      "C0016860"
+    ],
+    "contraindicated_cuis": [
+      "C0020336"
+    ],
+    "diagnoses_cuis": [
+      "C2887484",
+      "C5400891",
+      "C0086287",
+      "C0007222",
+      "C0678222",
+      "C5554039",
+      "C0155919",
+      "C3263896",
+      "C3698299",
+      "C0039239",
+      "C1560305",
+      "C0085615"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Doxorubicin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take intravenous Furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "edema": "swelling caused by excess fluid",
+    "tachycardia": "a heart rate that is faster than normal",
+    "pulmonary edema": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "Doxorubicin",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "Doxorubicin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "document_id": "31486515",
+  "source_text_file": "31486515_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "AHF"
+    ],
+    "prescribed_cuis": [
+      "C0015506"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0264714",
+      "C0036980",
+      "C1145670",
+      "C0728899",
+      "C0003467",
+      "C0009676",
+      "C0039231",
+      "C0013404",
+      "C0020649",
+      "C0700292",
+      "C0018790",
+      "C0009264",
+      "C0013604",
+      "C0268047",
+      "C0795692",
+      "C0034063",
+      "C0039239",
+      "C1261287",
+      "C0010073"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take AHF exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "tachycardia": "a heart rate that is faster than normal",
+    "dyspnea": "shortness of breath",
+    "edema": "swelling caused by excess fluid",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "AHF",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "AHF was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

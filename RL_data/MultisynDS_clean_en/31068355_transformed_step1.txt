@@ -1,0 +1,84 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 69 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+Progressive, severe proximal muscle weakness for 1 month.
+
+**History of Present Illness:**
+The patient presented with a 1-month history of worsening proximal muscle weakness affecting her thighs and neck, rendering her unable to walk, get out of bed, or rise from a chair without assistance. She denied myalgias, Raynaud’s phenomenon, rashes, dysphagia, chest pain, shortness of breath, orthopnoea, paroxysmal nocturnal dyspnoea, lower extremity oedema, vision changes, numbness, or tingling.
+
+**Past Medical History:**
+- Mucosal-associated lymphoid tissue lymphoma of bilateral orbits and left lung (treated with radiation and rituximab)
+- Essential hypertension
+- Hypothyroidism
+- Hyperlipidaemia
+- Type II diabetes
+- Non-ischaemic cardiomyopathy secondary to inducible ventricular arrhythmias (ICD placement)
+
+**Medications on Admission:**
+- Lisinopril
+- Metoprolol tartrate
+- Hydrochlorothiazide
+- Metformin
+- Atorvastatin 40 mg (for 2 years without side effects)
+
+**Family History:**
+No significant family history of cardiac or rheumatologic disease.
+
+**Social History:**
+Denies significant tobacco or alcohol use. Up to date on cancer screenings with no evidence of active lymphoma in the past 12 years.
+
+**Physical Examination on Admission:**
+- Unable to lift head or neck against gravity
+- 3/5 strength in shoulders and hip flexors; 5/5 strength in distal muscle groups
+- No rash, skin tightening, or joint swelling
+
+**Laboratory Findings:**
+- Creatine Kinase (CK): 11,062 U/L (normal: 26–192 U/L)
+- Lactate Dehydrogenase (LDH): 1,116 U/L (normal: 122–222 U/L)
+- Thyroid-Stimulating Hormone (TSH): 6.3 mIU/L (normal: 0.3–4.2 mIU/L)
+- Aspartate Aminotransferase (AST): 525 U/L (normal: 8–43 U/L)
+- Alanine Aminotransferase (ALT): 661 U/L (normal: 7–45 U/L)
+- Aldolase: 128.8 U/L (normal: <7.7 U/L)
+- Creatinine: 0.86 mg/dL (normal: 0.59–1.04 mg/dL)
+
+**Investigations:**
+- Troponin T: Elevated (607 ng/L, normal: <10 ng/L)
+- ECG: Normal sinus rhythm with occasional PVCs and right bundle branch block
+- Echocardiogram: Global hypokinesis with ejection fraction of 15%–20%
+- Rheumatologic workup: Positive ANA (1:640), weakly positive anti-SCL70, and MDA-5 antibodies
+- CT scan: No evidence of recurrent lymphoma
+- Electromyogram: Frequent waning myotonic-like discharges and fibrillation potentials
+- Muscle biopsy: Necrotic fibers consistent with necrotizing autoimmune myopathy (NAM)
+- Anti-HMGCR antibody: Strongly positive (>200)
+
+**Diagnosis:**
+Anti-HMGCR myopathy with associated rhabdomyolysis and acute systolic heart failure.
+
+**Treatment:**
+- Initiated on 1 g of methylprednisolone daily for 3 days, followed by 60 mg of prednisone daily.
+- Brief diuresis for fluid management.
+- Follow-up echocardiogram showed improvement in ejection fraction to 42%.
+
+**Outcome and Follow-Up:**
+- Discharged with follow-up appointments with cardiology and rheumatology.
+- Seen in rheumatology clinic 1 month post-discharge; CK reduced to 1664 U/L but significant weakness persisted.
+- Initiated on IVIG (1 mg/kg monthly for 4 months) and continued prednisone with tapering.
+- Started on methotrexate 10 mg weekly after IVIG, resulting in excellent response with CK reduction to 49 U/L and improvement in echocardiogram ejection fraction to 47%.
+- Currently on 10 mg of prednisone daily and 20 mg of methotrexate weekly. Completed physical therapy and regained most activities and hobbies.
+
+**Recommendations:**
+- Continue current medication regimen.
+- Regular follow-up with rheumatology and cardiology.
+- Monitor CK levels and overall muscle strength.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

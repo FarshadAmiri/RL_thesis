@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 18 years
+- **Gender:** Female
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Heart failure symptoms following the delivery of a healthy child.
+
+**Clinical Summary:**
+The patient presented to the German Heart Center Berlin with symptoms of heart failure post-delivery. A HeartMate 3 Left Ventricular Assist Device (LVAD) was successfully implanted.
+
+**Follow-Up:**
+Ten months post-implantation, the patient returned to the outpatient department with a driveline infection. An echocardiogram revealed normal cardiac function.
+
+**Procedure:**
+In accordance with the weaning protocol, pump explantation was scheduled. The procedure was performed via a left anterior thoracotomy at the sixth intercostal space. Cardiopulmonary bypass (CPB) was established through the left groin vessels for safety.
+
+During the surgery, the kinking protector was opened, and the graft was ligated and dissected, along with the driveline near the pump. Inspection of the outflow graft, pump, and intrathoracic portion of the cable showed no signs of infection. A customized plug was utilized for closure. The closing mechanism was opened, and the pump was removed. Examination of the left ventricle revealed no thrombi, and the plug was inserted and secured appropriately.
+
+**Imaging/Physiopathology/Therapy:**
+- Echocardiography: Normal heart function
+- Procedure: Successful pump explantation and insertion of customized plug
+
+**Recommendations:**
+- Follow-up appointments as scheduled
+- Monitor for any signs of infection or complications
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Acute Left Ventricular Dysfunction due to ALP Poisoning
+
+**Chief Complaint:**
+The patient presented to the emergency department with persistent left-sided chest tightness and shortness of breath lasting for 4 hours.
+
+**History of Present Illness:**
+The patient, an exterminator, reported that his symptoms began 30 minutes after a mask malfunction while fumigating a house. He has a smoking history of half a pack of cigarettes daily and denies any illicit drug use or alcohol abuse. His past medical history is otherwise unremarkable.
+
+**Vital Signs on Admission:**
+- Heart Rate: 105 bpm
+- Pulse Oximetry: 92% on room air
+
+**Physical Examination:**
+- Respiratory: Tachypneic, normal lung sounds
+- Cardiovascular: Normal heart sounds, no jugular vein distension, no lower extremity edema
+
+**Laboratory and Imaging Studies:**
+- Arterial Blood Gas: pH 7.47, pCO2 36 mm Hg, pO2 59 mm Hg
+- Serum Troponin I: 1.6 ng/mL
+- Liver Function Tests: AST 39 U/L, ALT 43 U/L
+- BNP: 265 pg/mL
+- Lactic Acid: 1.4 mg/dL
+- COVID-19 Test: Negative
+- Chest X-ray: Mild pulmonary congestion
+- Electrocardiogram: Sinus tachycardia
+- Transthoracic Echocardiogram (TTE): Severe global left ventricular dysfunction with LVEF of 20% and an immobile apical mural thrombus
+- Coronary Angiogram: Normal epicardial coronaries
+
+**Diagnosis:**
+- Acute Left Ventricular Dysfunction secondary to ALP poisoning
+
+**Treatment and Management:**
+The patient was managed with supportive treatment and initiated on goal-directed medical therapy for acute decompensated heart failure. 
+
+**Follow-Up:**
+One month post-treatment, a follow-up TTE demonstrated recovery of left ventricular function with an LVEF of 60% and no evidence of apical thrombus. The treatment was continued for a total of 4 months before being discontinued.
+
+**Conclusion:**
+The patient achieved full recovery and was discharged in stable condition. Follow-up appointments are recommended to monitor cardiac function and overall health.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 55 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Kidney transplant 6 years ago from a 26-year-old male donor (brain trauma).
+- History of hypertension for 8 years.
+- History of coronary heart disease for 1 year.
+
+**Presenting Complaints:**
+- Decreased urine output, fatigue, and mild cough starting February 8, 2020.
+
+**Hospital Course:**
+- **Initial Evaluation:** Chest CT on February 9, 2020, revealed significant pneumonia. Treated with oral moxifloxacin and oseltamivir; increased methylprednisolone dose.
+- **COVID-19 Diagnosis:** Positive RT-PCR for SARS-CoV-2 on February 12, 2020. Advised home isolation.
+- **ICU Admission:** Admitted to ICU on February 14 due to chest tightness and oliguria. Initial vitals: BP 90/60 mm Hg, HR 104 bpm, RR 28 breaths/min, SpO2 94%. Laboratory findings showed decreased lymphocytes and elevated CRP, SCr, and BUN.
+- **Complications:** Developed shortness of breath, precordial pain, and hemoptysis. Further deterioration in vitals led to noninvasive mechanical ventilation and treatment for heart failure and arrhythmia.
+- **Recovery Phase:** Gradual improvement with increased urine output and stabilization of vital signs. Transferred to general ward on February 26, 2020, with ongoing treatments including thymosin, IVIG, biapenem, micafungin, and arbidol.
+- **Follow-up Imaging:** Chest CT on March 2 showed reticular patterns and consolidation. Continued monitoring and adjustments in immunosuppressive therapy.
+- **Discharge Preparation:** Discharged on March 6, 2020, after significant clinical improvement and negative SARS-CoV-2 tests.
+
+**Post-Discharge Plan:**
+- Transferred to isolation for 2 weeks. Subsequent tests for SARS-CoV-2 were negative.
+- Resumed low-dose MMF (250 mg q12h).
+- Follow-up appointments scheduled to monitor renal function and overall health.
+
+**Current Status:**
+- The patient has been in good health at home for 4 months post-discharge.
+
+**Recommendations:**
+- Continue monitoring for any symptoms of respiratory illness.
+- Adhere to prescribed medication regimen.
+- Follow-up with healthcare provider as scheduled.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

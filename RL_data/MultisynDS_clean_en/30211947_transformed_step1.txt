@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted for management of recurrent symptomatic sustained ventricular tachycardias (VTs).
+
+**Medical History:**
+- Diagnosed with ischaemic cardiomyopathy with a low ejection fraction of 20%.
+- Left bundle branch block.
+- Chronic heart failure classified as New York Heart Association class III.
+- Notable Clostridium difficile infection identified during hospitalization.
+
+**Clinical Findings:**
+- Blood electrolyte levels were within normal limits.
+- Coronary angiography indicated preserved effects from previous angioplasty.
+- Elevated levels of C-reactive protein and procalcitonin were observed.
+
+**Treatment Course:**
+- Initial treatment included metoprolol (100 mg/day) and amiodarone (1200 mg/day), which did not prevent the recurrence of VTs.
+- VTs exhibited a morphology consistent with right bundle branch block and right axis deviation, with a cycle length of 240 ms.
+- An anatomical visualization system (CARTO) was utilized for ablation, revealing a significant scar area in the left ventricle.
+- Programmed ventricular stimulation (PVS) induced VTs of the same morphology, leading to the removal of areas with low conduction.
+- Following ablation of late potentials, PVS demonstrated non-induction of VT; however, an iatrogenic third-degree atrioventricular block occurred, necessitating temporary pacing.
+
+**Device Implantation:**
+- Due to the active infection, implantation of a permanent cardiac resynchronization therapy defibrillator (CRT-D) was contraindicated.
+- A temporary external implantable cardioverter-defibrillator (ICD) with a dual-coil lead was implanted on the opposite side of the planned permanent site.
+- Implantation parameters: R wave — 14 mV, impedance — 537 Ω, threshold — 1.2 V/0.5 ms.
+- Two detection zones were programmed, initiating therapy with anti-tachycardia pacing (ATP) and subsequent cardioversions (CVs).
+
+**Post-Procedure Course:**
+- The patient experienced recurrent VTs nine days post-implantation, which were successfully managed with ATP and CVs from the temporary ICD.
+- Hospitalization remained uneventful thereafter, and inflammatory parameters normalized.
+
+**Follow-Up and Recommendations:**
+- A permanent CRT-D was implanted after resolution of the infection.
+- At one and six months follow-up, the patient showed improvement with no arrhythmias or return of atrioventricular conduction.
+- It is noted that treatment of arrhythmic storms should focus on eliminating reversible causes, though none were identified in this case.
+- Continued monitoring and management of the patient's cardiac condition are recommended.
+
+**Conclusion:**
+The patient is discharged in stable condition with plans for ongoing follow-up and management of her cardiac health. Further treatment strategies will be discussed during subsequent visits.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Progressive shortness of breath, non-productive cough, and lower extremity swelling over the past two weeks.
+
+**History of Present Illness:**
+The patient, previously healthy, presented with a 2-week history of worsening respiratory symptoms and edema. Initial evaluation revealed tachycardia (114 bpm), tachypnea (28 breaths/min), and hypoxemia (88% SaO2). Physical examination showed jugular venous distention, bibasilar crackles, bilateral lower extremity pitting edema, and an apical holosystolic murmur with a mid-diastolic click.
+
+**Investigations:**
+- Laboratory: Mildly elevated B-type natriuretic peptide (179 pg/mL, reference <100 pg/mL) and elevated D-dimer (1.9 µg/mL FEU, reference <0.70 µg/mL FEU).
+- ECG: Sinus tachycardia without ischemic changes.
+- Chest X-ray: Moderate-sized bilateral pleural effusions.
+- CT Angiogram: Right middle lobe subsegmental pulmonary embolism and a large filling defect in the left atrium.
+- Transthoracic Echocardiogram (TTE): 3.7×3.2 cm lobulated mass on the interatrial wall, severe mitral valve dysfunction, normal left ventricular ejection fraction (67%), severe pulmonary hypertension (77 mm Hg), and severe tricuspid regurgitation.
+
+**Treatment:**
+The patient was diuresed and underwent bilateral thoracenteses, leading to symptomatic improvement. She was taken for urgent surgical resection, where the mass was found to extend from the left atrium through the interatrial septum into the right atrium and tricuspid valve. The tumor was debulked, but negative surgical margins could not be achieved due to extensive invasion. Histological analysis confirmed a high-grade, undifferentiated sarcoma with myxoid differentiation. Immunohistochemical analysis showed desmin positivity, and FISH analysis indicated amplification of the MDM2 oncogene.
+
+Post-surgery, the patient experienced significant symptom relief. A repeat TTE showed only mild residual mitral regurgitation. After discussions with oncology, the patient opted to defer adjuvant chemotherapy and radiation.
+
+**Outcome and Follow-up:**
+The patient initially improved but was readmitted 6 months later with a new mass (4.3×2.8 cm) attached to the interatrial septum. She was stabilized and discharged with a plan for palliative anthracycline-based outpatient chemotherapy. Over the next 3 months, she was hospitalized three additional times for symptomatic exacerbations. Serial TTEs indicated continued enlargement of the left atrial mass (up to 8×3 cm) and a new right atrial mass (2.6×2.1 cm). Due to the extent of the disease, she was deemed ineligible for further surgical intervention and was discharged with supportive care, opting out of palliative chemotherapy. The patient passed away peacefully at home approximately 9 months after her initial diagnosis.
+
+**Follow-up Recommendations:**
+- Palliative care support
+- Regular follow-up with oncology for symptom management
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

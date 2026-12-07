@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 70 years
+- Gender: Female
+- Diagnosis: Cardiac Sarcoidosis
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Recurrent hospitalizations due to decompensated heart failure (HF).
+
+**Clinical History:**
+The patient has a history of cardiac sarcoidosis diagnosed 2 years prior, confirmed by a Sarcoidosis Diagnostic Score of 6 with biopsy. She has experienced four hospitalizations within a 3-month period due to decompensated HF. Initial treatment included the implantation of a defibrillator with cardiac resynchronization therapy (CRT-D) and oral steroid therapy (prednisolone 10 mg/day). 
+
+Despite optimal medical therapy, including beta-blockers, sodium glucose co-transporter 2 inhibitors, angiotensin receptor-neprilysin inhibitors, and aldosterone antagonists at maximally tolerated doses, the patient presented with progressive dyspnea on exertion (NYHA class III-IV). 
+
+**Investigations:**
+- Transthoracic echocardiogram: Severe left ventricular (LV) systolic dysfunction with an ejection fraction (EF) of 28% and severe mitral regurgitation (MR).
+- Chest radiography: Severe cardiomegaly and pulmonary congestion.
+- B-type natriuretic peptide (BNP) levels: Elevated to 1712 pg/mL.
+
+**Treatment During Admission:**
+Upon admission, the patient received intravenous diuretics for congestive HF. Due to low blood pressure (70–80/40–50 mmHg) and deteriorating renal function, oral diuretics could not be administered. Palliative management with medical therapy was initiated to avoid continuous catecholamine infusion. 
+
+Following treatment, there was a marginal reduction in QRS duration and a decrease in MR volume (effective regurgitant orifice area: 0.18 cm², regurgitation volume: 27 mL, regurgitation rate: 39%), leading to symptom improvement (NYHA class II) and a decline in BNP levels to 496 pg/mL.
+
+**Procedures:**
+Five weeks after the initiation of medical therapy, transcatheter mitral valve repair (TMVR) using MitraClip® was successfully performed. Post-procedure, residual moderate MR diminished to a trivial level, and the patient's exercise capacity improved significantly. 
+
+Two weeks post-TMVR, the patient transitioned from multi-point pacing to single-point pacing to conserve the CRT-D battery, which was deemed sufficient for managing MR at that time. There were no exacerbations of MR following this change.
+
+**Follow-Up:**
+The patient was discharged in stable condition with no recurrent hospitalizations for HF during the 6-month follow-up period.
+
+**Recommendations:**
+- Continue monitoring cardiac function and symptoms.
+- Regular follow-up appointments to assess heart failure management and device function.
+- Education on recognizing signs of heart failure exacerbation.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

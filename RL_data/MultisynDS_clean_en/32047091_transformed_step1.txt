@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Female
+- Medical History: No significant medical history
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Subacute onset dyspnea for 1 month
+
+**Clinical Findings:**
+- Physical Examination:
+  - Vital Signs: Tachycardia noted
+  - Respiratory: Bilateral lung crackles, faint S3 on auscultation
+  - Abdominal: Lower abdominal distention with audible bruit
+
+**Laboratory Results:**
+- Complete Blood Count: Normal
+- Basic Metabolic Panel: Normal
+- Thyroid Stimulating Hormone: Normal
+- Liver Function Tests: Total bilirubin 2.1 mg/dL, normal transaminases
+- Brain Natriuretic Peptide: >2000 pg/mL
+- ECG: Sinus tachycardia
+
+**Imaging Studies:**
+- Chest CT: Cardiomegaly and bilateral pleural effusions
+- Abdominal MRI: Massively dilated blood vessels in the uterus, large uterine arteriovenous malformations, and high output heart failure
+
+**Treatment Provided:**
+- Initial treatment with intravenous Lasix, leading to symptom improvement
+- Echocardiogram: Left ventricular ejection fraction of 60%
+- Total abdominal hysterectomy performed after unsuccessful endovascular embolization of uterine vessels
+
+**Pathology Results:**
+- Positive for gestational trophoblastic disease
+
+**Postoperative Management:**
+- Received chemotherapy and immunotherapy
+- Heart failure completely resolved following hysterectomy
+
+**Discharge Condition:**
+- The patient is stable and has shown significant improvement in her symptoms. 
+
+**Follow-Up:**
+- Recommended follow-up with oncology and cardiology as needed.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

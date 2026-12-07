@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 37 years
+- Gender: Male
+- Nationality: Pakistani
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Loss of consciousness following a 20-day history of palpitations, upper abdominal pain, and recurrent vomiting.
+
+**History of Present Illness:**
+The patient presented to the Emergency Department with a significant history of palpitations, upper abdominal pain, recurrent vomiting, and loss of consciousness. He reported dizziness upon standing, hoarseness, and a 7 kg unintentional weight loss over the past month. Notably, there was no history of chest pain, sweating, abdominal bleeding, or seizures. 
+
+**Past Medical History:**
+- Hypertension
+- Previous evaluation by Cardiology for chest pain and palpitations one year prior, revealing a Wolff-Parkinson-White (WPW) pattern on ECG and hyperthyroidism secondary to thyroiditis, treated with propranolol and carbimazole.
+
+**Physical Examination:**
+- Diaphoretic and ill appearance
+- Postural hypotension
+- Tender hepatomegaly (4 cm under the costal margin)
+- Right lower limb swelling in the thigh
+
+**Laboratory Investigations:**
+- Leukocytosis, mild normocytic anemia, thrombocytosis, elevated troponins
+- Prolonged prothrombin time (PT) of 29 s, INR of 2.9, aPTT of 43 s
+- Cultures were negative; coagulation parameters did not improve.
+
+**Imaging Studies:**
+- ECG: Non-specific T wave inversions in leads V2–V5, WPW pattern.
+- Doppler ultrasound: No deep venous thrombosis.
+- Transthoracic echocardiogram: Severe concentric biventricular hypertrophy, ejection fraction of 56%, severe reduction in global longitudinal strain (GLS) of 8.8%.
+- CT scan: Thyroid enlargement, bilateral pleural effusion, widespread lymphadenopathy.
+- PET scan: Mesenteric and retroperitoneal lymph nodes with mild to moderate uptake.
+- Cardiac MRI: Diffuse subendocardial and mid-anteroseptal enhancement, circumferential myocardial hypertrophy, mild pericardial effusion.
+
+**Diagnosis:**
+- Systemic AL amyloidosis secondary to plasma cell neoplasm, infiltrative heart disease, severe factor X deficiency.
+
+**Treatment and Management:**
+- Initial management included intravenous hydration and antibiotics for suspected sepsis.
+- High doses of prothrombin concentrate were administered to correct coagulopathy.
+- Bone marrow biopsy confirmed plasma cell dyscrasia resulting in AL amyloidosis.
+- Chemotherapy initiated with bortezomib, cyclophosphamide, and dexamethasone.
+- Beta-blocker therapy (metoprolol) initiated for persistent tachycardia.
+
+**Hospital Course:**
+The patient remained hospitalized throughout the work-up, with involvement from Cardiology and Hematology teams. He developed tachypnea attributed to heart failure, managed with diuretics. Despite treatment, he continued to experience tachycardia and shortness of breath. On day 32, he suffered a cardiac arrest due to pulseless electrical activity, which progressed to asystole despite resuscitation efforts.
+
+**Outcome:**
+The patient could not be revived after 40 minutes of cardiopulmonary resuscitation. The cause of death is presumed to be arrhythmia secondary to conduction abnormalities resulting from infiltrative cardiac disease.
+
+**Follow-Up:**
+The patient was transferred to a specialized cancer hospital for further management of AL amyloidosis and related complications.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

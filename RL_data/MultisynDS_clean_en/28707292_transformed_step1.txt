@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 44 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Admitting Facility:** General Hospital
+
+**Clinical History:**
+The patient was diagnosed with ventricular septal rupture (VSR) one month following invasive treatment for myocardial infarction (MI) affecting the inferior wall of the heart. Initially, the patient was hospitalized at a Scandinavian cardiology center where he underwent percutaneous balloon angioplasty of the right coronary artery. The remaining coronary vessels showed no significant stenoses. The peri-procedural course was uneventful, and the patient was discharged six days post-procedure.
+
+**Current Admission:**
+One month later, the patient presented to the general hospital in critical condition, exhibiting signs of cardiogenic shock and worsening right ventricular insufficiency over the preceding days. 
+
+**Clinical Findings:**
+- **Electrocardiogram:** Persistent ST segment elevation, negative T wave in the AVF lead, and Q wave in leads II and III.
+- **Laboratory Results:** Elevated myocardial necrosis markers and N-terminal pro B-type natriuretic peptide (NT-proBNP) at 3869 pg/mL (normal limit: 125 pg/mL).
+- **Echocardiography:** Revealed a rupture of the intraventricular septum (IVS) measuring approximately 23 mm with a right-to-left shunt in the middle part of the IVS.
+- **Chest X-ray:** Significant bilateral pleural effusion.
+
+**Treatment:**
+The patient received pharmacological management including catecholamines and diuretics. Thoracentesis was performed, leading to an improvement in the clinical condition. Subsequently, the patient was transferred to the Department of Cardiosurgery, where the IVS defect was repaired using two patches (5 × 4 mm) and tissue glue, with the procedure conducted under extracorporeal circulation (Deville’s method).
+
+**Postoperative Course:**
+Follow-up echocardiography indicated impaired left ventricular contractile function with an ejection fraction of 38%, akinesis of the inferoposterior wall, and residual left-to-right shunt in the apex area (1.0–1.3 cm) along with a residual shunt in the basal area. There were no significant arrhythmias or atrioventricular conduction disturbances noted on 24-hour electrocardiography. The peri-procedural period was uneventful.
+
+**Follow-Up:**
+The patient was stable at the time of discharge, six months post-surgery, and reported no symptoms of heart failure.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Monitor for any signs of heart failure or arrhythmias.
+- Adhere to prescribed medications and lifestyle modifications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gender: Female
+- Ethnicity: African
+- Parity: 3+0
+
+**Admission Details:**
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Reason for Admission: New-onset Peripartum Cardiomyopathy (PPCM) in cardiac failure following emergency cesarean section.
+
+**Clinical Summary:**
+The patient underwent an emergency cesarean section (EMCS) and delivered a healthy male newborn weighing 3,010 g. Five days post-delivery, she presented with severe respiratory distress (NYHA class IV), productive cough with hemoptysis, and significant lower limb edema. Upon examination, she exhibited tachycardia (125 bpm), hypoxemia (79% on room air, 94% on oxygen), jugular venous distention, S3 gallop, and hepatomegaly (4 cm below the costal margin). Respiratory examination revealed bilateral crepitations.
+
+**Laboratory Investigations:**
+- Hematological Profile: Normal except for elevated white blood cell count (11.84 x 10^9/L).
+- COVID-19 and sputum gene X-pert tests for tuberculosis: Negative.
+- D-dimer: Elevated at 1595 µg/dl.
+
+**Radiological Investigations:**
+- Chest X-ray, electrocardiogram, echocardiogram, and CT pulmonary angiogram indicated bilateral pleural effusion and a left ventricular apical thrombus.
+
+**Diagnosis:**
+The patient was diagnosed with new-onset PPCM in cardiac failure and was admitted to the Intensive Care Unit (ICU) for management.
+
+**ICU Management:**
+- Intubation and initiation of medications (detailed in Table 3).
+- Nebulization every 4 hours.
+- Chest physiotherapy commenced.
+
+**Progress:**
+On day five of admission, the patient's condition improved, and she was transferred to the acute gynecology ward on supplemental oxygen.
+
+**Discharge Medications:**
+The patient was discharged on day 20 with the same medications to continue follow-up at the cardiac clinic.
+
+**Follow-Up:**
+The patient remains well with no further complications reported to date.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

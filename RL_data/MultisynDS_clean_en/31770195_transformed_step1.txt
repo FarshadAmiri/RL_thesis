@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 40 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician's Name]  
+**Diagnosis:** Severe Tricuspid Regurgitation (TR), Dilated Cardiomyopathy (DCM)
+
+**History of Present Illness:**
+The patient, a 40-year-old female, underwent routine fetal echocardiographic screening at 22 weeks of gestation. The pregnancy was uneventful with no maternal complications. Screening for Down syndrome indicated a low risk, negating the need for amniocentesis. However, fetal ultrasound revealed severe TR (Vmax = 3.8 m/s) and abnormal cardiac chamber sizes.
+
+Postnatally, the infant was born without complications, and initial echocardiography showed normal heart function and structure. At 6 months, the infant presented with excessive sweating and decreased milk intake. Physical examination revealed signs of distress, including pale complexion, tachycardia (150 bpm), and abnormal blood pressure readings. 
+
+**Investigations:**
+- Routine blood tests, liver and kidney function tests, and metabolic disease screenings showed no significant abnormalities.
+- Chest X-ray indicated pulmonary infiltration and cardiomegaly.
+- ECG revealed sinus tachycardia and ST-T wave changes.
+- Echocardiography demonstrated severe TR, enlarged left ventricle, and reduced left ventricular function (LVEF 22%, FS 10%).
+
+**Treatment:**
+The patient was treated with digoxin, hydrochlorothiazide, spironolactone, captopril, and L-carnitine, which successfully managed heart failure symptoms. Genetic testing identified three pathogenic mutations in TNNT2 and DSP genes, explaining the rapid progression of DCM.
+
+**Follow-Up:**
+At 1 year and 6 months, echocardiography showed continued poor heart function (LVEF 28%, FS 13%) and enlarged left ventricle. The parents have placed the patient on the heart transplantation waiting list.
+
+**Plan:**
+- Continue monitoring cardiac function.
+- Prepare for potential heart transplantation.
+- Provide genetic counseling for the family.
+
+**Consent:**
+The parents have provided informed consent for the publication of this case.
+
+**Signature:**  
+[Physician's Name]  
+[Date]

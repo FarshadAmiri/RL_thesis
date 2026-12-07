@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 67 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Cardiology, Respiratory Oncology
+
+**Chief Complaint:**
+Progressive dyspnea on exertion (NYHA functional class III) with associated symptoms of fatigue, abdominal discomfort, and bilateral lower-limb edema.
+
+**History of Present Illness:**
+The patient presented with worsening dyspnea over a few weeks, without chest pain or syncope. She has a history of hypothyroidism and is a former tobacco user (8 pack-years).
+
+**Physical Examination:**
+- Vital Signs: BP 125/80 mmHg, Oxygen saturation 91% on room air
+- Notable findings: Wide split of second heart sound, jugular venous distension, bilateral lower-limb edema.
+
+**Investigations:**
+- **Electrocardiogram (ECG):** Sinus tachycardia, normal PR interval, RV hypertrophy.
+- **Laboratory Tests:** Elevated D-dimers (1196 ng/ml), N-terminal pro-brain natriuretic peptide (6271 ng/l), mild renal impairment (GFR 52 ml/min), mildly elevated liver function tests.
+- **Echocardiography:** Depressed RV function (TAPSE 10 mm), increased RV wall thickness, severe tricuspid regurgitation, dilated inferior vena cava.
+- **Chest X-ray:** Hypoplastic right lung hilum, signs of chronic obstructive bronchial disease, small bilateral pleural effusion.
+- **CT Thorax:** Absence of right pulmonary artery, collateral circulation, focal narrowing at proximal pulmonary trunk, spiculated nodular mass (2.5 cm) in right lung apex, no pulmonary emboli.
+- **Cardiac MRI:** RV ejection fraction 17%, end-diastolic volume 104 ml/m², end-systolic volume 86 ml/m², no late gadolinium enhancement.
+- **18FDG/PET-CT:** High metabolic activity in lung nodule, no metastatic disease.
+
+**Hospital Course:**
+The patient was admitted for oxygen supplementation, intravenous loop diuretics, and further diagnostic work-up. A repeat echocardiogram confirmed valvular pulmonary stenosis (PS). Right-heart catheterization revealed critical PS with significant hemodynamic instability. 
+
+The patient underwent a two-staged procedure for PS treatment, including balloon valvuloplasty and pre-stenting of the RVOT. Post-procedure, the transvalvular peak gradient was significantly reduced. Diuretics were continued, and phenprocoumon was initiated.
+
+Three weeks post-discharge, the patient presented with increased dyspnea and was found to have a total AV block, managed with a dual-chamber pacemaker. Six weeks after balloon dilatation, a successful pulmonary valve implantation was performed.
+
+**Discharge Medications:**
+- Bumetanide 1 mg
+- Spironolactone 25 mg
+- Phenprocoumon (INR target 2–3)
+
+**Follow-Up:**
+The patient is to be monitored by both the Cardiology and Respiratory Oncology Departments. Follow-up echocardiography showed improved RV function (TAPSE 17 mm) but moderately increased pulmonary pressure (peak systolic PA pressure 57 mmHg). 
+
+**Patient Education:**
+The patient was educated on the importance of medication adherence, monitoring symptoms, and follow-up appointments.
+
+**Plan:**
+- Continue current medications.
+- Schedule follow-up appointments with Cardiology and Respiratory Oncology.
+- Monitor for any new or worsening symptoms.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

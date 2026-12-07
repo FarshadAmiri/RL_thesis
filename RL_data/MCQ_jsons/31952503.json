@@ -1,0 +1,114 @@
+{
+  "document_id": "31952503",
+  "source_text_file": "31952503_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "angiotensin receptor blockers",
+      "high-dose intravenous methylprednisolone",
+      "oral prednisolone",
+      "Diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0815017",
+      "C0025815",
+      "C0358513",
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0231807",
+      "C0013604",
+      "C1271084",
+      "C0025222",
+      "C5230913",
+      "C0020538",
+      "C0026848",
+      "C4722085",
+      "C0003811",
+      "C0151786",
+      "C1619695",
+      "C0018801",
+      "C0920425",
+      "C0002871",
+      "C0020625",
+      "C0348024",
+      "C4022993",
+      "C1273070",
+      "C0149721",
+      "C0031039",
+      "C0747635",
+      "C1264059",
+      "C6025413"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take angiotensin receptor blockers exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take high-dose intravenous methylprednisolone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "edema": "swelling caused by excess fluid",
+    "hypertension": "high blood pressure",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood",
+    "echocardiography": "an ultrasound scan of the heart (echo)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "angiotensin receptor blockers",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "angiotensin receptor blockers was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath"
+      ],
+      "correct_index": 3,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Reducing salt (sodium) in your meals",
+        "Eating only canned and processed foods",
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste"
+      ],
+      "correct_index": 0,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

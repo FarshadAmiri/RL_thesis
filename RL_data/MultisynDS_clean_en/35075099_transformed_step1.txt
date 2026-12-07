@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 53 years
+- Gender: Not specified
+- Medical History: Previously healthy, no underlying conditions
+
+**Admission Date:** [Insert Admission Date]  
+**Discharge Date:** [Insert Discharge Date]  
+**Diagnosis:** Thyroid storm complicated by acute heart failure, cardiogenic shock, and respiratory failure
+
+**Clinical Presentation:**
+The patient presented with a 4-month history of progressive dyspnea, orthopnea, paroxysmal nocturnal dyspnea, and lower extremity edema. Additional symptoms included hand tremors, palpitations, irritability, and a significant weight loss of 13 kg over the past year.
+
+**Examination Findings:**
+- Vital Signs: Temperature 37.1°C, Heart Rate 180 bpm, Blood Pressure 100/62 mmHg
+- Cardiac Exam: Irregular heart rhythm, apical impulse at the 6th intercostal space, fine crepitations in both lower lungs, and pitting edema in both legs
+- Thyroid Gland: Unremarkable
+
+**Investigations:**
+- **Electrocardiogram:** Atrial fibrillation without significant ST segment changes
+- **Chest Radiography:** Cardiomegaly and cephalization of both lungs
+- **Echocardiography:** Mildly dilated left ventricle with severely reduced systolic function (ejection fraction 20%)
+- **Serum Troponin-I:** 36.9 ng/l (elevated)
+- **Thyroid Function Tests:** 
+  - TSH: <0.008 uIU/ml (suppressed)
+  - Free T3: 2.04 pg/ml (normal)
+  - Free T4: 1.65 ng/dl (elevated)
+
+**Hospital Course:**
+The patient was treated for unstable acute atrial fibrillation with synchronized cardioversion, which was unsuccessful. Following this, the patient experienced hypotension, altered consciousness, and respiratory distress, necessitating intubation for positive ventilation. 
+
+The patient was diagnosed with thyroid storm and acute heart failure leading to cardiogenic shock and respiratory failure, with a Burch-Wartofsky point scale (BWPS) score of 75. Admission to the coronary care unit (CCU) followed.
+
+A treatment regimen including propylthiouracil, dexamethasone, and supersaturated potassium iodide was initiated. Therapeutic plasmapheresis was performed 13 hours post-admission. Despite hemodynamic support with inotropes and vasopressors, the patient required peripheral veno-arterial ECMO due to severe tissue hypoperfusion and elevated serum lactate levels.
+
+Post-ECMO initiation, the patient's clinical status improved, and lactate levels normalized. Dobutamine and epinephrine infusions were weaned off after 3 days. The patient developed acute kidney injury requiring hemodialysis but did not need long-term renal replacement therapy. Electrical cardioversion was repeated to stabilize atrial fibrillation.
+
+The patient was extubated 6 days after admission and successfully decannulated from ECMO after 9 days. Levosimendan was administered prior to ECMO weaning. Testing revealed positive anti-TSH receptor antibodies, confirming a diagnosis of Graves’ disease.
+
+**Discharge Medications:**
+- Methimazole
+- Carvedilol
+- Amiodarone
+- Warfarin
+
+**Follow-Up:**
+The patient was discharged after 18 days of hospitalization with significant clinical improvement. Echocardiography prior to discharge indicated an improvement in left ventricular ejection fraction to 40%. At the 6-month follow-up, the patient had returned to baseline functional status and was able to perform daily activities without limitations.
+
+**Recommendations:**
+- Continue prescribed medications
+- Regular follow-up with endocrinology and cardiology
+- Monitor for any recurrence of symptoms
+
+**Physician's Signature:**  
+[Insert Physician's Name]  
+[Insert Date]

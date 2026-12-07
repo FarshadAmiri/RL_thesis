@@ -1,0 +1,104 @@
+{
+  "document_id": "31451679",
+  "source_text_file": "31451679_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Life Vest",
+      "packed red blood cells"
+    ],
+    "prescribed_cuis": [
+      "C2316467"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0032249",
+      "C0018802",
+      "C3839346",
+      "C0030252",
+      "C0015672",
+      "C0237314",
+      "C2364135",
+      "C0749851",
+      "C0547030",
+      "C2183445",
+      "C0859290",
+      "C0085580",
+      "C2071267",
+      "C0267071",
+      "C1457887",
+      "C3898139",
+      "C0039239",
+      "C0341106"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Life Vest exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take packed red blood cells exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must follow the recommended diet to support heart recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "fatigue": "unusual tiredness or lack of energy",
+    "shortness of breath": "difficulty breathing",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "troponin": "a blood test that detects heart muscle injury"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Life Vest",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "Life Vest was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "A racing, pounding, or irregular heartbeat",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

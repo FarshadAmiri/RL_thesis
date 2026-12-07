@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 88 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Atrial fibrillation with rapid ventricular response, acute left ventricular systolic dysfunction, heart failure.
+
+**History of Present Illness:**
+The patient, an 88-year-old woman with a medical history of hypertension, hyperlipidemia, and diabetes, presented to the hospital with progressive shortness of breath over the past 3 days, accompanied by irregular palpitations. Initially, her shortness of breath was exertional but progressed to occurring at rest. She also reported orthopnea and paroxysmal nocturnal dyspnea, without any chest pain.
+
+**Physical Examination:**
+- Jugular vein distention
+- Irregular heart rate of approximately 140 beats/min
+- Bilateral basal lung crackles
+- No murmurs detected
+
+**Diagnostic Studies:**
+- **Electrocardiography:** Atrial fibrillation with rapid ventricular response (heart rate ~140 beats/min). Previous ECG one week prior showed sinus rhythm.
+- **Laboratory Tests:** Unremarkable; negative troponin levels. Brain natriuretic peptide level was elevated at 1500 pg/mL.
+- **Echocardiography:** Transesophageal echocardiography revealed an ejection fraction (EF) of 30% with preserved left ventricular dimensions and global hypokinesia. Transthoracic echocardiography performed one week prior showed normal EF of 65%.
+- **Cardiac Workup:** Coronary angiogram and cardiac magnetic resonance imaging (MRI) were performed, both showing normal coronary arteries and no evidence of myocarditis or infiltrative pathology.
+
+**Treatment:**
+The patient was initiated on beta-blockers and diuretics for heart failure management. Due to persistent symptoms, a transesophageal echocardiography-guided cardioversion was performed, successfully restoring sinus rhythm. A repeat transthoracic echocardiography three days later indicated normalization of EF to 60% after heart rate control.
+
+**Follow-Up:**
+The patient has been followed closely at the Outpatient Cardiology Clinic every month and has remained asymptomatic while on beta-blockers and apixaban for the past year.
+
+**Consent:**
+The patient provided informed verbal consent for the publication of this case report, and all study materials have been de-identified. Institutional Review Board approval was not required as no clinical trial was conducted, and the patient received standard care management.
+
+**Recommendations:**
+- Continue current medications (beta-blockers and apixaban).
+- Regular follow-up in the outpatient cardiology clinic.
+- Monitor for any recurrence of symptoms.
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

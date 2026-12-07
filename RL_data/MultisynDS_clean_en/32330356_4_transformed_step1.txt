@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 74 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Medical History:**
+- Heart transplantation (23 years ago)
+- Ulcerative colitis
+- Cutaneous basal cell carcinomas
+- Previous cerebrovascular accident (on warfarin)
+- Obstructive sleep apnea (uses nocturnal bilevel noninvasive mechanical ventilation)
+
+**Current Medications:**
+- Tacrolimus (maintenance immunosuppression)
+- Mesalamine (for ulcerative colitis)
+
+**Clinical Presentation:**
+The patient presented with a high fever, with a maximum temperature of 40°C measured at home. He reported no cough, shortness of breath, sore throat, rhinorrhea, nausea, or diarrhea during the clinic visit. At evaluation, he was afebrile, with an oxygen saturation of 95% on ambient air. Physical examination revealed faint rales at the right lung base. A chest X-ray showed a stable elevation of the left hemidiaphragm, with no new abnormalities. RT-PCR testing for SARS-CoV-2 was positive from a nasopharyngeal swab, while testing for other respiratory viruses was negative.
+
+**Course of Illness:**
+Following the clinic visit, the patient was instructed to self-isolate. Two days later, he experienced intermittent fevers reaching 38.7°C, accompanied by chills, a mild dry cough, and a mild sore throat, but no shortness of breath. By seven days post-visit, his fevers had resolved. Eleven days after presentation, all symptoms had completely resolved.
+
+**Discharge Instructions:**
+- Continue current medications as prescribed.
+- Maintain self-isolation until cleared by healthcare provider.
+- Monitor for any new symptoms and seek medical attention if necessary.
+- Follow up with primary care physician as scheduled.
+
+**Follow-Up:**
+- [Follow-up appointment details]
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

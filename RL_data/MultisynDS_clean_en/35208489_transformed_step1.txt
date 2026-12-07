@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 72 years
+- Gender: Male
+- Medical History: Diabetes Mellitus
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Reason for Admission: Dyspnea on exertion, NYHA functional class IV
+- Previous Cardiac History: Coronary angiography 3 years prior with no significant coronary artery stenosis
+
+**Diagnosis:**
+- Pulmonary pneumonia
+- Decompensated systolic heart failure
+
+**Treatment During Admission:**
+- Antibiotics for pneumonia
+- Intravenous diuretics for heart failure
+- Medications initiated: 
+  - Carvedilol 2.5 mg/day
+  - Enalapril 1.25 mg/day
+
+**Post-Discharge Medications:**
+- Enalapril was converted to sacubitril/valsartan 100 mg/day
+- Dapagliflozin 10 mg/day initiated
+- Spironolactone 12.5 mg/day initiated
+
+**Follow-Up and Referral:**
+- Date of Referral: [Referral Date]
+- Symptoms: Persistent dyspnea on exertion, NYHA functional class III
+- Vital Signs: Blood pressure 108/63 mmHg, pulse rate 92 bpm
+- Current Medications:
+  - Carvedilol 5.0 mg/day
+  - Sacubitril/valsartan 100 mg/day
+  - Spironolactone 12.5 mg/day
+  - Dapagliflozin 10 mg/day
+  - Furosemide 10 mg/day
+
+**Examinations:**
+- Chest X-ray: Mild cardiomegaly (cardiothoracic ratio 0.54), mild bilateral pulmonary congestion
+- Electrocardiography: Normal sinus rhythm, high voltage, negative T waves with strain pattern in V4-6
+- Transthoracic Echocardiography:
+  - Left ventricular end-diastolic diameter: 62 mm
+  - Left ventricular ejection fraction: 22%
+  - Mild mitral regurgitation
+  - Intraventricular septum and posterior wall thickness: 8/9 mm
+  - E/e’ ratio: 17.9
+  - Cardiac output: 2.9 L/min
+  - Plasma B-type natriuretic peptide: 161 pg/mL
+  - Six-minute walk distance: 369 m
+
+**Management Plan:**
+- Initiated ivabradine 5.0 mg/day due to dizziness with carvedilol up-titration
+- Target heart rate calculated as 66 bpm
+
+**Follow-Up Progress:**
+- 4-week ivabradine therapy: Heart rate 98 bpm, overlap length +213 msec; ivabradine dose increased to 10.0 mg/day
+- 6-week follow-up: Heart rate decreased to 54 bpm, cardiac output decreased to 2.8 L/min, recurrent dyspnea on exertion; ivabradine dose decreased to 7.5 mg/day
+- 12-week follow-up: Heart rate 63 bpm, left ventricular ejection fraction increased to 36%, plasma B-type natriuretic peptide decreased to 101 pg/mL, NYHA functional class improved to II, six-minute walk distance 412 m
+
+**Current Medications at Discharge:**
+- Ivabradine 7.5 mg/day
+
+**Recommendations:**
+- Continue current medication regimen
+- Regular follow-up appointments to monitor heart failure symptoms and medication efficacy
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,74 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 11 years
+- Gender: Female
+- Diagnosis: Chronic renal disease of unknown cause
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Reason: Chronic renal disease management and kidney transplant
+
+**Clinical History:**
+The patient presented with chronic renal disease requiring renal replacement therapy and peritoneal dialysis. She had a history of multiple hospitalizations due to peritonitis and poorly controlled hypertension. Consequently, her treatment was modified to hemodialysis, and adjustments were made to her antihypertensive regimen, including the use of calcium channel blockers and angiotensin-converting enzyme inhibitors.
+
+**Current Condition:**
+Six months post initial presentation, the patient exhibited a progressive decline in her general condition characterized by:
+- Decreased functional capacity
+- Reduced tolerance to physical activity
+- Fatigue
+- Pulmonary congestion
+- Fluid retention
+- Edema in lower extremities
+
+**Laboratory Findings:**
+- Hemoglobin: 8.9 g/dL
+- Hematocrit: 27%
+- Reticulocyte count: 1.2%
+- Platelet count: 179 × 10^3/L
+- White blood cell count: 6 × 10^9/L
+- Albumin: 3.8 g/dL
+- Total protein: 60 g/L
+- Potassium: 7.4 mmol/L
+- Sodium: 127 mmol/L
+- Chloride: 95 mmol/L
+- Total calcium: 7.8 g/dL
+- Glucose: 104 mg/dL
+- Creatinine: 12.3 mg/dL
+- Serum urea nitrogen: 171 mg/dL
+- Coagulation times: Within normal limits
+
+**Echocardiogram Findings:**
+- Concentric hypertrophy of the left ventricle
+- Ejection fraction: 25%
+- Shortening fraction: 16%
+- Mild mitral insufficiency
+- Trivalved aortic valve without insufficiency or stenosis
+
+**Surgical Procedure:**
+The patient underwent a kidney transplant from a related living donor (her father). The procedure involved:
+- Placement of the kidney allograft in the extraperitoneal iliac fossa via a curvilinear incision.
+- Anastomosis of two renal arteries (smallest artery to the internal iliac artery and main artery to the external iliac artery).
+- Anastomosis of a single vein to the right external iliac vein.
+- Ureter implantation using the Lich-Gregoir technique.
+
+**Perioperative Management:**
+- Central venous catheter (7F) and right radial artery catheter were placed.
+- Continuous intravenous infusion of levosimendan (0.1 μg/kg/min), norepinephrine (0.06 μg/kg/min), and dopamine (3 μg/kg/min) was administered.
+- Optimization of volemia during reperfusion with crystalloids and colloids.
+- Maintenance of central venous pressure at 12 mm Hg and mean arterial pressure above 65 mm Hg.
+- Administration of mannitol (0.25 mg/kg bolus), intravenous furosemide (1.5 mg/kg), methylprednisolone (10 mg/kg), and diphenhydramine (0.5 mg/kg).
+
+**Postoperative Course:**
+The patient experienced no significant incidents or complications. Surgical bleeding was minimal (100 mL), eliminating the need for blood products. She met the criteria for early extubation and was transferred to the intensive care unit for continuous monitoring, demonstrating a positive response to treatment and adequate urine output.
+
+**Discharge Instructions:**
+- Follow-up appointments with nephrology and transplant teams.
+- Adherence to prescribed medications and dietary restrictions.
+- Monitor for signs of infection or rejection.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

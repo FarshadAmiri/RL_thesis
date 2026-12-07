@@ -1,0 +1,104 @@
+{
+  "document_id": "29753564",
+  "source_text_file": "29753564_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "carvedilol"
+    ],
+    "prescribed_cuis": [
+      "C0054836"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030705",
+      "C0850149",
+      "C0743327",
+      "C0085619",
+      "C0239340",
+      "C0262384",
+      "C0743320",
+      "C0155919",
+      "C0004238",
+      "C0018801",
+      "C2960127",
+      "C0340630",
+      "C5230913",
+      "C0344422",
+      "C6009854",
+      "C0002940",
+      "C0031039",
+      "C0520863",
+      "C0013687"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take carvedilol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "orthopnea": "shortness of breath when lying flat",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "cardiomegaly": "an enlarged heart",
+    "aneurysm": "a bulging, weakened area of a blood vessel wall",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "carvedilol",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Dyspnea, progressive"
+      ],
+      "correct_index": 3,
+      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

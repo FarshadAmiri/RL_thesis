@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 86 years
+- Gender: Female
+- Ethnicity: Sinhalese Sri Lankan
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Right-sided unilateral pulmonary edema, acute non-ST elevation myocardial infarction (NSTEMI), grade 3 mitral regurgitation, cardiogenic shock.
+
+**Clinical History:**
+The patient presented with acute onset dyspnea and signs of cardiogenic shock. She had a history of hypertension, grade 2 mitral regurgitation, and ischemic heart disease with congestive cardiac failure. At the time of admission, she was on multiple medications including captopril, atorvastatin, aspirin, bisoprolol, and furosemide.
+
+**Examination Findings:**
+On examination, the patient was dyspneic, drowsy, pale, diaphoretic, and restless. Vital signs included:
+- Temperature: 37.0 °C
+- Blood Pressure: 90/60 mmHg
+- Pulse: 102 beats per minute
+- Respiratory Rate: 26 breaths per minute
+- Oxygen Saturation: 56% on room air
+
+A pansystolic murmur was noted at the cardiac apex, and bilateral crepitations were more pronounced on the right side.
+
+**Investigations:**
+- Electrocardiogram: ST depression in leads V5–V6, poor R wave progression in leads V1–V4.
+- Chest X-ray: Unilateral infiltrates and fluid collection in the right lung.
+- Laboratory Results: Elevated white blood cell count, hemoglobin of 9.5 g/dL, elevated BNP (2437.2 pg/ml), and troponin I (59.2 ng/mL).
+
+**Treatment:**
+Initially, the patient was treated for both pneumonia and pulmonary edema with intravenous antibiotics and diuretics. After 12 hours of treatment with furosemide and glyceryl trinitrate, she showed significant clinical improvement. An echocardiogram performed on day 3 revealed severe left ventricular dysfunction and grade 3 mitral regurgitation. 
+
+Inotropic support was provided due to persistently low blood pressure. After stabilization, her treatment regimen was adjusted, and she demonstrated remarkable recovery, with complete resolution of pulmonary edema noted on repeat chest radiography.
+
+**Discharge Medications:**
+- Captopril
+- Atorvastatin
+- Aspirin
+- Bisoprolol
+- Furosemide
+- Oseltamivir (continued due to influenza epidemic)
+
+**Follow-Up:**
+The patient was discharged in stable condition, refusing further cardiac intervention. She was advised to follow up in a medical clinic two weeks post-discharge, where she was found to have NYHA class 2 heart failure. Her blood pressure was stable at 120/80 mmHg, and her medications were uptitrated accordingly. A follow-up echocardiogram at six months revealed an ejection fraction of 40% with grade 2–3 mitral regurgitation.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Regular follow-up appointments to monitor heart failure status.
+- Lifestyle modifications and adherence to medical therapy.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

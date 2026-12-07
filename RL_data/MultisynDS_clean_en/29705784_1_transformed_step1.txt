@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Clinical Summary:**
+The patient is a 67-year-old male with a significant history of multiple cardiovascular risk factors, including active smoking, arterial hypertension, diabetes mellitus, chronic atrial fibrillation, and hypothyroidism secondary to chronic thyroiditis, currently managed with hormonal therapy. 
+
+**Medical History:**
+- **2014:** Hospitalized for acute respiratory failure; diagnosed with heart failure. Echocardiography revealed:
+  - Concentric left ventricular hypertrophy with preserved ejection fraction (EF) of 52%.
+  - Mild steno-insufficiency of the mitral valve and mild-to-moderate aortic regurgitation, suspected of rheumatic origin.
+  - Moderate biatrial enlargement.
+- **Spirometry Results:** FEV1 at 61% of predicted value; FEV1/FVC ratio of 55%. CAT score was 18.
+- **Medications at Discharge:** 
+  - Ramipril 10 mg/day
+  - Bisoprolol 5 mg/day
+  - Digoxin 0.125 mg/day
+  - Furosemide 50 mg/day
+  - Warfarin 5 mg/day
+  - Tiotropium bromide 18 μg/day
+  - Levothyroxine 75 mcg/day
+
+**Re-Hospitalizations:**
+- **2015 & 2016:** Re-hospitalized for pneumonia; noted initial signs of heart failure due to progression of valvular diseases. 
+- **2017:** Presented with NYHA functional class III symptoms, indicating marked limitation of physical activity, with fatigue, palpitation, or dyspnea upon less than ordinary activity. Echocardiography indicated worsened left ventricular function. 
+
+**Surgical Consideration:**
+The patient was deemed ineligible for valve replacement surgery due to anesthesiological risks.
+
+**Current Assessment:**
+- Spirometry remained unchanged with a CAT score of 16 prior to discharge.
+- Initiated bronchodilator therapy with indacaterol/glycopyrronium (85/43 μg/day). 
+
+**Follow-Up Results:**
+After 6 months of therapy:
+- FEV1 improved to 89% of predicted value; FEV1/FVC ratio increased to 75%.
+- CAT score improved to 8.
+- Sinus rhythm restored with a heart rate of 62 bpm.
+- Echocardiographic findings showed improvement.
+
+**Discharge Medications:**
+- Continue current medication regimen as previously listed.
+
+**Follow-Up Recommendations:**
+- Schedule follow-up appointments to monitor cardiac function and respiratory status.
+- Continue adherence to prescribed medications and lifestyle modifications to manage cardiovascular risk factors.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

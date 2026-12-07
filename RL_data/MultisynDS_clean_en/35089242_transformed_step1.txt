@@ -1,0 +1,76 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Female
+- Ethnicity: Japanese
+- Height: 164.2 cm
+- Weight: 48.8 kg
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was referred to our hospital due to liver dysfunction, edematous wall thickening of the gallbladder, and fluid retention observed on abdominal CT.
+
+**Medical History:**
+- No significant past medical or family history.
+- Non-smoker and abstains from alcohol.
+
+**Vital Signs on Admission:**
+- Temperature: 36.0°C
+- Blood Pressure: 130/60 mm Hg
+- Heart Rate: 60 bpm
+- Oxygen Saturation: 98%
+
+**Laboratory Findings on Admission:**
+- **Hematology:**
+  - White Blood Cells: 4230 /μL (Normal)
+  - Red Blood Cells: 397 × 10^4/μL (Normal)
+  - Hemoglobin: 9.8 g/dL (Anemia)
+  - Platelets: 14.4 × 10^4/μL (Low)
+
+- **Biochemistry:**
+  - Total Protein: 5.0 g/dL (Low)
+  - Albumin: 2.9 g/dL (Low)
+  - AST: 109 U/L (Elevated)
+  - ALT: 178 U/L (Elevated)
+  - ALP: 115 U/L (Normal)
+  - γ-GTP: 33 U/L (Normal)
+  - BNP: 565.9 pg/mL (Elevated)
+
+- **Thyroid Function:**
+  - TSH: <0.010 μU/mL (Low)
+  - Free T3: 8.14 pg/mL (High)
+  - Free T4: 2.02 ng/dL (High)
+
+**Imaging Studies:**
+- Chest radiography: Cardio-Thoracic Ratio of 50.72%.
+- Echocardiography: Increased inferior vena cava diameter (22.8 mm) and pulmonary hypertension; ejection fraction 67%.
+- Abdominal ultrasound and CT: Edematous wall thickening of the gallbladder, periportal edema, pleural effusion, ascites, and splenomegaly.
+
+**Diagnosis:**
+The patient was diagnosed with Basedow disease, leading to fluid retention and congestion due to hyperthyroidism.
+
+**Treatment:**
+1. Initiated treatment with torasemide (4 mg/d) for heart failure and pulmonary hypertension, resulting in immediate improvement.
+2. Started thiamazole (15 mg/d) and metoprolol (60 mg/d) for Basedow disease, with subsequent tapering of medications.
+3. Follow-up laboratory tests showed improvement in liver function and normalization of thyroid hormone levels over two months.
+
+**Discharge Condition:**
+- Improved liver function tests: 
+  - BNP: 32.6 pg/mL
+  - AST: 26 U/L
+  - ALT: 24 U/L
+- Normalized thyroid function tests:
+  - TSH: 0.621 μU/mL
+  - Free T3: 2.59 pg/mL
+  - Free T4: 0.51 ng/dL
+- Imaging studies showed resolution of gallbladder wall thickening and improvement in fluid status.
+
+**Follow-Up:**
+The patient is advised to follow up with an endocrinologist for ongoing management of Basedow disease and regular monitoring of liver function and thyroid hormone levels.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 68 years
+- **Gender:** Male
+- **Ethnicity:** Chinese
+- **Admission Date:** December 25, 2018
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaints:**
+- Dizziness
+- Shortness of breath
+- Swollen lower legs
+
+**Medical History:**
+- Diagnosed with heart disease in his thirties during a routine physical examination, asymptomatic at that time.
+- Hospitalized nine years prior for surgery, during which he was diagnosed with atrial fibrillation (AF) and underwent implantation of a ventricular single chamber pacemaker due to low heart rate.
+- History of recurrent admissions for dyspnea, dizziness, and edema; advised for intracardiac repair but declined due to surgical risks.
+
+**Physical Examination:**
+- Notable findings included a systolic heart murmur in the apical area and edema in the lower extremities.
+
+**Diagnostic Studies:**
+- **Electrocardiogram (ECG):** Pacing rhythm with QRS duration >200 ms.
+- **Echocardiography:** Revealed displacement of the septal and posterior tricuspid leaflet, atrialized right ventricle, dilated right atrium, severe tricuspid regurgitation, and preserved left ventricular ejection fraction (LVEF).
+- **Coronary Angiography:** Conducted to exclude coronary artery disease.
+
+**Clinical Decision:**
+- Identified low heart rate and ventricular pacing burden (47.8%) as significant contributors to the patient's symptoms. Recommended upgrading the pacing mode to improve cardiac function.
+- Cardiac resynchronization therapy (CRT) was considered, with His bundle pacing (HBP) selected as the first-line approach due to potential abnormalities in coronary veins.
+
+**Procedure:**
+- Successfully performed HBP using a SelectSecure 69 cm 3830 lead and C315His sheath via the left subclavian. 
+- Recorded stable “a” waves with a fixed rhythm of approximately 80 per minute; however, clear H waves were not detected.
+- The pacing threshold was established at 0.5 v/0.5 ms with an a-wave amplitude of 0.7 mV and pacing impedance of 545 Ω.
+- A Medtronic dual chamber pacemaker (REDr01) was implanted, connecting the 3830 lead to the atrial port and the existing ventricular lead.
+
+**Post-Procedure Findings:**
+- Post-implantation ECG showed AAI pacing at 60 per minute with complete right bundle branch block (CRBBB), and QRS duration improved from 200 ms to 120 ms.
+- Chest radiograph confirmed lead placements and cardiomegaly.
+- Echocardiography post-operation indicated the 3830 lead tip was appropriately positioned near the septal mitral valve attachment point.
+
+**Follow-Up:**
+- The patient was monitored for 2 years with stable atrioventricular junction (AVJ) pacing programmed at 70 per minute, achieving 100% pacing.
+- Capture threshold increased slightly from 0.5 to 1.25 v/0.5 ms in the first month but stabilized thereafter. Impedance remained around 450 Ω, and a-wave amplitude was consistently low (0.5–0.7 mV).
+- Significant improvement in symptoms, exercise capacity, and quality of life post-upgrade to AVJ pacing.
+
+**Conclusion:**
+The patient was discharged in stable condition with improved cardiac function and quality of life. Follow-up appointments are scheduled to monitor pacing and overall health status.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

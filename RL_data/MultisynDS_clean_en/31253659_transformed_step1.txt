@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 17 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with symptoms of biventricular failure.
+
+**History of Present Illness:**
+The patient has a history of idiopathic hypereosinophilia (HES) diagnosed at age 10, following an admission for fatigue, asthma, and urticaria. Secondary causes for eosinophilia were ruled out, and she was monitored without specific treatment until she was lost to follow-up at age 15. Eighteen months later, she presented with a 2-month history of hemoptysis, dyspnea, and arthralgia. 
+
+**Physical Examination:**
+Examination revealed an apical pansystolic murmur, a palpable pulmonary closure sound, and a parasternal heave.
+
+**Investigations:**
+- Blood tests confirmed hypereosinophilia (13×10^9/L).
+- CT chest showed diffuse interstitial pneumonitis.
+- Transthoracic echocardiography (TTE) indicated severe mitral and tricuspid regurgitation.
+- Blood cultures were negative for infection.
+- Bone marrow biopsy was non-diagnostic.
+- Transesophageal echocardiography (TOE) revealed mitral valve thickening and restriction, with severe pulmonary hypertension and impaired right ventricular function.
+
+**Treatment:**
+Initially treated with intravenous hydrocortisone and oral prednisolone, the patient showed partial improvement but later presented with worsening symptoms of biventricular failure. 
+
+**Surgical Intervention:**
+The patient underwent surgery due to persistent symptomatic biventricular failure. Intraoperative findings included severe right ventricular dilation and biatrial enlargement. Mitral valve repair was performed, and a tricuspid annuloplasty was also completed. Postoperative TOE confirmed satisfactory valve repairs.
+
+**Postoperative Course:**
+The patient had an uncomplicated recovery, achieving New York Heart Association class I status. Milrinone was administered for 12 hours postoperatively. 
+
+**Follow-Up:**
+- Repeat TTE at 2 months post-surgery showed no mitral regurgitation and mild tricuspid regurgitation.
+- The patient was placed on warfarin for 3 months and continues on prednisolone (20 mg) and hydroxyurea (1 g) daily.
+- Eosinophil count at 12 months was 0.7×10^9/L.
+- At the 24-month follow-up, there were no recurrences of heart failure symptoms or thrombotic disease.
+
+**Conclusion:**
+The patient has made a full recovery with no complications, and her current management plan is in place to monitor her eosinophil levels and cardiac function.
+
+**Recommendations:**
+- Continue current medications as prescribed.
+- Regular follow-up appointments to monitor cardiac status and eosinophil counts.
+- Educate the patient on recognizing symptoms of heart failure and when to seek medical attention.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

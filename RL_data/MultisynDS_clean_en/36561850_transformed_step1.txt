@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 62 years
+- Gender: Female
+
+**Medical History:**
+- Hypertension
+- Hyperlipidemia
+- Type 2 Diabetes Mellitus
+- Breast Cancer (status post chemotherapy, currently on letrozole)
+
+**Chief Complaint:**
+- Progressive shortness of breath and leg swelling.
+
+**History of Present Illness:**
+The patient presented to our hospital following a 3-week period of worsening dyspnea and leg swelling. Notably, she experienced an episode of sudden chest pain at home 3 weeks prior, accompanied by a possible cardiac arrest, for which she received brief cardiopulmonary resuscitation from family members, resulting in the return of spontaneous circulation. Although Emergency Medical Services were contacted, she opted not to go to the hospital at that time.
+
+**Clinical Findings:**
+- **Electrocardiogram:** Revealed diffuse anterior Q waves.
+- **Physical Examination:** Notable for a grade 4/6 holosystolic murmur best heard at the lower sternal border.
+- **Transthoracic Echocardiogram:** Showed severely depressed left ventricular ejection fraction (25% to 29%) with anteroapical akinesia, a ventricular septal rupture (VSR) with septal dissection (Qp:Qs ratio of 1.70), moderate posterior pericardial effusion, and mild-to-moderate mitral regurgitation.
+
+**Intervention:**
+Cardiac catheterization demonstrated:
+- Totally occluded proximal left anterior descending (LAD) coronary artery.
+- Mild nonobstructive disease in other epicardial coronaries.
+- Elevated biventricular filling pressures.
+- Significant step-up in oxygen saturation in the right ventricle (Qp:Qs ratio of 2.06), indicating a significant left-to-right shunt due to VSR.
+
+An intra-aortic balloon pump (IABP) was placed, and the patient underwent emergent surgery, which included:
+- VSR patch repair with resection of the apical aneurysm.
+- Mitral valve replacement.
+- Tricuspid ring annuloplasty.
+
+Post-surgery, the patient was placed on venoarterial extracorporeal membrane oxygenation (ECMO). One day later, ECMO was decannulated, and the IABP was switched to an Impella heart pump (Abiomed). The Impella was successfully removed 5 days later after chest washout and closure.
+
+**Disposition:**
+The patient remained stable throughout her hospital stay and has been transitioned to a long-term acute care hospital for further recovery.
+
+**Follow-Up:**
+- Continue monitoring cardiac function and recovery.
+- Regular follow-up with cardiology and primary care for management of underlying conditions.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

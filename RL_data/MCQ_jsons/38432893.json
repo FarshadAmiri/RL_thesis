@@ -1,0 +1,110 @@
+{
+  "document_id": "38432893",
+  "source_text_file": "38432893_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Enalapril",
+      "carvedilol",
+      "Low-dose furosemide",
+      "Low-dose sotalol",
+      "sacubitril/valsartan"
+    ],
+    "prescribed_cuis": [
+      "C0014025",
+      "C0054836",
+      "C0016860",
+      "C0037707",
+      "C4033631"
+    ],
+    "contraindicated_cuis": [
+      "C0014025"
+    ],
+    "diagnoses_cuis": [
+      "C0030252",
+      "C0003811",
+      "C0015672",
+      "C0013404",
+      "C0581377",
+      "C4720856",
+      "C0012833",
+      "C0007193",
+      "C0232164",
+      "C0085298",
+      "C0018810",
+      "C0851638",
+      "C4025008",
+      "C4325523",
+      "C1261287"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Enalapril exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take carvedilol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "dyspnea": "shortness of breath",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "chest x-ray": "a picture of the chest taken with x-rays"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "Enalapril",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "Enalapril was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "A racing, pounding, or irregular heartbeat",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

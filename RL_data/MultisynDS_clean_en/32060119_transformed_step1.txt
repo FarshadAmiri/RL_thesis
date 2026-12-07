@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+New onset atrial fibrillation with rapid ventricular response and acute decompensated heart failure.
+
+**Clinical Summary:**
+The patient was admitted to the emergency department with a heart rate of 161 bpm, indicative of atrial fibrillation with rapid ventricular response, and acute decompensated heart failure of unknown etiology. 
+
+**Initial Management:**
+- Anticoagulation was initiated with unfractionated heparin.
+- A transoesophageal echocardiography (TOE) was performed to assess for thrombus in the left atrium and left atrial appendage (LAA) prior to considering electrical cardioversion.
+
+**Echocardiography Findings:**
+- TOE revealed a thrombus 'in transit' in an atrial septal defect (ASD) with a left to right shunt, as well as a large thrombus in the LAA.
+- Additional transthoracic echocardiography indicated a severely reduced left ventricular (LV) ejection fraction of 25%–30% and identified a third intracardiac thrombus located in the apex of the left ventricle.
+
+**Clinical Decision:**
+Due to the presence of multiple intracardiac thrombi and the patient's hemodynamically stable condition, cardioversion was deemed contraindicated. 
+
+**Treatment Plan:**
+- Medical management focused on rate control of atrial fibrillation and treatment of heart failure was established.
+- Given the absence of guideline recommendations for anticoagulation management in cases of triple intracardiac thrombus, empirical anticoagulation with unfractionated heparin was continued.
+- After 14 days, following the complete resolution of the LV and ASD thrombus, anticoagulation was switched to apixaban.
+
+**Investigations:**
+Screening for coagulopathies (including factor V Leiden mutation, prothrombin mutation G20210A, protein C deficiency, protein S deficiency, antiphospholipid syndrome, and antithrombin deficiency), drug-induced thrombophilia, and evaluations for solid and hematological malignancies returned negative results.
+
+**Follow-Up:**
+The patient was scheduled for follow-up two months post-discharge, which demonstrated:
+- Complete recovery of systolic LV function.
+- Stable sinus rhythm.
+- No evidence of residual intracardiac thrombus.
+
+**Discharge Medications:**
+- Apixaban [Dosage and instructions]
+- Additional medications for heart failure management [List medications and instructions].
+
+**Follow-Up Appointment:**
+- [Date and time of follow-up appointment]
+
+**Recommendations:**
+- Continue monitoring for any signs of thromboembolic events.
+- Adhere to prescribed medications and follow-up appointments.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Contact Information]

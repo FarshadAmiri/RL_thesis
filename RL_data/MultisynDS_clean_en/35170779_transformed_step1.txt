@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 78 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** January 21, 2021
+- **Date of Discharge:** March 30, 2021
+- **Referring Facility:** [Referring Facility Name]
+- **Diagnosis at Admission:** Interstitial COVID-19 pneumonia with secondary acute heart failure (HF)
+
+**Medical History:**
+- Post-ischaemic dilated cardiomyopathy
+- Left ventricular ejection fraction: 28%
+- Left bundle branch block
+- Repeated episodes of heart failure
+- Paroxysmal atrial tachycardias
+- Type II diabetes mellitus
+- Chronic kidney disease
+- Dyslipidemia
+- Arterial hypertension
+
+**Clinical Course:**
+The patient presented with exertional dyspnea and orthopnea on January 21, 2021, without fever. A chest CT scan revealed bilateral interstitial alveolar consolidation with ground glass opacities suggestive of COVID-19 pneumonia, accompanied by bilateral pleural effusion. Laboratory tests indicated mild neutrophilic leukocytosis and elevated C-Reactive Protein (CRP) and B-natriuretic peptide (BNP). The patient tested positive for SARS-CoV-2 on January 23, 2021.
+
+Treatment initiated included parenteral broad-spectrum antimicrobial therapy and diuretics. The patient was discharged on January 27, 2021, with a diagnosis of interstitial COVID-19 pneumonia and secondary acute heart failure.
+
+On February 8, 2021, the patient was re-hospitalized for acute heart failure. The SARS-CoV-2 nasopharyngeal swab remained positive, and a repeat chest CT scan showed persistent bilateral ground glass opacities and parenchymal consolidations with moderate pleural effusion. Treatment included oxygen therapy, diuretics, antimicrobials, and steroids. The patient was discharged on February 24, 2021.
+
+One month later, the patient was readmitted for acute heart failure with severe bilateral pleural effusion. Radiological findings showed improvement in pulmonary consolidations and ground glass opacities, but pleural effusion worsened. Treatment consisted of loop diuretics and inotropic support. The patient was discharged on March 30, 2021, with documented complete resolution of pleural effusion and lung consolidations.
+
+**Remote Monitoring:**
+The patient was monitored remotely via the LATITUDE system, which alerted our center at the end of January. Although the patient was never admitted to our center, he was contacted when alerts exceeded the threshold. Clinical correlations were made with the remote tracings, revealing an increase in first heart sound amplitude (S1), intrathoracic impedance (ITI), respiratory rate (RR), and nocturnal heart rate (nHR) from symptom onset until early February. Subsequently, S1 and ITI decreased, while RR and nHR exhibited a biphasic pattern. No significant changes were noted in activity levels.
+
+**Follow-Up Recommendations:**
+- Continue monitoring heart failure symptoms
+- Regular follow-up appointments for cardiac management
+- Adherence to prescribed medications for comorbid conditions
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

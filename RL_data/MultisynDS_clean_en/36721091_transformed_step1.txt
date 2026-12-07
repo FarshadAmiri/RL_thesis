@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 37 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Persistent fatigue and syncope
+- Ventricular tachycardia (VT)
+- Muscle atrophy with suspected autoimmune myopathy
+
+**History of Present Illness:**
+The patient was admitted in October 2019 due to persistent fatigue lasting one year and episodes of syncope for one month. Initial examinations revealed significant muscle atrophy and an ECG showing VT at a heart rate of 145 bpm. Laboratory tests indicated elevated creatine kinase (CK) and CK-MB levels, suggesting possible myocarditis. Cardiac imaging showed left and right chamber enlargement and reduced left ventricular ejection fraction (LVEF). The patient declined further testing and was treated with an implantable cardioverter-defibrillator (ICD) and bisoprolol.
+
+In November 2019, the patient was hospitalized for worsening muscle atrophy. Electromyogram (EMG) indicated myogenic damage, and muscle biopsy revealed necrotic fibers without significant inflammation. Autoimmune testing was positive for anti-nuclear antibodies (ANA) and AMA, leading to a diagnosis of muscular dystrophy and the initiation of coenzyme Q10 therapy.
+
+In April 2020, the patient experienced a recurrence of VT, which was managed with amiodarone and methylprednisolone. However, in May 2020, the patient suffered from repeated sustained VT episodes, accompanied by new symptoms of blurred vision and diplopia.
+
+**Clinical Findings:**
+- Vital Signs: T: 36.2 °C, P: 70 bpm, R: 18/min, BP: 97/60 mmHg
+- Muscle Strength: Proximal limb grade 3/5, distal limb grade 4/5
+- Laboratory Results: 
+  - Troponin T: 0.098 ug/L
+  - CK: 163 U/L
+  - CK-MB: 17 U/L
+  - BNP: 178 pg/mL
+  - Glutamic-pyruvic transaminase: 51.2 U/L
+- ECG: VT at 166 bpm
+- Echocardiography: LVEF 28%, LVDD 64 mm, no RWMA detected
+
+**Treatment During Admission:**
+Upon admission, the patient received esmolol, dexmedetomidine, and amiodarone for VT management. Additional medications included sacubitril/valsartan, bisoprolol, spironolactone, and entecavir. Despite these interventions, VT persisted.
+
+Further histological analysis ruled out muscular dystrophy and mitochondrial encephalomyopathy, leading to a diagnosis of AMA-positive idiopathic inflammatory myopathy (IIM) and immune-mediated necrotizing myopathy (IMNM). The patient was treated with intravenous methylprednisolone, intravenous immunoglobulin, and mycophenolate mofetil. Oral methylprednisolone was initiated and gradually tapered.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with controlled VT, improved LVEF (33%), and decreased LVDD (60 mm). The following medications were prescribed:
+- Methylprednisolone: 2 mg/day (tapered)
+- Sacubitril/valsartan: increased to 75 mg/day
+- Amiodarone: gradually discontinued
+- Other medications continued as per previous regimen.
+
+**Follow-Up:**
+The patient will require regular follow-up to monitor cardiac function and muscle strength. At the last follow-up, nine months post-discharge, the patient demonstrated significant recovery with an LVEF of 52% and normal CK levels (38 U/L). There were no reported symptoms of heart failure, arrhythmia, or diplopia.
+
+**Recommendations:**
+- Continue prescribed medications as directed.
+- Schedule follow-up appointments for cardiac and neuromuscular evaluation.
+- Monitor for any new symptoms and report them promptly.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+
+**Diagnosis:**
+- Uterine sarcoma with metastasis to the liver and mesentery (diagnosed 3 years prior)
+
+**Treatment History:**
+- Chemotherapy regimen included doxorubicin and cisplatin.
+- Total cumulative dose of doxorubicin: 579 mg/m².
+
+**Clinical Presentation:**
+- Eighteen months post-treatment, the patient presented with dyspnoea.
+
+**Investigations:**
+- Echocardiography: Revealed diffuse hypokinesis of the heart with a left ventricular ejection fraction of 33%, indicative of doxorubicin-induced cardiomyopathy.
+- Coronary arteries: Intact.
+- Left ventricular endomyocardial biopsy: Conducted to confirm diagnosis.
+
+**Histopathological Findings:**
+- Histology consistent with doxorubicin-induced cardiomyopathy:
+  - Degenerative changes in cardiomyocytes, including vacuolization and severe rarefaction of myofibrils.
+  - Hypertrophied cardiomyocytes with a mean size of 21 ± 3.4 μm.
+  - Fibrosis (interstitial, replacement, and subendocardial) occupying 22% of the specimen area.
+  - No significant inflammatory cell infiltration observed.
+
+**Electron Microscopy Findings:**
+- Scanty myofibrils present at the periphery of many cardiomyocytes (Adria cells).
+- Presence of paired cardiomyocytes: one enclosed and one enclosing, with intercalated discs remaining intact.
+- The enclosed cardiomyocyte exhibited more degenerative features compared to the enclosing one, including severely damaged myofibrils.
+- Cytoplasm of enclosed cardiomyocytes was oedematous, with nuclei showing no signs of condensed chromatin.
+- Various stages of degradation noted in enclosed cardiomyocytes, with some resembling phagocytized cells or giant autophagic vacuoles.
+- Dilated intercalated discs and loss of some desmosomes at the periphery of enclosed cardiomyocytes.
+- Occasional disruption of membranes between cardiomyocytes, indicating sharing of cellular contents.
+- Six phagocytosis-like figures identified in the specimen.
+
+**Plan:**
+- Continue monitoring cardiac function and manage symptoms of cardiomyopathy.
+- Follow-up appointments scheduled for further evaluation and management.
+
+**Discharge Condition:**
+- Stable, with instructions for follow-up care and monitoring.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,77 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 26 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Two previous heart transplants: 
+  - First transplant in 2014 for hypertrophic cardiomyopathy with intractable heart failure.
+  - Second transplant in 2016 for graft failure.
+- History of multiple episodes of rejection despite various antirejection protocols.
+- Steroid-induced diabetes and severe obesity; underwent laparoscopic sleeve gastrectomy in 2019.
+- NYHA Class II heart failure.
+
+**Reason for Admission:**
+The patient was admitted for evaluation of nausea, intermittent emesis, increasing dyspnea, and a 6-pound weight gain, which developed over 3 days prior to admission.
+
+**Physical Examination on Admission:**
+- **Vitals:** 
+  - Temperature: 98.4°F
+  - Pulse: 96 BPM
+  - Respirations: 17/min
+  - Blood Pressure: 89/53 mm Hg
+  - Oxygen Saturation: 96% on room air
+- **General:** Well-nourished overweight female in mild respiratory distress.
+- **HEENT:** Normocephalic, atraumatic; no carotid bruits or jugular vein distention.
+- **Heart:** Regular rhythm; no murmurs or gallops.
+- **Lungs:** Bibasilar crackles present, equal expansion on both lungs.
+- **Abdomen:** Soft, no guarding, hypoactive bowel sounds.
+- **Extremities:** Trace bilateral lower extremity edema; 2+ pulses throughout.
+- **Skin:** Cool and clammy extremities; no rashes.
+- **Neurology:** No focal abnormalities.
+
+**Initial Laboratory Findings:**
+- Elevated creatinine: 2.16 mg/dL (baseline 1.6 mg/dL)
+- Normal electrolytes
+- Hemoglobin: 9.7 g/dL
+- Mild troponin I elevation: 0.366 ng/mL
+- BNP: 2700 pg/mL (previously 288 pg/mL)
+- INR: 1.0
+- PTT: 28.1 sec
+- Normal liver function tests
+
+**Diagnostic Imaging:**
+- Echocardiogram: EF in the low-to-mid 30% range, anteroapical akinesis, and apical thrombus.
+- Estimated pulmonary artery systolic pressure: 32 mm Hg; right atrial pressure: 10 mm Hg.
+
+**Hospital Course:**
+On the second hospital day, the patient experienced palpitations and worsening dyspnea. An ECG revealed atrial flutter with a ventricular rate of approximately 150 BPM. 
+
+**Treatment:**
+- Initiated treatment with amiodarone (150 mg bolus followed by 1 mg/min for 6 hours, then 0.5 mg/min for 18 hours) and intravenous steroids.
+- Underwent endomyocardial biopsy which showed no acute cellular rejection but positive immunohistochemical staining for C4d in 30% of myocardial capillaries, indicating acute antibody-mediated rejection.
+- Converted to sinus rhythm within 1 day of treatment with intravenous amiodarone and transitioned to oral amiodarone (200 mg daily).
+
+**Outcome:**
+The patient showed gradual clinical improvement and was discharged 3 weeks after admission. Echocardiography revealed an improvement in EF to 40%, with cardiac magnetic resonance showing 38%. Anteroapical wall motion abnormalities and mural thrombus persisted.
+
+**Follow-Up:**
+The patient is advised to follow up with her transplant cardiologist and continue her antirejection therapy as prescribed.
+
+**Discharge Medications:**
+- Amiodarone 200 mg PO daily
+- [Other medications as needed]
+
+**Instructions:**
+- Monitor for any signs of heart failure or rejection.
+- Maintain a healthy diet and lifestyle post-surgery.
+- Schedule follow-up appointments as directed.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

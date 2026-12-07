@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 66 years
+- Gender: Female
+- Height: 150 cm
+- Weight: 36 kg
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Cardiomyopathy of unknown origin complicating cardiogenic shock.
+
+**History of Present Illness:**
+The patient was transferred to our facility with complaints of progressively worsening dyspnea, altered consciousness, distal muscle weakness, and lower limb hypoesthesia. She has a significant medical history of poorly controlled diabetes mellitus (HbA1c 9.0%) requiring insulin therapy, sensorineural deafness since adolescence, and no history of diabetic neuropathy.
+
+**Clinical Findings on Admission:**
+- Blood Pressure: 90 mmHg (indicating cardiogenic shock)
+- Heart Rate: 86 bpm
+- Respiratory Rate: 24 breaths/min
+- Consciousness Level: II-10 on the Japan Coma Scale
+- Chest X-ray: Cardiomegaly and pulmonary congestion
+- ECG: Left-axis deviation and left atrial load
+- Echocardiography: Severely reduced left ventricular ejection fraction (30%), LV hypertrophy, pericardial effusion, and slightly elevated right heart load.
+
+**Laboratory Findings:**
+- Elevated N-terminal pro-brain natriuretic peptide: 5,577 pg/mL
+- Creatinine Kinase: 549 U/L
+- High-sensitive Troponin T: 0.213 ng/mL
+
+**Interventions:**
+- Coronary angiography ruled out acute coronary syndrome.
+- Dobutamine infusion (max 4.0 μg/kg/min) was initiated without hemodynamic improvement.
+- Mechanical ventilation and Impella 2.5Ⓡ circulatory support were introduced due to maintained right heart function.
+- Enhanced CT was performed due to liver dysfunction and intestinal dilation, revealing hepatomegaly and increased intra-abdominal pressure (40 mmHg).
+
+**Complications:**
+The patient developed abdominal compartment syndrome secondary to chronic intestinal pseudo-obstruction (CIPO), leading to restricted venous return and circulatory collapse. A colorectal tube was inserted to alleviate intra-abdominal pressure.
+
+**Response to Treatment:**
+Following the insertion of the colorectal tube, intra-abdominal pressure decreased from 40 mmHg to 12 mmHg, resulting in improved cardiac index (from 1.8 to 2.1 L/min/m²) and pulmonary capillary wedge pressure (from 36 mmHg to 13 mmHg). The patient's lactic acid levels decreased, and she gradually improved, allowing for weaning from the Impella device on day 10 and extubation on day 13.
+
+**Final Diagnosis:**
+The patient was ultimately diagnosed with mitochondrial disease based on clinical findings, elevated lactic acid levels, and a detected 3,243 A>G mutation in MT-TL1. Mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes syndrome were ruled out due to the absence of stroke-like episodes.
+
+**Follow-Up and Recommendations:**
+- Genetic counseling and follow-up for mitochondrial disease management.
+- Monitoring for any potential complications related to her condition.
+- Regular follow-up appointments for diabetes management and cardiac function assessment.
+
+**Informed Consent:**
+Informed consent for genetic analysis and publication of this case report was obtained from the patient and her family.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

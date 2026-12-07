@@ -1,0 +1,107 @@
+{
+  "document_id": "31732545",
+  "source_text_file": "31732545_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "steroids",
+      "Dobutamine",
+      "phosphodiesterase 3 inhibitor",
+      "rehabilitation"
+    ],
+    "prescribed_cuis": [
+      "C0038317",
+      "C0012963",
+      "C2267032",
+      "C1306847"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015967",
+      "C0010200",
+      "C1457887",
+      "C0006277",
+      "C0004096",
+      "C0700292",
+      "C2317096",
+      "C0021925",
+      "C0034063",
+      "C0018801",
+      "C0393483",
+      "C4082299",
+      "C0587246",
+      "C0013604",
+      "C1277187",
+      "C3279654"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take steroids exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Dobutamine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "troponin": "a blood test that detects heart muscle injury",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "edema": "swelling caused by excess fluid",
+    "echocardiography": "an ultrasound scan of the heart (echo)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "steroids",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "steroids was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

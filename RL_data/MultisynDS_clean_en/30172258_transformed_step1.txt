@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 11 months
+- Gender: Male
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Fever, weight loss, gallop rhythm
+
+**Clinical History:**
+The patient presented with a 3-day history of fever, weight loss, and a gallop rhythm. He was born via vaginal delivery at 37 weeks gestation, weighing 2612 g (36th percentile) with a head circumference of 33.7 cm. There was no family history of aortic disease or sudden death. At 7 months, he experienced a fever of unknown origin lasting 2 weeks. By 10 months, he weighed 7.55 kg (6th percentile) and had lost 0.57 kg in the 3 weeks prior to admission.
+
+**Examination Findings:**
+- Height: 70.8 cm
+- Weight: 6.98 kg
+- Head Circumference: 43 cm
+- Temperature: 38.4 °C
+- Blood Pressure: 124/62 mmHg
+- Pulse: 146/minute
+- Notable Findings: S3 gallop and systolic murmur at the apex (Levine scale grade III/VI); no rales or peripheral edema.
+
+**Investigations:**
+- Chest X-ray: Cardiomegaly (58% cardiothoracic ratio)
+- Echocardiography: Left ventricular enlargement and dysfunction (LV diastolic dimension 32 mm, LV ejection fraction 48%), moderate mitral regurgitation, slight aortic regurgitation.
+- Blood Tests: 
+  - WBC: 11.07 × 10^3/μl
+  - Hemoglobin: 10.6 g/dl
+  - C-reactive protein: 5.59 mg/dl
+  - Creatine phosphokinase: 294 U/l
+  - Creatine phosphokinase-MB isozyme: 27 U/l
+  - D-dimer: 2.1 μg/ml
+  - BNP: 2841 pg/ml
+  - ANP: 1360 pg/ml
+  - Troponin T: 0.26 ng/ml
+- Blood Culture: Negative
+
+**Diagnosis:**
+Dilated cardiomyopathy with subsequent diagnosis of Takayasu arteritis (TA) following CT findings of thoracic and abdominal aortic aneurysms, severe celiac artery stenosis, and bilateral renal artery stenosis.
+
+**Treatment:**
+- Initiated diuretics for dilated cardiomyopathy.
+- Prednisolone 1 mg/kg/day started for TA; increased to 2 mg/kg/day due to vascular lesion deterioration.
+- Continuous intravenous infusion of lipo-PGE1 at 10 ng/kg/min initiated to suppress angiostenosis progression.
+- Regular vascular echocardiography performed to monitor angiostenosis.
+
+**Clinical Course:**
+- Fever resolved by day 5; CRP normalized by day 10.
+- On day 15, echocardiography showed deterioration of vascular lesions; celiac artery occlusion and renal artery stenosis were confirmed.
+- Cardiac function gradually improved; prednisolone tapered after 1 month of treatment.
+- Follow-up for 13 months post-lipo-PGE1 termination showed stable abdominal aortic vessel diameters and negative inflammatory findings.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with ongoing follow-up planned for monitoring of vascular health and cardiac function.
+
+**Follow-Up:**
+- Schedule follow-up appointments with cardiology and rheumatology.
+- Monitor for any signs of recurrence or new symptoms.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

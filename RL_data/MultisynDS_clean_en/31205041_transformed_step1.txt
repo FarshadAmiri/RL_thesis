@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** [Age]
+- **Gender:** Female
+- **Diagnosis:** Congenital light mitral regurgitation and ostium secundum defect
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+
+**Clinical Summary:**
+The patient, a child diagnosed with congenital light mitral regurgitation and ostium secundum defect, presented at five months of age with respiratory issues and progressive clinical deterioration. An echocardiogram revealed dilated cardiomyopathy, severe mitral regurgitation, and reduced ejection fraction (EF 38%). The patient exhibited recurrent respiratory infections, signs of heart failure, and poor weight gain.
+
+At fifteen months, the patient underwent mechanical valve replacement surgery due to worsening valvular disease. Post-operatively, she experienced poor ventricular function and cardiac arrest, necessitating extracorporeal membrane oxygenation (ECMO) support. 
+
+**Treatment:**
+Empirical broad-spectrum antimicrobial therapy was initiated, including:
+- Meropenem: 20 mg/kg IV every 8 hours
+- Teicoplanin: 10 mg/kg IV every 12 hours for the first three doses, then every 24 hours
+- Amikacin: 20 mg/kg/day IV
+- Fluconazole: 10 mg/kg/day IV
+
+Probiotics were also administered to prevent antibiotic-associated diarrhea (ADD). After seven days on ECMO, the patient was decannulated, and the sternum was closed two days later. 
+
+On the day following ECMO removal, the patient developed a high fever (>38°C) with elevated inflammatory markers. Blood cultures were negative, and teicoplanin was replaced with linezolid (10 mg/kg IV every 8 hours). The patient's condition improved, leading to the discontinuation of antibiotic therapy after 16 days.
+
+On day 17 post-surgery, the patient experienced fever, general discomfort, and feeding intolerance, with laboratory tests indicating neutrophilic leukocytosis (WBC 17140/mm³, 60% neutrophils) and increased CRP (74 mg/L). Empirical treatment was resumed with:
+- Vancomycin: 10 mg/kg IV every 6 hours
+- Meropenem: 20 mg/kg IV every 8 hours
+- Amikacin: 18-20 mg/kg/day IV
+- Fluconazole: 10 mg/kg/day IV
+
+On day 20 post-surgery, the patient continued to exhibit high fever (38°C) with further increases in CRP (189 mg/L) and WBC count (17200/mm³, 54% neutrophils). Blood cultures from a central venous line (CVC) on day 17 revealed growth of Bifidobacterium spp. Probiotics and amikacin were discontinued upon confirming the presence of Bifidobacterium longum in the probiotic formulation. Other antibiotic therapies were maintained as appropriate for the infection.
+
+**Outcome:**
+The patient's clinical condition improved significantly, with subsequent blood cultures returning negative. She became afebrile after six days of treatment, demonstrating resolution of the infection.
+
+**Follow-Up:**
+The patient is advised to follow up with her pediatric cardiologist and primary care physician for ongoing monitoring and management of her cardiac condition.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

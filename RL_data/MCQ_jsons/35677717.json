@@ -1,0 +1,112 @@
+{
+  "document_id": "35677717",
+  "source_text_file": "35677717_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Osimertinib",
+      "Ibandronate",
+      "Furosemide",
+      "Spironolactone",
+      "Bisoprolol",
+      "Valsartan",
+      "aumolertinib",
+      "Aumolertinib"
+    ],
+    "prescribed_cuis": [
+      "C4058811",
+      "C0379199",
+      "C0016860",
+      "C0037982",
+      "C0053799",
+      "C0216784",
+      "C5446308"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1273856",
+      "C0235710",
+      "C0001418",
+      "C0007131",
+      "C0520743",
+      "C4255448",
+      "C3714552",
+      "C0239340",
+      "C5769998",
+      "C0220650",
+      "C5444038",
+      "C0013687",
+      "C3266753",
+      "C0342953"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Osimertinib exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Ibandronate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "mri": "a scan that uses magnets to take detailed pictures of the heart",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "edema": "swelling caused by excess fluid",
+    "fatigue": "unusual tiredness or lack of energy",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Osimertinib",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "Osimertinib was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "New or worsening chest pain or pressure",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

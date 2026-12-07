@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 41 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Medical History:**
+- Severe idiopathic pulmonary hypertension (PH)
+- Generalized anxiety disorder
+- Previous lumbar discectomy
+- Double lung transplant (1.5 years ago)
+- Postoperative complications: Acute kidney injury (AKI), right heart failure, failure to wean from ventilation, tracheostomy, new onset type 2 diabetes mellitus, multiple blood transfusions
+
+**Presenting Complaint:**
+The patient presented for angiography and occlusion of a left common iliac artery to left common iliac vein arteriovenous fistula (AVF) during a scheduled 6-month follow-up.
+
+**Clinical Findings:**
+- Cardiac output: 9.83 L/min (persistently elevated)
+- Pulmonary artery pressures: 64/16 mmHg
+- Dilated inferior vena cava (IVC) noted on echocardiogram
+- High IVC oxygen saturations documented by cardiologist
+
+**Procedures:**
+1. **Initial Angiography and Occlusion Attempt:**
+   - Anesthesia: Local anesthesia with sedation due to severe PH and recent double lung transplant.
+   - Intravenous access established; supplemental oxygen provided.
+   - Balloon occlusion trial attempted; systemic blood pressure increased to 160/70 mmHg with transient headache and left leg ischemic pain, resolving with balloon deflation.
+   - Procedure concluded after 8 minutes due to ischemic pain; patient stable and discharged home.
+
+2. **Second Procedure (Two Months Later):**
+   - Attempted occlusion using Amplatzer cardiac septal defect closure device.
+   - Procedure unsuccessful; persistent flow around the occluder and development of non-dialysis-dependent AKI.
+   - Sedation provided; hemodynamics stable throughout.
+
+3. **Final Procedure (Five Months After Second Attempt):**
+   - Covered stent placed to occlude the AVF; coil embolization of the left internal iliac artery performed.
+   - Successful closure of the shunt by over 90%; follow-up CT angiography confirmed complete occlusion.
+
+**Outcome:**
+- The patient tolerated the final procedure without anesthetic complications and did not experience postprocedural renal injury.
+- Reported improvement in functional capacity; follow-up not conducted at our institution due to distance.
+
+**Follow-Up Recommendations:**
+- Continue monitoring for renal function and cardiac status.
+- Follow-up with local healthcare provider for ongoing management.
+- Patient advised to maintain regular check-ups and report any new symptoms.
+
+**Discharge Condition:**
+- Stable; discharged home with instructions for follow-up care.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

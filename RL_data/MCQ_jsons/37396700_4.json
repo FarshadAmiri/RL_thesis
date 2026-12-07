@@ -1,0 +1,99 @@
+{
+  "document_id": "37396700_4",
+  "source_text_file": "37396700_4_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "oxygen"
+    ],
+    "prescribed_cuis": [
+      "C0030054"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0566515",
+      "C0239134",
+      "C0019079",
+      "C4280951",
+      "C0476273",
+      "C0473296",
+      "C0085619",
+      "C1956415",
+      "C0030252",
+      "C1457887",
+      "C0877208",
+      "C0018801",
+      "C0013604",
+      "C0041296"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take oxygen exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "orthopnea": "shortness of breath when lying flat",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "edema": "swelling caused by excess fluid",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "oxygen",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "oxygen was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "A racing, pounding, or irregular heartbeat"
+      ],
+      "correct_index": 3,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

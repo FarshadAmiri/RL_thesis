@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 47 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Alcohol-related liver cirrhosis
+- End-stage liver disease (ESLD)
+- Esophageal varices
+- Upper gastrointestinal bleeding
+- Spontaneous bacterial peritonitis (SBP)
+- Hemochromatosis (HFE-H63D and PiSZ heterozygosity)
+- Cardiac dysfunction post-liver transplant
+
+**Summary of Hospital Course:**
+The patient presented for deceased donor liver transplantation (LT) with a calculated MELD score of 39. His ESLD was complicated by significant comorbidities, including esophageal varices and upper gastrointestinal bleeding. Preoperative evaluations revealed abnormal laboratory findings, including elevated serum iron, ferritin, and iron saturation levels, prompting genetic testing that confirmed a predisposition to hemochromatosis.
+
+Preoperative transthoracic echocardiogram (TTE) indicated mild left ventricular hypertrophy, normal systolic function, and mild diastolic dysfunction. The patient underwent an uneventful surgical procedure with an estimated blood loss of 1.6 liters and required intraoperative support with blood products and norepinephrine.
+
+Postoperatively, the patient was admitted to the Surgical Intensive Care Unit (SICU) and was extubated on postoperative day (POD) 1. However, on POD 4, he exhibited a significant decline in mental status and increased oxygen requirements, with TTE revealing severely reduced cardiac function and pulmonary edema. Despite aggressive management, including diuresis and inotropic support, the patient's condition deteriorated, leading to re-intubation and the development of severe metabolic acidosis, arrhythmias, and acute renal failure.
+
+An abdominal CT scan revealed hepatic artery thrombosis, and a heparin infusion was initiated. Unfortunately, due to ongoing decline in both cardiac and hepatic function, the decision was made to withdraw care on POD 22.
+
+**Postoperative Findings:**
+- Cardiac function was monitored daily via TTE.
+- Microscopic examination of the explanted liver indicated signs of alpha-1 antitrypsin deficiency and hereditary hemochromatosis.
+- Postmortem pathology revealed an enlarged heart with RV hypertrophy and minimal atherosclerotic changes.
+
+**Conclusion:**
+The patient’s complex medical history, including liver cirrhosis and cardiac dysfunction, ultimately led to a poor postoperative outcome despite extensive medical intervention. The decision to withdraw care was made in light of the patient's deteriorating condition.
+
+**Follow-Up:**
+- No follow-up is required as the patient has passed away.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

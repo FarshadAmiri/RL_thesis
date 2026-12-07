@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 19 years
+- Admission Date: [Insert Admission Date]
+- Discharge Date: [Insert Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted for acute respiratory distress and mixed distributive and cardiogenic shock.
+
+**History of Present Illness:**
+The patient was diagnosed with COVID-19 one month prior to admission and was advised to recover at home due to mild symptoms lasting one week. After three weeks without symptoms, he developed recurrent fever, cough, cervical adenopathy, chest pain, and dyspnoea.
+
+**Clinical Findings on Admission:**
+- Fever: 39°C
+- Blood Pressure: 81/43 mmHg (hypotensive)
+- Heart Rate: 140 bpm (tachycardic)
+- Respiratory Rate: 45 breaths/min
+
+**Diagnostic Tests:**
+- Nasopharyngeal swab: Positive for COVID-19.
+- Laboratory results showed:
+  - Ferritin: 4560 μg/L (normal <300)
+  - Triglycerides: 4 mM (normal <1.7)
+  - Procalcitonin: 155 μg/L (normal <0.5)
+  - Type 1 Interferon: 6.1 (normal <2.3)
+  - Neutrophil count: 24 × 10^9/L (normal <8)
+  - Lymphopenia: 0.5 × 10^9/L (normal >1)
+  - Complement activity CH50: <14 (normal >40)
+  - High-sensitivity troponin I: 4200 ng/L (normal <79)
+  - NT-proBNP: 17,377 pg/mL (normal <500)
+- Echocardiogram: Left ventricular ejection fraction of 20% with low cardiac output.
+
+**Procedures:**
+- Protective mechanical ventilation was initiated.
+- Emergent coronary angiography: Normal coronary arteries.
+- Endomyocardial biopsy: 
+  - Histopathological findings: Myocarditis with inflammatory infiltrates (predominantly lymphocytes and neutrophils), oedema, no typical myocyte necrosis.
+  - Immunoperoxidase stains: CD4-positive T lymphocytes present; CD20-positive B-lymphocytes absent.
+  - No granuloma, abscess, giant cell, or vasculitis features observed.
+  - RT-PCR for SARS-CoV-2 and other cardiotropic viruses: Negative.
+  - PCR on peripheral blood: Negative for viraemia.
+  - Blood cultures: Sterile.
+  - Bronchoalveolar lavage: Purulent fluid with high neutrophil count, no evidence of SARS-CoV-2 or other infectious agents.
+
+**Treatment:**
+The patient received high-dose diuretics, broad-spectrum antibiotics, and supportive therapy with inotropic and vasopressive drugs. No immunosuppressive therapy was administered.
+
+**Outcome:**
+The patient showed prompt improvement. Ejection fraction and inflammatory markers normalized spontaneously.
+
+**Discharge Instructions:**
+The patient was discharged on day 12 post-admission. Follow-up appointments and further management plans will be discussed during the outpatient visit.
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

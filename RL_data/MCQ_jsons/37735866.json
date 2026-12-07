@@ -1,0 +1,108 @@
+{
+  "document_id": "37735866",
+  "source_text_file": "37735866_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous furosemide",
+      "Enalapril",
+      "Bisoprolol",
+      "Spironolactone",
+      "Rosuvastatin",
+      "Oral diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0014025",
+      "C0053799",
+      "C0037982",
+      "C0965129",
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018801",
+      "C0344404",
+      "C1956346",
+      "C1547308",
+      "C1299392",
+      "C3508810",
+      "C0003864",
+      "C0242073",
+      "C5395208",
+      "C0600228",
+      "C1290385",
+      "C3714514",
+      "C0009566"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Enalapril exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+    "tachycardia": "a heart rate that is faster than normal",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary congestion": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "intravenous furosemide",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

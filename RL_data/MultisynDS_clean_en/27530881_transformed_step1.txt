@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Female
+- Ethnicity: Hispanic
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Service: General Medicine
+
+**Chief Complaint:**
+Progressive dyspnoea on exertion, orthopnoea, and paroxysmal nocturnal dyspnoea for the past 2 months.
+
+**Medical History:**
+- Resistant arterial hypertension diagnosed 20 years ago.
+- Previous treatment included furosemide, hydralazine, carvedilol, enalapril, and nifedipine, with poor blood pressure control despite adherence.
+
+**Clinical Findings on Admission:**
+- Blood Pressure: 210/70 mm Hg
+- Heart Rate: 83/min
+- Respiratory Rate: 15/min
+- Oxygen Saturation: 95% on ambient air
+- Notable Findings: Loud holosystolic murmur, bilateral lower lobe crepitations, diminished lower extremity pulses, significant radiofemoral delay, and ankle blood pressure of 100/70 mm Hg bilaterally.
+
+**Investigations:**
+- Elevated serum creatinine: 1.8 mg/dL
+- Elevated blood urea nitrogen: 26 mg/dL
+- Elevated B-type natriuretic peptide: 172 pg/mL
+- ECG: Normal sinus rhythm, left atrial enlargement, left ventricular hypertrophy.
+- Transthoracic echocardiogram: Ejection fraction 55-65%, grade 1 diastolic dysfunction, marked narrowing of the descending aorta.
+- CT Angiogram: 7 cm segment of aortic narrowing distal to the left subclavian artery, with a narrowest diameter of 6 mm.
+- Cardiac catheterization: Normal coronary arteries, peak-to-peak pressure gradient of 55 mm Hg across the descending thoracic aorta.
+- Inflammatory markers: Erythrocyte sedimentation rate and C-reactive protein within normal limits.
+
+**Diagnosis:**
+Heart failure with preserved ejection fraction secondary to uncontrolled hypertension caused by mid-aortic syndrome (MAS), etiology uncertain (congenital vs. acquired).
+
+**Treatment:**
+- Initial management included intravenous furosemide, hydralazine, carvedilol, extended-release nifedipine, and later enalapril, leading to significant improvement.
+- Surgical intervention was recommended due to long stenotic aortic segment and organ dysfunction. The patient underwent thoracotomy and aortic reconstruction with a 20 mm Hemashield Dacron graft. Intraoperative monitoring showed stable somatosensory evoked potentials.
+
+**Surgical Findings:**
+Severe hypoplasia of the descending thoracic aorta with histopathology revealing thinning of the arterial wall and marked fibrosis of medial and intimal layers.
+
+**Outcome and Follow-Up:**
+- The patient has been stable for 3 years post-surgery, with excellent blood pressure control on a single antihypertensive medication.
+- No diuretic use or heart failure symptoms reported.
+- Renal function remains within normal limits.
+
+**Follow-Up Recommendations:**
+- Regular follow-up appointments to monitor blood pressure and renal function.
+- Continued assessment for any potential complications related to MAS.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

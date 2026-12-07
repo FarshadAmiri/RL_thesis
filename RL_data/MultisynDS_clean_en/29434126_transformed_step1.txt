@@ -1,0 +1,71 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Male
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Chief Complaints: Palpitations and dyspnea for one month prior to admission.
+
+**Medical History:**
+- History of Basedow's disease, treated medically since age 28.
+- Discontinued treatment approximately six months prior to admission.
+- Resumed treatment for hyperthyroidism one week before admission with no symptom improvement.
+
+**Physical Examination on Admission:**
+- Height: 173.0 cm
+- Weight: 73.3 kg
+- BMI: 24.5
+- Glasgow Coma Scale: 15
+- Blood Pressure: 125/89 mmHg
+- Heart Rate: 183/min
+- Body Temperature: 36.5℃ 
+- Respiratory Rate: 20/min
+- Cardiac Auscultation: Irregular heart sounds, Levine II/V systolic murmur at the apex.
+- Lung Examination: Moist rales in lower lung fields.
+- Edema: Present in lower extremities.
+
+**Diagnostic Studies:**
+- Chest X-ray: Bilateral lung congestion, dullness of costophrenic angles, cardiomegaly (cardiothoracic ratio 58%).
+- Electrocardiogram: Atrial fibrillation (heart rate 175/min), inverted T waves in V5 and V6.
+- Blood Tests: Elevated white blood cell count, slight anemia (Hb 12.4 g/dL, Hct 39.4%), hyperthyroidism (free T3 12.33 pg/mL, free T4 4.24 ng/dL, undetectable TSH), BNP 800.6 pg/mL.
+- Echocardiography: Reduced left ventricular systolic function (LVEF 26%), severe functional mitral regurgitation, moderate tricuspid regurgitation, estimated RVSP 60 mmHg, bilateral atrial enlargement, distended inferior vena cava.
+
+**Diagnosis at Admission:**
+1. Acute decompensated heart failure
+2. Atrial fibrillation with rapid ventricular response
+3. Thyrotoxicosis
+
+**Treatment During Hospitalization:**
+- Hyperthyroidism managed with thiamazole.
+- Heart failure treated with beta blockers, diuretics, and anticoagulants.
+
+**Clinical Course:**
+- On day 14, despite heart failure management, BNP levels remained elevated. 
+- Echocardiographic findings improved (LVEF 48%, moderate MR, RVSP 49 mmHg).
+- Ventricular rate of atrial fibrillation well-controlled; hyperthyroidism persisted.
+
+**Follow-Up and Discharge Plan:**
+- BNP levels and thyroid status monitored post-discharge.
+- No clinical signs of exacerbated heart failure noted.
+- Gradual decrease in BNP levels with improvement in hyperthyroidism.
+- At 9-month follow-up: BNP level 22.8 pg/mL, no hyperthyroidism, LVEF improved from 26% to 53%.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Follow-Up Appointments:**
+- [Details of follow-up appointments]
+
+**Instructions for Patient:**
+- Monitor symptoms and report any worsening.
+- Adhere to medication regimen.
+- Schedule regular follow-up visits.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

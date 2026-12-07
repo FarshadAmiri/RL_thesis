@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Diagnosis:**
+- New-onset heart failure
+- Severe mitral regurgitation
+- Sustained ventricular tachycardia (VT)
+- Postoperative complications including renal failure and ventilator-associated pneumonia
+
+**Procedures Performed:**
+1. Coronary angiography revealing:
+   - 60% proximal-left anterior descending (LAD) stenosis
+   - 80% ostial-second diagonal (D2) branch stenosis
+   - 90% proximal-first obtuse marginal (OM1) stenosis
+   - 80% mid-right coronary artery (RCA) stenosis
+   - 95% distal-RCA stenosis
+   - Left ventricular ejection fraction (LVEF): 35%
+   - Posterobasal akinesis
+2. 4-vessel coronary artery bypass grafting (CABG) and mitral valve replacement (MVR) with a #29 bovine pericardial valve.
+3. Epicardial catheter ablation and sternal repair due to sustained VT and postoperative complications.
+
+**Clinical Course:**
+The patient was admitted with new-onset heart failure and severe mitral regurgitation. Following coronary angiography, he underwent elective 4-vessel CABG and MVR. Postoperatively, he experienced sustained VT, which degenerated into ventricular fibrillation, requiring cardiopulmonary resuscitation (CPR) and subsequent treatment with intravenous antiarrhythmics and an intra-aortic balloon pump (IABP).
+
+Despite aggressive management, the patient continued to have multiple episodes of hemodynamically unstable VT. On the 12th postoperative day, a combined sternal repair and open chest epicardial catheter ablation were performed due to the patient's deteriorating condition.
+
+Electroanatomic mapping and ablation were conducted, successfully identifying and treating the source of the VT. The patient was stabilized and transferred back to the cardiothoracic intensive care unit (CT-ICU) with an IABP in place.
+
+During his recovery, the patient developed renal failure requiring dialysis and ventilator-associated pneumonia, but he did not experience further episodes of VT. On postoperative day 68, he received a Unify 3231-40Q CRT-D biventricular pacemaker/implantable cardioverter-defibrillator.
+
+**Follow-Up:**
+The patient was discharged on postoperative day 84. Follow-up appointments at 1, 3, 6, and 12 months post-discharge showed no recurrent episodes of VT or ventricular fibrillation. Follow-up echocardiography indicated a modest improvement in LVEF to 40%.
+
+**Medications at Discharge:**
+- [List of medications]
+
+**Instructions:**
+- Follow up with cardiology in [time frame].
+- Monitor for any signs of arrhythmia or heart failure.
+- Adhere to prescribed medication regimen.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

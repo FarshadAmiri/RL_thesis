@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 66 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with progressive breathlessness for 1 week.
+
+**History of Present Illness:**
+The patient reported symptoms consistent with orthopnoea and paroxysmal nocturnal dyspnoea. He has a 5-year history of ischaemic heart disease and has been on medical management, although with poor compliance.
+
+**Examination Findings:**
+- **Blood Pressure:** 130/70 mm Hg
+- **Pulse Rate:** 94 beats/min
+- **Respiratory Rate:** 36 breaths/min
+- **SpO2:** 92% on room air
+- **Physical Examination:**
+  - Raised jugular venous pressure (12 cm of water)
+  - Bilateral pitting pedal oedema
+  - Bilateral basal crepitations on chest auscultation with gallop rhythm (LVS3)
+
+**Investigations:**
+- **Echocardiography:** Revealed systolic dysfunction with an ejection fraction of 30%–35%.
+- **Chest X-ray:**
+  - Posteroanterior view: Well-defined biconvex opacity on the right side of the lung.
+  - Lateral view: Well-defined lenticular opacities along the transverse and oblique fissure.
+
+**Diagnosis:**
+Congestive heart failure with phantom tumour (loculated transudative pleural effusion).
+
+**Treatment:**
+The patient was initiated on diuretics (furosemide 20 mg twice daily) along with supportive care. 
+
+**Progress:**
+The patient showed gradual improvement, with the opacification disappearing after 5 days of diuretic therapy, confirming the diagnosis of phantom tumour.
+
+**Discussion:**
+Phantom tumour, also known as vanishing tumour, is characterized by loculated transudative pleural effusion in the pulmonary fissure, commonly associated with volume overload in congestive heart failure. Other potential causes include renal failure, cirrhosis, and hypoalbuminaemia. The chest X-ray findings of well-defined lenticular opacity along the lung fissure are better localized on lateral view. The proposed mechanism involves retraction forces from increased elastic recoil of the lung due to underlying atelectasis, with pleuritis contributing to adhesions and obliteration in the pleural space. Treatment primarily involves diuretics and addressing the underlying condition.
+
+**Follow-Up:**
+The patient is advised to follow up with their primary care physician for ongoing management of heart failure and to ensure compliance with medical therapy.
+
+**Physician's Signature:**
+[Physician Name]  
+[Physician Title]  
+[Date]

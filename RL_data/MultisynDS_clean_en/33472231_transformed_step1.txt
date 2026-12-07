@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 46 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Dilated aortic root (5.5 cm)
+- Severe aortic insufficiency due to a bicuspid aortic valve
+- Biventricular failure
+- Multiorgan failure (hepatic, renal, pulmonary)
+
+**Procedures Performed:**
+1. Bentall procedure with aortic valve and root repair using a 23-mm bioprosthetic valve.
+2. Placement of CentriMag LVAD and intra-aortic balloon pump due to biventricular failure.
+3. Subsequent implantation of HeartMate II LVAD after unsuccessful weaning from CentriMag LVAD.
+4. Thrombectomy and repair of the left atrium and coronary arteries due to thrombus formation.
+
+**Hospital Course:**
+The patient presented in 2008 with severe aortic insufficiency and underwent surgical intervention. Postoperatively, he experienced complications including hepatic failure, acute renal failure requiring continuous renal replacement therapy, ileus necessitating total parenteral nutrition, and respiratory failure requiring tracheostomy and ventilator support.
+
+After 10 days, the HeartMate II LVAD was implanted due to unsuccessful weaning from the CentriMag LVAD. Following the implantation, the patient continued to experience multiorgan insufficiency, leading to a return to the operating room for thrombus removal and further cardiac support.
+
+The patient demonstrated recovery of cardiac, hepatic, renal, and pulmonary functions over the following days. The chest was closed four days post-operation, and the patient was monitored for appropriate LVAD function.
+
+**Follow-Up and Management:**
+The patient declined cardiac transplantation and has been maintained on an anticoagulation regimen of warfarin and aspirin for the past 10 years. He has been regularly followed in the outpatient clinic, with annual evaluations confirming stable cardiac function and LVAD performance.
+
+**Current Status:**
+- The patient has returned to work and has been functioning well.
+- HeartMate II flow optimized at 10,000 rpm.
+- No significant thrombus or mechanical failure noted during follow-up echocardiograms.
+- The patient experienced presyncopal episodes due to driveline issues, which were resolved with repair.
+
+**Medications at Discharge:**
+- Warfarin (INR 2.0–2.5)
+- Aspirin (81 mg daily)
+
+**Recommendations:**
+- Continue regular follow-up with local physician for INR monitoring.
+- Annual evaluations in the outpatient clinic to assess LVAD function and overall health.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

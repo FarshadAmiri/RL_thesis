@@ -1,0 +1,78 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 45 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with cough, polyuria, and polydipsia lasting one week.
+
+**Medical History:**
+- Diabetes Mellitus
+- No history of hypertension or myocardial infarction.
+
+**Physical Examination:**
+- Temperature: 38.2°C
+- Respiratory Rate: 23 breaths/min
+- Pulse Rate: 106 beats/min
+- Blood Pressure: 112/82 mmHg
+- Lung Examination: Moist crackles noted.
+
+**Laboratory Findings:**
+- White Blood Cell Count: 23.02 × 10^9 cells/l (88.6% neutrophils)
+- ALT: 233 U/l (normal range: 0–40)
+- Creatinine: 243.1 μmol/l (normal range: 44–133)
+- CK: 36,762 U/l (normal range: 26–174)
+- Plasma Glucose: 49.1 mmol/l
+- Fasting C-peptide: 0.01 ng/ml (normal range: 0.7–1.9)
+- Two-hour Postprandial C-peptide: 0.15 ng/ml
+- HbA1c: 8.4%
+- CRP: 33.7 mg/l (normal range: 0–5)
+- CK-MB: > 500 ng/ml
+- Troponin I: > 180 ng/ml
+- Arterial Blood Gas: pH 7.299, PO2 16.80 kPa, PCO2 4.01 kPa, Base Excess –10.8 mmol/l
+
+**Imaging Studies:**
+- Chest X-ray: Pneumonia in the lower right lung.
+- ECG: ST-segment elevation in leads II, III, aVF, and V7–V9.
+- Echocardiography: Ejection fraction 32%, with inferior and posterior wall motion abnormalities.
+- Coronary Angiography: No significant luminal narrowing; 30% stenosis in the left anterior descending artery.
+- Intravascular Ultrasound: Local plaque load of 43% in the anterior descending artery.
+
+**Diagnosis:**
+- Systemic Inflammatory Response Syndrome (SIRS)
+- Multiple Organ Dysfunction Syndrome (MODS)
+- Acute inferior and posterior wall myocardial infarction with acute heart failure
+- Fulminant diabetes
+- Acute liver dysfunction
+- Acute kidney dysfunction
+- Rhabdomyolysis
+
+**Treatment Provided:**
+- Intravenous insulin infusion
+- Antiplatelet therapy (aspirin, clopidogrel)
+- Anticoagulation therapy (low-molecular-weight heparin)
+- Diuretics
+- Urine alkalization
+- Anti-inflammatory antibiotic therapy
+
+**Clinical Course:**
+The patient showed significant improvement over one week of treatment, with restoration of normal organ function. He was discharged in stable condition after a total hospitalization of 14 days.
+
+**Follow-Up:**
+A follow-up visit in the outpatient service one month post-discharge indicated normal results for blood tests, ECG, and echocardiography.
+
+**Recommendations:**
+- Continue monitoring blood glucose levels.
+- Regular follow-up appointments with primary care and cardiology.
+- Adherence to prescribed medications and lifestyle modifications.
+
+**Discharge Condition:**
+Good clinical state. 
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

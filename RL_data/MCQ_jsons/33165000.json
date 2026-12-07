@@ -1,0 +1,100 @@
+{
+  "document_id": "33165000",
+  "source_text_file": "33165000_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "monthly intravenous immunoglobulin infusions",
+      "repair"
+    ],
+    "prescribed_cuis": [
+      "C4319951"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0265493",
+      "C2732741",
+      "C0243002",
+      "C0238521",
+      "C0010520",
+      "C0231230",
+      "C4551903",
+      "C0014009",
+      "C0264353",
+      "C0239998",
+      "C0024314",
+      "C0149651",
+      "C3714514",
+      "C0476273",
+      "C0014644",
+      "C2960772"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take monthly intravenous immunoglobulin infusions exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take repair exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "cyanosis": "bluish skin color caused by low oxygen",
+    "echocardiogram": "an ultrasound scan of the heart",
+    "shunt": "an abnormal connection allowing blood to flow where it should not",
+    "venous return": "the amount of blood flowing back to the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "monthly intravenous immunoglobulin infusions",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "monthly intravenous immunoglobulin infusions was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stop all medicines as soon as you feel better",
+        "Ignore new or worsening symptoms",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

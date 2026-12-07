@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 65 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Heart Failure with Reduced Ejection Fraction (HFrEF)
+- End-stage renal failure secondary to nephrosclerosis
+- History of bradycardia due to central sleep apnea syndrome
+- Coronary artery disease with previous coronary artery bypass grafting
+- Hypertension
+- History of smoking
+
+**Reason for Admission:**
+The patient was admitted due to difficulties in fluid volume control during hemodialysis (HD), characterized by recurrent hypotension and presyncope episodes despite vasopressor support.
+
+**Clinical Findings:**
+- Physical Examination: Jugular vein engorgement, rales in the left lower lung field, bilateral lower limb edema.
+- Vital Signs: Blood pressure ranged from 130–150/60–70 mm Hg; heart rate was 80–100 beats/min pre-HD.
+
+**Investigations:**
+- Laboratory Tests: 
+  - Hemoglobin: 9.7 g/dL
+  - Serum Albumin: 2.8 mg/dL
+  - B-type Natriuretic Peptide: 455 pg/mL
+- Chest X-ray: Pulmonary congestion with left pleural effusion.
+- ECG: Elevated sinus heart rate (100 beats/min).
+- Transthoracic Echocardiogram: 
+  - Left ventricular ejection fraction: 40.3%
+  - Increased left ventricular end-diastolic diameter: 50.0 mm
+  - No respiratory fluctuation on inferior vena cava.
+- Coronary CT Angiography: Patent coronary artery bypass graft.
+- Brain MRI: Normal findings.
+
+**Diagnosis:**
+- Recurrent Intradialytic Hypotension (IDH) due to multiple factors, with no specific causes identified.
+
+**Treatment:**
+- Discontinued bisoprolol after the sixth HD session.
+- Initiated oral ivabradine (2.5 mg twice daily) from the 10th HD session, leading to a reduction in IDH episodes.
+
+**Outcome:**
+- Ivabradine reduced the patient's sinus heart rate from a median of 92 to 76 beats/min and decreased the frequency of IDH.
+- Follow-up echocardiogram after 14 HD sessions showed improvement in left ventricular ejection fraction (54.8%), reduced E-wave and A-wave overlap, and increased stroke volume.
+- Stabilized blood pressure during HD, resolution of pulmonary congestion and pleural effusion, allowing for the discontinuation of amezinium and midodrine.
+
+**Discharge Condition:**
+The patient demonstrated significant clinical improvement and was discharged 37 days after admission with improved volume status and stable hemodynamics.
+
+**Follow-Up:**
+- The patient is advised to follow up with the nephrology and cardiology teams for ongoing management of heart failure and renal function.
+
+**Medications at Discharge:**
+- Aspirin 100 mg/day
+- Vonoprazan 10 mg/day
+- Ivabradine 2.5 mg twice daily
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

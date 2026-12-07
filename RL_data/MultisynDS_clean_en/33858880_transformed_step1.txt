@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 21 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Severe biventricular heart failure with bilateral thrombi
+- Renal failure with urinary retention and severe bilateral hydronephrosis
+
+**History of Present Illness:**
+The patient presented with shortness of breath and abdominal swelling, having experienced a 4-month history of progressive dyspnea on exertion, orthopnea, weight loss, and malaise. He had a prior treatment for a productive cough and fever with antibiotics three months before admission. Notable lifestyle factors included a history of energy drink consumption (four 500 mL cans daily for 2 years) and no significant past medical or family history.
+
+**Clinical Findings:**
+Upon examination, the patient exhibited signs of decompensated heart failure, including pitting edema and ascites, but was not in pulmonary edema. Initial laboratory tests revealed elevated creatinine (562 μmol/L) and urea (47.4 mmol/L). Imaging studies confirmed severe bilateral hydronephrosis, leading to the placement of bilateral nephrostomies.
+
+**Investigations:**
+- **ECG:** Sinus tachycardia, minor non-specific findings.
+- **Echocardiogram:** Dilated left ventricle with severely reduced ejection fraction (EF 11%), bi-atrial dilatation, and bilateral ventricular thrombi.
+- **CMR:** Non-ischaemic cardiomyopathy with severely impaired LV and RV function, multiple thrombi noted.
+- **Brain MRI:** Subclinical embolic and hypoperfusion-related cerebral infarcts.
+
+**Treatment:**
+The patient was initially treated with intravenous furosemide and antibiotics. Anticoagulation was initiated with unfractionated heparin, later switched to argatroban due to heparin-induced thrombocytopenia. Bilateral nephrostomies were performed, and he required temporary hemodialysis. Medications at discharge included warfarin, carvedilol, furosemide, isosorbide dinitrate, hydralazine, lansoprazole, and oral nutritional supplements.
+
+**Outcome:**
+The patient was discharged 58 days post-admission with improved renal function (creatinine 383 μmol/L) and ongoing follow-up for cardiology, renal, and urology. Follow-up imaging showed improvement in left ventricular ejection fraction (LVEF) to 18% at 2 months and 51% at 9 months post-discharge. He reported increased exercise tolerance and no symptoms of heart failure.
+
+**Follow-Up Plan:**
+- Continued follow-up with cardiology, renal, and urology teams.
+- Monitoring of renal function and potential future renal transplantation.
+- Consideration for bladder reconstruction due to obstructive uropathy.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

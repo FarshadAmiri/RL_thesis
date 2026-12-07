@@ -1,0 +1,97 @@
+{
+  "document_id": "37565914",
+  "source_text_file": "37565914_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "sacubitril/valsartan",
+      "magnesium isoglycyrrhizinate"
+    ],
+    "prescribed_cuis": [
+      "C4033631",
+      "C1958566"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0730604",
+      "C0264716",
+      "C0041326",
+      "C0029456",
+      "C0232292",
+      "C4255032",
+      "C1850534",
+      "C0151763",
+      "C0022353",
+      "C0000737",
+      "C0856054",
+      "C0013604",
+      "C0019169",
+      "C0220847"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take sacubitril/valsartan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take magnesium isoglycyrrhizinate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "shortness of breath": "difficulty breathing",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "sacubitril/valsartan",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "sacubitril/valsartan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Severe shortness of breath",
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 0,
+      "explanation": "Severe shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

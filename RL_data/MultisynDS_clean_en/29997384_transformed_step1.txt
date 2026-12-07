@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 25 years
+- Gender: Female
+- Gravida/Para: Nulliparous
+- Ethnicity: White
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Gestational Age: 36 weeks
+
+**Chief Complaint:**
+The patient presented with new onset of severe heart failure (HF).
+
+**History of Present Illness:**
+Prior to admission, the patient experienced orthostatic fainting and underwent an echocardiogram, which showed no abnormalities, including a normal left ventricle size and a left ventricular ejection fraction (LVEF) of 60%.
+
+**Hospital Course:**
+Upon admission, echocardiography revealed:
+- Dilated, hypokinetic left ventricle
+- Ejection fraction (EF) of 25-30%
+- Significant mitral insufficiency
+
+A cesarean section was performed under general anesthesia in a cardiac surgery operating theatre, resulting in the delivery of a healthy male infant. Postoperatively, the patient was started on standard heart failure pharmacotherapy and bromocriptine. Cardiovascular magnetic resonance imaging confirmed nonischemic cardiomyopathy with severe impairment of both left and right ventricular function, with a right ventricular ejection fraction (RVEF) of 22%.
+
+By the eighth week of treatment, the patient's condition showed improvement, and she was discharged in the tenth week with an LVEF of 32%. 
+
+**Follow-Up:**
+In the fourth month postpartum, the patient developed postpartum thyroiditis and experienced an increasing number of ventricular tachycardia (VT) episodes, necessitating radio-frequency ablation treatment. Bromocriptine therapy was continued for nearly 12 months due to elevated serum prolactin levels (503 mIU/l) following a temporary discontinuation.
+
+At the 12-month follow-up, the patient's LVEF improved to 54%; however, LV longitudinal systolic function remained depressed, and significant mitral insufficiency persisted.
+
+**Genetic Testing:**
+The patient was referred for clinical genetic testing. Next-generation sequencing (NGS) was conducted using the TrueSight One (TSO, Illumina, San Diego, California, United States) panel, revealing a novel frameshift insertion in the TTN gene (NM_001267550: p.Leu23499fs/c.70497_40498insT). This mutation was identified in the patient and her asymptomatic 50-year-old mother, but not in her younger sister. The patient's father had a history of early death at age 40 due to an accident.
+
+**Plan:**
+- Continue monitoring cardiac function and manage heart failure symptoms.
+- Follow up on genetic counseling and implications for family members.
+- Regular follow-up appointments to assess LVEF and overall cardiac health.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

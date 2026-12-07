@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+- Admission Date: February 2019
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Decompensated heart failure (NYHA class 3-4)
+- Diabetes mellitus
+- Coronary artery disease (history of unsuccessful PCI to the right coronary artery in 2013)
+
+**History of Present Illness:**
+The patient was admitted to our outpatient clinic due to worsening heart failure symptoms. She has a significant medical history, including diabetes mellitus and coronary artery disease. In 2015, she underwent implantable cardioverter-defibrillator implantation for heart failure. Due to the progression of her condition, including systolic heart failure, ventricular pseudoaneurysm, and severe mitral regurgitation, she was placed on the cardiac transplant waiting list.
+
+**Diagnostic Findings:**
+- Echocardiography: Revealed very low ejection fraction, restrictive type diastolic dysfunction, and the presence of a pseudoaneurysm sac. Notably, the inferoposterior region pseudoaneurysm sac caused distortion of the mitral valve posteromedial papillary muscle structure, leading to eccentric severe mitral regurgitation.
+- CCTA: Confirmed the presence of a ventricular pseudoaneurysm measuring 85×60×90 mm.
+
+**Treatment and Management:**
+The patient's symptoms of hypervolemia and heart failure were effectively managed with medical treatment during her stay.
+
+**Discharge Condition:**
+The patient is stable and has been discharged with ongoing management for her heart failure. She remains on the transplant waiting list and is currently alive.
+
+**Follow-up:**
+The patient is advised to continue regular follow-up appointments and adhere to her medical regimen as she awaits cardiac transplantation.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

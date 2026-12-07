@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Male
+- **Diagnosis:** Type 2 Diabetes Mellitus (T2DM), Hypertension, Diabetic Nephropathy with Nephrotic Syndrome
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Management of T2DM and bilateral leg swelling.
+
+**Medical History:**
+- Diagnosed with T2DM at age 50, previously managed with glimepiride (1 mg/day) and dapagliflozin (5 mg/day).
+- Notable bilateral leg swelling developed three months prior to admission.
+- Presenting symptoms included dermatosclerosis.
+
+**Physical Examination:**
+- **Height:** 167.5 cm
+- **Weight:** 78.7 kg
+- **BMI:** 28.1 kg/m²
+- **Blood Pressure:** 134/90 mmHg
+- **Pulse Rate:** Irregular at 95 beats per minute
+
+**Investigations:**
+- **Electrocardiogram:** Atrial fibrillation
+- **Chest X-ray:** Enlarged heart (cardiothoracic ratio 57%) with small right pleural effusion
+- **Laboratory Results:**
+  - Serum BNP: 390.7 pg/mL
+  - Serum Creatinine: 0.78 mg/dL
+  - eGFR: 75.2 mL/min/1.73 m²
+  - 24-hour Urinary Protein: 3.8 g
+  - Serum Albumin: 3.0 g/dL
+  - Fasting Plasma Glucose: 141 mg/dL
+  - HbA1c: 7.8%
+
+**Hospital Course:**
+- Initiated on a 1,800-kcal diet with salt restriction (NaCl 6 g/day), leading to improvement in leg swelling and blood pressure.
+- Antihypertensive regimen adjusted from nifedipine CR and azilsartan to sacubitril/valsartan (200 mg/day) on day 9, later reduced to 100 mg/day due to hypotension (86/59 mmHg) on day 20, and subsequently switched to azilsartan and then olmesartan.
+- BNP levels decreased significantly during hospitalization (390.7 pg/mL to 128.1 pg/mL).
+- Insulin therapy was optimized; multiple injections started on day 4, with glimepiride discontinued and dapagliflozin increased to 10 mg/day.
+- Achieved good glycemic control with a maximum of 51 units of insulin per day, reduced to 22 units at discharge.
+
+**Urinary C-Peptide Levels:**
+- Marked increase from 49 μg/day at admission to 307 μg/day by day 13 after starting sacubitril/valsartan.
+- Serum C-peptide levels increased from 2.03 ng/mL on day 2 to 3.16 ng/mL on day 27 after discontinuation of sacubitril/valsartan.
+
+**Follow-Up and Recommendations:**
+- Discharge medications include olmesartan 20 mg/day, dapagliflozin 10 mg/day, and insulin regimen adjusted to maintain glycemic control.
+- Continue monitoring blood pressure and renal function.
+- Schedule follow-up appointment in 1 month to reassess diabetes management and cardiovascular status.
+
+**Conclusion:**
+The patient demonstrated significant improvement in both glycemic control and cardiovascular status during hospitalization. Continued outpatient management is essential for maintaining health and preventing complications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

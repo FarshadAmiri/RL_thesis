@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 67 years
+- Gender: Male
+- Ethnicity: Caucasian
+
+**Admission Details:**
+- Admission Date: May 8
+- Discharge Date: May 12
+- Primary Diagnosis: Pneumonia secondary to SARS-CoV-2 infection
+- Comorbidities: Ischemic cardiomyopathy (LVEF 25%), atrial fibrillation/flutter, hypertension, hyperlipidemia, chronic kidney disease, type 2 diabetes
+
+**Clinical Summary:**
+The patient was implanted with a Boston Scientific RESONATE implantable cardiac defibrillator device for primary prevention prior to admission. On April 24, he began experiencing anosmia, rhinorrhea, and sore throat, leading to self-isolation. He later developed cough and shortness of breath, resulting in his transport to the emergency department on May 8 due to hypoxia and respiratory distress, where he tested positive for SARS-CoV-2.
+
+Upon admission, a chest radiograph confirmed pneumonia. The patient was treated with ceftriaxone and successfully weaned off supplemental oxygen within 48 hours. No modifications were made to his diuretic regimen during hospitalization.
+
+**Monitoring and Findings:**
+During the hospital stay, the following changes were noted:
+- Increased respiratory rate: 13.30 to 19.75 breaths/min
+- Increased RSBI: 14.4 to 35.5 breaths/min/Ω
+- Increased nighttime heart rate: 53 to 69 bpm
+- Increased S1 heart sound: 1.4 to 2.7 mG
+- Increased thoracic impedance: 49.6 to 55.6 Ω
+- Decreased activity level: 0.40 to 0.02 hours
+- Decreased S3 heart sound: 0.69 to 0.43 mG
+
+The sensors indicated a biphasic trend with initial peaks several days prior to hospitalization and a second peak 10 days later. Notably, the changes in thoracic impedance and S1, along with the decrease in S3, were atypical for decompensated heart failure.
+
+**Discharge Condition:**
+By the time of discharge on May 12, the patient had resolution of major symptoms. However, he continued to experience dyspnea on exertion and decreased exercise tolerance, which persisted for 4 weeks post-discharge. His RSBI, S1, and thoracic impedance remained elevated for 2-3 weeks following discharge.
+
+**Follow-Up Recommendations:**
+- Monitor respiratory symptoms and exercise tolerance.
+- Follow up with cardiology for ongoing management of heart failure and comorbid conditions.
+- Consider pulmonary rehabilitation if dyspnea persists.
+
+**Physician Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 48 years
+- Gender: Female
+- BMI: 36 kg/m² (Obese)
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Referring Physician:** [Referring Physician Name]  
+**Consultants:** [Consultants Names]
+
+**Reason for Referral:**
+The patient was referred to the outpatient clinic due to shortness of breath and a newly detected systolic cardiac murmur prior to elective spinal stenosis surgery.
+
+**Clinical Findings:**
+- The patient reported chest pain and increasing dyspnea over the past 12 months, classified as NYHA functional class II.
+- Clinical examination revealed moderate edema of the lower extremities and a grade 3 holosystolic murmur above the aortic and pulmonal ostium, without diastolic components.
+
+**Investigations:**
+1. **ECG:** Normal findings.
+2. **Transthoracic Echocardiogram (TTE):** 
+   - Normal left ventricular (LV) and right ventricular (RV) systolic function.
+   - Mild RV dilatation and estimated RV systolic pressure of 75 mm Hg.
+   - Severe dilation of the inferior vena cava, suggestive of severe pulmonary hypertension.
+3. **Lung Function Test:** 
+   - FEV1: 2.8 L (99%)
+   - FVC: 3.3 L (100%)
+   - Tiffeneau Index: 85%
+4. **Thoracic CT Scan and Pulmonary Ventilation-Perfusion Scintigraphy:** 
+   - Both examinations were normal; however, the CT scan confirmed severe dilated inferior vena cava and mild RV dilatation.
+5. **Right Heart Catheterization:** 
+   - Confirmed moderate pulmonary hypertension (67/27 mm Hg; mean PAP 42 mm Hg) with no reversibility on nitrous oxide inhalation.
+   - Normal central venous pressure (10 mm Hg), pulmonary capillary wedge pressure (14 mm Hg), and pulmonary resistance (1.9 Woods Units).
+   - Severely elevated cardiac output (14.5 L/min).
+6. **Arterial Blood Gases:** 
+   - Oxygen saturation: Aorta (96%), Pulmonary artery (86%), Right ventricle (87%), Right atrium (84%), Inferior vena cava (88%), Superior vena cava (70%).
+   - Left-right shunt suspected.
+7. **TTE with Agitated Saline Infusion:** No signs of right-left shunting.
+8. **Angiography:** Demonstrated a large arteriovenous fistula between the right common iliac artery and vein, suspected to be a consequence of a previous cholecystectomy in 2006.
+
+**Treatment:**
+The arteriovenous fistula was treated under local anesthesia using two ProGlide (Abbott) preclosure devices. A Medtronic stent graft (16×13×82 mm) was deployed, and control angiography confirmed successful closure of the fistula.
+
+**Outcome and Follow-Up:**
+The patient was re-evaluated 6 months post-procedure and showed:
+- No signs of heart failure.
+- Normalized pulmonary blood pressure (34/10 mm Hg).
+- Complete resolution of symptoms.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Monitor for any recurrence of symptoms.
+- Maintain a healthy lifestyle to manage obesity.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

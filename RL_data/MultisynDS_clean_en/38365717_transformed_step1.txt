@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 52 years
+- **Gender:** Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Referring Physician:** [Referring Physician Name]  
+**Diagnosis:** Severe pulmonary regurgitation (PR) secondary to repaired tetralogy of Fallot (TOF) and progressive right ventricular dysfunction.
+
+**History:**
+The patient has a significant cardiac history, having undergone TOF repair at age 4 and permanent pacemaker implantation for complete atrioventricular block (CAVB) at age 9. At age 48, he received cardiac resynchronization therapy (CRT) due to dyspnea and a reduced left ventricular ejection fraction (LVEF) of approximately 35%. However, optimal lead placement was not achieved due to access difficulties.
+
+Over the subsequent years, the patient developed progressive PR, initially mild but worsening to moderate (Vena Contracta = 3.9 mm) one year prior to referral. At that time, right ventricular function was preserved with a fractional right ventricular area change (RVFAC) of 57.5%. However, PR progressed to severe (Vena Contracta Width/pulmonary valve diameter = 0.8) upon referral, with RVFAC deteriorating to 42.1%. The patient also experienced depression, which was managed with antidepressants that caused QT prolongation and weight gain, potentially increasing cardiac load.
+
+**Clinical Findings:**
+Echocardiography revealed severe PR, with left ventricular end-diastolic/end-systolic diameters (LVDd/Ds) of 53 mm/38 mm and LVEF of 33%. A catheter hemodynamic study indicated elevated left ventricular end-diastolic pressure (LVEDP) of 17 mmHg.
+
+**Treatment:**
+Upon admission, the patient was started on diuretics and a soluble guanylate cyclase (sCG) stimulator, in addition to foundational quadruple therapy for heart failure, to reduce LVEDP. This intervention successfully prevented postoperative lung congestion following pulmonary valve replacement (PVR), and LVEDP decreased to 4 mmHg within two months.
+
+The patient underwent PVR with an Epic™ Plus Supra Aortic Valve® (27 mm; Abbott Japan) and annular enlargement using bovine pericardium. A pericardial lead (Medtronic Model 5071) was placed in the left ventricular lateral wall. The surgical procedure lasted 6 hours and 56 minutes, with 233 minutes of cardiopulmonary bypass and 123 minutes of cross-clamp time.
+
+Three weeks post-surgery, CRT was adjusted using an epicardial lead alongside intravenous defibrillator septal lead implantation. Postoperative echocardiography demonstrated improvement in LVEF to 38% and reduction in LV dimensions to 47 mm/31 mm. The patient's dyspnea on exertion resolved, and serum BNP levels decreased from 89.1 pg/ml at the first visit to 71.2 pg/ml one year post-surgery. 
+
+**Follow-Up:**
+The ECG post-surgery showed a slight increase in QRS duration from 186 ms to 190 ms, although QRS fragmentation resolved one year later, suggesting potential improvement in myocardial damage. QT prolongation remained unchanged.
+
+**Plan:**
+- Continue monitoring cardiac function and symptoms.
+- Schedule follow-up appointments for echocardiography and clinical assessment.
+- Adjust medications as necessary based on ongoing evaluation.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

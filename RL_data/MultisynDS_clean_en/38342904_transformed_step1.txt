@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 33 years
+- Gender: Female
+- Ethnicity: Asian
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Peripartum Cardiomyopathy (PPCM)
+- Pulmonary Edema
+- Severe Preeclampsia
+
+**History of Present Illness:**
+The patient was admitted to the ICU following a cesarean section and tubectomy due to shortness of breath and chest discomfort. She has a significant obstetric history of severe preeclampsia in two previous pregnancies but denies any history of peripartum cardiomyopathy (PPCM) or congenital heart disease. 
+
+**Vital Signs on Admission:**
+- Blood Pressure: 136/92 mmHg
+- Heart Rate: 150 beats/min
+- Respiratory Rate: 38–40 breaths/min
+- Temperature: 38 ºC
+- Oxygen Saturation: 95% on 6 L/min oxygen via simple mask
+
+**Physical Examination:**
+- Patient was awake, alert, diaphoretic, and tachypneic.
+- Lung examination revealed wet crackles bilaterally.
+- Abdomen was diffusely tender with pretibial pitting edema.
+- Neurologic examination was unremarkable.
+
+**Laboratory Investigations:**
+- White Blood Cell Count: 20,300/mm³
+- Hemoglobin: 13.6 g/dL
+- Hematocrit: 41%
+- D-Dimer: 1999 ng/mL (increasing)
+- Bilirubin: Total 3 mg/dL; Direct 2.5 mg/dL; Indirect 0.5 mg/dL
+- Lactate: 3.3 mmol/L
+- Electrocardiogram: Sinus tachycardia with nonspecific ST-T wave changes
+- Chest X-ray: Cardiomegaly with increased interstitial markings
+- Echocardiography: All chamber dilation with marked global hypokinesis, ejection fraction of 22%.
+
+**Treatment Provided:**
+- Oxygen therapy at 6 L/min
+- Furosemide: Initial bolus of 40 mg IV, followed by maintenance of 5 mg/h with a target negative fluid balance of −500 to −1000 mL/day
+- Ramipril: 2.5 mg every 24 hours
+- Enoxaparin sodium: 6000 IU (0.6 mL) every 24 hours
+- Bromocriptine: 2.5 mg every 12 hours
+- Central Venous Pressure (CVP) monitoring: Initial value 17 mmHg
+
+**Progress:**
+The patient showed significant improvement with a negative cumulative fluid balance of −4540 mL over 5 days. CVP decreased from +17 mmHg to 3.5 mmHg. Fatigue and dyspnea were greatly relieved. 
+
+**Discharge Medications:**
+- Ramipril: 2.5 mg daily
+- Bisoprolol: 2.5 mg daily
+
+**Follow-Up:**
+The patient was discharged one week post-admission with good adherence to medication and no reported side effects. She reported symptom relief two weeks after discharge and remained symptom-free three months post-discharge. Home medications (Ramipril and Bisoprolol) were discontinued after a three-month follow-up. Six months post-discharge, the patient exhibited stable cardiomyopathy and well-controlled hypertension, with a repeat echocardiography showing an improved ejection fraction of 60%.
+
+**Patient Satisfaction:**
+The patient expressed satisfaction with her treatment and recovery process.
+
+**Recommendations:**
+- Continue regular follow-up appointments to monitor cardiac function and blood pressure.
+- Educate the patient on recognizing symptoms of heart failure and the importance of medication adherence.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

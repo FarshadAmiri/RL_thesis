@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 22 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Clinical Presentation:**
+The patient was admitted to the cardiology outpatient clinic following a single episode of atrial fibrillation, successfully restored through pharmacological and electrical cardioversion. He reported symptoms of palpitations, intermittent chest pain, and fluctuations in arterial blood pressure (ABP). The patient is active in sports and consumes dietary supplements, including proteins and amino acids.
+
+**Physical Examination:**
+- Heart Rate: 70–80 bpm
+- Blood Pressure: 116/70 mmHg
+- Cardiac Auscultation: No murmurs, normal sinus rhythm
+- Lung Examination: No abnormalities noted
+- Body Mass Index: 23.57 kg/m²
+- Peripheral Edema: Absent (assessed at three locations)
+
+**Investigations:**
+- Routine blood biochemistry, including electrolytes, renal function tests, and complete blood count: All within normal limits; B-type natriuretic peptide concentration normal.
+- ECG: No significant rhythm or conduction disturbances; intermittent second-degree atrioventricular block noted during 24-hour Holter monitoring.
+- Cardiac 2D Transthoracic Echocardiography (TTE): Dilated left ventricle (LV) with decreased systolic function and global longitudinal myocardial strain.
+- Magnetic Resonance Imaging (MRI): No myocardial fibrosis detected; findings consistent with echocardiography.
+
+**Follow-Up:**
+After a 3-month period of discontinuation of active sports and protein supplementation, repeat 2D TTE and Holter monitoring showed persistently decreased LV systolic function, with no arrhythmias or conduction abnormalities.
+
+**Genetic Testing:**
+The patient underwent genetic testing, revealing a heterozygous BAG3 variant (c.514C > T) resulting in a premature STOP codon (Gln172Ter), classified as pathogenic. Given the high risk of heart failure progression and ventricular arrhythmias, an event recorder (Reveal™ XT 2529) was implanted subcutaneously, and the patient was prescribed angiotensin-converting enzyme inhibitor (perindopril 5 mg/day) and β-blocker (bisoprolol 5 mg/day). 
+
+**Monitoring:**
+The patient was monitored closely for three years, during which LV systolic function remained stable, and no new rhythm or conduction disturbances were recorded.
+
+**Family History:**
+Genetic testing was offered to first-degree relatives, revealing the same variant in the patient's 51-year-old father, who has a history of dilated cardiomyopathy (DCM) and atrial fibrillation. The patient's family history includes multiple relatives who succumbed to heart disease at an early age.
+
+**Current Status:**
+The patient has been under observation for three years post-diagnosis, with stable LV size and function, and no new rhythm or conduction disorders. The father has been managed for DCM for 19 years with ongoing optimal heart failure treatment.
+
+**Recommendations:**
+Continued monitoring and management of the patient's condition are advised, along with genetic counseling for family members. Regular follow-ups with cardiology are essential to assess any changes in cardiac function or symptoms. 
+
+**Physician's Signature:**
+[Physician's Name]
+[Title]
+[Date]

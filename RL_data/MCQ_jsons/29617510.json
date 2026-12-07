@@ -1,0 +1,101 @@
+{
+  "document_id": "29617510",
+  "source_text_file": "29617510_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Urea"
+    ],
+    "prescribed_cuis": [
+      "C0041942"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018802",
+      "C0020538",
+      "C0301609",
+      "C0730604",
+      "C0027056",
+      "C0003506",
+      "C0948008",
+      "C0199470",
+      "C5400562",
+      "C0199176",
+      "C0549448",
+      "C3532952",
+      "C0002871",
+      "C0020433",
+      "C1541923",
+      "C0332234"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Urea exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "hypertension": "high blood pressure",
+    "renal failure": "the kidneys are not working properly"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Urea",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "Urea was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Eating only canned and processed foods",
+        "Reducing salt (sodium) in your meals",
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste"
+      ],
+      "correct_index": 1,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

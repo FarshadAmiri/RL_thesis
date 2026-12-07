@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 71 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Coronary artery disease
+- Status post coronary artery bypass grafting (CABG) in 1999 (left internal mammary artery to left anterior descending artery, saphenous venous graft to diagonal artery, and saphenous venous graft to right coronary artery)
+- Ascending aorta aneurysm (4.8 cm)
+- Infrarenal aortic aneurysm status post endovascular aortic repair
+- Heart failure with reduced ejection fraction (25%) status post cardiac resynchronization therapy-defibrillator
+
+**Reason for Admission:**
+The patient presented with decompensated heart failure.
+
+**Clinical Findings:**
+- Cardiac rhythm: Monomorphic ventricular tachycardia (successfully cardioverted)
+- Vital signs: Stable
+- Physical examination: Volume overload
+- Laboratory results:
+  - Elevated brain-natriuretic peptide: 1560 pg/mL (normal <64 pg/mL)
+  - Elevated troponin I: 1.66 mcg/L (normal range: 0.00-0.04 mcg/L)
+
+**Diagnostic Studies:**
+- Coronary angiogram: Large aneurysm in saphenous venous graft to right coronary artery with a fistula to the right atrium.
+- Right heart catheterization: Elevated right-sided and left-sided filling pressures without a step-up in oxygen saturation, indicating bidirectional shunting.
+- Computed tomography (CT): Aneurysm measurements of 5.6 x 5.9 cm in diameter; saphenous venous graft measuring 8 mm proximal to the aneurysm.
+- Thallium study: No viability in the inferior wall territory.
+
+**Treatment and Management:**
+A multidisciplinary heart team, including cardiothoracic surgeons, structural interventional cardiologists, advanced heart failure specialists, and electrophysiologists, evaluated the patient. Due to the patient's co-morbidities and previous cardiac surgery, he was deemed a poor surgical candidate. Given the non-viable inferior wall attributed to coronary steal syndrome from the fistula, the decision was made to perform a transcatheter closure of the fistula using a 12-mm Amplatzer vascular plug II (AVP-II; Abbott) and Penumbra coils. The patient tolerated the procedure well.
+
+**Discharge Instructions:**
+The patient was discharged home on day 10 after optimizing his volume status. Follow-up appointments and medication adjustments were discussed prior to discharge.
+
+**Follow-Up:**
+- Schedule follow-up with cardiology within 1-2 weeks post-discharge.
+- Monitor for any signs of heart failure exacerbation or complications.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

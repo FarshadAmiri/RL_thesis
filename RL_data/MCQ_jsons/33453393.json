@@ -1,0 +1,104 @@
+{
+  "document_id": "33453393",
+  "source_text_file": "33453393_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "milrinone",
+      "diuretics",
+      "intravenous immunoglobulin",
+      "cardioprotective agents"
+    ],
+    "prescribed_cuis": [
+      "C0128513",
+      "C0012798",
+      "C0085297",
+      "C0007209"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0576456",
+      "C0042963",
+      "C0231835",
+      "C0267446",
+      "C0476273",
+      "C0264714",
+      "C4086268",
+      "C0007193",
+      "C0085274",
+      "C0220981",
+      "C0020615",
+      "C0002871",
+      "C0242073"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take milrinone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "anemia": "a lower-than-normal level of red blood cells",
+    "chest radiograph": "a chest x-ray picture",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "myocarditis": "inflammation of the heart muscle"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "milrinone",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "milrinone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

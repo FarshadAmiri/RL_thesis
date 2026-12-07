@@ -1,0 +1,106 @@
+{
+  "document_id": "37329289",
+  "source_text_file": "37329289_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Tafamidis"
+    ],
+    "prescribed_cuis": [
+      "C2745274"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013404",
+      "C0004093",
+      "C4476813",
+      "C3864035",
+      "C0020538",
+      "C1281927",
+      "C1510475",
+      "C0019158",
+      "C0242350",
+      "C0744831",
+      "C4746777",
+      "C0039082",
+      "C5574851",
+      "C3887504",
+      "C0747635",
+      "C1504555",
+      "C0020564",
+      "C0018824",
+      "C0520863",
+      "C0149721",
+      "C1421224"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Tafamidis exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "hypertension": "high blood pressure",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "hypertrophy": "thickening of the heart muscle",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "hypotension": "low blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Tafamidis"
+      ],
+      "correct_index": 3,
+      "explanation": "Tafamidis was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels"
+      ],
+      "correct_index": 3,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

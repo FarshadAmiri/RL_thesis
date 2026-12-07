@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 19 years
+- Gender: Male
+- Diagnosis: Hypoplastic left heart syndrome (mitral atresia with ventricular septal defect)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Reason: New onset sharp chest pain at rest
+
+**History of Present Illness:**
+The patient presented to his local institution with sharp chest pain at rest. He has a history of a three-stage univentricular palliation (Norwood, bidirectional Glenn, and Fontan completion). His only home medication was aspirin 81 mg daily, which he and his parents confirmed he took consistently.
+
+**Initial Workup:**
+- Initial Troponin I (TnI): 0.031 ng/mL (mildly elevated)
+- CT Angiography: No pulmonary embolism detected
+- Risk Assessment: Given his age and absence of atherosclerotic risk factors, he was not considered high risk for acute coronary syndrome.
+- Repeat TnI (12 hours later): 5.312 ng/mL, leading to heparin initiation and transfer to our institution.
+
+**Clinical Examination:**
+- Vital Signs: Tachycardic, tachypneic, BP 123/81 mm Hg, oxygen saturation 85% on room air.
+- Physical Exam: Signs of acute heart failure with rales and S3 gallop.
+
+**Diagnostic Studies:**
+- ECG: New right bundle branch block and diffuse T wave inversion, markedly different from baseline.
+- Laboratory Results: 
+  - TnI: >73.0 ng/mL
+  - β Natriuretic Peptide: 1090 pg/mL
+  - Elevated transaminases
+- Chest Radiograph: Pulmonary edema noted.
+- Bedside Echocardiography: Severe systemic ventricle dysfunction and severe global hypokinesis.
+
+**Intervention:**
+- Emergent Coronary Angiography: Total ostial occlusion of the right coronary artery was identified.
+- Procedures: Balloon angioplasty and manual aspiration thrombectomy were performed, restoring flow with visible thrombi. Drug-eluting stents were implanted, achieving TIMI grade 2 flow.
+
+**Post-Procedure Course:**
+Despite successful revascularization, the patient experienced refractory heart failure with poor organ perfusion. An intra-aortic balloon pump (IABP) was placed the following day, along with inotropic therapy. Multiple weaning trials from IABP were attempted but unsuccessful.
+
+**Further Management:**
+The patient was evaluated for orthotopic heart transplant, including screening for cirrhosis and pulmonary hypertension due to his underlying congenital heart disease. He remained on mechanical circulatory support with IABP and inotropic support until heart transplant.
+
+**Outcome:**
+The patient underwent orthotopic heart transplant and had a successful recovery. He continues to follow up in our heart failure clinic.
+
+**Follow-Up:**
+- Heart Failure Clinic: Scheduled for ongoing management and monitoring.
+
+**Physician Signature:**
+[Physician Name]
+[Date]

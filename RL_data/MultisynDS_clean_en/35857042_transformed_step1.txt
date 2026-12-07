@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 85 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+- Mild cognitive impairment
+- Non-ischemic dilated cardiomyopathy with severe left ventricular dysfunction (ejection fraction 25%)
+
+**Procedure:**
+The patient underwent Cardiac Resynchronization Therapy with Defibrillator (CRT-D) implantation in accordance with current guidelines. The procedure was performed via the left subclavian vein. The atrial lead was placed in the right auricle, the right ventricular lead in the apex of the right ventricle, both utilizing active fixation. The left ventricular lead was positioned at the posterior branch of the coronary sinus. The procedure was completed without periprocedural complications. The device (St. Jude Medical) was implanted subcutaneously in the left subclavian area, and pacing and sensing parameters were confirmed prior to discharge.
+
+**Follow-Up:**
+At the one-month follow-up, home monitoring indicated 100% biventricular pacing.
+
+**Subsequent Admission:**
+Two months post-implantation, the patient was admitted to the Internal Medicine Unit due to a urinary tract infection. During the physical examination, involuntary rhythmic contractions of the left pectoral muscle were noted. An electrocardiogram revealed a loss of appropriate biventricular pacing stimulation. Device interrogation indicated capture deficiency of the coronary sinus lead. A chest X-ray demonstrated coiling of the coronary sinus lead around the pulse generator. Echocardiography showed an improvement in left ventricular ejection fraction, increasing to 45%. The pectoral twitching ceased when the coronary sinus lead was deactivated.
+
+**Diagnosis:**
+The patient was diagnosed with macrodislocation lead-dysfunctioning syndrome, specifically fitting the criteria for Reel syndrome. The patient reported prolonged manipulation of the device, which likely contributed to the coiling of the left ventricular lead and subsequent stimulation of the ipsilateral brachial plexus, resulting in rhythmic spasms of the chest wall muscles.
+
+**Intervention:**
+During the CRT-D revision, the left ventricular lead showed no signs of insulation break or damage. After several unsuccessful attempts at lead replacement, the coronary sinus lead was ultimately explanted due to the recovery of left ventricular ejection fraction and unfavorable coronary sinus anatomy. Given the patient's cognitive impairment, the device was secured to the underlying fascia.
+
+**Postoperative Course:**
+The postoperative hospital stay was uneventful. The patient remained asymptomatic at the three-month follow-up.
+
+**Recommendations:**
+- Continue monitoring for any signs of lead dysfunction or complications.
+- Regular follow-up appointments to assess cardiac function and device performance.
+- Support for cognitive impairment as needed.
+
+**Physician's Signature:**
+[Physician Name]  
+[Physician Title]  
+[Date]

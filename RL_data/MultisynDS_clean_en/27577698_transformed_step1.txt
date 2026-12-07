@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 46 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Hospital:** University Clinical Hospital, Wrocław
+
+**Chief Complaint:**
+The patient was found obtunded under a park bench, presenting with nausea and vomiting but denied chest pain.
+
+**History of Present Illness:**
+The patient was brought to the emergency department after being discovered by emergency medical services. Initial examination revealed anisocoria (left pupil larger than right). An ECG indicated sinus bradycardia, first-degree AV block, widened QRS complexes, and ST elevation, raising suspicion for acute coronary syndrome. The patient experienced ventricular tachycardia and subsequently cardiac arrest due to bradycardia/asystole, requiring multiple resuscitation attempts, including external cardiac massage and medication administration.
+
+**Hospital Course:**
+- **Emergency Department:** 
+  - Initiated basic and advanced life support, including intravenous dopamine infusion and multiple doses of adrenaline.
+  - Emergency coronary angiography showed no significant coronary lesions.
+  - Neurological consultation and CT of the brain revealed no significant abnormalities.
+  - Laboratory tests indicated elevated dimer D, liver enzymes, urea, creatinine, and plasma glucose, with metabolic acidosis noted.
+
+- **Intensive Cardiac Care Unit:**
+  - The patient was intubated, sedated, and ventilated. Bedside echocardiography showed impaired left ventricular function and dilated inferior vena cava.
+  - Pulmonary CT angiography ruled out pulmonary embolism.
+  - Cardiac arrest due to pulseless electrical activity occurred, necessitating extensive resuscitation efforts, including defibrillation and antiarrhythmic medications.
+  - A transvenous pacing lead was inserted to manage persistent arrhythmias.
+
+- **Toxicology Investigation:**
+  - Family history revealed potential yew (Taxus baccata) intoxication due to the patient consuming yew leaves and a decoction found at his workplace.
+  - Blood samples and the decoction were sent for biochemical analysis.
+
+**Clinical Improvement:**
+The patient’s condition gradually improved, leading to extubation and normalization of arterial blood gases. Catecholamine infusions were weaned, and the pacing lead was removed. Follow-up echocardiography showed normal left ventricular function, and Holter monitoring indicated no significant arrhythmias.
+
+**Psychiatric Evaluation:**
+Consultation revealed slight memory impairment and decreased mood, with no active suicidal thoughts during hospitalization. Recommendations included inpatient psychiatric treatment and initiation of sertraline, along with addiction treatment.
+
+**Discharge Condition:**
+The patient was discharged in stable condition, with a plan for outpatient psychiatric follow-up and continued monitoring for any residual effects of the suspected yew intoxication.
+
+**Follow-Up:**
+- **Psychiatric Treatment:** Referral for ongoing psychiatric care.
+- **Addiction Treatment:** Recommendations for complete abstinence from substances.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

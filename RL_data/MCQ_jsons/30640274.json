@@ -1,0 +1,97 @@
+{
+  "document_id": "30640274",
+  "source_text_file": "30640274_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "IV furosemide"
+    ],
+    "prescribed_cuis": [
+      "C0016860"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0012634",
+      "C0013604",
+      "C5980104",
+      "C0020224",
+      "C2609079",
+      "C0015927",
+      "C0028961",
+      "C3842676",
+      "C0152021",
+      "C5382030",
+      "C0031039",
+      "C0018817"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take IV furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "ascites": "fluid accumulation in the abdomen",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "shortness of breath": "difficulty breathing",
+    "pleural effusion": "fluid collection around the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "IV furosemide",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "IV furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Ignore new or worsening symptoms",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

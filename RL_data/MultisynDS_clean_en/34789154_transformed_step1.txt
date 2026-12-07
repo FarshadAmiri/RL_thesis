@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 81 years
+- Gender: Male
+- Medical History: Diabetes, Congestive Heart Failure
+
+**Admission Details:**
+- Date of Admission: [Insert Date]
+- Reason for Admission: Congestive heart failure exacerbation
+
+**Clinical Findings:**
+- Electrocardiogram: Q wave in lead III
+- Echocardiography: No apparent asynergy; cardiac enzyme levels were normal
+- Symptoms: Epigastric pain
+- Coronary Angiography: Significant stenosis of the right coronary artery (RCA) #2
+
+**Interventions:**
+- Percutaneous coronary intervention performed on RCA
+- Diuretics administered for symptom relief
+
+**Progress:**
+- Heart failure symptoms persisted, classified as New York Heart Association Functional Classification III
+- Ten months post-admission: 
+  - Chest X-ray: Pulmonary edema exacerbation
+  - Follow-up echocardiography: Ventricular septal rupture (VSR) shunt flow, moderate tricuspid regurgitation, LVEF estimated at 35%
+  - Cardiac CT: Inferior left ventricular aneurysm (dimensions: 3.4 × 4.8 cm)
+  - Cardiac catheterization: Pulmonary high flow with Qp/Qs ratio of 3.5
+
+**Surgical Intervention:**
+- Date of Surgery: [Insert Date]
+- Procedure: Repair of ventricular septal rupture and linear repair of inferior left ventricular aneurysm
+- Surgical Details:
+  - Cardiopulmonary bypass established via ascending aorta cannulation and bicaval drainage
+  - VSR identified near the apex; multiple holes noted with infarcted myocardium turned to scar tissue
+  - VSR closed with a 2.5 × 2.5 cm bovine pericardial patch secured with 10 pairs of mattress sutures
+  - Ventriculotomy closed with two layers of 3–0 polypropylene sutures; tricuspid ring annuloplasty performed
+  - No residual shunt detected on intraoperative transesophageal echocardiography
+  - Blood transfusions administered intraoperatively
+
+**Postoperative Course:**
+- Extubated on postoperative day 1
+- Required inotropic support for 4 days
+- Intensive care unit stay: 6 days
+- Medical management: Diuretics for heart failure
+
+**Follow-Up:**
+- Postoperative transthoracic echocardiography on day 10: LVEF of 33%, no tricuspid regurgitation
+- Recovery: Uneventful
+
+**Discharge Details:**
+- Date of Discharge: [Insert Date]
+- Discharge Location: Rehabilitation facility
+- Postoperative Day at Discharge: 34
+
+**Recommendations:**
+- Continue heart failure management with diuretics
+- Follow-up appointments for cardiac evaluation and management
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

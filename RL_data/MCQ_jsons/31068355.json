@@ -1,0 +1,123 @@
+{
+  "document_id": "31068355",
+  "source_text_file": "31068355_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Lisinopril",
+      "Metoprolol tartrate",
+      "Hydrochlorothiazide",
+      "Metformin",
+      "Atorvastatin",
+      "methylprednisolone",
+      "IVIG",
+      "prednisone",
+      "methotrexate"
+    ],
+    "prescribed_cuis": [
+      "C0065374",
+      "C0700548",
+      "C0020261",
+      "C0025598",
+      "C0286651",
+      "C0025815",
+      "C0085297",
+      "C0032952",
+      "C0025677"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C3714552",
+      "C0034735",
+      "C5779628",
+      "C0267071",
+      "C0008031",
+      "C0085619",
+      "C1956415",
+      "C0239340",
+      "C0028643",
+      "C0026848",
+      "C0035410",
+      "C2732748",
+      "C0035452",
+      "C0007189",
+      "C0020676",
+      "C0020473",
+      "C0342277",
+      "C0877438",
+      "C0085612",
+      "C3163633",
+      "C0085615",
+      "C3267047"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Lisinopril exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Metoprolol tartrate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "orthopnea": "shortness of breath when lying flat",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "hypothyroidism": "an underactive thyroid gland",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Lisinopril",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "Lisinopril was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "New or worsening chest pain or pressure"
+      ],
+      "correct_index": 3,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

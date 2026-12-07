@@ -1,0 +1,109 @@
+{
+  "document_id": "36581844",
+  "source_text_file": "36581844_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "aldosterone"
+    ],
+    "prescribed_cuis": [
+      "C0002006"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015672",
+      "C0010200",
+      "C0013404",
+      "C2169546",
+      "C0232292",
+      "C1319203",
+      "C3261457",
+      "C0020456",
+      "C0020538",
+      "C3494404",
+      "C0279530",
+      "C0009264",
+      "C0030422",
+      "C0851638",
+      "C0032227",
+      "C0013604",
+      "C0239340",
+      "C1145670",
+      "C0747635",
+      "C1516094",
+      "C0333987",
+      "C0025500",
+      "C0496828",
+      "C4255448",
+      "C5444038"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take aldosterone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "dyspnea": "shortness of breath",
+    "hypertension": "high blood pressure",
+    "edema": "swelling caused by excess fluid",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "pleural effusion": "fluid collection around the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "aldosterone",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "aldosterone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

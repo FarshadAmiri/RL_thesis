@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: Patient 5
+- Age: 62 years
+- Gender: Male
+
+**Clinical Summary:**
+- Admission Date: [Insert Admission Date]
+- Discharge Date: [Insert Discharge Date]
+- Diagnosis: Atrial Septal Defect (ASD), Moderate Tricuspid Regurgitation, Persistent Atrial Fibrillation (AF)
+
+**History of Present Illness:**
+The patient presented with dyspnea and severe exercise intolerance that began 4 months prior to admission, accompanied by arrhythmia that progressed rapidly.
+
+**Examinations and Findings:**
+- Echocardiography on admission revealed:
+  - Left Ventricular Ejection Fraction (LVEF): 45%
+  - ASD without an inferior rim
+  - Tricuspid regurgitation with annulus dilation
+  - Severe cardiomegaly
+- Cardiac catheterization indicated mild pulmonary hypertension with intact coronary arteries.
+- Laboratory results:
+  - Body Mass Index (BMI): 28 kg/m²
+  - B-type Natriuretic Peptide (BNP): 173 pg/ml
+  - Creatinine: 98 μmol/L
+
+**Medications on Admission:**
+- Valsartan/Sacubitril: 100 mg twice daily
+- Bisoprolol: 2.5 mg daily
+- Phosphocreatine: 2 g per day
+- Diuretics
+- Anticoagulants
+
+**Treatment and Surgical Intervention:**
+After 8 days of medical management, the patient's LVEF improved to 52%, BMI decreased to 26 kg/m², and BNP reduced to 88 pg/ml. The patient underwent surgical repair, which included:
+- ASD closure
+- Tricuspid valve repair
+- Biatrial radiofrequency ablation
+
+**Postoperative Course:**
+The patient experienced no significant postoperative heart failure or arrhythmias; however, a high BNP level was noted, peaking at 430 pg/ml. Postoperative medications included:
+- Amiodarone
+- Valsartan/Sacubitril
+- Diuretics
+- Warfarin
+
+**Follow-Up and Prognosis:**
+The patient was discharged on postoperative day 8. During a follow-up period of 2.5 years, there were no cardiac events, and the patient maintained a New York Heart Association (NYHA) functional classification of Class I.
+
+**Recommendations:**
+- Continue prescribed medications as directed.
+- Regular follow-up appointments to monitor cardiac status.
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

@@ -1,0 +1,97 @@
+{
+  "document_id": "30935540",
+  "source_text_file": "30935540_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "piperacillin/tazobactam",
+      "Clearing heat and damp excreting” decoction"
+    ],
+    "prescribed_cuis": [
+      "C0250480"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0277799",
+      "C0085593",
+      "C0241235",
+      "C0155626",
+      "C0036980",
+      "C0949083",
+      "C0034063",
+      "C0221198",
+      "C0205360",
+      "C1457887",
+      "C0476474",
+      "C4330907"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take piperacillin/tazobactam exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Clearing heat and damp excreting” decoction exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "edema": "swelling caused by excess fluid",
+    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
+    "pneumonia": "a lung infection"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "piperacillin/tazobactam"
+      ],
+      "correct_index": 3,
+      "explanation": "piperacillin/tazobactam was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
+      "options": [
+        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

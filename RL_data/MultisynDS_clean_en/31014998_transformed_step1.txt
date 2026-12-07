@@ -1,0 +1,74 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 44 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with chest tightness radiating to the shoulder, lasting six hours, following emotional stress.
+
+**History of Present Illness:**
+The patient has no known cardiovascular risk factors or relevant medical history and is not on any medications. She reported chest pain with no relieving or aggravating factors and no associated symptoms.
+
+**Clinical Findings at Admission:**
+- Blood Pressure: 140/74 mmHg
+- Heart Rate: 140 bpm (tachycardia)
+- Respiratory Rate: Slight polypnea, no need for supplemental oxygen
+- Lung Auscultation: Bibasilar rales
+- Peripheral Edema: None
+
+**Laboratory Results:**
+- Leukocytosis
+- C-reactive protein: Normal
+- Troponin T: Mild elevation (112 ng/ml; cut-off <14 ng/l)
+- N-terminal pro-brain natriuretic peptide: 950 pg/ml
+- Dyslipidemia
+
+**Electrocardiogram (ECG):**
+- Sinus tachycardia
+- QS pattern from V1-V4
+- First-degree atrioventricular block with one premature ventricular contraction
+
+**Imaging Studies:**
+- Chest X-ray: Signs of pulmonary congestion
+- Transthoracic Echocardiography (TTE): Severe left ventricular dysfunction, akinesia of mid-distal walls, hyperkinesia of basal segments, no LV outflow tract obstruction.
+
+**Hospital Course:**
+The patient was admitted to the coronary care unit with a provisional diagnosis of Takotsubo cardiomyopathy. Within three hours, she progressed to cardiogenic shock, requiring mechanical ventilation and inotropic/vasopressor support (dobutamine and noradrenaline). Sinus tachycardia persisted without changes on the ECG.
+
+**Coronary Angiography Findings:**
+- Selective cannulation of the left coronary artery was unsuccessful.
+- Non-selective injection showed no coronary artery from the left coronary sinus.
+- Right coronary artery (RCA) was a great vessel with no stenosis; hypoplastic left anterior descending artery (LAD) and left circumflex artery (LCx) were perfused via RCA collateral vessels, both without lesions.
+- Left ventriculography revealed apical ballooning akinesis and severe LV dysfunction.
+
+**Coronary Computed Tomography Angiography (CCTA):**
+- Findings indicated a single coronary artery with ostium in the right sinus of Valsalva, agenesis of the left main artery, and hypoplastic LAD. RCA had a normal course with antegrade flow through a posterior lateral branch to the LCx and LAD, with patent coronary arteries and no atherosclerotic plaque.
+
+**Clinical Progress:**
+The patient showed a favorable clinical course, with spontaneous ventilation and withdrawal of inotropic and vasopressor support at 48 hours. She exhibited optimal diuretic response and gradual recovery of global and segmental LV function.
+
+**Cardiac Magnetic Resonance Imaging (MRI):**
+Performed six days post-admission, showed mild hypokinesia of mid segments of anterior and anteroseptal walls, preserved global LV systolic function, diffuse myocardial edema, no significant late enhancement, and no perfusion defects, supporting the diagnosis of Takotsubo cardiomyopathy.
+
+**Final Diagnosis:**
+Takotsubo syndrome with incidental finding of a right single coronary artery.
+
+**Discharge Medications:**
+- Low-dose beta-blockers
+- Angiotensin-converting enzyme inhibitors
+
+**Follow-Up:**
+At a two-month follow-up, the patient was in New York Heart Association class I. TTE revealed normal global and segmental LV function, and the ECG was normal.
+
+**Recommendations:**
+- Continue prescribed medications
+- Regular follow-up appointments for monitoring cardiac function
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

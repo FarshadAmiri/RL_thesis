@@ -1,0 +1,96 @@
+{
+  "document_id": "27980283",
+  "source_text_file": "27980283_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "everting mattress sutures",
+      "oral diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C5395209",
+      "C5194214",
+      "C3889085",
+      "C0231807",
+      "C0018801",
+      "C5830458",
+      "C0034063",
+      "C0242073",
+      "C0345003",
+      "C0428797"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take everting mattress sutures exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take oral diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "dyspnea": "shortness of breath",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "edema": "swelling caused by excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "everting mattress sutures",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "everting mattress sutures was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

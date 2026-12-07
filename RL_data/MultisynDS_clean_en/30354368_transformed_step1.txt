@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Referring Physician:** [Referring Physician Name]  
+**Consultants:** [Consultants' Names]
+
+**Chief Complaint:**
+The patient presented with progressively severe dyspnea over the past 3 years.
+
+**Medical History:**
+- Chronic systemic hypertension
+- Atrial fibrillation (AF) treated with three ablation procedures over the last two decades
+
+**Diagnostic Tests:**
+1. **Electrocardiogram (ECG):** Normal sinus rhythm
+2. **Transthoracic Echocardiography:**
+   - Left ventricular ejection fraction: 57%
+   - Left atrial (LA) volume: 34 ml (indexed LA volume: 16 ml/m²)
+   - Impaired LA reservoir function (LA ejection fraction: 27%)
+   - Structurally normal mitral valve with mild regurgitation
+   - Normal right ventricular systolic function
+   - Estimated right ventricular systolic pressure: 36 mmHg
+   - No evidence of pulmonary vein stenosis or pulmonary embolism on computed tomography
+
+3. **Cardiac Catheterization:**
+   - Right atrial pressure: 8 mmHg (mildly elevated)
+   - Mean pulmonary artery pressure: 19 mmHg (normal at rest)
+   - Pulmonary artery wedge pressure: 14 mmHg (normal at mid C-wave) with a prominent V-wave (34 mmHg)
+
+4. **Exercise Testing:**
+   - Peak workload: 120 watts (peak VO2: 15.7 ml/min/kg)
+   - Right atrial pressure during exercise: 17 mmHg
+   - Mean pulmonary arterial pressure during exercise: 43 mmHg
+   - Pulmonary capillary wedge pressure during exercise: 38 mmHg (V-wave amplitude increased to 72 mmHg)
+   - Development of sonographic lung B-lines (12 lines over 4 left chest sites)
+   - Mild mitral regurgitation with minimal change in LA volume from rest to peak exercise (31 ml to 32 ml)
+
+**Diagnosis:**
+Stiff left atrial syndrome
+
+**Plan:**
+- The patient is to be discharged with instructions to follow up with their primary care physician and cardiologist.
+- Medications will be adjusted as necessary based on ongoing evaluation of symptoms and cardiac function.
+- Education on recognizing signs of worsening dyspnea and when to seek immediate medical attention.
+
+**Follow-Up:**
+- Schedule follow-up appointment in 1 month or sooner if symptoms worsen.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

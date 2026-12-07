@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+Recurrent Staphylococcus aureus bacteremia in a patient with a history of inferior myocardial infarction and implanted CRT defibrillator.
+
+**History of Present Illness:**
+The patient presented with recurrent Staphylococcus aureus bacteremia. He has a history of inferior myocardial infarction and was implanted with a CRT defibrillator (CRT-D; Boston Scientific, RESONATE X4, model G447) for secondary prevention of ventricular fibrillation (VF) and ischemic cardiomyopathy. The device had been in place for five months prior to transfer to our facility for further management.
+
+**Clinical Findings:**
+Upon admission, the patient’s vital signs were stable while receiving intravenous antibiotics. However, bacteremia remained uncontrolled due to device infection. The patient exhibited progressive atrioventricular node dysfunction attributed to beta blocker therapy and was dependent on biventricular pacing. Transthoracic echocardiography indicated a left ventricular ejection fraction of 30% and severe functional mitral regurgitation. Transesophageal echocardiography was performed twice, ruling out infective endocarditis. A coronary angiogram revealed significant stenosis in both the left and right coronary arteries.
+
+**Interventions:**
+Initial attempts to extract the lead transvenously were made, but a significant reduction in the LV outflow tract-velocity time integral (VTI) indicated worsening heart failure due to RV pacing following the removal of the infected CIED. Given the high risk of further infections, venoarterial extracorporeal membrane oxygenation (ECMO) was deemed uncertain for maintaining hemodynamic stability.
+
+The patient completed a six-week course of intravenous cefazolin. Following negative bacterial cultures and persistent fluid retention around the device, the decision was made to electively remove the infected CRT-D, perform coronary bypass grafting, and mitral valve plication.
+
+During surgery, bipolar permanent epicardial leads were placed in the right atrium, right ventricle, and lateral left ventricle, connected to a new triple-chamber CRT device (Boston Scientific; VALITUDE, model U125). The CRT-P generator was implanted in the abdominal region. Postoperatively, intravenous antibiotics were continued for four weeks. Due to the high risk of recurrent infection, an S-ICD was selected for secondary prevention of VF.
+
+**Procedure Details:**
+Epicardial pacing screening was conducted using the EMBLEM™ automated screening tool, confirming eligibility for bi-ventricular pacing. The S-ICD was implanted using a two-incision technique, with fluoroscopy utilized for pocket location marking. Management of oversensing between the epicardial CRT device and S-ICD was successfully achieved. The CRT was programmed to VVI at 90 beats/min with a maximum output of 7.5 V during VF induction, ensuring appropriate shock delivery during defibrillation threshold testing.
+
+**Discharge Condition:**
+The patient was discharged in stable condition without exacerbation of heart failure or recurrence of bloodstream infection.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology clinic in [insert time frame] for ongoing management and monitoring of his cardiac condition.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

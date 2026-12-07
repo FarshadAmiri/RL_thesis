@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 31 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Length of Stay: 199 days
+
+**Chief Complaint:**
+The patient was admitted with symptoms of dyspnea, cough, fever, and hypotension.
+
+**History of Present Illness:**
+The patient presented 9 days prior to hospitalization with respiratory distress and hypotension. Initial investigations revealed bacterial pneumonia and significant left ventricular dysfunction (ejection fraction 24%) along with moderate right ventricular dysfunction. Multiple SARS-CoV-2 RT-PCR tests were negative, and serological tests for SARS-CoV-2 were also negative after 23 days of symptoms.
+
+**Hospital Course:**
+- **Day 2:** The patient developed cardiogenic shock necessitating orotracheal intubation and initiation of dobutamine and norepinephrine.
+- **Day 8:** Worsening hemodynamics led to the requirement of intra-aortic balloon pump (IABP) and extracorporeal membrane oxygenation (ECMO). An endomyocardial biopsy indicated dilated cardiomyopathy.
+- **Day 9:** After supportive care and antibiotics, the patient was extubated and ECMO was weaned off. However, he remained dependent on dobutamine and IABP, prompting plans for left ventricular assist device (LVAD) implantation.
+- **Day 83:** A HeartMate 3 LVAD was successfully implanted. Postoperatively, the patient experienced fever and was extubated on the 2nd postoperative day. He was weaned off vasopressors, but presented with lymphopenia and elevated C-reactive protein. A nasopharyngeal SARS-CoV-2 RT-PCR returned positive, likely due to nosocomial transmission.
+- **Day 5 POD:** The patient became hypoxemic and required high-flow nasal cannula support. He was treated with intravenous heparin, antibiotics, and corticosteroids. Echocardiogram showed severe right ventricular dysfunction.
+- **Day 10 POD:** Endotracheal intubation was required due to severe acute respiratory distress syndrome (ARDS) and multiple complications, including shock, secondary bacterial pneumonia, hemothorax, and pneumothorax. A CT scan on day 34 POD showed bilateral ground glass opacities and pneumothorax.
+- **Day 48 POD:** The patient was successfully weaned off mechanical ventilation and inotropes.
+- **Day 51:** The patient was discharged from the intensive care unit.
+
+**Discharge Condition:**
+The patient was discharged after 199 days of hospitalization. He continues to exhibit left ventricular dysfunction, but right ventricular function has improved. He is currently undergoing rehabilitation and is being evaluated for heart transplantation.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology team for ongoing management and evaluation for heart transplantation.
+
+**Physician Signature:**
+[Physician Name]
+[Date]

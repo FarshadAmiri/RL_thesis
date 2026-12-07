@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 65 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** [Consultants' Names]  
+
+**Reason for Admission:**  
+The patient presented to the Emergency Department with sudden onset shortness of breath and palpitations, along with orthopnea and lower extremity swelling for 2 weeks.
+
+**Past Medical History:**
+- Atrial fibrillation status post ablation
+- Hypertension
+- Asthma
+- Obstructive sleep apnea
+- Prior diagnosis of untreated colorectal adenocarcinoma
+- Hyperlipidemia
+
+**Hospital Course:**
+Upon admission, laboratory tests indicated high N-terminal pro-brain natriuretic peptide levels, microcytic anemia, and sub-clinical hypothyroidism. Imaging studies revealed a small right pleural effusion, partial right lower lobe atelectasis, and cardiomegaly. A computed tomography pulmonary angiogram ruled out pulmonary embolism. A transthoracic echocardiogram demonstrated an ejection fraction of 40% to 45% with signs of non-ischemic cardiomyopathy.
+
+The patient experienced an episode of tachycardia-induced hypotension, diagnosed as ventricular tachycardia, which was treated with synchronized cardioversion. Despite ongoing episodes of non-sustained ventricular tachycardia, an intravenous amiodarone infusion was initiated.
+
+Extensive infectious workup was negative, and immunologic studies indicated elevated acute phase reactants. Cardiac magnetic resonance imaging revealed severe systolic dysfunction and dilated cardiomyopathy. An endomyocardial biopsy confirmed giant cell myocarditis, leading to the initiation of combined immunosuppression therapy with prednisone and cyclosporine.
+
+Following treatment, the patient's ejection fraction improved to 35% to 40%, and an implantable cardioverter-defibrillator (ICD) was placed for secondary prevention. The patient was discharged on guided-directed medical therapy for heart failure with a follow-up appointment scheduled with cardiology.
+
+**Post-Discharge Events:**
+Two months post-discharge, the patient returned to the Emergency Department with palpitations and worsening symptoms. ICD interrogation revealed recurrent non-sustained and polymorphic ventricular tachycardia, attributed to inadequate immunosuppression. Treatment was adjusted with a pulse dose of methylprednisolone and azathioprine, leading to symptom improvement and an ejection fraction increase to 45% to 50%.
+
+Despite these interventions, the patient faced multiple readmissions due to heart failure exacerbations and opportunistic infections. Ultimately, the decision was made to pursue hospice care, and the ICD was deactivated. The patient passed away shortly thereafter.
+
+**Discharge Medications:**
+- Prednisone 60 mg daily (with taper)
+- Cyclosporine 75 mg twice daily
+- Azathioprine 200 mg daily
+- Amiodarone 200 mg daily
+
+**Follow-Up Recommendations:**
+- Outpatient positron emission tomography (PET) scan or repeat endomyocardial biopsy to assess inflammation resolution.
+- Regular follow-up with cardiology.
+
+**Conclusion:**
+The patient’s clinical condition deteriorated despite aggressive management, leading to the decision for hospice care. 
+
+**Prepared by:** [Your Name]  
+**Title:** [Your Title]  
+**Date:** [Date of Summary Preparation]

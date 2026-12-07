@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Date of Birth:** [DOB]
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- Truncus Arteriosus (TA), Type A1 Van Praagh
+
+**Clinical Summary:**
+The patient is a female newborn diagnosed with Truncus Arteriosus postnatally. She was born at term (41 weeks gestation) via eutocic delivery, weighing 3100 grams (25°–50° percentile), measuring 50 cm in length (50° percentile), and with a head circumference of 34 cm (50° percentile). The APGAR score was 9–10. Initial chest X-ray showed no pulmonary opacities or signs of volume overload.
+
+On day 3 of life, the infant was transferred to the Neonatal Intensive Care Unit (NICU) due to desaturation (SpO2 88%), tachypnea, dyspnea, and a heart murmur. An ultrasound confirmed Type A1 Van Praagh Truncus Arteriosus, with the main pulmonary artery arising from the common trunk before branching into the left and right pulmonary arteries. The truncal valve was tricuspid with mild to moderate regurgitation. Genetic testing for 22.q.11 deletion syndrome was negative.
+
+On day 4, following a decrease in pulmonary vascular resistance, the patient exhibited signs of pulmonary overcirculation, including tachypnea, diaphragmatic retractions, tachycardia, and bilateral hilar congestion on chest X-ray. Diuretic therapy with furosemide and high-flow nasal cannula support were initiated.
+
+SARS-CoV-2 nasopharyngeal swabs were negative at admission and 48 hours later; however, on day 9, the infant tested positive for SARS-CoV-2, likely transmitted by the father. The neonate was isolated in a negative pressure room. Due to worsening tachycardia, tachypnea, dyspnea, and poor growth, diuretic therapy was adjusted. A central venous catheter was placed on day 22 due to unstable peripheral venous access. Inotropic support with milrinone was started for worsening heart failure and failure to thrive, with subsequent improvement noted.
+
+N-terminal-pro hormone BNP (NT-proBNP) levels were monitored, showing a progressive reduction with optimized heart failure therapy. A CT chest scan performed the day before surgery revealed disventilative streaks in the middle lobe, subpleural interstitial thickening, and diffuse ectasia of the pulmonary vessels due to overflow.
+
+**Surgical Intervention:**
+On day 14 post-negative nasopharyngeal swab, the patient underwent surgical repair with Cardiopulmonary Bypass (CPB). The procedure included removal of the pulmonary arteries from the arterial trunk, closure of the ventricular septal defect (VSD), and implantation of an allograft valved conduit (Contegra n°12) between the right ventricle and pulmonary artery. Weaning from CPB was supported with epinephrine, milrinone, and vasopressin. Nitric oxide therapy was initiated postoperatively due to the risk of acute pulmonary vasoreactivity.
+
+**Postoperative Course:**
+The patient was extubated on the 4th postoperative day and resumed feeding shortly thereafter. Inotropic support was gradually discontinued. On the 9th postoperative day, she was transferred to the Pediatric Cardiology ward and remained stable.
+
+**Discharge Condition:**
+The patient was discharged in good clinical condition after an additional 10 days in the ward.
+
+**Follow-Up:**
+- Follow-up appointment scheduled with Pediatric Cardiology.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

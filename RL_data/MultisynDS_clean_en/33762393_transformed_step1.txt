@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 54 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with rapidly deteriorating liver function and a 4–6-week history of nausea, vomiting, weight loss, and progressive lethargy.
+
+**History of Present Illness:**
+The patient reported a worsening cough and exertional dyspnoea over the preceding months. She has a significant history of alcohol use but had been largely abstinent for 2 months, with a 2-week relapse prior to admission. She is an ex-smoker with a 30-pack year history.
+
+**Vital Signs on Admission:**
+- Heart Rate: 109 bpm (tachycardic)
+- Blood Pressure: 110/85 mmHg (slightly hypotensive)
+- Respiratory Rate: 18–20 breaths per minute (tachypnoeic)
+- Oxygen Saturation: 99% on room air
+- Temperature: Apyrexial
+
+**Laboratory Findings:**
+- Markedly deranged liver enzymes
+- Coagulopathy
+- Hyponatraemia
+- Massive hyperferritinaemia
+
+**Imaging Studies:**
+- ECG: Sinus tachycardia with T wave flattening in inferolateral leads; Troponin negative.
+- Chest X-ray: Left pleural effusion and suspicion of a left apical mass.
+- CT Scan: Confirmed large pericardial effusion with right ventricular collapse, inferior vena cava dilatation, bilateral pleural effusions, and a spiculated left upper lobe mass consistent with primary lung cancer. Notable findings also included a ‘nutmeg’ appearance of the liver due to venous congestion and cerebral metastases.
+
+**Clinical Assessment:**
+Upon further evaluation, the patient appeared listless and encephalopathic, with raised jugular venous pressure and tender hepatomegaly. Blood tests indicated worsening liver injury with ALT of 1,833 U/L, bilirubin of 52 μmol, INR of 2.12, and serum ammonia of 128 μmol/L, confirming hepatic encephalopathy. This triad indicated acute liver failure (ALF).
+
+**Interventions:**
+- Initiated detox regimen for alcohol use.
+- Urgent echocardiography confirmed a large 4 cm pericardial effusion with ventricular compromise.
+- Emergency pericardial drain performed, removing 1.5 L of bloodstained fluid, which provided symptomatic relief.
+- Fluid cytology confirmed malignant cells consistent with small cell lung cancer.
+
+**Diagnosis:**
+- Metastatic small cell lung cancer resulting in hemorrhagic pericardial effusion and cardiac tamponade, leading to hepatic outflow tract obstruction and acute liver failure.
+
+**Outcome:**
+Despite initial symptomatic improvement following interventions, the patient ultimately succumbed to significant disease burden and passed away peacefully.
+
+**Follow-Up:**
+The family has been informed of the patient's condition and the unfortunate outcome. Further discussions regarding palliative care and support services have been initiated.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 15 years
+- Gender: Male
+- Height: 161 cm
+- Weight: 66 kg
+- Body Surface Area: 1.70 m²
+- Blood Group: B positive
+
+**Admission Details:**
+- Date of Admission: July 2016
+- Referring Institution: Ankara University
+- Diagnosis: Dilated cardiomyopathy with loss of consciousness and cardiogenic shock.
+
+**Clinical Course:**
+The patient was initially supported with venoarterial extracorporeal membrane oxygenation (VA-ECMO) approximately one week after admission. His left ventricular ejection fraction was recorded at 22%. On postoperative day 8, the patient underwent implantation of a SynCardia total artificial heart (TAH) (50 mL; SynCardia Systems, Inc., Tucson, AZ, USA).
+
+On postoperative day 131, the patient presented with bilateral hearing loss and was referred to the ear, nose, and throat (ENT) department. His medical history was notable for the absence of prior hearing loss, family history of deafness, or childhood anomalies. He had received amikacin (15 mg/kg) during his ICU stay, which is known to be ototoxic.
+
+The patient was listed on the high urgent heart transplant waitlist and was mobile with the portable Freedom Driver (SynCardia).
+
+**ENT Evaluation:**
+- Otoscopic examination: Unremarkable
+- Pure tone audiometry and auditory brainstem response: Bilateral profound hearing loss
+- Tympanometry: Normal type A tympanograms bilaterally
+- Imaging: CT and MRI confirmed normal labyrinth morphology and intact cochlear nerves.
+
+**Multidisciplinary Team Review:**
+A multidisciplinary team, including specialists from cardiovascular surgery, pediatric intensive care, pediatric cardiology, psychiatry, physical therapy, infectious diseases, anesthesiology, audiology, and otorhinolaryngology, evaluated the patient for cochlear implantation. After discussions with the patient and his parents, a decision was made to proceed with a right-sided cochlear implant (Nucleus CI24RE with Contour Advance Electrode; Cochlear, Macquarie University, Australia) due to the patient's hearing loss and cognitive function concerns.
+
+**Surgical Preparation:**
+The patient was on warfarin (10 mg/day), which was discontinued 3 days prior to surgery. Heparinization was initiated when the prothrombin time (INR) was below 1.5, and heparin was stopped 2 hours before the procedure. Intraoperatively, a spare TAH device was available, and vital signs were closely monitored due to the nonpulsatile blood flow from the TAH. Invasive monitoring was established via radial arterial catheterization and a left internal jugular vein catheter.
+
+**Surgical Procedure:**
+Cochlear implant surgery was performed on postoperative day 250 after TAH implantation using a round window approach. The operation lasted 120 minutes with minimal blood loss (50 mL). The patient was extubated in the operating room without complications. Heparinization resumed at postoperative hour 6, and warfarin was restarted on postoperative day 1 after achieving an INR of 2.0. No postoperative complications, such as infections or hematomas, were noted.
+
+**Postoperative Follow-Up:**
+The cochlear implant was activated at 4 weeks post-surgery. Audiology evaluations at 4 and 8 weeks demonstrated continuous improvement in hearing, with normal impedances. Significant enhancement in speech perception was observed at 3 months after cochlear implantation.
+
+**Discharge Plan:**
+The patient is stable and will continue follow-up with audiology and cardiology as needed. Recommendations for ongoing rehabilitation and monitoring will be provided.
+
+**Date of Discharge:**
+[Discharge Date]
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Contact Information]

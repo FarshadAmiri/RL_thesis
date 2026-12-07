@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Female
+- **Medical Record Number:** [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Nephrology
+
+**Reason for Admission:**
+The patient was admitted from a skilled nursing facility due to increasing confusion and tachycardia.
+
+**Medical History:**
+- Congestive heart failure
+- Type 2 diabetes
+- HIV (on antiretroviral therapy: bictegravir, emtricitabine, tenofovir alafenamide)
+
+**Clinical Presentation:**
+On admission, the patient was afebrile and normotensive with a heart rate of 105 bpm and a weight of 72 kg. Initial laboratory results indicated:
+- Creatinine: 1.6 mg/dL
+- Bicarbonate: 22 meq/L
+- Anion gap: 22
+- ALT: 110 IU/L
+- AST: 142 IU/L
+- Total bilirubin: 2.4 mg/dL
+
+Chest X-ray showed small right lower-lobe consolidation and mild pulmonary edema, raising concerns for pneumonia and exacerbation of congestive heart failure. The patient was started on intravenous antibiotics and diuretics.
+
+**Clinical Course:**
+Approximately 12 hours post-admission, the patient exhibited worsening confusion. Repeat laboratory tests showed:
+- Creatinine: 2.0 mg/dL
+- Bicarbonate: 9 meq/L
+- Anion gap: 35
+- Venous pH: 7.16
+- Serum lactate: 14 mmol/L
+
+Due to these findings, the patient was transferred to the intensive care unit (ICU) for closer monitoring and management. Despite being afebrile with normal white blood cell counts and negative cultures, the patient developed hemodynamic compromise and worsening oliguria. Drug-induced lactic acidosis was suspected, particularly related to the use of tenofovir alafenamide.
+
+**Management:**
+Nephrology was consulted for the management of acute lactic acidosis. The patient received continuous renal replacement therapy (CRRT) to manage her acidosis and support bicarbonate levels. The bicarbonate supplementation was calculated based on the patient's acid production rate, and CRRT was adjusted accordingly.
+
+Over the next 48 hours, the patient's lactate levels decreased, liver enzymes improved, and creatinine returned to near baseline levels (1.2 mg/dL). CRRT was discontinued, and the patient was stabilized.
+
+**Discharge Condition:**
+The patient was discharged from the ICU in stable condition and was able to return home.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and continue monitoring her diabetes, heart failure, and HIV management.
+
+**Medications at Discharge:**
+- [List of medications]
+
+**Instructions:**
+- Monitor for any signs of confusion, tachycardia, or other concerning symptoms.
+- Adhere to prescribed medications and follow-up appointments.
+
+**Signature:**
+[Physician Name]  
+[Date]  
+[Title]

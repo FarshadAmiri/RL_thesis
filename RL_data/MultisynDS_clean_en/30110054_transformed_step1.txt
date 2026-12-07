@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 26 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient has a significant history of long-standing heart failure, specifically end-stage heart failure due to Chagas cardiomyopathy, confirmed by serology. He has had multiple hospital admissions over the past year despite optimal medical management. An implantable cardioverter defibrillator was placed for secondary prevention of sudden cardiac death. Prior echocardiography indicated severely dilated left ventricle (end-diastolic diameter of 72 mm) with an ejection fraction of 18%, along with severe mitral and tricuspid regurgitation.
+
+**Reason for Admission:**
+The patient was admitted to the emergency room with cardiogenic shock, classified as INTERMACS level 2. Initial management included two inotropes, an intra-aortic balloon pump, and hemodialysis. Due to the unavailability of mechanical assist devices at the initial facility, he was transferred for further evaluation and management.
+
+**Hospital Course:**
+Upon transfer, right heart catheterization demonstrated low cardiac output (cardiac index of 0.9 L/min/m²), elevated filling pressures, and severe pulmonary hypertension. The patient experienced sudden hemodynamic instability leading to cardiac arrest, but effective cardiopulmonary resuscitation was performed. He was stabilized with escalating doses of vasopressors and underwent percutaneous venous-arterial extracorporeal life support (ECLS) as a bridge to decision-making.
+
+Following stabilization, the patient was extubated the next day, renal function normalized, and he achieved a negative fluid balance of twelve liters over five days. Eighteen days post-ECLS initiation, he underwent implantation of an axial flow left ventricular assist device (HeartMate II) with ECMO explant under median sternotomy.
+
+**Postoperative Complications:**
+Postoperatively, the patient experienced mediastinal bleeding requiring surgical revision, coagulopathy, and transient right ventricular dysfunction, which necessitated five days of intravenous inotropic support and aggressive diuresis.
+
+**Discharge Condition:**
+The patient was discharged home on postoperative day 35 in fair condition, requiring rehabilitation for malnutrition and muscular weakness. 
+
+**Follow-Up:**
+At a follow-up appointment sixteen months later, the patient was in functional class I with an unremarkable recovery, except for a single episode of hemolysis treated with intravenous heparin. The left ventricular assist device has functioned well without evidence of failure or thrombosis. Late right heart failure was not observed, and exercise performance was excellent. Echocardiography showed mild tricuspid regurgitation and right ventricular systolic pressure of 30 mmHg. The patient currently expresses no interest in heart transplantation.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Engage in rehabilitation for strength and nutrition.
+- Monitor for any signs of device-related complications.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

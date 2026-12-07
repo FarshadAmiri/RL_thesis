@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 68 years
+- **Gender:** Male
+- **Medical Record Number:** [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Acute allograft rejection, Enterobacter aerogenes pneumonia, septic shock
+
+**History of Present Illness:**
+The patient is a 68-year-old male with a significant medical history including hypertension, diabetes mellitus, and heart transplantation due to ischemic cardiomyopathy. He presented with a 2-day history of fatigue, orthopnea, and paroxysmal nocturnal dyspnea.
+
+**Clinical Findings:**
+On examination, the patient weighed 78 kg (body surface area 1.9 m²). He exhibited tachycardia, hypotension (mean arterial pressure [MAP] 57 mmHg), and hypoxia with cool extremities, indicative of cardiogenic shock.
+
+**Diagnostic Workup:**
+- **Echocardiogram:** Transthoracic echocardiogram (TTE) revealed new severe biventricular dysfunction with a left ventricular ejection fraction of 15%.
+- **Cardiac Catheterization:** Right heart catheterization (RHC) showed elevated filling pressures: right atrial pressure (RAP) 22 mmHg, mean pulmonary artery pressure (mPAP) 33 mmHg, pulmonary capillary wedge pressure (PCWP) 36 mmHg, pulmonary artery saturation (PA sat) 43%, and Fick cardiac index of 1.5 L/min/m².
+
+**Interventions:**
+- **Dopamine:** Initiated at 10 mcg/kg/min.
+- **Intra-Aortic Balloon Pump (IABP):** Inserted via the left femoral artery; minimal improvement in hemodynamics (PA sat 38%).
+- **VA-ECMO:** Initiated via the right femoral artery and vein with a flow of 3.0 L/min (1.6 L/min/m²). Repeat TTE showed aortic valve (AV) opening with each cardiac cycle, which ceased when IABP was placed on standby. Reinitiation of balloon counterpulsation restored AV opening.
+- **Hemodynamic Improvement:** After interventions, repeat hemodynamics showed MAP 65 mmHg, RAP 10 mmHg, mPAP 27 mmHg, PCWP 22 mmHg, and PA sat 56%. Dopamine was discontinued.
+
+**Treatment for Acute Allograft Rejection:**
+The patient was treated with methylprednisolone, thymoglobulin, intravenous immunoglobulin, and plasmapheresis, resulting in improved hemodynamics. VA-ECMO was removed after 11 days, and IABP was removed 3 days later (hemodynamics: RAP 13 mmHg, mPAP 32 mmHg, PA sat 53%). Repeat TTE indicated improvement in allograft function.
+
+**Complications:**
+Unfortunately, the patient developed Enterobacter aerogenes pneumonia, leading to rapidly fatal septic shock.
+
+**Disposition:**
+The patient was unable to recover from septic shock and was subsequently discharged to hospice care.
+
+**Follow-Up:**
+- **Recommendations:** Palliative care and symptom management.
+- **Follow-Up Appointments:** [Specify if applicable]
+
+**Prepared by:** [Your Name]  
+**Date:** [Preparation Date]

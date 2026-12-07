@@ -1,0 +1,99 @@
+{
+  "document_id": "28232375",
+  "source_text_file": "28232375_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Anti-Inflammatory Agents, Non-Steroidal",
+      "Antihypertensive Agents"
+    ],
+    "prescribed_cuis": [
+      "C0003211",
+      "C0003364"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013404",
+      "C0015672",
+      "C0018681",
+      "C0264714",
+      "C0039082",
+      "C0004604",
+      "C0030246",
+      "C1457887",
+      "C0018801",
+      "C1273541",
+      "C1707737",
+      "C0018802"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Anti-Inflammatory Agents, Non-Steroidal exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Antihypertensive Agents exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "fatigue": "unusual tiredness or lack of energy",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "echocardiogram": "an ultrasound scan of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Anti-Inflammatory Agents, Non-Steroidal",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "Anti-Inflammatory Agents, Non-Steroidal was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

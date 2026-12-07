@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 49 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+- Dilated cardiomyopathy
+- Type 2 diabetes mellitus
+
+**Presenting Complaints:**
+- Intermittent dyspnea for over ten years, worsening in the past year
+- Diarrhea and palpitations (July 2022)
+- Thoracic discomfort and dizziness (August 2022)
+
+**Clinical Findings:**
+- Upon initial admission in December 2020, the patient was diagnosed with:
+  - Dilated cardiomyopathy
+  - Arrhythmia
+  - Persistent atrial fibrillation
+  - Ventricular tachycardia
+  - Advanced heart failure (NYHA class IV)
+
+**Interventions:**
+- **January 2022:** Left ventricular assist device (LVAD, model: Corheart6) implanted as destination therapy.
+  - Post-implantation, the patient improved to NYHA class II, ambulating 500 m in six minutes with an LVAD setting of 3200 rpm and a flow rate of 4.1 L/min.
+- **July 2022:** Readmitted due to diarrhea and palpitations.
+  - Hemodynamic assessment showed mean blood pressure of 65 mmHg at LVAD speed of 3100 rpm, flow rate of 2.8 L/min.
+  - Laboratory tests indicated increased serum creatinine and elevated N-terminal prohormone of brain natriuretic peptide.
+  - Holter monitoring revealed episodes of paroxysmal atrial fibrillation and ventricular tachycardia.
+  - Underwent electrical cardioversion for recurrent ventricular tachycardia, followed by combination therapy with antiarrhythmics and implantation of a provisional RV apical pacemaker.
+- **August 2022:** Returned with frequent low-flow alarms from the LVAD and symptoms of thoracic discomfort and dizziness.
+  - Adjustments made to LVAD speed and flow rates; cardiac CT confirmed proper alignment of LVAD components.
+
+**Final Intervention:**
+- **September 2022:** Underwent successful heart transplantation due to recurrent life-threatening arrhythmias and deteriorating condition. The procedure was uncomplicated, and the patient exhibited no postoperative ventricular arrhythmias.
+
+**Discharge Condition:**
+- The patient was stable at the time of discharge, with no complications noted post-transplant.
+
+**Follow-Up:**
+- Regular follow-up appointments are recommended to monitor heart function and manage medications.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

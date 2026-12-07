@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 65 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a 6-month history of orthopnea and worsening dyspnea on exertion, along with leg swelling and painless sores.
+
+**History of Present Illness:**
+The patient reported worsening leg swelling and cellulitis with flaky skin over the past 3 months. He has a significant past medical history of chronic left leg swelling since the age of 15. Family history is notable for similar chronic unilateral leg swelling in his father, elder brother, and nephew, all diagnosed with lymphedema praecox.
+
+**Physical Examination:**
+- Vital Signs: BP 140/100 mm Hg, Pulse 90 bpm, Oxygen Saturation 97% on room air, Temperature 36.7°C
+- BMI: 31.6 kg/m²
+- Examination Findings: Jugular venous distension, clear lung auscultation, non-pitting edema in the left leg with indurated skin, mild pitting edema in the right leg, and positive Kaposi-Stemmer sign.
+
+**Laboratory and Imaging Results:**
+- Laboratory tests: Normal blood count, cardiac enzymes, D-dimer, C-reactive protein, metabolic profile, and thyroid function tests. Elevated B-type natriuretic peptide (467 pg/mL).
+- Blood cultures: No organisms detected.
+- Chest X-ray: Scattered pulmonary infiltrate with prominent hilar markings.
+- ECG: Partial left bundle branch block.
+- Echocardiography: Ejection fraction of 20%, dilated chambers, global hypokinesia, mild mitral and tricuspid regurgitation.
+- Doppler sonography: No arterial or venous clots.
+- CT Angiography: Normal coronary arteries.
+- Skin biopsy: Consistent with stasis dermatitis.
+
+**Diagnosis:**
+1. Dilated cardiomyopathy
+2. Elephantiasis of the left leg
+3. ENV superimposed on lymphedema praecox with congestive cardiac failure
+
+**Treatment Provided:**
+- Initiated guideline-directed medical therapy for cardiac failure, including:
+  - Eplerenone 25 mg once daily
+  - Furosemide 40 mg every 6 hours
+- Empirical treatment for cellulitis with intravenous amoxicillin/clavulanic acid 1.2 g three times daily.
+- Compression stockings and inelastic multi-layer bandaging for leg treatment.
+- Limb decongestive therapy initiated by physiotherapist.
+
+**Progress:**
+After one week of treatment, the patient showed improvement in leg swelling and a slight reduction in edema. He was prescribed oral amoxicillin 500 mg twice daily for 7 days and a retinoid cream. At the follow-up visit, the patient reported satisfaction with treatment, with subsiding shortness of breath and orthopnea.
+
+**Follow-Up:**
+The patient has been referred to a specialized dermatology center for further management.
+
+**Discharge Instructions:**
+- Continue prescribed medications as directed.
+- Follow up with the dermatology center as scheduled.
+- Monitor for any new symptoms or changes in condition.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

@@ -1,0 +1,111 @@
+{
+  "document_id": "32238662",
+  "source_text_file": "32238662_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "bisoprolol fumarate"
+    ],
+    "prescribed_cuis": [
+      "C0543473"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0700200",
+      "C0027497",
+      "C0428977",
+      "C0694539",
+      "C0235480",
+      "C0040961",
+      "C0349530",
+      "C0003851",
+      "C0264716",
+      "C0730604",
+      "C0020538",
+      "C0301609",
+      "C0581384",
+      "C3279454",
+      "C6066599",
+      "C0264891",
+      "C0220870",
+      "C1167956",
+      "C0747134",
+      "C1457887",
+      "C0237125",
+      "C0020542",
+      "C0011847",
+      "C0004238",
+      "C0344422",
+      "C0018801"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take bisoprolol fumarate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Presyncope as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "presyncope": "feeling close to fainting",
+    "nausea": "feeling sick to the stomach",
+    "bradycardia": "a heart rate that is slower than normal",
+    "hypertension": "high blood pressure",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "bisoprolol fumarate",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "bisoprolol fumarate was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Presyncope",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Presyncope can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

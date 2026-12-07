@@ -1,0 +1,31 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Date of Admission:** [Insert Date]
+- **Date of Discharge:** [Insert Date]
+- **Patient ID:** [Insert ID]
+- **Name:** [Insert Patient Name]
+- **Age:** [Insert Age]
+- **Gender:** [Insert Gender]
+
+**History of Presenting Complaint:**
+The patient, a child, was admitted with a 4-day history of subjective fevers accompanied by a rash, cough, and coryzal symptoms. The parent reported episodes of diarrhoea but denied any presence of blood or mucus. The child has no significant prior medical history, and their immunisation status is current.
+
+**Examination Findings:**
+Upon examination, a thorough A–E assessment was conducted. Notable findings included an erythematous, annular, macular rash located on the back, trunk, and anterior thighs bilaterally. The child was afebrile, and all other vital signs were within normal limits. Due to the clinical presentation, the child was admitted for further evaluation and monitoring.
+
+**Investigations:**
+No blood tests were performed during this admission. A chest X-ray was conducted to exclude mycoplasma infection and pneumonia, which returned normal results.
+
+**Working Diagnosis and Management:**
+The working diagnosis was a viral-induced rash, specifically presenting as target lesions consistent with erythema multiforme. Differential diagnoses considered included mycoplasma infection, fungal or viral infections, and medication reactions. The patient was not on any medications that could have contributed to the symptoms. The chest X-ray was clear, and there was no evidence of concurrent herpes simplex virus or fungal infections.
+
+**Discharge Instructions:**
+The patient was discharged with safety netting advice and provided with 48 hours of open access to the ward for any concerns or worsening of symptoms.
+
+**Follow-Up:**
+[Insert any follow-up appointments or recommendations]
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

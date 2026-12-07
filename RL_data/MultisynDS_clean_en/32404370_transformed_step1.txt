@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Progressive dyspnoea and bilateral leg swelling over the past 3–4 weeks.
+
+**History of Present Illness:**
+The patient, with a known history of chronic obstructive pulmonary disease (COPD), presented with worsening dyspnoea, initially occurring with moderate exertion but progressing to symptoms at rest, including new onset orthopnoea. He denied experiencing chest pain, palpitations, syncope, fever, chills, wheezing, or productive cough. 
+
+**Past Medical History:**
+- Chronic obstructive pulmonary disease (COPD)
+- Significant family history of heart failure (mother and brother deceased at ages 54 and 44, respectively)
+
+**Social History:**
+- Smoking history: 40 pack-years
+
+**Physical Examination:**
+- Vital signs: Stable
+- Cardiovascular: Elevated jugular venous pulse (JVP), normal S1 and S2 sounds, regular heart rate, no murmurs, rubs, or gallops
+- Respiratory: Diminished breath sounds bilaterally with occasional wheezing and bibasilar rales
+- Extremities: Bilateral 1+ non-tender pitting oedema, clubbing noted
+
+**Diagnostic Studies:**
+- Electrocardiogram: Sinus tachycardia with right axis deviation, evidence of left ventricular hypertrophy, and right atrial enlargement; no ischaemic changes noted.
+- Chest X-ray: Normal findings.
+- Echocardiogram: Global hypokinesia with left ventricular ejection fraction of 35%–40%, grade I diastolic dysfunction, and probable non-compaction of the left ventricle. Right ventricular function and systolic pressure were normal.
+- Cardiac catheterization: Normal coronary arteries with elevated pulmonary wedge pressure, consistent with non-ischaemic cardiomyopathy.
+- Cardiac MRI: Confirmed increased trabeculation in both ventricular apices with impaired biventricular systolic function, confirming a diagnosis of biventricular non-compaction (BVNC) cardiomyopathy.
+
+**Provisional Diagnosis:**
+Biventricular non-compaction (BVNC) cardiomyopathy.
+
+**Treatment:**
+The patient was initiated on the following medications:
+- Furosemide
+- Lisinopril
+- Carvedilol
+
+**Disposition:**
+The patient is stable for discharge with instructions to follow up with cardiology and continue prescribed medications. Education on lifestyle modifications, including smoking cessation, was provided.
+
+**Follow-Up:**
+- Cardiology appointment scheduled for [Follow-Up Date].
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

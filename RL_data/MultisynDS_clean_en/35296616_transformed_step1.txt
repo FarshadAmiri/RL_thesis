@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 44 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Referring Physician:**
+- [Referring Physician's Name]
+
+**Chief Complaint:**
+- Investigation and treatment of syncope.
+
+**History of Present Illness:**
+The patient was referred to our hospital in July 2020 for evaluation of recurrent syncope. He experienced his first episode approximately ten years ago while riding a motorcycle, resulting in dizziness and fainting after stopping. A local physician's assessment revealed a right bundle branch block on ECG, but no other abnormalities. The patient reported experiencing dizziness two to three times annually thereafter. In June 2020, he lost consciousness for about one minute while seated in a car, prompting a visit to his previous doctor. Investigations, including laboratory tests and echocardiography, were inconclusive. However, Holter ECG revealed sinus arrest (maximum duration of 4.22 seconds) and sinus bradycardia during nighttime.
+
+**Clinical Findings:**
+Upon admission, the patient's vital signs were as follows:
+- Blood Pressure: 124/67 mmHg
+- Heart Rate: 74 bpm
+- Respiratory Rate: 14 breaths/minute
+- Body Temperature: 36.8°C
+- Height: 172 cm
+- Weight: 61.2 kg
+- Body Mass Index: 20.7 kg/m²
+
+Physical examination was unremarkable. A 12-lead ECG showed normal sinus rhythm with incomplete right bundle branch block. Laboratory tests indicated mildly elevated blood urea nitrogen, with no signs of anemia, electrolyte imbalances, thyroid dysfunction, or elevated N-terminal prohormone of brain natriuretic peptide. Chest radiographs did not show cardiac enlargement. Echocardiography revealed no left ventricular enlargement, systolic or diastolic dysfunction, or significant valvular disease.
+
+Holter ECG recorded a total of 99,766 heartbeats, with 38 pauses exceeding 2 seconds and a maximum R-R interval of 4.22 seconds. An electrophysiological study (EPS) demonstrated a sinus node recovery time of 2.032 seconds and a Wenckebach point of 700 msec. During EPS, a pilsicainide provocation test induced a type 1 Brugada ECG pattern, but no ventricular arrhythmias were provoked. Cardiac magnetic resonance imaging was normal.
+
+An implantable cardiac monitor (ICM) was placed to further investigate the syncope. ICM data revealed pauses of 3-8 seconds, predominantly at night, indicating possible sick sinus syndrome (SAS). Notably, long pauses were also observed during the daytime. A simple sleep test indicated a respiratory disturbance index of 20.2 events/hour, a 3% oxygen desaturation index of 14.1 events/hour, and a lowest peripheral arterial oxygen saturation (SpO2) of 76%, suggesting severe SAS. Polysomnography showed an apnea-hypopnea index (AHI) of 29.9.
+
+**Treatment:**
+The patient was initiated on continuous positive airway pressure (CPAP) therapy. Following the introduction of CPAP, nocturnal bradycardia and sinus arrest showed improvement. Daytime sinus arrest resolved over several weeks, and the AHI decreased from 29.9 at diagnosis to 5.7 after one month of CPAP therapy.
+
+**Assessment and Plan:**
+While the exact cause of the patient's syncope remains undetermined, it is strongly suspected to be related to sinus arrest. Continued improvement in bradycardia with ongoing CPAP and lifestyle modifications, including smoking cessation, may allow for the postponement or avoidance of pacemaker implantation. 
+
+**Follow-Up:**
+At the one-year follow-up, the patient reported no episodes of dizziness or fainting since starting CPAP. ICM monitoring confirmed the absence of sinus pauses during the daytime. The patient will continue to be monitored with the ICM.
+
+**Discharge Instructions:**
+- Continue CPAP therapy as prescribed.
+- Maintain regular follow-up appointments.
+- Implement lifestyle changes, including smoking cessation.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

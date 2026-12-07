@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 71 years
+- Gender: Male
+
+**Date of Admission:** [Insert Admission Date]  
+**Date of Discharge:** [Insert Discharge Date]  
+**Attending Physician:** [Insert Physician's Name]  
+**Diagnosis:** Lung adenocarcinoma, right lower lobe; Partial Anomalous Pulmonary Venous Connection (PAPVC)
+
+**History of Present Illness:**
+The patient, an asymptomatic 71-year-old man, was referred for evaluation following the detection of an abnormal lung nodule during a routine postoperative checkup for renal cancer. Imaging via computed tomography (CT) identified a nodule in the right lower lobe and a PAPVC involving the right superior pulmonary vein and the azygos vein.
+
+**Investigations:**
+- **Transbronchial Biopsy:** Confirmed adenocarcinoma.
+- **Echocardiogram and Electrocardiogram:** Normal cardiovascular activity; no atrial septal defect noted.
+- **Cardiac Catheterization:** Qp/Qs ratio of 1.64; Mean Pulmonary Arterial Pressure (MPAP) of 16 mmHg (27/6 mmHg).
+- **Blood Gas Analysis:** Partial oxygen pressure of 79.7 mmHg; carbon dioxide pressure of 41.5 mmHg.
+- **Pulmonary Function Tests:** Forced expiratory volume in the first second (FEV1) of 2.29 L (78% predicted); Forced Vital Capacity (FVC) of 3.34 L (93% predicted).
+
+**Surgical Planning:**
+The lung cancer was classified as resectable clinical T1c N0 M0 stage IA3. A right lower lobectomy was planned; however, concerns regarding the risk of fatal right-sided heart failure due to PAPVC were discussed. The surgical team, including a cardiovascular surgeon, evaluated the necessity of concurrent PAPVC repair.
+
+**Surgical Procedure:**
+The patient underwent thoracoscopic right lower lobectomy. During surgery, the pulmonary artery pressure was monitored using a Swan-Ganz catheter, revealing an MPAP of 20 mmHg, which allowed for the lobectomy to proceed without PAPVC repair. The anomalous pulmonary vein was confirmed at the anterior aspect of the right hilum.
+
+**Postoperative Course:**
+The patient had an uneventful recovery. Pathological examination confirmed lung cancer at stage IA3 (T1c N0 M0). 
+
+**Follow-Up:**
+At 6 months post-surgery, cardiac catheterization showed a Qp/Qs of 1.19 and MPAP of 18 mmHg (31/7 mmHg). The patient remains well with no signs of lung cancer recurrence at 18 months postoperatively.
+
+**Discharge Instructions:**
+- Continue regular follow-up appointments.
+- Monitor for any new symptoms.
+- Maintain a healthy lifestyle.
+
+**Signature:**  
+[Insert Physician's Name]  
+[Insert Credentials]  
+[Insert Date]

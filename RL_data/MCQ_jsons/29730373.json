@@ -1,0 +1,91 @@
+{
+  "document_id": "29730373",
+  "source_text_file": "29730373_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "uneventful implantation",
+      "ruptured steel sternal stitch",
+      "re-sternotomy",
+      "percutaneous endovascular approach",
+      "stiff Lunderquist guidewire"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1510412",
+      "C0009566",
+      "C0003281",
+      "C1959609",
+      "C0040053",
+      "C3160769"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take uneventful implantation exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take ruptured steel sternal stitch exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "a heartware left ventricular assist device (lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "the lvad speed": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "the lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "aneurysm": "a bulging, weakened area of a blood vessel wall"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "uneventful implantation",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "uneventful implantation was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Ignore new or worsening symptoms",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

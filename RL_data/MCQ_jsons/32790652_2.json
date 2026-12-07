@@ -1,0 +1,111 @@
+{
+  "document_id": "32790652_2",
+  "source_text_file": "32790652_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "amoxicillin",
+      "intravenous dopamine",
+      "epinephrine"
+    ],
+    "prescribed_cuis": [
+      "C0002645",
+      "C0013030",
+      "C0014563"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0039070",
+      "C0015967",
+      "C0000737",
+      "C0423791",
+      "C0700037",
+      "C0020649",
+      "C0042384",
+      "C5830458",
+      "C4229575",
+      "C0476273",
+      "C1457887",
+      "C0476474",
+      "C0009763",
+      "C0020625",
+      "C0085680",
+      "C5574851",
+      "C5442561",
+      "C0376618",
+      "C0242184",
+      "C0018790",
+      "C2919575",
+      "C0948268"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take amoxicillin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take intravenous dopamine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "syncope": "fainting or passing out",
+    "shortness of breath": "difficulty breathing",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood",
+    "hypotension": "low blood pressure",
+    "echocardiogram": "an ultrasound scan of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "amoxicillin",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "amoxicillin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Fainting or passing out",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Reducing salt (sodium) in your meals",
+        "Eating only canned and processed foods",
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste"
+      ],
+      "correct_index": 0,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

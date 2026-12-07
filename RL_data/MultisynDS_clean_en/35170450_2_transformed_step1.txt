@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gender: Male
+- Occupation: Aviation Engineer
+
+**Date of Admission:** 12th March 2019  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Marfan Syndrome with Aortic Aneurysm, Severe Aortic Regurgitation, Biventricular Failure, Acute Cerebral Infarct, Deep Vein Thrombosis
+
+**History of Present Illness:**
+The patient presented to the outpatient clinic with a 6-month history of progressive exertional dyspnea and cough. Initially moderate, the dyspnea progressed to occur at rest, accompanied by a cough that was occasionally productive of frothy sputum. The patient also reported recurrent palpitations, paroxysmal nocturnal dyspnea, and orthopnea. There was no prior history of hypertension or diabetes, nor any family history of similar symptoms. The patient had a history of ectopia lentis and myopia diagnosed at age 18, for which he was prescribed reading glasses.
+
+**Physical Examination:**
+- General: Young male with Marfan syndrome features, tachypneic, high arched palate.
+- No leg edema or digital clubbing noted.
+- Musculoskeletal: Height 194 cm, weight 88 kg, arm span to height ratio 1:1, upper to lower segment ratio 0.8, long slender fingers and toes, positive Steinberg sign, hyper-extension of fingers, pes planus, and valgus deformity.
+- Cardiovascular: Collapsing radial pulse at 104 bpm, BP 120/70 mmHg (right arm, sitting), non-elevated jugular venous pulsation, apex beat at 6th left intercostal space, grade 2 pansystolic murmur at left lower sternal edge, grade 2 early diastolic murmur at 2nd left intercostal space.
+- Abdominal: Enlarged and tender liver (span 14 cm).
+- Eyes: Dislocated lens and myopia.
+- Chest and neurological examinations were unremarkable.
+
+**Investigations:**
+- ECG: First-degree AV block and left atrial abnormality.
+- Trans-thoracic echocardiogram: Proximal ascending aortic aneurysm with dissecting flap adjacent to the left coronary cusp, severe aortic regurgitation, dilated chambers, global hypokinesia, left ventricular systolic failure, and right ventricular diastolic failure.
+
+**Diagnosis:**
+Marfan Syndrome was confirmed based on Ghent's diagnostic criteria, with complications of aortic aneurysm and severe aortic regurgitation leading to biventricular failure.
+
+**Treatment:**
+- Initiated on Metoprolol 25 mg OD and Rosuvastatin 10 mg OD.
+- Due to aortic dissection, vasodilators were withheld to prevent hypotension.
+- While awaiting cardiac surgery, the patient developed an extensive acute cerebral infarct in the left middle cerebral artery territory and extensive deep vein thrombosis in the right femoral and popliteal-tibial veins.
+- Managed conservatively with oral anticoagulants and medications for stroke; an IVC filter was deployed at L2-3 to prevent thrombus embolization.
+
+**Plan:**
+The patient will continue to be monitored and managed conservatively until cardiac surgery can be performed at a specialist hospital.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology team and neurology for ongoing management of his conditions.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

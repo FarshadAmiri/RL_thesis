@@ -1,0 +1,98 @@
+{
+  "document_id": "30944905",
+  "source_text_file": "30944905_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "amino acid substitution"
+    ],
+    "prescribed_cuis": [
+      "C0525038"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0022579",
+      "C0007193",
+      "C0343073",
+      "C0013404",
+      "C3714552",
+      "C4523806",
+      "C3266753",
+      "C5678618",
+      "C0039082",
+      "C4716594",
+      "C5848159",
+      "C0012634",
+      "C0450254"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take amino acid substitution exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "amino acid substitution",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "amino acid substitution was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

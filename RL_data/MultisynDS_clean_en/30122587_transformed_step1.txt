@@ -1,0 +1,80 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Cardiology, Nephrology, Gynecology
+
+**Reason for Admission:**
+The patient was admitted for postoperative management following total hysterectomy with bilateral salpingo-oophorectomy due to a high-grade uterine serous carcinoma (USC) and for management of acute cardiogenic shock.
+
+**Medical History:**
+- Renal transplantation in 2007
+- Comorbidities: Obesity (BMI: 33.9 kg/m²), hypertension, type 2 diabetes mellitus
+- Cardiovascular history: Two-vessel coronary artery disease, severe mitral regurgitation (MR), moderate tricuspid regurgitation (TR)
+- Gynecological history: Thickened endometrium (0.89 cm in 2012), elevated serum CA-125 (258.0 U/mL in 2016), endometrial tumor resected in 2016 (pathology: high-grade USC)
+
+**Medications on Admission:**
+- Aspirin
+- Candesartan
+- Carvedilol
+- Everolimus (since 2011)
+- Methylprednisolone
+- Cyclosporine
+- Mycophenolate sodium
+
+**Surgical Procedure:**
+- Total hysterectomy with bilateral salpingo-oophorectomy performed on [Surgery Date]. Final pathology showed no residual tumor; however, cytology of ascitic fluid revealed malignant cells.
+
+**Postoperative Course:**
+- Transferred to ICU post-surgery due to lethargy, dyspnea, and oliguria.
+- Developed fever (38.3 °C) and elevated central venous pressure (CVP: 26 mmHg).
+- Laboratory findings: Mild normocytic anemia, increased serum creatinine (1.73 mg/dL), hypercapnia, pyuria.
+- Chest X-ray indicated pulmonary edema; ECG showed atrial fibrillation with rapid ventricular response.
+- Diagnosed with cardiogenic shock (LVEF: 41%).
+
+**Management:**
+- Multidisciplinary approach initiated.
+- Cardiac management included norepinephrine and amiodarone.
+- Antibiotic therapy with meropenem and teicoplanin initiated.
+- Oliguria managed with furosemide (40 mg/day).
+- Bi-level positive airway pressure and supplemental oxygen provided for dyspnea.
+- Blood pressure stabilized, and serum creatinine levels improved.
+
+**Subsequent Hospital Course:**
+- After one week, acute cardiogenic shock resolved; transferred to gynecological ward.
+- Noted fluid overload, persistent dyspnea, and pedal edema.
+- Consulted cardiology; echocardiography revealed biventricular systolic failure (LVEF: 31%), moderate MR and TR, pulmonary hypertension (systolic pulmonary artery pressure: 111 mmHg).
+- Furosemide dosage increased to 80 mg/day; added candesartan and spironolactone; strict water and salt restriction enforced.
+- Gradual resolution of pedal edema and dyspnea; increased urine output noted.
+- Patient lost 6 kg during hospitalization.
+
+**Discharge Condition:**
+- Stable, with improved respiratory status and renal function.
+- Required home oxygen to prevent desaturation.
+
+**Follow-Up:**
+- Follow-up chest X-ray one month post-discharge confirmed improvement in pulmonary edema.
+- Genetic testing indicated need for everolimus as anticancer therapy for copy number loss of FLCN and NF1; letrozole prescribed for positive estrogen and progesterone receptors.
+
+**Discharge Medications:**
+- [List of medications with dosages]
+
+**Follow-Up Appointment:**
+- [Date and time of follow-up appointment]
+
+**Instructions:**
+- Continue prescribed medications.
+- Monitor for any signs of respiratory distress or fluid overload.
+- Follow up with oncology and cardiology as scheduled.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

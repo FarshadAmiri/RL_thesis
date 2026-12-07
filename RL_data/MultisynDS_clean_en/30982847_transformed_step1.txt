@@ -1,0 +1,34 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 72 years
+- Admission Date: [Insert Admission Date]
+- Discharge Date: [Insert Discharge Date]
+
+**Diagnosis:**
+- Heart Failure
+- Dilated Cardiomyopathy
+- Atrial Fibrillation
+- Left Bundle Branch Block
+- Bradycardia
+
+**History:**
+The patient was admitted with heart failure and a history of bradycardia, for which a DDD pacemaker was implanted 9 years prior. Upon evaluation, the patient was found to have a left ventricular ejection fraction (LVEF) of 22%. Given the patient's condition, he was indicated for cardiac resynchronization therapy with an implantable cardioverter-defibrillator (CRT-D). However, both left and right subclavian veins were occluded, making traditional CRT-D implantation via the superior vena cava route unfeasible.
+
+**Procedure:**
+After careful consideration, the decision was made to attempt CRT-D implantation via the transhepatic route. An angiography of the hepatic vein was performed through the inferior vena cava (IVC), and a successful percutaneous hepatic vein puncture was achieved. A guide wire was advanced into the right atrium via the hepatic vein and IVC. Following this, an 8-Fr and 9-Fr peel-away sheath was introduced into the right atrium. The left ventricular electrode was successfully positioned in the left ventricular posterior-lateral vein, and the right ventricular defibrillation electrode was implanted with its distal end located in the right ventricular apex. The CRT-D pulse generator was placed in the right upper abdomen.
+
+**Post-Procedure Follow-Up:**
+Post-implantation, the patient demonstrated normal bi-ventricular pacing. A follow-up echocardiogram revealed an increase in LVEF to 34%.
+
+**Discharge Instructions:**
+- The patient is to follow up with the cardiology clinic in [Insert Time Frame].
+- Monitor for any signs of infection at the implantation site.
+- Adhere to prescribed medications and lifestyle modifications to manage heart failure.
+
+**Conclusion:**
+The patient is stable for discharge with improved cardiac function following successful CRT-D implantation via the transhepatic route. 
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

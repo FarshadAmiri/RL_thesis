@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 84 years
+- Gender: Male
+
+**Admission Date:** [Insert Admission Date]  
+**Discharge Date:** [Insert Discharge Date]  
+**Diagnosis:** Congestive heart failure, severe aortic stenosis, constrictive pericarditis
+
+**History:**
+The patient has a significant medical history including aortic stenosis, coronary artery disease, chronic atrial fibrillation, moderate chronic kidney disease, and chronic obstructive pulmonary disease.
+
+**Clinical Findings:**
+Upon admission, the patient exhibited:
+- High jugular venous pressure (JVP) with prominent y descent
+- Bilateral pleural effusions
+- Significant leg edema
+- Moderate hepatomegaly
+- Ejection systolic murmur (4/6)
+- Low volume pulse
+
+**Investigations:**
+- **Transthoracic Echocardiography:** 
+  - Normal left ventricular (LV) dimensions (LVDd = 4.52 cm)
+  - Mild LV hypertrophy (IVSd = 1.25 cm)
+  - Preserved left ventricular ejection fraction (LVEF = 54%)
+  - Severe aortic stenosis (mean gradient = 38 mmHg, aortic valve area index = 0.55 cm²)
+  - Severely calcified aortic valve
+  - Moderate tricuspid regurgitation
+  - Normal right ventricular (RV) dimensions and function (TAPSE = 1.9 cm)
+  - Dilatation of inferior vena cava without respiratory change
+
+- **Coronary Angiogram:** No critical stenoses observed; however, severe pericardial calcification was noted.
+
+- **Right Heart Catheterization:** Confirmed diagnosis of constrictive pericarditis with:
+  - High right atrial pressure (mean 19 mmHg)
+  - Diastolic equalization of pressures (pulmonary artery diastolic pressure = 19 mmHg, pulmonary wedge pressure = 20 mmHg)
+  - Square root sign in left and right end diastolic pressures
+  - Difference between LVEDP and RVEDP < 2 mmHg
+
+- **Cardiac CT:** Showed extensive pericardial calcification and severe aortic valve calcification. Calcium score was determined as 2100, indicative of severe aortic stenosis.
+
+**Surgical Intervention:**
+The patient underwent successful pericardial decortication and aortic valve replacement with a biological valve.
+
+**Discharge Condition:**
+The patient was discharged in good clinical status, with stable vital signs and improved symptoms.
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology for ongoing management of heart failure and monitoring of the new aortic valve. 
+
+**Physician's Signature:**  
+[Insert Physician's Name]  
+[Insert Date]

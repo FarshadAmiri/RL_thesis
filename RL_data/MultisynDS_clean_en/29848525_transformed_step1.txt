@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 85 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was referred for echocardiography due to dyspnoea persisting for 3–4 months, with no complaints of angina. A chest X-ray indicated pulmonary congestion, leading to the prescription of diuretics by the general practitioner.
+
+**Medical History:**
+- **Previous Admission:** One year prior for non-ST elevation myocardial infarction. 
+- **Coronary Arteriography:** Showed borderline significant stenosis of the left anterior descending artery (LAD); no percutaneous coronary intervention performed.
+- **Atrial Fibrillation Diagnosis:** During previous hospitalization; discharged on dabigatran and clopidogrel with a left ventricular ejection fraction (LVEF) of 45%. Clopidogrel was mistakenly continued beyond the planned 12-month duration.
+- **Current Medications:** Dabigatran 110 mg twice daily and clopidogrel 75 mg.
+
+**Echocardiography Findings:**
+- Current echocardiography revealed LVEF of 20%, dilated left ventricle, and calcification of the aortic valve.
+- Dobutamine stress echocardiography indicated moderate aortic stenosis with an increase in valve area and stroke volume, but the test was terminated due to ventricular extrasystoles.
+
+**Investigations:**
+- **Coronary Arteriography:** Showed unchanged borderline stenosis of the LAD; no intervention indicated.
+- **Differential Diagnosis:** Mural thrombus considered; however, no eosinophilic leucocytes were detected, negating the need for cardiac MRI.
+
+**Treatment Initiated:**
+- Upon detection of the mural thrombus, the patient was admitted to the hospital.
+- Discontinued dabigatran and clopidogrel; initiated bridging with low-molecular-weight heparin and warfarin (target INR 2-3).
+- Medications included diuretics, spironolactone, statin, ACE inhibitor, and beta-blockers for congestive heart failure management.
+
+**Outcome and Follow-Up:**
+- Follow-up echocardiograms at 2, 5, and 7 months post-discharge showed minimal reduction in mural thrombus size.
+- Eight months post-thrombus detection, the patient was readmitted due to syncope episodes, dizziness, and hypotension (81/53 mmHg). ECG indicated bifascicular block, and elevated troponin I levels were noted.
+- The patient experienced significant weight loss and had a prior gastroscopy revealing esophageal candidiasis. Further investigations for immunoglobulins and HIV were negative.
+- Echocardiography revealed a large mural thrombus, LVEF of 10-15%, and global hypokinesia.
+
+**Final Outcome:**
+The patient developed sepsis and circulatory collapse, passing away one week after readmission. Autopsy findings included severe aortic valve calcification, significant atherosclerosis of coronary arteries, and a large mural thrombus in the left ventricle. Histological examination indicated fibrosis from an old infarction and recent infarction signs.
+
+**Recommendations:**
+- Continued monitoring and management of cardiovascular health.
+- Consideration for palliative care and support for the family.
+
+**Prepared by:**
+[Your Name]  
+[Your Title]  
+[Date]

@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 56 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Medical History:**
+- Chronic obstructive pulmonary disease
+- Chronic hepatitis C infection
+- Seizure disorder (on levetiracetam)
+- Major depression (not on medical therapy)
+- Opiate addiction (treated with methadone 60 mg daily)
+- Chronic back pain
+
+**Chief Complaint:**
+The patient was brought to the emergency department following a witnessed overdose of methadone (2.4 g) at home, resulting in unresponsiveness.
+
+**Clinical Presentation:**
+- Upon paramedic arrival: Unresponsive, pinpoint pupils, GCS 7, heart rate 96 bpm, BP 101/69 mm Hg, respiratory rate 12 breaths/min, oxygen saturation 96%, blood glucose 157 mg/dL.
+- Emergency department arrival: Temperature 36.1°C, heart rate 120 bpm, BP 79/46 mm Hg, respiratory rate 16 breaths/min, oxygen saturation 97%. Physical examination revealed unresponsiveness, cold mottled skin, elevated jugular venous pressure (15 cm H2O), and weak peripheral pulses.
+
+**Investigations:**
+- Elevated high-sensitivity troponin I (peak 927 pg/mL) and B-type natriuretic peptide (428 pg/mL).
+- Positive serum and urine drug screen for methadone; negative for other opiates, cocaine, and alcohol.
+- Serum levetiracetam within therapeutic range.
+- Arterial blood gas: Mild metabolic acidosis (pH 7.31).
+- Chest X-ray: No significant changes.
+- CT angiography: Mild right ventricular dilatation; no pulmonary embolism or significant cardiopulmonary changes.
+- Serial ECGs: Sinus tachycardia, prolonged QTc intervals; no ischemic changes.
+- Initial transthoracic echocardiography: Severe right ventricular dysfunction; normal left ventricular size and function.
+
+**Differential Diagnosis:**
+- Acute myocardial infarction
+- Acute respiratory failure
+- Acute pulmonary embolism
+- Acute intracranial pathology
+- Sepsis
+- Drug toxicity
+
+**Management:**
+- Intravenous isotonic fluid resuscitation (30 mL/kg).
+- Mechanical ventilation and vasopressor support (norepinephrine, max dose 0.3 mg/kg/min).
+- Extubation on day 2.
+- Repeat TTE on day 4 showed normalization of right ventricular size and function.
+
+**Outcome:**
+The patient demonstrated significant improvement and was discharged on hospital day 7 in stable condition.
+
+**Follow-Up:**
+- Follow-up TTE at 1 month post-discharge: Normal right and left ventricular size and function.
+- Follow-up ECG: Normalization of QT interval.
+
+**Discharge Instructions:**
+The patient is advised to follow up as an outpatient for continued care and monitoring. 
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

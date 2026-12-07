@@ -1,0 +1,98 @@
+{
+  "document_id": "33764201",
+  "source_text_file": "33764201_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "kratom",
+      "heating pad"
+    ],
+    "prescribed_cuis": [
+      "C0181157"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0010346",
+      "C0678222",
+      "C0006434",
+      "C0181157",
+      "C2886780",
+      "C2362508",
+      "C0021843",
+      "C0032285",
+      "C0009319",
+      "C0242184",
+      "C0035410",
+      "C2609414"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take kratom exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take heating pad exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "shortness of breath": "difficulty breathing",
+    "nausea": "feeling sick to the stomach",
+    "pneumonia": "a lung infection",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "kratom",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "kratom was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New or worsening chest pain or pressure",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

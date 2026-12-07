@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 77 years
+- **Gender:** Male
+- **Diagnosis:** Cutaneous Sarcoidosis (CS)
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Heart failure with AV block.
+
+**Medical History:**
+- The patient has a significant cardiovascular history, including multiple percutaneous coronary interventions for ST-elevated myocardial infarction (MI) and an older MI affecting the left anterior descending and left circumflex arteries.
+
+**Clinical Findings:**
+- **Echocardiography:** Revealed hypokinesis of the posterolateral and antero-septal walls, with no basal thinning of the ventricular septum.
+- **Coronary Angiography:** No significant coronary artery stenosis was identified.
+- **Cardiac Magnetic Resonance (CMR):** Showed hypokinesis in the antero-septal, antero-apical, and posterolateral walls, with subendocardial delayed enhancement corresponding to the coronary distribution of previous MI. Mid-wall delayed enhancement was also noted in the basal-anterior wall with high intensity on a black-blood T2 weighted image.
+- **FDG-PET Imaging:** Demonstrated high uptake in the basal-anterior wall, supporting the diagnosis of CS.
+
+**Diagnosis:**
+- The patient was successfully diagnosed with cutaneous sarcoidosis using a combination of imaging modalities, despite the presence of overlapping findings from previous myocardial infarctions.
+
+**Treatment:**
+- The patient was treated with corticosteroids, which led to an improvement in the focal high uptake observed on FDG-PET imaging. The patient experienced a favorable clinical course without any further cardiac events.
+
+**Follow-Up:**
+- The patient is advised to follow up with their primary care physician and a cardiologist for ongoing management of their cardiovascular health and sarcoidosis.
+
+**Discharge Condition:**
+- The patient is stable and has shown improvement in clinical symptoms.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

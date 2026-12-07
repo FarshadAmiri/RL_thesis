@@ -1,0 +1,87 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Advanced heart failure due to non-ischemic cardiomyopathy
+- Severe functional mitral regurgitation (FMR)
+
+**Clinical History:**
+The patient was admitted for heart failure management after experiencing repeated hospitalizations requiring intravenous diuretic therapy, despite two years of guideline-directed medical therapy and cardiac resynchronization therapy.
+
+**Admission Findings:**
+- Blood Pressure: 84/48 mmHg
+- Pulse Rate: 78/minute
+- Current Medications: 
+  - Carvedilol 10 mg/day (maximum tolerated dose)
+  - Enalapril 2.5 mg/day
+  - Spironolactone 50 mg/day
+- Plasma B-type natriuretic peptide levels: 150-450 pg/mL
+- Peak exercise oxygen consumption: 11.5 mL/minute/kg
+
+**Echocardiography Results:**
+- Transthoracic Echocardiography:
+  - Left Ventricular End-Diastolic Diameter: 70 mm
+  - Left Ventricular Ejection Fraction: 27%
+  - Tricuspid Annular Plane Systolic Excursion: 20 mm
+  - Right Ventricular Fractional Area Change: 46%
+  - Mild Tricuspid Regurgitation
+  - Mitral Regurgitant Orifice Area: 0.44 cm²
+  - Mitral Regurgitant Volume: 57 mL
+
+- Transesophageal Echocardiography:
+  - Coaptation Length: 3.0 mm
+  - Coaptation Depth: 9.4 mm
+  - Posterior Mitral Leaflet Mobility: 10 mm
+  - Fossa-Annulus Diameter: 33 mm
+  - Mitral Valve Area: 3.5 cm²
+
+**Hemodynamic Assessment:**
+- Right Heart Catheterization:
+  - Pulmonary Capillary Wedge Pressure: 13 mmHg
+  - V-wave: 20 mmHg
+  - Cardiac Index: 1.4 L/minute/m²
+
+**Risk Scores:**
+- Seattle Heart Failure Model: Estimated one-year survival 91%
+- MAGGIC Heart Failure Risk Score: 22 (estimated one-year survival 87.8%)
+- STS Score for Mitral Valve Replacement: 3.1%
+- EURO II Score: 2.0%
+
+**Treatment Plan:**
+Due to the INTERMACS profile 4 and repeated hospitalizations, the patient was listed for heart transplantation. However, after evaluation, it was decided to proceed with MitraClip therapy for severe FMR instead of LVAD implantation.
+
+**MitraClip Procedure:**
+The MitraClip procedure was performed via the right femoral vein using two clips, successfully reducing mitral regurgitation from severe to trace. Post-procedure, the mean pressure gradient of transmitral flow was 2.9 mmHg, left atrial pressure decreased from 18 mmHg to 11 mmHg, and the v-wave reduced from 38 mmHg to 18 mmHg. 
+
+**Post-Procedural Course:**
+- One week post-procedure:
+  - Pulmonary Capillary Wedge Pressure: 8 mmHg
+  - Cardiac Index: 3.3 L/minute/m²
+  - Plasma B-type natriuretic peptide: 41 pg/mL
+  - Carvedilol dose increased to 20 mg/day
+  - Peak oxygen consumption improved to 12.5 mL/kg/minute
+
+- Six-month follow-up:
+  - Transthoracic echocardiography showed:
+    - Left Ventricular End-Diastolic Diameter: 68 mm
+    - Left Ventricular Ejection Fraction: 39%
+    - Left Ventricular End-Diastolic Volume: decreased from 145 mL to 125 mL
+  - Hemodynamics remained stable with a pulmonary capillary wedge pressure of 8 mmHg and cardiac index of 2.6 L/minute/m².
+
+**Follow-Up:**
+The patient has been stable and has not experienced any heart failure-related re-hospitalizations for the past 10 months.
+
+**Recommendations:**
+- Continue outpatient follow-up for heart failure management.
+- Monitor for any signs of heart failure exacerbation.
+- Maintain current medication regimen and titrate as necessary.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

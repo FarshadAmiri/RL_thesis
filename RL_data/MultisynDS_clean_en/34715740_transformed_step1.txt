@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 60 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis on Admission:** Acute hypercapnic respiratory failure secondary to COVID-19 pneumonia.
+
+**History of Present Illness:**
+The patient is a 60-year-old woman with a medical history significant for diabetes mellitus, hypertension, and hyperlipidemia. She presented to the emergency department with worsening shortness of breath and a non-productive cough that had persisted for one week. Two weeks prior, she had been diagnosed with COVID-19 pneumonia and had self-quarantined, believing her symptoms were related to the viral infection. Eventually, her condition necessitated hospitalization.
+
+**Physical Examination:**
+- Blood Pressure: 164/69 mm Hg
+- Heart Rate: 64 bpm
+- SpO2: 83% on room air
+- Physical findings included mild bibasilar crackles and a harsh systolic murmur with musical quality at the apex, suggestive of Gallavardin phenomenon. The patient appeared near-euvolemic, with no elevated jugular venous pressure or lower extremity edema.
+
+**Investigations:**
+- Initial ECG showed sinus rhythm with first-degree AV block and T wave abnormalities.
+- CT angiography of the chest revealed an ecstatic and atherosclerotic thoracic aorta, mild fusiform dilatation of the descending thoracic aorta, and patchy ground glass opacities with areas of coalescing airspace consolidation in both lungs.
+- Follow-up transthoracic echocardiography (TTE) indicated severe aortic stenosis (AS) with preserved ejection fraction of 65%, grade III left ventricular diastolic dysfunction, and severely dilated left atrium. Aortic valve area was measured at 0.73 cm² with a mean valve gradient of 36 mm Hg and peak valve gradient of 70 mm Hg.
+- MR angiography of the chest demonstrated discrete coarctation of the aorta distal to the left subclavian artery origin, along with a bicuspid aortic valve exhibiting severe stenosis and a right adrenal mass.
+
+**Procedures:**
+The patient underwent bare metal stent placement for the aortic coarctation, followed by left and right heart catheterization. Subsequently, she required coronary artery bypass grafting and aortic valve replacement.
+
+**Hospital Course:**
+The patient was monitored closely throughout her hospitalization. Post-procedure, she showed improvement in respiratory status and hemodynamic stability. She was educated on her new medications, lifestyle modifications, and the importance of follow-up care.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology and primary care within one week of discharge. She should also monitor her blood pressure and blood glucose levels regularly.
+
+**Patient Instructions:**
+- Adhere to prescribed medications.
+- Monitor for any signs of worsening symptoms such as shortness of breath, chest pain, or changes in consciousness.
+- Maintain a heart-healthy diet and engage in light physical activity as tolerated.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

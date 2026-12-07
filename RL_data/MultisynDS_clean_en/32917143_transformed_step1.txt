@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 57 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was referred for management of New York Heart Association functional class 4 heart failure (HF) and significantly elevated liver enzymes.
+
+**Clinical Presentation:**
+The patient presented with palpitations for the past two weeks, orthopnea, and severe fatigue upon admission. He had no prior history of atrial fibrillation (AF). 
+
+**Initial Findings:**
+- **Electrocardiography:** AF with a heart rate of approximately 180 beats per minute.
+- **Echocardiography:** Left ventricular ejection fraction (LVEF) of 20%.
+- **Laboratory Results:** Elevated lactate (13 mmol/L) and severe liver dysfunction (aspartate aminotransferase of 11,708 U/L).
+
+**Hospital Course:**
+1. **Day 1:** 
+   - Electrical cardioversion was performed but only partially successful. Blood pressure stabilized with intravenous furosemide. 
+   - Intravenous landiolol hydrochloride was administered for AF tachycardia. 
+   - Treatment for HF and lactic acidosis included intravenous dobutamine, furosemide, oral tolvaptan, and non-invasive positive pressure ventilation with dexmedetomidine.
+
+2. **Day 2:** 
+   - The patient experienced torsades de pointes, requiring cardiopulmonary resuscitation, electric cardioversion, intubation, and mechanical ventilation. 
+   - Temporary atrial pacing was established to manage prolonged QT interval. 
+   - AF tachycardia recurred despite repeated electrical cardioversion. 
+
+3. **Day 3:** 
+   - AF tachycardia persisted with hypotension, and the patient became resistant to electrical cardioversion. 
+   - Atrial tachycardia (AT) and atrial flutter (AFL) were noted. 
+
+4. **Day 4:** 
+   - Diagnosed with disseminated intravascular coagulation (DIC) and acute kidney injury. 
+   - A decision was made for semi-urgent rescue ablation for rhythm control.
+
+**Procedure:**
+- Transesophageal echocardiography confirmed no thrombus in the left atrium. 
+- Pulmonary vein isolation (PVI) and cavotricuspid isthmus ablation were performed using cryoballoon and radiofrequency ablation techniques. 
+- The procedure was successful, restoring sinus rhythm and stabilizing blood pressure.
+
+**Post-Procedure Course:**
+- The patient showed gradual improvement in blood pressure, urine output, and liver and renal function. 
+- Intravenous amiodarone was discontinued on day 7, and the patient was weaned off ventilator support by day 11. 
+- DIC resolved, and pulmonary abscess was treated successfully.
+
+**Discharge Condition:**
+- The patient was discharged on day 72, stable and in sinus rhythm. 
+- Follow-up coronary angiography revealed no significant coronary stenosis, and LVEF normalized.
+
+**Follow-Up:**
+- The patient has remained free from heart failure symptoms and atrial arrhythmias for two years post-discharge, despite discontinuation of heart failure medications and amiodarone.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Monitor for any recurrence of symptoms or arrhythmias.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

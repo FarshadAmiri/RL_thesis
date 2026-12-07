@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 83 years
+- **Gender:** Female
+- **Medical Record Number:** [MRN]
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Referring Physician:** [Referring Physician Name]
+- **Admitting Physician:** [Admitting Physician Name]
+
+**Chief Complaint:**
+The patient presented with dyspnea at rest.
+
+**History of Present Illness:**
+The patient has a history of type 2 diabetes mellitus, hypertension, and paroxysmal atrial fibrillation. Two years prior to referral, she was hospitalized for congestive heart failure, managed with diuretics. Post-discharge, her symptoms remained stable on 10 mg/day of furosemide.
+
+**Clinical Findings on Admission:**
+- **Height:** 150 cm
+- **Weight:** 42.7 kg
+- **Blood Pressure:** 177/113 mmHg
+- **Heart Rate:** 130 beats per minute
+- **Oxygen Saturation:** 90% on 10 L/min oxygen via facial mask
+- **Plasma B-type Natriuretic Peptide Level:** 389 pg/mL
+
+**Diagnostic Imaging:**
+- **Chest X-ray:** Cardiomegaly and bilateral pulmonary congestion.
+- **Electrocardiogram:** Sinus tachycardia and poor R progression in V1–4.
+- **Echocardiography:** Left ventricular diastolic diameter 46 mm, left ventricular ejection fraction 64%, mild mitral and tricuspid regurgitation, preserved respiratory change in inferior vena cava diameter.
+- **ReDS Value on Admission:** 55% (normal range 20–35%).
+
+**In-Hospital Course:**
+The patient was treated with intravenous cilnidipine and biphasic positive airway pressure therapy to alleviate left ventricular load and enhance oxygenation. Intravenous furosemide and oral tolvaptan were administered for persistent pulmonary congestion. Biphasic positive airway pressure was temporarily discontinued on day 3 but reinstated on day 4 due to worsening symptoms. On day 10, adaptive servo-ventilation was initiated, with a ReDS value of 47% prior to therapy.
+
+**Ramp Test:**
+A ramp test was conducted using adaptive servo-ventilation to optimize pressure settings. The end-expiratory pressure was adjusted from 3 to 10 cmH2O, with the patient experiencing discomfort at settings above 6 cmH2O. The final setting was established at 4 cmH2O.
+
+**Post-Ramp Test Course:**
+Following the initiation of adaptive servo-ventilation at 4 cmH2O, the patient experienced a transient increase in serum creatinine, which subsequently returned to baseline. The plasma B-type natriuretic peptide level decreased to 100-300 pg/mL, and the furosemide dose was reduced from 40 mg/day to 20 mg/day. The ReDS value improved to 27% after 5 days of therapy. 
+
+On day 19, the patient underwent pacemaker implantation for symptomatic bradycardia. She received percutaneous coronary interventions on days 26 and 33 for the right coronary artery and left anterior interventricular artery, respectively, followed by percutaneous left atrial appendage closure on day 41.
+
+**Discharge Condition:**
+The patient was discharged on day 44 with a ReDS value of 25% and a plasma B-type natriuretic peptide level of 318 pg/mL. The New York Heart Association functional class was II. She was advised to continue adaptive servo-ventilation therapy, which effectively managed her congestion.
+
+**Follow-Up:**
+The patient is to follow up with her primary care physician and cardiologist for ongoing management of her heart failure and other comorbidities.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

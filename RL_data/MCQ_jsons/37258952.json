@@ -1,0 +1,120 @@
+{
+  "document_id": "37258952",
+  "source_text_file": "37258952_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "apixaban",
+      "candesartan",
+      "intravenous methylprednisolone",
+      "oral prednisolone",
+      "methotrexate",
+      "Prednisolone",
+      "Methotrexate"
+    ],
+    "prescribed_cuis": [
+      "C1831808",
+      "C0717550",
+      "C0025815",
+      "C0358513",
+      "C0025677",
+      "C0032950"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0231807",
+      "C5980104",
+      "C0015672",
+      "C0020538",
+      "C0017551",
+      "C1735914",
+      "C5848920",
+      "C0232164",
+      "C5230917",
+      "C0085614",
+      "C0085615",
+      "C0340369",
+      "C0032461",
+      "C1565489",
+      "C0034065",
+      "C0456973",
+      "C0036202",
+      "C0392077",
+      "C0024205",
+      "C0016059",
+      "C0333418",
+      "C0027059",
+      "C0340392",
+      "C5395153"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take apixaban exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take candesartan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "hypertension": "high blood pressure",
+    "ascites": "fluid accumulation in the abdomen",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "myocarditis": "inflammation of the heart muscle"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "apixaban",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "apixaban was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Dyspnea on exertion",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle is inflamed (swollen and irritated), often after an infection"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

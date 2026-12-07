@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Male
+- Admission Date: May 2020
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Shortness of breath
+- Ischemic cardiomyopathy with New York Heart Association Class IV heart failure
+- COVID-19 positive
+
+**Clinical Course:**
+The patient was admitted with significant shortness of breath and a history of ischemic cardiomyopathy, leading to severe heart failure classified as NYHA Class IV. During a multidisciplinary evaluation for potential heart transplantation, the patient tested positive for COVID-19 via PCR assay, which was subsequently confirmed upon retesting.
+
+Following the diagnosis, the patient was transferred to the COVID-19 intensive care unit for isolation. Imaging studies, including a chest radiograph, revealed dense pneumonia in the left lower lobe, which was treated with appropriate antibiotics. Management of heart failure included the use of dual inotropes and a tailored diuretic regimen.
+
+After two weeks of isolation, repeat COVID-19 testing returned negative results. The patient’s respiratory symptoms improved significantly, and follow-up imaging studies, including chest radiography and CT scan, indicated resolution of the lower lobe infiltrate. Consequently, the evaluation for heart transplant candidacy was resumed.
+
+Right heart catheterization was performed, revealing a pulmonary wedge pressure of 33 mmHg and a cardiac index of 1.44 L/min/m², despite ongoing dual inotropic support. An intra-aortic balloon pump was placed, and the patient was listed as UNOS Status 2 for heart transplantation.
+
+A suitable donor organ became available 72 hours after listing. The patient underwent successful orthotopic heart transplantation (OHT) in the operating room. The postoperative course was uneventful, and the patient was discharged on postoperative Day 17.
+
+**Final Pathology:**
+The final pathology report of the excised heart specimen indicated ischemic disease characterized by moderate myocyte hypertrophy and interstitial fibrosis.
+
+**Follow-Up:**
+The patient is advised to follow up with the transplant team and primary care physician for ongoing management and monitoring post-discharge.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Institution Name]  
+[Date]

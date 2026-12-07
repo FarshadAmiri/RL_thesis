@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 80 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+The patient has a history of sick sinus syndrome with syncope, for which she received a permanent implanted pacemaker (Evia DR-T, BIOTRONIK, Berlin, Germany). She was monitored using a Remote Monitoring System (RMS, Home Monitoring, BIOTRONIK) without conventional clinic visits.
+
+**Presenting Complaints:**
+The patient presented with acute heart failure characterized by orthopnoea and worsening exertional dyspnoea, which developed 10 months post-implantation of the pacemaker. She reported experiencing palpitations seven months after RMS activation, which did not trigger an automatic alert.
+
+**Admission Findings:**
+- **Consciousness:** Fully conscious
+- **Vital Signs:**
+  - Blood Pressure: 188/104 mm Hg
+  - Heart Rate: 110 bpm
+  - Respiratory Rate: 22 breaths/min
+  - Oxygen Saturation: 98% on nasal cannula (2 L/min)
+- **Physical Examination:**
+  - Jugular vein dilation
+  - Coarse crackles in all lung fields
+  - Severe bilateral pitting oedema in the legs
+- **Investigations:**
+  - **Chest Radiography:** Enlarged cardiothoracic ratio and butterfly pulmonary oedema.
+  - **ECG:** Supraventricular tachycardia with a heart rate of 106 bpm; retrograde P wave noted.
+  - **Intracardiac ECG:** Confirmed nearly co-instantaneous atrial and ventricular waves, indicative of atrioventricular nodal re-entry tachycardia.
+  - **Echocardiography:** Normal left ventricular contraction, tricuspid regurgitation at 40 mm Hg, inferior vena cava diameter of 18 mm.
+  - **Brain-Type Natriuretic Peptide Level:** 548 pg/mL.
+
+**Treatment:**
+Initial treatment included volume reduction and vasodilation with:
+- Intravenous furosemide (40 mg/day)
+- Human atrial natriuretic polypeptide (0.025 γ) converted to olmesartan (20 mg)
+- Eplerenone (50 mg)
+- Oral furosemide (20 mg)
+
+Due to inadequate clinical response, an electrophysiological evaluation was performed, confirming atrioventricular nodal re-entry tachycardia, which was successfully treated via catheter ablation. Post-procedure, heart failure symptoms were quickly controlled, with brain natriuretic peptide levels decreasing from 548 to 58 pg/mL and body weight reducing from 50.4 to 42.8 kg.
+
+**Outcome and Follow-Up:**
+The patient was discharged free from any episodes of arrhythmia or heart failure and is scheduled for follow-up in 18 months post-procedure.
+
+**Recommendations:**
+- Continue regular follow-up appointments.
+- Monitor for any recurrence of symptoms.
+- Maintain adherence to prescribed medications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,108 @@
+{
+  "document_id": "37379088",
+  "source_text_file": "37379088_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Amlodipine",
+      "Diltiazem",
+      "Clopidogrel",
+      "pantothenic acid combination",
+      "Enterococcus faecium/Clostridium butyricum/Bacillus subtilis combination powder",
+      "Lanthanum carbonate",
+      "Sennoside A+B",
+      "Nalfurafine",
+      "600 mg IV acetaminophen",
+      "diltiazem"
+    ],
+    "prescribed_cuis": [
+      "C0051696",
+      "C0012373",
+      "C0070166",
+      "C0768119",
+      "C0141982",
+      "C2825264",
+      "C0000970"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0020538",
+      "C0948008",
+      "C0022661",
+      "C0264714",
+      "C0004238",
+      "C0520863",
+      "C0030201",
+      "C0039231"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Amlodipine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Diltiazem exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "cardiomegaly": "an enlarged heart",
+    "chest radiograph": "a chest x-ray picture",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Amlodipine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "Amlodipine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown",
+        "It shows how much muscle you gained overnight",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "document_id": "34431236",
+  "source_text_file": "34431236_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "alteplase"
+    ],
+    "prescribed_cuis": [
+      "C0032143"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0272567",
+      "C0238436",
+      "C0518447",
+      "C0019123",
+      "C0238088",
+      "C0344329",
+      "C2169544",
+      "C0019010",
+      "C0013922",
+      "C0748428",
+      "C0272285"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take alteplase exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new onset dyspnea as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "embolism": "a blockage of a blood vessel by a traveling clot",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "dyspnea": "shortness of breath"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "alteplase",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "alteplase was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New onset dyspnea",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "New onset dyspnea can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Ignore new or worsening symptoms",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

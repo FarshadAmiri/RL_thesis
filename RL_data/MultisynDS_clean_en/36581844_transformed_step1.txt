@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 35 years
+- Gender: Male
+- Admission Date: May 2019
+- Discharge Date: [Discharge Date]
+
+**Chief Complaints:**
+- Fatigue and cough for 15 days
+- Dyspnea for 5 days
+
+**History of Present Illness:**
+The patient presented with a 15-day history of fatigue and cough following a cold, which was initially managed with self-medication. Five days prior to admission, he experienced sudden onset dyspnea, particularly when supine, accompanied by chest tightness and significant reduction in activity tolerance. He reported difficulty lying flat at night and found relief in sitting or standing positions.
+
+**Past Medical History:**
+- Hyperhidrosis for over 10 years, worsening in the last 4 years.
+- History of hyperglycemia and hypertension, both poorly controlled.
+- Family history significant for paternal death from bone cancer at age 30.
+
+**Physical Examination:**
+- Conscious and well-oriented.
+- Vital Signs: Blood Pressure 147/102 mmHg, Heart Rate 122 bpm.
+- Respiratory: No rales bilaterally.
+- Cardiovascular: Regular heart rhythm, no abnormal murmurs.
+- Edema: Mild edema in lower extremities.
+
+**Investigations:**
+- BNP: 350.50 pg/mL
+- Blood Gas Analysis: Type I respiratory failure.
+- 24-hour Urinary VMA: 331.5 µmol/L (Reference range: 0–60.6 µmol/L).
+- Hormonal Levels: Normal serum aldosterone, cortisol, metanephrine, and norepinephrine; slightly elevated ACTH (8:00).
+- Imaging: Chest CT revealed bilateral pleural effusion. 
+- Pathological examination of pleural effusion showed atypical epithelioid cells, suggestive of mesothelial hyperplasia or mesothelioma.
+- CA125: Pleural effusion >600 U/mL; serum CA125 401.03 U/mL (Reference range: 0–35 U/mL).
+- Renal ultrasound: Pelvic hypo-echoic mass.
+- Enhanced CT of abdomen/pelvis: Malignant tumor in bladder wall (4.2 × 2.1 × 6.4 cm) and multiple enlarged retroperitoneal nodules, suggestive of metastasis.
+- ECT: Multiple bone metastases.
+
+**Procedure:**
+The patient underwent transrectal ultrasound-guided pelvic mass puncture. Pathological examination revealed small nest-like cell masses consistent with extra-adrenal paraganglioma. Immunohistochemical results were positive for CgA, SYN, S-100, GATA-3, Ki-67 (approximately 10%), and Inhibin-A, while other markers were negative.
+
+**Treatment:**
+The patient received oxygen therapy, anti-infective treatment, diuretics, vasodilators, and management for blood pressure and blood glucose control. There was significant improvement in heart failure symptoms and absorption of pleural effusion. Chemotherapy with cyclophosphamide, vincristine, and dacarbazine was recommended, but the patient declined.
+
+**Discharge Condition:**
+The patient was discharged in a stable condition but chose not to pursue further treatment. Unfortunately, he passed away six months post-discharge.
+
+**Follow-Up:**
+- Recommended follow-up with oncology for further management options.
+- Palliative care referral suggested.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

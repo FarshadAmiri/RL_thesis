@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 68 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnea at rest for approximately 2 months.
+
+**History of Present Illness:**
+The patient was classified as New York Heart Association functional class III. She has a history of breast and colon cancers but no prior cardiovascular disease. 
+
+**Physical Examination:**
+- Height: 150.0 cm
+- Weight: 91.0 kg
+- Body Mass Index: 40.4 kg/m²
+- Vital Signs: 
+  - Pulse: 105 beats/min (tachycardia)
+  - Blood Pressure: 124/76 mmHg
+- Cardiac Auscultation: Grade IV/VI pan-systolic murmur at the apex.
+
+**Diagnostic Studies:**
+- Chest Radiograph: Severe cardiomegaly (cardiothoracic ratio of 80%).
+- Electrocardiogram: Persistent atrial fibrillation with low-voltage F-wave.
+- Computed Tomography: Pleural fluid retention, abdominal dropsy, and hepatosplenomegaly.
+- Coronary Angiography: No significant coronary stenosis.
+- Transthoracic Echocardiography: Severe mitral regurgitation with annular enlargement and severe tricuspid regurgitation. Left ventricular ejection fraction: 49%, left ventricular diastolic diameter: 63 mm, left atrial diameter: 71 mm.
+- Laboratory Tests: Elevated N-terminal-proB-type natriuretic peptide level of 7439 pg/ml.
+
+**Surgical Intervention:**
+After obtaining informed consent, the patient underwent median sternotomy and standard cardiopulmonary bypass. Myocardial protection was achieved via antegrade and retrograde methods. The left atrium was opened, revealing tethering due to anterior leaflet prolapse. The anterior leaflet was partially excised, and a 29-mm St. Jude mechanical valve was implanted. Tricuspid annuloplasty was performed using a 32-mm Carpentier-Edwards PhysioTricuspid ring.
+
+**Postoperative Findings:**
+Intraoperative transesophageal echocardiography (TEE) revealed a 3 cm x 2 cm atrial mass with an oval hypoechoic appearance. Despite occupying one-third of the left atrium, it did not obstruct pulmonary venous return or left ventricular filling. The mass was diagnosed as left atrial thrombus (LAD). The patient was stable hemodynamically and was transferred to the intensive care unit for close monitoring.
+
+**Postoperative Course:**
+- Postoperative Day 2: TEE showed resolution of the atrial mass, with only a fragment of endocardium remaining.
+- Postoperative Day 6: The left atrium appeared normal with no traces of LAD.
+- The patient experienced prolonged respiratory failure but had an otherwise uneventful recovery.
+
+**Discharge Condition:**
+The patient was discharged on postoperative day 47 in stable condition, with a follow-up scheduled once a month.
+
+**Follow-Up Recommendations:**
+- Monthly follow-up appointments.
+- Monitor for any signs of respiratory distress or cardiovascular complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

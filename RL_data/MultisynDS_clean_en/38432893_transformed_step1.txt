@@ -1,0 +1,71 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 25 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Referring Physician:** [Referring Physician's Name]
+
+**Chief Complaints:**
+- Palpitations
+- Dyspnea during exercise
+
+**Medical History:**
+- Unremarkable except for an appendectomy.
+- Family history of unspecified arrhythmia in paternal grandfather; no record of sudden cardiac death.
+
+**Clinical Findings:**
+- **ECG:** Sinus rhythm, poor R progression, negative T waves in II, III, aVF, and V4-6, frequent premature ventricular contractions (PVCs).
+- **Echocardiography:** LV cavity enlargement (LVDd/Ds: 53/41 mm), reduced systolic function (LVEF: 48%), thinning of left posterior ventricular wall (7 mm) and interventricular septum (8 mm).
+- **Chest X-ray:** No cardiomegaly, pulmonary edema, or congestion.
+- **Blood Examination:** Slightly increased BNP (113 pg/mL); normal creatine kinase levels.
+- **Holter Monitoring:** Frequent PVCs (4,519/day) and maximum NSVT rate of 120 bpm (15/day).
+- **Cardiovascular MRI:** Late gadolinium enhancement in the endocardium of the entire left ventricle.
+- **Coronary Angiography:** No stenosis.
+- **Myocardial Biopsy:** Nonspecific findings of swollen nuclei and vacuolar degeneration in cardiomyocytes.
+
+**Treatment Initiated:**
+- Enalapril and carvedilol were commenced. 
+- Patient unexpectedly became pregnant; enalapril was switched to spironolactone.
+
+**Pregnancy Complications:**
+- At 21 weeks, the patient presented with palpitations, fatigue, dyspnea, elevated BNP (183 pg/mL), LVEF 40%, increased PVCs (6,831/day), and NSVT (154/day). 
+- Admitted with decompensated heart failure (NYHA functional class III) due to LV dysfunction and volume overload.
+
+**Management During Pregnancy:**
+- Low-dose furosemide added to therapy.
+- Low-dose sotalol introduced with frequent cardiac function monitoring.
+- BNP levels decreased and stabilized at 100-150 pg/mL.
+- Gradual increase of carvedilol and furosemide while monitoring symptoms and infant growth.
+
+**Delivery:**
+- Emergency cesarean section performed at 32 weeks due to increased NSVT (180/min) and dizziness, with percutaneous cardiopulmonary support on standby.
+- Delivered a healthy boy weighing 1,606 g, with APGAR scores of 6 and 7.
+
+**Post-Delivery Management:**
+- Initiated sacubitril/valsartan; increased carvedilol to 6.25 mg.
+- Maintained low-dose sotalol until sufficient suppression of PVCs and NSVT.
+- Both mother and child discharged without major sequelae.
+
+**Genetic Testing:**
+- Offered again post-discharge; informed consent obtained.
+- Identified nonsense variant LAMP2 gene mutation (c.877C>T:p. Arg293*), leading to a diagnosis of dilated cardiomyopathy (DC).
+- Parents declined genetic testing for the child.
+
+**Follow-Up Care:**
+- Implantable cardioverter-defibrillator (ICD) implanted one year post-discharge due to progressive decline in cardiac function and high risk of sudden cardiac death.
+- Atrial pacing initiated to maintain adequate heart rate with increasing carvedilol doses.
+- Heart transplantation considered for future management.
+
+**Recommendations:**
+- Regular follow-up appointments for cardiac function monitoring.
+- Continued management of heart failure symptoms and arrhythmias.
+- Genetic counseling for family regarding the identified mutation.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

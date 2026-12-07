@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 59 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Referring Physician:** [Referring Physician Name]
+
+**Diagnosis:**
+- Hypertrophic Obstructive Cardiomyopathy (HOCM)
+- Fabry Disease
+
+**Clinical History:**
+The patient was referred for surgical treatment of HOCM following a 6-month history of new onset dyspnoea and low threshold muscle fatigue. Initial clinical evaluations included normal haemato-chemical exams, with blood levels of creatinine and estimated Glomerular Filtration Rate (eGFR) within normal limits. An electrocardiogram demonstrated sinus rhythm with a complete left bundle branch block. 
+
+Transthoracic echocardiography revealed significant left ventricular hypertrophy and severe left ventricular outflow obstruction (LVOTO) with a gradient of 100 mmHg, attributed to interventricular septal hypertrophy and systolic anterior motion of the mitral leaflet. 
+
+**Medical Management:**
+The patient was started on metoprolol 100 mg twice daily. Cardiac magnetic resonance imaging indicated a left ventricular ejection fraction of 70% and other parameters consistent with preserved systolic function. No evidence of Fabry disease was found on T1 mapping or late gadolinium enhancement.
+
+Coronary angiography showed a normal coronary artery tree. Due to the ineffectiveness of beta-blocker therapy in alleviating symptoms, surgical intervention was recommended to address LVOTO and restore mitral valve competence.
+
+**Surgical Procedure:**
+The patient underwent septal myectomy, which involved resection of the septal muscle starting 2 mm below the nadir of the right coronary sinus and extending towards the left ventricular apex. Despite a relatively short ischemia time of 60 minutes, weaning from cardiopulmonary bypass (CPB) was prolonged due to unexpected left ventricular dysfunction. Intraoperative transoesophageal echocardiography revealed a low ejection fraction of 35% and moderate functional mitral valve regurgitation.
+
+**Postoperative Course:**
+The patient was extubated on postoperative day 1. However, on day 2, he developed acute kidney injury, characterized by a rapid increase in creatinine and Blood Urea Nitrogen (BUN) levels. Continuous veno-venous haemodialysis was initiated and continued until the fifth day of ICU stay. The recovery thereafter was uneventful.
+
+**Discharge Condition:**
+The patient was discharged on the 10th postoperative day. A pre-discharge echocardiogram demonstrated normalization of LVOTO and resolution of systolic anterior motion.
+
+**Histopathological Findings:**
+Histological examination of the myectomy specimen revealed severely enlarged cardiomyocytes with extensive vacuoles, which were positive for anti-Gb3 antibodies. Electron microscopy identified myelin bodies, supporting the diagnosis of Fabry disease. This was further confirmed by low blood levels of alpha-galactosidase A, elevated Lyso-Gb3 levels, and the identification of the pathogenic mutation c.644A>G in the GLA gene. No mutations associated with sarcomeric HCM were detected.
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology and genetics for ongoing management of HOCM and Fabry disease.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

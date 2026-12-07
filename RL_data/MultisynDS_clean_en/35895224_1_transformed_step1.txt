@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 85 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Dyspnea on exertion and bilateral leg edema for 3 months.
+
+**Medical History:**
+- Chronic heart failure with preserved ejection fraction
+- Hypertension
+- Persistent atrial fibrillation
+
+**Medications on Admission:**
+- Sacubitril/valsartan 150 mg/day
+- Bisoprolol 2.5 mg/day
+- Furosemide 60 mg/day
+- Spironolactone 25 mg/day
+
+**Clinical Findings on Admission:**
+- **Blood Pressure:** 82/56 mmHg
+- **Pulse Rate:** 74 bpm
+- **Height:** 164.5 cm
+- **Weight:** 74.5 kg
+- **NYHA Functional Class:** III
+- **Chest X-ray:** Cardiomegaly and mild bilateral congestion
+- **ECG:** Atrial fibrillation, heart rate 71 bpm, no significant ST-segment abnormalities
+- **Plasma B-type Natriuretic Peptide:** 198.8 pg/mL
+- **Estimated Glomerular Filtration Rate:** 44.0 mL/min/1.73m²
+
+**Invasive Hemodynamic Assessment:**
+- No significant coronary artery stenosis
+- Mean right atrial pressure: 18 mmHg
+- Left ventricular end-diastolic pressure: 20 mmHg
+- Cardiac index: 4.12 mL/min/m²
+
+**Treatment During Hospitalization:**
+- Initiated tolvaptan 7.5 mg and empagliflozin 10 mg.
+- Increased urine output and gradual weight loss to 62.8 kg.
+- Adjusted furosemide dosage to 20 mg due to increased blood urea nitrogen (20.4 mg/dL to 47.0 mg/dL) and serum creatinine (1.21 mg/dL to 1.58 mg/dL).
+- Initiated Goreisan (Tsumura & Co., Tokyo, Japan) 7.5 g/day on day 8.
+
+**Response to Treatment:**
+- One day after starting Goreisan, urine volume increased mildly.
+- Decreased urine cyclic adenosine monophosphate (cAMP) from 2.47 nmol/mg Cr to 2.13 nmol/mg Cr.
+- Decreased urine aquaporin-2 from 1.16 ng/mg Cr to 0.52 ng/mg Cr.
+- Decreased urine osmolality from 395 mOsm/kg H2O to 216 mOsm/kg H2O.
+
+**Discharge Condition:**
+- The patient was discharged on foot on day 9 without any heart failure symptoms.
+- Heart failure was well managed with maintained urine volume post-discharge.
+- Goreisan was discontinued, and furosemide dosage was further reduced two weeks after discharge.
+
+**Follow-Up Recommendations:**
+- Regular follow-up appointments to monitor heart failure status and renal function.
+- Continue prescribed medications and lifestyle modifications as discussed.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

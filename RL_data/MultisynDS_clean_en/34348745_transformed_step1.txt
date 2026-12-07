@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 58 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Heart failure with progressive decrease in left ventricular contractility due to uncontrolled renal hypertension secondary to Takayasu’s arteritis.
+
+**History of Present Illness:**
+The patient was previously hospitalized for left axillary-bilateral femoral artery bypass grafting due to atypical coarctation from Takayasu’s arteritis. Approximately 10 years later, he was re-hospitalized for heart failure, with a significant decline in left ventricular ejection fraction (LVEF) from 54% to 28%. Despite multiple antihypertensive medications, he was referred to our facility for further evaluation and management of his worsening cardiac function and hypertension.
+
+**Comorbidities:**
+- Pemphigoid
+
+**Investigations:**
+- **Laboratory Results:**
+  - Creatinine: 2.93 mg/dL
+  - Blood Urea Nitrogen: 65.7 mg/dL
+  - Estimated Glomerular Filtration Rate: 19 mL/min/1.73 m²
+  - C-reactive Protein: 0.54 mg/dL
+  - NT-pro BNP: 17,014 pg/mL
+  - Aldosterone: 119 pg/mL (reference 36–240 pg/mL)
+  - Plasma Renin Activity: 10.6 ng/mL/h (reference 0.2–2.3 ng/mL/h)
+
+- **Blood Pressure Measurements:**
+  - Right Upper Limb: 168/108 mmHg
+  - Left Upper Limb: 169/99 mmHg
+  - Right Lower Limb: 143/98 mmHg
+  - Left Lower Limb: 131/101 mmHg
+
+- **Ankle Brachial Index (ABI):**
+  - Right: 0.85
+  - Left: 0.78
+
+- **Echocardiography:**
+  - LVEF: 28%
+  - Diffuse severe hypokinesis, left ventricular hypertrophy, and enlargement.
+
+- **Imaging Studies:**
+  - Contrast-enhanced CT: Patent left axillary artery-bilateral femoral artery bypass with significant calcification and severe stenosis in the aorta.
+  - Aortography: Severe stenosis from below the celiac artery to the abdominal aorta.
+  - Coronary Angiography: No abnormalities.
+  - Cardiac MRI: No significant fibrosis or delayed contrast enhancement.
+
+**Surgical Intervention:**
+The patient underwent open surgery for uncontrolled renal hypertension and progressive left ventricular contractility decline. A descending thoracic aorta-abdominal aorta bypass was performed using a large-diameter graft, along with revascularization of the bilateral renal arteries via great saphenous vein grafts. The procedure was completed without complications, with an operative time of 388 minutes.
+
+**Postoperative Course:**
+The patient had an uneventful recovery. Postoperative imaging confirmed patency of the bypass grafts. Blood pressure improved significantly, allowing for a reduction in antihypertensive medications. 
+
+**Discharge Condition:**
+The patient was discharged 16 days post-surgery in stable condition. 
+
+**Follow-Up:**
+- Blood tests post-discharge showed decreased NT-pro BNP (78 pg/dL), aldosterone (58 pg/mL), and plasma renin activity (1.1 ng/mL/h).
+- Transthoracic echocardiography 1.5 years post-surgery indicated marked improvement in LVEF (58%) and reduction in left ventricular wall thickness and diameter.
+
+**Recommendations:**
+- Continue monitoring blood pressure and cardiac function.
+- Follow up with cardiology and nephrology as needed.
+
+**Physician's Signature:**
+[Physician Name]  
+[Physician Title]  
+[Date]

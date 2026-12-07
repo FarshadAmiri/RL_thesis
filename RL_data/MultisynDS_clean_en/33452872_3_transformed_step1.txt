@@ -1,0 +1,41 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 9 years
+- Admission Date: [Insert Admission Date]
+- Discharge Date: [Insert Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted for evaluation and management of chest pain, palpitations, and fatigue.
+
+**History of Present Illness:**
+In 2015, the patient presented with symptoms including chest pain, palpitations, and fatigue. Initial investigations revealed negative troponin levels, normal renal, liver, and thyroid function, and normal inflammatory markers. Imaging studies indicated cardiomegaly and pulmonary vascular congestion on chest X-ray (CXR). An electrocardiogram (ECG) showed left bundle branch block (LBBB), while echocardiography demonstrated a severely dilated left ventricle (LV) with global hypokinesia and a left ventricular ejection fraction (LVEF) of 18%. The patient also exhibited moderate functional mitral regurgitation and left atrial dilatation, with NT-proBNP levels at 5000 ng/L. Cardiac magnetic resonance imaging (CMR) confirmed severely dilated and dysfunctional LV (LVEF 20%) with global hypokinesia and interventricular desynchrony, but no myocardial edema or fibrosis was observed. An exercise tolerance test indicated reduced functional capacity and exercise-induced LBBB, while a 24-hour Holter ECG ruled out ventricular arrhythmias.
+
+During serial echocardiographic follow-up, the patient remained stable at New York Heart Association (NYHA) class II, with persistent severely dilated LV and systolic dysfunction, LBBB, and elevated NT-proBNP levels (4000 ng/L) while on standard heart failure medications.
+
+**Subsequent Hospitalization:**
+Four years later, the patient was readmitted due to recurrent dyspnea and oliguria. Upon admission, echocardiography revealed a severely dilated and hypokinetic LV with an LVEF of 9%, persistent LBBB, and NT-proBNP levels of 11,000 ng/L. The patient was promptly admitted to the pediatric ICU, where treatment with inodilator drugs, non-invasive mechanical ventilation, and maximal conventional therapy for decompensated acute-on-chronic heart failure was initiated, including two courses of levosimendan.
+
+A multidisciplinary discussion led to the decision to perform a hemodynamic study to evaluate the potential need for a ventricular assist device (VAD) as a bridge to heart transplantation. Cardiac catheterization findings indicated post-capillary pulmonary hypertension (mean pulmonary artery pressure 34 mmHg, wedge pressure 26 mmHg), elevated pulmonary vascular resistance index (4.3 UW/m²), and low cardiac output (1.88 L/min/m²). Endomyocardial biopsy (EMB) results were negative for viral infection but showed active lymphocytic myocarditis, cardiomyocyte necrosis, and replacement fibrosis. AHA and AIDA were positive.
+
+**Treatment and Response:**
+The patient was started on intravenous methylprednisolone (1 mg/kg/day) and subsequently transitioned to oral prednisone (50 mg once daily). Within one month, echocardiography demonstrated gradual improvement in LVEF (33%) and a decrease in NT-proBNP to 400 ng/L. Three months later, LVEF improved to over 40%, NT-proBNP levels returned to the normal range, and LBBB resolved.
+
+A follow-up catheterization five months later showed significant improvement in mean pulmonary artery pressure (24 mmHg), pulmonary artery wedge pressure (7 mmHg), pulmonary vascular resistance index (4.8 UW/m²), and cardiac output (3.95 L/min/m²). After testing negative for thiopurine-methyl-transferase mutations, azathioprine (2 mg/kg/day) was added to facilitate tapering of prednisone.
+
+A third catheterization in July 2020 revealed normalization of pulmonary artery pressure, pulmonary vascular resistance index, and LVEF (59%). EMB indicated persistent myocardial inflammation, while LBBB was no longer present on ECG. The patient continues to be managed on immunosuppressive therapy.
+
+**Discharge Medications:**
+- Azathioprine: 2 mg/kg/day
+- Prednisone: [Tapering schedule as per protocol]
+- [Other medications as needed]
+
+**Follow-Up:**
+The patient is advised to follow up with the pediatric cardiology team for ongoing management and monitoring of cardiac function.
+
+**Conclusion:**
+The patient has shown significant clinical improvement and stabilization of cardiac function, allowing for discharge with a comprehensive management plan in place.
+
+**Physician Signature:**
+[Insert Physician Name and Title]  
+[Insert Date]

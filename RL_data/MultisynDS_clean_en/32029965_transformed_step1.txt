@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 56 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+The patient has a history of orthotopic heart transplantation performed in 2014 due to end-stage ischemic cardiomyopathy. He has experienced recurrent hospitalizations for heart failure, with symptoms of dyspnea, fatigue, and reduced exercise tolerance persisting since the transplantation.
+
+**Presenting Complaints:**
+The patient was admitted for acute heart failure, presenting with a 2-month history of worsening dyspnea and fatigue. Laboratory tests revealed an N-terminal pro B-type natriuretic peptide (NT-proBNP) level of 4068 ng/L.
+
+**Previous Investigations:**
+- **Echocardiography (2015):** Showed globally hypokinetic left ventricle with reduced systolic function (EF: 35%), reduced right ventricle systolic function (tricuspid annular plane systolic excursion: 10 mm), and signs of pulmonary hypertension (RVSP: 59 mmHg).
+- **Endomyocardial Biopsy (2016):** No evidence of rejection (Grade ISHLT-0R).
+- **Coronary Angiography (2017):** No signs of cardiac allograft vasculopathy.
+
+**Current Hospitalization Findings:**
+During this hospitalization, echocardiography indicated further deterioration with left ventricular systolic function reduced to EF: 29%, diffuse hypocontractility (GLPSavg: -4.1%), and increased pulmonary artery hypertension (RVSP: 65 mmHg).
+
+**Treatment:**
+The patient was managed with immunosuppressive therapy (cyclosporine and mycophenolate mofetil) and standard heart failure treatment. Sacubitril/valsartan was introduced to improve cardiac function, starting at a dose of 24/26 mg twice daily, which was increased to 49/51 mg twice daily after 2 weeks.
+
+**Follow-Up and Improvement:**
+At the 3-month follow-up, the patient reported significant improvement in physical activity tolerance. Clinical examination revealed no signs of peripheral edema, elevated jugular venous pressure, or pulmonary congestion on chest X-ray. The latest echocardiography demonstrated notable improvement in left ventricular systolic function (EF: 41%), enhanced longitudinal myocardial deformation (GLPSavg: -7.4%), and a reduction in pulmonary artery hypertension (RVSP: 50 mmHg).
+
+**Discharge Condition:**
+The patient is being discharged in stable condition with improved cardiac function and is advised to continue the prescribed medications and follow up regularly.
+
+**Follow-Up Appointments:**
+- [Next Appointment Date]
+- [Specialist Name/Department]
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

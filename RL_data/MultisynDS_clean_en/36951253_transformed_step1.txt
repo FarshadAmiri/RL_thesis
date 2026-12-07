@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 44 years
+- **Gender:** Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** End-stage dilated non-ischaemic cardiomyopathy secondary to prior myocarditis, severe sarcopenia, and cardiac cachexia.
+
+**History of Present Illness:**
+The patient was admitted to a regional hospital due to recurrent defibrillations from his implantable cardioverter defibrillator, which led to an electrical storm and subsequent cardiorespiratory arrest. Following advanced life support measures, he was stabilized and transferred to our facility. Upon admission, the patient's ejection fraction was noted to be 15%.
+
+**Hospital Course:**
+Despite optimization of medical treatment and multiple endo/epicardial ablation procedures, the patient continued to experience ventricular arrhythmias, necessitating sedation and mechanical ventilation. Due to hemodynamic instability and inadequate systemic perfusion, a short-term mechanical biventricular assist device (BiVAD) was implanted as a bridge to heart transplantation after urgent candidacy assessment.
+
+The BiVAD was successfully implanted, with the right atrium serving as the inflow cannula for the right-side pump and the main pulmonary artery as the outflow. The left-side device utilized the ventricular apex for inflow and the ascending aorta for outflow. The aortic cannula was strategically placed low in the aortic root to prevent interference during potential transplantation.
+
+During the support period, the patient remained stable on 3.8 L/min of biventricular support, with low-dose noradrenaline. Neurological assessments were conducted daily, and the patient received antibiotic prophylaxis and anticoagulation therapy. Nutrition was initially provided via total parenteral nutrition, transitioning to enteral feeding after two days. Passive physical therapy was implemented while the patient was intubated.
+
+After ten days of mechanical support, a suitable donor heart was identified, leading to the procurement of a donor heart after circulatory death. 
+
+**Surgical Procedure:**
+A repeat median sternotomy was performed, followed by careful removal of mediastinal thrombotic material to facilitate cardiopulmonary bypass (CPB). Standard aortic and bi-caval cannulation techniques were employed, ensuring minimal manipulation of cardiac structures to reduce embolic risk. Transition to CPB was achieved smoothly, and the previous BiVAD cannulas were clamped outside the operative field.
+
+The cardiectomy involved meticulous dissection to avoid thrombus dislodgement, with early aortic occlusion prioritized. The left atrium was opened, and the necessary incisions were made to prepare for the donor heart implantation. 
+
+The donor heart was prepared, ensuring the identification of key structures and assessment for any abnormalities. The orthotopic cardiac implant was initiated, with careful attention to alignment and minimizing tension during anastomoses. 
+
+Post-implantation, the patient experienced diffuse bleeding due to coagulation derangements from prior mechanical support. Prophylactic mediastinal packing was employed for less than 24 hours, and the patient was transferred to the cardiovascular surgery intensive care unit, where he remained stable. 
+
+**Postoperative Care:**
+Antibiotic prophylaxis and immunosuppression were administered according to protocol. The chest was electively closed the following day in the intensive care unit.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology and transplant teams for ongoing management and monitoring of cardiac function and immunosuppression therapy.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Instructions:**
+- Adhere to prescribed medication regimen.
+- Monitor for any signs of infection or rejection.
+- Maintain follow-up appointments as scheduled.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

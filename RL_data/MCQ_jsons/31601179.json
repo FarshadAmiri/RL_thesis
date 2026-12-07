@@ -1,0 +1,88 @@
+{
+  "document_id": "31601179",
+  "source_text_file": "31601179_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Brain Natriuretic Peptide"
+    ],
+    "prescribed_cuis": [
+      "C0107094"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018801",
+      "C0032787",
+      "C0026766",
+      "C3552417"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Brain Natriuretic Peptide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "diuretic": "a water pill that helps the body remove excess fluid",
+    "murmur": "an extra sound heard while listening to the heart",
+    "shunt": "an abnormal connection allowing blood to flow where it should not"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Brain Natriuretic Peptide",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "Brain Natriuretic Peptide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

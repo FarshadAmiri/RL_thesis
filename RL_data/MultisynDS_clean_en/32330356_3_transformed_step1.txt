@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Medical History:**
+- Bilateral lung transplantation 20 years ago for chronic obstructive pulmonary disease (COPD)
+- Chronic lung allograft dysfunction (not requiring supplemental oxygen)
+- Multifactorial pancytopenia
+- Heart failure with preserved ejection fraction
+- Transarterial aortic valve replacement 1 year ago due to aortic dissection
+- End-stage renal disease secondary to calcineurin inhibitor toxicity, currently on peritoneal dialysis
+- Current immunosuppressive regimen: Cyclosporine, Azathioprine, Prednisone
+
+**Presenting Complaint:**
+The patient presented to the lung transplant clinic for a routine visit, reporting mild increased dyspnea over the past 4-5 days, a mild nonproductive cough, and fatigue. She denied any fevers, chills, or gastrointestinal symptoms.
+
+**Clinical Findings:**
+- Vital Signs: Afebrile, normal heart rate, blood pressure
+- Oxygen Saturation: 98% on ambient air
+- Physical Exam: Notable for low body mass index (15 kg/m²) and mild worsening of baseline global weakness. Pulmonary examination was unremarkable.
+
+**Laboratory and Imaging Results:**
+- Laboratory Studies: Revealed leukopenia and slightly worsened lymphopenia (absolute lymphocyte count 0.16 thousands/μL, down from baseline of 0.3 to 0.5 thousands/μL).
+- Chest X-ray: Unchanged from previous imaging.
+- RT-PCR for SARS-CoV-2: Positive for one RNA target in nasopharyngeal swab; confirmatory testing at Washington State Public Health Laboratory also positive. Testing for other respiratory viruses was negative.
+
+**Plan and Instructions:**
+The patient was advised to self-isolate following notification of her positive COVID-19 test result. Her immunosuppressive medications were not altered.
+
+**Follow-Up:**
+Five days post-visit, the patient reported increased cough and dyspnea, which improved the following day with increased volume removal via peritoneal dialysis. She did not experience fevers. Nine days after her clinic visit, she reported improvement in cough and dyspnea, returning to her baseline health status.
+
+**Discharge Condition:**
+The patient is stable and has been advised to continue self-isolation and monitor her symptoms. Follow-up appointments will be scheduled as needed.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

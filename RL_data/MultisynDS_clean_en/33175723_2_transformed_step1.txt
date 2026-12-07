@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Gender: Female
+- Age: 72 years
+
+**Final Diagnosis:**
+1. Amyloid light-chain amyloidosis
+2. Cardiac amyloidosis
+3. Cardiomyopathy
+4. Heart failure
+5. Primary AL amyloidosis
+
+**Presenting Symptoms:**
+- Aphasia
+- Dyspnea
+- Heart failure
+- Thrombosis
+- Tongue mass
+
+**Clinical Procedures Performed:**
+- Biopsy
+- Chemotherapy
+- Echocardiography
+
+**Clinical Summary:**
+The patient was admitted with a first episode of predominantly right-sided heart failure, indicated by an elevated NT-proBNP level of 10940 ng/L. Upon admission, she was noted to be cachectic with generalized edema. Echocardiography revealed advanced-stage restrictive cardiomyopathy characterized by a significant reduction in left ventricular systolic function and suggestive signs of amyloidosis.
+
+Following cardiac recompensation, the patient was transferred to the Hematology Department, where she was diagnosed with multiple myeloma (IgG, lambda light chains) with associated amyloidosis, confirmed by bone marrow biopsy. Clinical and radiologic evaluations indicated additional organ involvement, including the tongue, kidneys (noted proteinuria), and liver (evidenced by enlargement and infiltration on CT scan).
+
+The patient underwent three cycles of chemotherapy. Unfortunately, she later succumbed to an ischemic stroke.
+
+**Disposition:**
+The patient passed away during the course of treatment. Further follow-up and post-mortem evaluations may be warranted to understand the full extent of her conditions and treatment outcomes.

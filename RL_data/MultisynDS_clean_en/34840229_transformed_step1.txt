@@ -1,0 +1,71 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Female
+- **Ethnicity:** Japanese
+
+**Admission Details:**
+- **Date of Admission:** March 2021
+- **Date of Discharge:** [Date of Discharge]
+- **Duration of Stay:** 14 days
+
+**Chief Complaint:**
+The patient presented with peripheral edema and dyspnea on mild exertion, classified as New York Heart Association Functional Classification III.
+
+**History of Present Illness:**
+The patient has a history of limited cutaneous systemic sclerosis diagnosed in January 2019, characterized by skin thickening of bilateral fingers and face, mild interstitial lung disease, and elevated anticentromere antibody levels. She experienced symptoms of Raynaud's phenomenon since January 2020. 
+
+**Cardiac Evaluation:**
+Upon admission, vital signs included:
+- Oxygen saturation: 94% on room air
+- Pulse rate: 78 beats/min (irregular rhythm)
+- Blood pressure: 176/88 mmHg
+
+Physical examination revealed:
+- Diastolic and systolic regurgitant murmurs
+- Wet rales in lung fields
+- Marked pretibial edema and jugular venous distension
+- Skin thickening of fingers extending proximal to metacarpophalangeal joints
+
+Laboratory tests indicated:
+- BNP: 776.3 pg/mL (elevated)
+- Estimated glomerular filtration rate: 46 mL/min/1.73 m²
+
+Electrocardiogram (ECG) showed:
+- Wenckebach second-degree AV block with complete right bundle branch block (CRBBB)
+
+Chest radiography revealed cardiomegaly with pulmonary congestion and slight pleural effusion. Echocardiography demonstrated:
+- Dilated left ventricle (end-diastolic dimension: 62 mm)
+- Mildly reduced left ventricular ejection fraction (47%)
+- Moderate functional mitral valve regurgitation
+- Mild aortic regurgitation
+
+Cardiac magnetic resonance (CMR) imaging confirmed:
+- LV dilatation and diffuse hypokinesis
+- Mild aortic regurgitation
+- Diffuse subendocardial late enhancement in the LV walls, excluding cardiac amyloidosis and sarcoidosis.
+
+**Treatment During Hospitalization:**
+The patient was treated with:
+- Diuretics
+- Angiotensin II receptor blocker
+- Spironolactone
+
+Symptoms of heart failure improved. Due to concerns regarding worsening AV conduction, beta-blockers were not prescribed. Continuous ECG monitoring showed first-degree AV block and Wenckebach second-degree AV block, but no advanced AV block was noted.
+
+**Discharge Condition:**
+The patient was stable at the time of discharge. Follow-up in April 2021 revealed no symptoms of heart failure or syncope; however, ECG indicated complete AV block. Given the complete AV block with heart failure, a permanent pacemaker was inserted, and the following medications were prescribed:
+- Furosemide (20 mg)
+- Tolvaptan (3.75 mg)
+- Spironolactone (12.5 mg)
+- Candesartan (8 mg)
+- Metoprolol (2.5 mg)
+
+**Follow-Up:**
+The patient is advised to follow up with her cardiologist for ongoing management of systemic sclerosis and cardiac involvement.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

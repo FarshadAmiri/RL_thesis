@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 78 years
+- Gender: Male
+- Ethnicity: Caucasian
+- Admission Date: August 2021
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with mild aphasia and balance disorders lasting 36 hours.
+
+**History of Present Illness:**
+The patient has a history of paroxysmal atrial fibrillation and was previously on Rivaroxaban until November 2019, when anticoagulation was temporarily halted for elective resection of a perineal lipoma. Following the cessation of Rivaroxaban, he experienced dysarthria, left labial ptosis, left arm weakness, and clumsiness. Imaging revealed a right opercular cardioembolic stroke, leading to a change in anticoagulation to Apixaban.
+
+**Clinical Findings on Admission:**
+- Hemodynamic Status: Stable
+- Cardiac Rhythm: Regular sinus rhythm
+- Neurological Examination: Production aphasia and discrete ataxia
+- Laboratory Results: 
+  - Platelet Count: 90 × 10^6 g/L (slightly decreased)
+  - Activated Partial Thromboplastin Time: 44 s (prolonged)
+  - Inflammatory Parameters: Within normal range
+
+**Imaging Studies:**
+- Computed Angiotomography: No new stroke identified.
+- Brain MRI: Acute left sylvian stroke.
+
+**Further Investigations:**
+Transthoracic echocardiography revealed a fluctuating mobile pedicle mass (31 × 14 mm) attached to the aortic valve, causing moderate aortic insufficiency (grade 2 to 3/4). Hemato-immunological tests indicated a moderate to high risk of Antiphospholipid Syndrome (APS) with positive anticardiolipin and anti-β2GPI antibodies. Blood cultures were sterile.
+
+**Surgical Intervention:**
+Due to the size of the intracardiac mass and associated embolic events, the patient underwent biological aortic valve replacement. Intraoperative findings included a prolapsed noncoronary leaflet and a gelatinous vegetation attached to the right coronary leaflet. The valve was replaced with an Edwards Inspiris Resilia 27 mm prosthesis. Postoperative anticoagulation was managed with vitamin K antagonists due to APS guidelines.
+
+**Histopathology:**
+The histological examination revealed a fibrin cluster without acute inflammation, suggestive of marantic endocarditis.
+
+**Postoperative Course:**
+Echocardiography confirmed normal functioning of the aortic prosthesis. The patient exhibited complete neurological recovery, with resolution of aphasia and absence of neurological deficits at re-evaluation.
+
+**Follow-Up:**
+A bulging skin lesion on the sternum was excised in January 2022 and diagnosed as solid basal cell carcinoma (BCC). Residual BCC of the ear was also identified and removed in March 2022. At the 6-month postoperative follow-up, there were no clinical signs of thromboembolic recurrence.
+
+**Discharge Condition:**
+The patient was discharged in stable condition without any postoperative complications.
+
+**Recommendations:**
+- Regular follow-up appointments for monitoring anticoagulation therapy and cardiac function.
+- Dermatological follow-up for skin lesions.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

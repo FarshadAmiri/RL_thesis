@@ -1,0 +1,68 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 68 years
+- Gender: Male
+- Ethnicity: Chinese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Dyspnoea (NYHA functional Class IV)
+
+**Medical History:**
+- Diagnosed with Hypertrophic Cardiomyopathy (HCM) over 10 years ago.
+- Implantable Cardioverter-Defibrillator (ICD) placed 5 years ago due to arrhythmic pre-syncope.
+- History of refractory heart failure with multiple hospital admissions in the past 2 years.
+
+**Presenting Complaints:**
+- Worsening breathlessness and cough for 2 weeks prior to admission.
+
+**Physical Examination:**
+- Blood Pressure: 93/60 mmHg
+- Oxygen Saturation: Normal
+- Cardiac Auscultation: Loud 4/6 pansystolic murmur in the precordial region.
+
+**Investigations:**
+- Electrocardiography: Atrial fibrillation and high voltage in the left ventricle.
+- NT-proBNP: 7872.9 pg/mL.
+- Transthoracic Echocardiography: 
+  - Asymmetric hypertrophy of the left ventricular wall (17–25 mm).
+  - LV outflow tract gradient: 4 mmHg without systolic anterior motion (SAM).
+  - Left ventricular ejection fraction: 55%.
+  - Dilated left atrium with a volume index of 83 mL/m².
+  - Moderate tricuspid regurgitation; estimated pulmonary artery systolic pressure: 40 mmHg.
+- Transesophageal Echocardiography: 
+  - Severe mitral regurgitation (4+) with vena contracta width of 8 mm and regurgitant volume of 99 mL.
+  - Mitral valve annulus dimensions indicating mixed eccentric MR due to dilated annulus.
+
+**Treatment:**
+- Pharmacological management included bisoprolol, furosemide, rivaroxaban, and sacubitril/valsartan.
+- After maximal medical therapy, persistent symptoms and elevated NT-proBNP (6600.9 pg/mL) indicated the need for intervention.
+
+**Procedure:**
+- Transcatheter Mitral Valve Repair (TEER) with MitraClip® performed.
+- MR grade reduced from severe to mild; final mean gradient across the mitral valve: 2 mmHg.
+- Mean left atrial pressure decreased from 25 to 16 mmHg; significant improvement in pulmonary vein flow.
+- No complications during hospitalization.
+
+**Post-Procedure Follow-Up:**
+- Follow-up duration: 4 months.
+- Improvement in symptoms noted at each visit.
+- Blood pressure improved to 115/68 mmHg.
+- 6-minute walk test: 412 m (NYHA functional Class II).
+- Transthoracic echocardiography at 4 months showed:
+  - Left ventricular ejection fraction: 56% (no significant change).
+  - Left atrial volume index reduced to 73 mL/m².
+  - Mild residual mitral regurgitation.
+
+**Discharge Medications:**
+- Continue bisoprolol, furosemide, rivaroxaban, and sacubitril/valsartan.
+
+**Follow-Up Recommendations:**
+- Regular follow-up appointments to monitor heart function and manage medications.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

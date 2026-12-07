@@ -1,0 +1,90 @@
+{
+  "document_id": "36200720_2",
+  "source_text_file": "36200720_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Initial Oral Carnitine Dose",
+      "oral carnitine replacement",
+      "support"
+    ],
+    "prescribed_cuis": [
+      "C1521721"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0342788",
+      "C0039070",
+      "C4505323"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Initial Oral Carnitine Dose exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take oral carnitine replacement exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "syncope": "fainting or passing out",
+    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+    "arrhythmia": "an abnormal heart rhythm",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Initial Oral Carnitine Dose"
+      ],
+      "correct_index": 3,
+      "explanation": "Initial Oral Carnitine Dose was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Fainting or passing out",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement",
+        "Ignore new or worsening symptoms"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

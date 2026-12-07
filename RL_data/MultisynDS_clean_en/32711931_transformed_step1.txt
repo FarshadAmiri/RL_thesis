@@ -1,0 +1,41 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 51 years
+- **Gender:** Female
+- **Diagnosis:** Systolic heart failure, Anaplastic Large Cell Lymphoma (ALCL)
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Fulminant cardiogenic shock requiring intra-aortic balloon pump insertion.
+
+**Clinical Summary:**
+The patient was diagnosed with systolic heart failure 6 months prior to admission. Upon presentation, she exhibited severe biventricular failure, with echocardiography revealing a left ventricular systolic function of 20%. A biopsy of the right ventricular septum indicated lymphocytic myocarditis, while viral, fungal, parasitic, amyloid, and iron stains were negative. Despite treatment with corticosteroids, she remained dependent on mechanical support, leading to expedited evaluation for heart transplantation.
+
+**Surgical Intervention:**
+Four weeks post-admission, the patient successfully underwent orthotopic heart transplantation (OHT). The explanted heart weighed 284.0 g and displayed biventricular dilatation, with patchy myocardial fibrosis noted. Cardiac valves were free of vegetation and significant calcification, and coronary arteries were patent without atherosclerosis.
+
+**Histopathology:**
+Histologic examination revealed multiple foci of lymphocytic infiltration and significant myocyte damage. Immunohistochemical staining confirmed the presence of CD30 positive lymphoma cells, consistent with ALK-negative Anaplastic Large Cell Lymphoma. FISH testing indicated duplication of the MYC gene region.
+
+**Postoperative Course:**
+The patient was monitored closely post-transplant. An endomyocardial biopsy on postoperative day 18 showed no rejection. She was discharged on an immunosuppressive regimen of mycophenolate mofetil, prednisone, and tacrolimus. Routine surveillance biopsies remained unremarkable until 9 months post-transplant, when atypical lymphoid cells were detected, leading to the initiation of treatment with brentuximab, resulting in complete remission.
+
+**Relapse and Further Management:**
+Seven months post-remission, the patient presented with symptoms similar to her initial presentation. Serial biopsies indicated a second relapse of ALCL, prompting the decision to administer five weeks of salvage radiation therapy.
+
+**Final Admission:**
+Five days post-radiation therapy, the patient was readmitted with fever, dysuria, and fatigue. Imaging studies revealed a large loculated right pleural effusion and bulky lymphadenopathy. Biopsy results confirmed diffuse involvement by relapsed ALCL. The patient experienced worsening renal function and acute decompensation of systolic heart failure, unresponsive to treatment. 
+
+**Palliative Care:**
+Due to her deteriorating condition, the patient was transferred to hospice care, where she passed away four days later.
+
+**Follow-Up:**
+The family was provided with support and resources during this difficult time. 
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

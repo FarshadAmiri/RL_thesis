@@ -1,0 +1,104 @@
+{
+  "document_id": "29899452_1",
+  "source_text_file": "29899452_1_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "rapamycin",
+      "daily oral BYL719",
+      "BYL719"
+    ],
+    "prescribed_cuis": [
+      "C2986399"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C2047645",
+      "C0036439",
+      "C4303660",
+      "C0158570",
+      "C0018801",
+      "C0151746",
+      "C0240817",
+      "C0857021",
+      "C4553836",
+      "C0598934",
+      "C1292730",
+      "C0278252",
+      "C0020456",
+      "C6079472",
+      "C0016059",
+      "C0037284",
+      "C0151717",
+      "C0265950"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take rapamycin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take daily oral BYL719 exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart",
+    "edema": "swelling caused by excess fluid",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "hypertrophy": "thickening of the heart muscle"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "rapamycin",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "rapamycin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

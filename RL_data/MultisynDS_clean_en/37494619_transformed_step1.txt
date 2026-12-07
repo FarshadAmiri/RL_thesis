@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 77 years
+- Gender: Female
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Admitting Physician:** [Physician's Name]  
+**Diagnosis:** Congestive heart failure exacerbation
+
+**History of Present Illness:**
+The patient presented to the emergency department with acute onset of increased dyspnea. She has a known history of systolic heart failure due to non-ischemic cardiomyopathy, with an ejection fraction of 20% as per echocardiogram. Additional medical history includes mild obstructive coronary artery disease (50% stenosis of LAD), stage III chronic kidney disease (CKD), hypertension, depression, and gastroesophageal reflux disease (GERD). Notably, she experienced anterior and posterior rhinorrhea for the past 2-3 days prior to admission, but denied other symptoms such as orthopnea, paroxysmal nocturnal dyspnea (PND), edema, weight changes, or dyspnea related to bending or dietary changes.
+
+**Examination Findings:**
+Upon examination, the patient exhibited an audible S4 heart sound and elevated jugular venous pressure (JVP), but no peripheral edema was observed. Lung auscultation revealed bibasilar crackles. At the time of presentation, the patient was afebrile, tachycardic, normotensive, and had an oxygen saturation of 84% that improved to 100% with 2 liters of oxygen via nasal cannula.
+
+**Laboratory and Imaging Results:**
+- Labs: No electrolyte abnormalities; stable elevated creatinine; BNP elevated at 505 pg/mL.
+- Imaging: Initial chest X-ray showed cardiomegaly, a left-sided triple lead implantable cardiac device in appropriate positions, blurred broncho-vascular markings suggesting pulmonary edema, and small bilateral pleural effusions.
+- Infectious workup: Procalcitonin negative; nasal swab PCR negative for COVID-19. No signs of upper respiratory tract infection, sinusitis, or allergic rhinitis.
+
+**Hospital Course:**
+IV diuresis was initiated. The patient's OptiVol 2.0 parameters indicated a Fluid Index of 0 four days prior to admission, rising to 30 the following day, and peaking at 70 on the day of admission, indicating volume overload. Treatment with IV furosemide was effective, allowing the patient to wean off supplemental oxygen. 
+
+**Discharge Medications:**
+- [List of medications with dosages]
+
+**Follow-Up:**
+The patient was discharged after two days with a medication reconciliation and a follow-up plan. At a follow-up two days post-discharge, her rhinorrhea had resolved, and the OptiVol 2.0 Fluid Index returned to baseline of 0. At a two-month follow-up, the patient remains asymptomatic, free of rhinorrhea, and stable with Class 1 congestive heart failure. OptiVol 2.0 thoracic impedance parameters are within normal limits.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Follow up with cardiology as scheduled.
+- Monitor for any recurrence of symptoms.
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]

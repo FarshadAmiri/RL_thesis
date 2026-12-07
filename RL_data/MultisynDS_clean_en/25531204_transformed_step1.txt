@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 28 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with fever (39.9°C), facial and neck edema, erythematous rash, cervical lymphadenopathy, malaise, and shortness of breath that began 24 hours prior to admission.
+
+**History of Present Illness:**
+The patient has a history of periodic fever syndrome (PFS) since childhood, characterized by monthly febrile attacks accompanied by cervical lymphadenopathy, abdominal cramps, and arthritis. Previous episodes were managed with nonsteroidal anti-inflammatory drugs and short courses of prednisone. Notably, these attacks were associated with elevated inflammatory markers, anemia, and mild hepatosplenomegaly, while cardiac function remained normal. He was on sulfasalazine (500 mg t.i.d.) for ankle joint arthritis two weeks before this admission.
+
+**Clinical Findings:**
+- **Vital Signs on Admission:** 
+  - Tachycardia: 150 bpm
+  - Blood Pressure: 60/10 mm Hg
+  - Respiratory Rate: 20/min
+- **Physical Examination:** 
+  - Gallop rhythm, dull heart sounds, tachypnea, and no murmurs or rubs noted.
+
+**Laboratory and Imaging Studies:**
+- **Blood Tests:**
+  - Leukocytosis: 18.4 × 10^9 (78% neutrophils)
+  - Elevated inflammatory markers: 
+    - C-reactive protein: 151 mg/l
+    - Ferritin: 19,455 μg/l
+    - Creatine kinase: 313 U/l
+    - Troponin T: 1.6 μg/l
+    - AST: 287 U/l
+    - ALT: 238 U/l
+  - Metabolic acidosis (HCO3 4.6 mmol/l, pH 7.16, pCO2 1.7 kPa)
+- **Chest X-ray:** Cardiac enlargement.
+- **Plasma N-terminal pro-B-type natriuretic peptide:** Elevated at 215 ng/l.
+
+**Diagnosis:**
+The patient was diagnosed with cardiogenic shock.
+
+**Treatment:**
+The following treatments were initiated:
+- Oxygen therapy
+- Fluid resuscitation
+- Inotropic agents
+- Methylprednisolone (120 mg IV)
+- Antibiotics
+
+**Clinical Course:**
+Despite aggressive management, the patient unfortunately succumbed to his condition 8 hours after admission.
+
+**Autopsy Findings:**
+The autopsy revealed evidence of eosinophilic myocarditis (EM) with significant interstitial edema and inflammatory infiltrate. Vascular congestion and alveolar damage were noted in the lungs, with eosinophilic infiltrates in the stomach and skeletal muscles. Massive hemophagocytosis was observed in the bone marrow and lymph nodes. The cause of death was determined to be acute heart failure secondary to EM, leading to pulmonary edema.
+
+**Genetic Testing:**
+Postmortem genetic testing identified two heterozygous mutations in the mevalonate kinase gene, confirming a diagnosis of hyper-IgD syndrome, a hereditary periodic fever syndrome.
+
+**Follow-Up:**
+The family has been informed of the findings and the genetic implications of the diagnosis. Further genetic counseling is recommended.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

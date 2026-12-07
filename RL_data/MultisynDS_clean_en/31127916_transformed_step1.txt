@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Name:** BJ  
+**Age:** 10 years  
+**Weight:** 25 kg  
+**Diagnosis:** Acute Myeloid Leukemia (AML)  
+
+**Summary of Hospital Stay:**
+BJ is a 10-year-old female diagnosed with acute myeloid leukemia. She underwent four cycles of chemotherapy, receiving a total of 350 mg/m² of anthracyclines. Although she achieved remission, she experienced a relapse within two months. The oncology team assessed her probability of cure to be less than 25%, acknowledging significant uncertainty regarding her prognosis. It was noted that if remission were to be re-established, a stem cell transplantation would be necessary to enhance her chances of sustained remission.
+
+**Cardiac Assessment:**
+Prior to chemotherapy, BJ's cardiac function was normal. Post-chemotherapy, she exhibited moderately depressed left ventricular function with an ejection fraction of 30%. She is currently on submaximal heart failure medications, with further increases limited due to symptomatic hypotension. BJ has had multiple hospital admissions due to hemodynamically significant infections. Between these episodes, she has presented with New York Heart Association Class I and II symptoms.
+
+**Family and Team Discussions:**
+BJ's family, along with her oncology team, expressed a strong desire for her to explore all possible medical interventions to maximize her life expectancy. They inquired about the potential for ventricular assist devices (VAD) and heart transplantation as options following chemotherapy-induced cardiac damage. BJ has expressed fear regarding medical interventions but defers decision-making to her parents.
+
+**Consultation with Pediatric Heart Failure Team:**
+The pediatric heart failure team was consulted regarding BJ's candidacy for a left ventricular assist device (LVAD). Concerns were raised about the likelihood of success with VAD support during her intensive chemotherapy and subsequent stem cell transplantation. The team highlighted the increased risk of life-threatening complications associated with VAD placement, including wound healing issues, infections, bleeding, and stroke.
+
+Given the limited data on pediatric destination therapy and BJ's elevated risk for complications, the heart failure team concluded that she is not a suitable candidate for chronic LVAD therapy. They noted that VAD support as a bridge to transplant candidacy would necessitate long-term support and a minimum one-year disease-free period post-treatment for consideration of heart transplantation. Consequently, the heart failure team decided against offering an LVAD, citing BJ's less-than-25% probability of cancer-free survival as a significant factor in their decision-making process.
+
+**Family Response:**
+The family expressed disagreement with the heart failure team's assessment and voiced their desire for further exploration of medical options.
+
+**Plan:**
+1. Continue supportive care for BJ's cardiac function and manage heart failure symptoms.
+2. Maintain close monitoring for infections and other complications.
+3. Schedule follow-up appointments with the oncology and cardiology teams to reassess BJ's condition and treatment options.
+4. Provide family with resources and support for decision-making regarding BJ's care.
+
+**Discharge Instructions:**
+- Follow up with oncology and cardiology as scheduled.
+- Monitor for any signs of infection or worsening cardiac symptoms.
+- Engage in discussions with the healthcare team regarding any concerns or questions about BJ's treatment plan. 
+
+**Prepared by:** [Healthcare Provider Name]  
+**Date:** [Date of Summary]

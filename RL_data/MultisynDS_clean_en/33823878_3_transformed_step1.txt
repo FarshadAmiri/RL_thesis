@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 49 years
+- Gender: Female
+- Admission Date: October 2015
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Uterine myoma
+- Non-ischemic dilated cardiomyopathy with severely reduced left ventricular function (ejection fraction = 10%), moderately reduced right ventricular function, and severe tricuspid regurgitation.
+
+**Hospital Course:**
+The patient was admitted in October 2015 for management of non-ischemic dilated cardiomyopathy. She underwent successful implantation of a HeartMate II left ventricular assist device (LVAD) and tricuspid valve annuloplasty. The post-operative period was stable, with an increase in cardiac output to approximately 4 L/min. 
+
+She was discharged on post-operative day 9 but was re-admitted one week later due to excessive vaginal bleeding, weakness, and dizziness. At that time, her international normalized ratio (INR) was 3.1, and she was placed on an anticoagulation regimen. Gonadotropin-releasing hormone (GnRH) treatment was initiated, and pelvic angiography was performed but did not identify the source of the bleeding. The bleeding ceased under GnRH treatment, and she was discharged.
+
+Two weeks post-discharge, the patient returned with massive vaginal bleeding, an INR of 2.8, and a hemoglobin level of 6.2 g/dL. Vaginal ultrasonography revealed coagulum in the uterine cavity. Despite blood transfusions, her hemoglobin levels continued to decline. A multi-disciplinary team meeting concluded that an emergent open hysterectomy was necessary. The patient tolerated the procedure well and recovered without complications.
+
+**Discharge Condition:**
+The patient was discharged on post-operative day 5 with an INR of 2.4. She was advised to continue long-term therapy with aspirin and warfarin, maintaining therapeutic INR levels without further episodes of vaginal bleeding. 
+
+**Follow-Up:**
+The patient underwent a heart transplant in August 2018, with an uneventful post-transplant course.
+
+**Recommendations:**
+- Continue aspirin and warfarin therapy as prescribed.
+- Regular follow-up appointments to monitor INR levels and overall health.
+- Report any new symptoms, particularly related to bleeding or cardiovascular issues.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

@@ -1,0 +1,110 @@
+{
+  "document_id": "34393167",
+  "source_text_file": "34393167_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Dobutamine infusion",
+      "Impella",
+      "colorectal tube",
+      "insertion of the colorectal tube"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0036974",
+      "C0036980",
+      "C0013404",
+      "C0234428",
+      "C0427065",
+      "C0020580",
+      "C0554876",
+      "C5442411",
+      "C0018784",
+      "C0086565",
+      "C1142110",
+      "C0238062",
+      "C0751651",
+      "C0243095",
+      "C0202115",
+      "C0039082",
+      "C0948008",
+      "C0162670",
+      "C0085584",
+      "C4039171",
+      "C0878544",
+      "C0242073",
+      "C0149721",
+      "C0031039"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Dobutamine infusion exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Impella exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+    "dyspnea": "shortness of breath",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Dobutamine infusion",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "Dobutamine infusion was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is diseased and pumps less effectively",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It shows how much muscle you gained overnight",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

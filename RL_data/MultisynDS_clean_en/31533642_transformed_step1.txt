@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 82 years
+- **Gender:** Female
+- **Medical History:** Type 2 diabetes mellitus, chronic renal failure, aortic valve replacement (Perceval sutureless bioprosthesis) 18 months prior due to aortic stenosis.
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** 7-day history of fever, delirium, and dyspnea.
+
+**Clinical Course:**
+Upon admission, the patient presented with a temperature of 39°C, confusion, and tachypnea. Physical examination revealed a 3/6 systolic ejection murmur in the aortic position and basal crackles. She had grade II uninfected pressure ulcers on her heels and sacrococcygeal region. Laboratory tests indicated a serum creatinine level of 2.14 mg/dL, elevated C-reactive protein (13 mg/dL), and hyperglycemia (628 mg/dL). A chest X-ray showed bilateral pleural effusion and interstitial pulmonary edema.
+
+Two sets of blood cultures were obtained, and empiric antibiotic therapy with ceftriaxone and levofloxacin was initiated. Blood cultures later identified Corynebacterium cellulans. Antimicrobial susceptibility testing indicated susceptibility to several antibiotics, including amoxicillin-clavulanate and vancomycin.
+
+On the 7th day, a transthoracic echocardiogram showed no alterations. Therapy was switched to amoxicillin-clavulanate, and subsequent blood cultures were negative. However, a transesophageal echocardiogram on the 9th day revealed a 6×9 mm echogenic vegetation on the prosthetic aortic valve.
+
+Due to the patient's advanced age, comorbidities, and family wishes, surgical intervention was deemed inappropriate. The patient subsequently developed severe anemia, acute confusional state, and refractory heart failure. End-of-life decision-making prioritized symptom control, and antibiotic therapy was adjusted back to amoxicillin-clavulanate on day 22.
+
+**Discharge Plan:**
+On the 28th day of admission, the patient was discharged to another hospital for palliative care. Unfortunately, she passed away 7 days later due to sepsis and severe heart failure. A postmortem examination was not performed.
+
+**Follow-Up:**
+- **Palliative Care:** [Facility Name]
+- **Recommendations:** Symptom management and supportive care.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

@@ -1,0 +1,29 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 44 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Pulmonary edema due to chronic heart failure (NYHA III), non-ischemic dilated cardiomyopathy (LVEF < 25%), and persistent atrial fibrillation (AF).
+
+**Clinical Course:**
+The patient presented to the emergency department with pulmonary edema secondary to chronic heart failure. Upon admission to the ICU, he required an epinephrine infusion to maintain a mean arterial pressure (MAP) greater than 65 mmHg. The ventricular response to atrial fibrillation was noted to be greater than 140 beats per minute. A landiolol infusion was initiated at a rate of 9 mcg/kg/min and was maintained for 48 hours. 
+
+Two hours after starting landiolol, the heart rate decreased to 90 beats per minute without any hypotensive episodes. Over the next 24 hours, the patient's clinical condition improved significantly, as evidenced by serum lactate levels remaining below 2 mmol/L, SvO2 exceeding 65%, and central venous pressure (CVP) at 9 mmHg. This improvement allowed for a gradual weaning off of epinephrine. Additionally, NT-proBNP levels decreased notably without a significant increase in cardiac troponin levels.
+
+**Discharge Assessment:**
+On the day of discharge from the ICU, a transthoracic echocardiogram revealed improved cardiac contractility with an LVEF of 39%. However, there was also noted severe mitral regurgitation. Continuous monitoring and electrocardiogram readings confirmed the presence of permanent atrial fibrillation with an improved ventricular response rate.
+
+**Follow-Up Recommendations:**
+- Continue monitoring cardiac function and manage heart failure symptoms.
+- Follow up with cardiology for ongoing management of atrial fibrillation and mitral regurgitation.
+- Schedule routine echocardiograms to assess cardiac function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

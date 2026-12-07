@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 63 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with fever, general fatigue, and painful, red, raised lesions on the palms, persisting for 2 months.
+
+**History of Present Illness:**
+The patient was referred from another hospital for suspected infective endocarditis (IE) after a blood culture tested positive for α-streptococcus. He has no prior history of valvular heart disease or recent dental procedures.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 102/44 mm Hg
+- Pulse Rate: 83/min
+- Body Temperature: 38.9°C
+
+**Physical Examination:**
+- Cardiovascular examination revealed:
+  - Levine 2/6 early diastolic murmur along the left sternal border
+  - 2/6 pansystolic murmur at the apex
+  - 2/6 systolic murmur along the left sternal border
+- No Osler's nodes were noted.
+
+**Investigations:**
+- **Chest X-ray:** Cardiomegaly and pulmonary venous congestion.
+- **Routine Blood Tests:** Elevated white cell count (10,760/mm³) and mild anemia (hemoglobin 9.5 g/dL).
+- **Echocardiography:**
+  - 2D Transthoracic Echocardiography (TTE): Mobile vegetation on the anterior mitral leaflet (AML) and aortic valve, aneurysm of the AML, left ventricular enlargement with preserved systolic function, severe aortic and mitral regurgitation.
+  - 2D Transesophageal Echocardiography (TEE): Large aneurysm of the AML with several perforations; aortic root free from abscesses.
+- **Doppler Examination:** Aortic regurgitant jet striking the AML and mitral regurgitant flow from the ruptured aneurysm.
+- **CT and MRI:** No neurological complications detected.
+
+**Treatment:**
+Upon admission, the patient was started on high-dose intravenous antibiotic therapy with penicillin and gentamicin. On day 3 post-admission, the patient underwent surgical intervention, replacing the aortic and mitral valves with 23 mm and 29 mm St Jude mechanical prosthetic valves, respectively. During surgery, a 30×15 mm thrombus-containing saccular structure was identified in the medial portion of the AML, with two perforations at the base and top of the aneurysm. Postoperative antibiotic therapy was continued for 6 weeks.
+
+**Outcome and Follow-up:**
+The patient recovered well from heart failure without neurological complications and was discharged on day 53 post-admission. Follow-up echocardiograms (TTE and TEE) showed no abscess or vegetation but indicated two moderate periprosthetic mitral regurgitation jets, raising concerns for valve dehiscence and potential recurrence of IE. The patient is scheduled for monthly follow-up visits to monitor for any signs of IE recurrence.
+
+**Recommendations:**
+- Continue regular follow-up appointments.
+- Monitor for any symptoms suggestive of infection or heart failure.
+- Adhere to prescribed antibiotic prophylaxis as per guidelines.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 40s
+- **Gender:** Female
+- **Medical History:** Polycystic kidney disease (PKD), end-stage chronic kidney disease (CKD), hypertension.
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Elective coronary angiography and further cardiac evaluation prior to potential kidney transplantation.
+
+**Clinical Findings:**
+- **Transthoracic Echocardiography (TTE) (September 2021):** 
+  - Diagnosis: Dilated cardiomyopathy (DCM) with reduced ejection fraction (EF), severe left atrial dilation, and moderate-to-severe mitral regurgitation (MR).
+- **Coronary Angiography:** Normal coronary arteries.
+- **Cardiac Magnetic Resonance (CMR):** Confirmed DCM with severe left ventricular dilation and reduced EF; normal native T1 and T2 mapping.
+- **Cardiopulmonary Exercise Test (CPET):** Mild functional limitation, no pulmonary vascular limitation.
+
+**Treatment and Management:**
+- **Pharmacological Adjustments:** 
+  - Doxazosin and enalapril were discontinued.
+  - Initiated quadruple heart failure therapy, gradually up-titrated over 10 months.
+- **Dialysis Protocol:** No changes to haemodialysis or diuretic therapy (furosemide 250 mg b.i.d., residual diuresis 400–500 mL/day).
+- **Monitoring:** Close monitoring by cardiology and nephrology teams; no adverse events noted.
+
+**Clinical Progress:**
+- Asymptomatic throughout the treatment period.
+- Significant decrease in N-terminal pro B-type natriuretic peptide (NT-proBNP) from 26,356 to 1,556 ng/mL.
+- Improvement in CPET results and laboratory parameters, including soluble suppression of tumorigenicity 2 (sST2).
+- Notable reverse remodeling of left heart chambers and reduction in MR grade, confirmed by follow-up TTE and CMR.
+
+**Prognostic Assessment:**
+- Improvement in left ventricular ejection fraction (LVEF), peak oxygen intake (peak VO2), and VE/VCO2 slope.
+- Estimated risk reduction (from 6.16% to 0.62%) for death, urgent cardiac transplantation, or left ventricular assist device implantation at 2 years, based on the MECKI score.
+
+**Surgical Intervention:**
+- **Pre-Transplant Nephrectomy:** Performed in October 2022.
+- **Renal Transplantation Status:** Patient listed for renal transplantation due to clinical, echocardiographic, and functional improvement.
+
+**Follow-Up:**
+- Recommended follow-up appointments with cardiology and nephrology for ongoing management and monitoring.
+
+**Discharge Instructions:**
+- Continue prescribed medications as per the new heart failure regimen.
+- Maintain regular dialysis sessions.
+- Monitor for any new symptoms and report to healthcare provider.
+
+**Signature:**
+- [Physician's Name]
+- [Title]
+- [Date]

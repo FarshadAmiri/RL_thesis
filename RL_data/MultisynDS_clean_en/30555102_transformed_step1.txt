@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 78 years
+- **Gender:** Female
+- **Ethnicity:** Japanese
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Rapid progressive glomerulonephritis due to ANCA-associated vasculitis (AAV), Takotsubo syndrome
+
+**History of Present Illness:**
+The patient presented with severe fatigue and appetite loss, which led to the discovery of significant renal dysfunction. Initial assessments revealed no joint pain, skin lesions, leg edema, neurologic impairment, or muscle weakness. 
+
+**Vital Signs on Admission:**
+- Blood Pressure: 157/58 mmHg
+
+**Laboratory Findings:**
+- **Urinalysis:** 
+  - Urinary protein: 7.58 g/gCr
+  - Hematuria: >100 per high-power field
+  - Granular and red blood cell casts present
+  - Urinary β2 microglobulin: 48,900 μg/L
+  - N-acetyl-beta-D-glucosaminidase: 20.3 U/L
+- **Blood Tests:**
+  - Serum creatinine: 9.38 mg/dL
+  - Blood urea nitrogen: 118.9 mg/dL
+  - Hemoglobin: 6.4 g/dL
+  - C-reactive protein: 4.36 mg/dL (mild inflammation)
+- **Autoantibody Tests:** 
+  - MPO-ANCA: Positive (>300 U/mL)
+  - Anti-nuclear antibody: Negative
+  - Anti-double strand DNA antibody: Negative
+  - Proteinase 3-ANCA: Negative
+  - Anti-GBM antibody: Negative
+
+**Imaging Studies:**
+- **CT Scan:** Infiltration in the right lower lung lobe and bilateral kidney swelling.
+
+**Treatment:**
+The patient was initiated on intravenous cyclophosphamide (500 mg) and glucocorticoids (20 mg daily oral prednisolone). Due to a history of pulmonary tuberculosis and partial pulmonary resection, the glucocorticoid dose was adjusted. 
+
+**Clinical Course:**
+After 11 days of treatment, the patient experienced sudden wheezing and severe dyspnea, with vital signs showing blood pressure at 146/98 mmHg and a heart rate of 107 beats/minute. Chest examination revealed coarse crackles bilaterally. Chest radiography indicated left pulmonary infiltration, and echocardiography showed severe left ventricular dysfunction (LVEF 20%-25%).
+
+The patient underwent intubation due to respiratory failure and was found to have alveolar hemorrhage. Coronary angiography revealed no significant coronary artery disease. Intensive care was provided, including high-dose methylprednisolone (1,000 mg for 3 days) and plasma exchange therapy. 
+
+Echocardiographic evaluations showed gradual improvement in cardiac function, with LVEF improving to 63% two weeks after the onset of Takotsubo syndrome. 
+
+**Renal Management:**
+The patient initiated maintenance hemodialysis, with AAV activity well-controlled.
+
+**Discharge Condition:**
+The patient was stable at the time of discharge and was transferred to another hospital for rehabilitation.
+
+**Follow-Up Recommendations:**
+- Continue monitoring renal function and AAV activity.
+- Regular follow-up with cardiology for cardiac function assessment.
+- Rehabilitation services to support recovery.
+
+**Prepared by:** [Your Name]  
+**Date:** [Date of Summary Preparation]

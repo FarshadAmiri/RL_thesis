@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 26 years
+- Gender: Female
+- Gestational Age: 36 weeks
+
+**Admission Details:**
+- Date of Admission: June 16, 2019
+- Admission Location: Obstetric Ward, Second Xiangya Hospital
+- Reason for Admission: Aggravated dyspnea, tachypnea, and palpitation
+
+**Medical History:**
+- Previous cardiac history includes prosthetic mitral valve replacement at age 13 due to severe rheumatic mitral stenosis.
+- Prior anticoagulation therapy with vitamin K antagonists (VKA) was substituted with continuous heparin therapy during pregnancy.
+- Patient classified as New York Heart Association (NYHA) functional classification class IV.
+
+**Clinical Course:**
+- Upon admission, a multidisciplinary consultation led to a preliminary diagnosis of acute heart failure or pulmonary embolism.
+- Emergency pre-operative preparations were initiated due to unstable hemodynamic conditions.
+- A cesarean section was performed due to poor symptom control, resulting in the delivery of a healthy boy with minimal blood loss.
+
+**Postoperative Care:**
+- The patient was transferred to the Intensive Care Unit (ICU) for comprehensive hemodynamic monitoring, including the insertion of a central venous line and peripheral arterial line, continuous ECG, and blood pressure monitoring.
+- Serial evaluations of arterial blood gases were conducted, with interventions for acidosis and serum electrolyte management.
+- On the first day in the ICU, the patient experienced paroxysmal ventricular fibrillation, which was successfully treated with continuous cardiac external compression and electrical defibrillation.
+- Extracorporeal membrane oxygenation (ECMO) and cardiac resynchronization therapy (CRT) were employed to stabilize her hemodynamic condition.
+- Transthoracic echocardiography confirmed the presence of a mitral valve thrombosis (MVT), likely due to the cessation of warfarin during pregnancy.
+
+**Surgical Intervention:**
+- A successful mitral valve replacement surgery was performed on the 7th postoperative day.
+
+**Discharge Condition:**
+- The patient was discharged on the 20th postoperative day in good condition, with stable hemodynamics and no further complications.
+
+**Follow-Up:**
+- Recommendations for follow-up care and monitoring will be provided to ensure continued recovery and management of her cardiac condition.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,148 @@
+{
+  "document_id": "32434395",
+  "source_text_file": "32434395_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Losartan",
+      "Bumetanide",
+      "Abacavir",
+      "Allopurinol",
+      "Dolutegravir",
+      "Emricitabine",
+      "Eplerenone",
+      "Metoprolol succinate",
+      "Rivaroxaban",
+      "Sertraline",
+      "Trimethoprim-sulfamethoxazole",
+      "Albuterol",
+      "IV bumetanide",
+      "metoprolol",
+      "oxygen",
+      "dextrose",
+      "vitamin K",
+      "diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0126174",
+      "C0006376",
+      "C0663655",
+      "C0002144",
+      "C3253985",
+      "C0961485",
+      "C0724633",
+      "C1739768",
+      "C0074393",
+      "C0041044",
+      "C0001927",
+      "C0025859",
+      "C0030054",
+      "C0017725",
+      "C0042878",
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015672",
+      "C2882274",
+      "C0730604",
+      "C0019682",
+      "C0020538",
+      "C3714514",
+      "C0162872",
+      "C0039232",
+      "C0587044",
+      "C0162429",
+      "C4049824",
+      "C2220023",
+      "C0231875",
+      "C0520861",
+      "C0023380",
+      "C0020676",
+      "C0085577",
+      "C4087508",
+      "C3496069",
+      "C0012797",
+      "C0342316",
+      "C0302809",
+      "C4086268",
+      "C2364172",
+      "C0085649",
+      "C0229671",
+      "C0242073",
+      "C0264716",
+      "C1846288",
+      "C5979967",
+      "C6073147"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Losartan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Bumetanide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Expiratory wheezing as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "hypertension": "high blood pressure",
+    "tachycardia": "a heart rate that is faster than normal",
+    "peripheral edema": "swelling of the legs, ankles, or feet caused by excess fluid",
+    "hypothyroidism": "an underactive thyroid gland",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Losartan",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "Losartan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Expiratory wheezing"
+      ],
+      "correct_index": 3,
+      "explanation": "Expiratory wheezing can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 52 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician's Name]  
+**Diagnosis:** Atrial Myxoma
+
+**History of Present Illness:**
+The patient presented with a 1-year history of recurrent pedal edema and abdominal swelling. He reported fatigue and progressively worsening dyspnea, which escalated from New York Heart Association (NYHA) class 1 to class 4 over the past 6 months. The dyspnea was associated with orthopnea. The patient had been treated with diuretics by his local physician. There was no history of chest pain, syncope, or palpitations. Additionally, he experienced fever, malaise, and progressive weight loss over the last 15-18 months.
+
+**Past Medical History:**
+- No history of diabetes, hypertension, tuberculosis, or asthma.
+- Non-smoker and non-alcoholic.
+
+**Physical Examination:**
+- Vital Signs: 
+  - Pulse: 110 bpm (tachycardia)
+  - Respiratory Rate: 32/min (tachypnea)
+  - Blood Pressure: 90/70 mm Hg (supine)
+- Jugular Venous Pressure: Raised with prominent a waves and slow y descent.
+- Abdominal Examination: Moderate ascites and pedal edema.
+- Hepatomegaly: Liver palpable 4 cm below the right costal margin, liver span 16 cm.
+- Cardiac Auscultation: Mid-diastolic murmur at the left third intercostal space and right-sided tumor plop.
+
+**Investigations:**
+- Laboratory Results:
+  - Hemoglobin: 11.8 gm/dL (decreased)
+  - Total Leucocyte Count: 10×10^9/L (normal)
+  - Erythrocyte Sedimentation Rate: 40 mm (elevated)
+  - Total Bilirubin: 60.4 µmol/L (elevated)
+  - Direct Bilirubin: 45.3 µmol/L (elevated)
+  - Hepatitis B and C: Negative
+  - Kidney Function Tests: Normal
+- ECG: Normal except for sinus tachycardia.
+- Transthoracic Echocardiogram (TTE): 
+  - Echogenic right atrial mass (6.6×4.3 cm) causing obstruction and mild tricuspid valve insufficiency.
+  - Left ventricular ejection fraction: 60%.
+  - Tricuspid annular plane systolic excursion (TAPSE): 1.7 cm (normal RV function).
+- Contrast-Enhanced CT Chest: Right-sided pleural effusion, bilateral basal segment linear subpleural opacity, and large right atrial hypodense filling defect.
+
+**Surgical Intervention:**
+The patient underwent surgical removal of the atrial myxoma. The excised tumor was a single, polypoidal gelatinous, friable brown mass measuring 6.6×2.5 cm. Microscopic examination confirmed the diagnosis of myxoma, showing spindle to fusiform cells in a myxoid background with areas of hemorrhage and mild chronic inflammatory infiltrate.
+
+**Treatment:**
+The treatment of choice for atrial myxoma was surgical evacuation, which was successfully performed.
+
+**Outcome and Follow-Up:**
+The patient demonstrated significant improvement in symptoms following surgery. He will require close follow-up to monitor recovery and any potential complications.
+
+**Follow-Up Appointment:** [Date of Follow-Up Appointment]  
+**Instructions:** [Post-Discharge Instructions]
+
+**Prepared by:** [Your Name]  
+**Title:** [Your Title]  
+**Date:** [Date of Summary Preparation]

@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 7 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with abdominal pain, vomiting, diarrhea, fever, chest pain, difficulty breathing, and a maculopapular rash for 1–2 days.
+
+**History of Present Illness:**
+The patient, previously healthy, exhibited symptoms following his mother's treatment for pneumonia and a positive SARS-CoV-2 test 12 days prior. Initial SARS-CoV-2 testing (RT-PCR) was negative.
+
+**Vital Signs on Admission:**
+- Heart Rate: 168 beats/min
+- Respiratory Rate: 18/min
+- Blood Pressure: 97/54 mmHg
+- Oral Temperature: 37.8°C
+- Oxygen Saturation: 95% on room air
+
+**Physical Examination:**
+- Respiratory, cardiovascular, and abdominal examinations were initially normal.
+- No conjunctivitis or lymphadenopathy observed.
+- Notable morbilliform rash on the back, arms, hands, and feet, sparing palms and soles.
+
+**Laboratory and Imaging Studies:**
+- Sodium: 129 mmol/L
+- Chloride: 92 mmol/L
+- Respiratory viral panel: No viruses detected.
+- Chest X-ray: Decreased lung volume and mild peribronchial cuffing.
+- Abdominal CT: Significant gallbladder thickening consistent with acute cholecystitis.
+
+**Clinical Course:**
+- Developed hypoxia 12 hours post-admission, requiring escalation of respiratory support from 2 L/min nasal cannula to 15 L/min high-flow nasal cannula.
+- Worsening hypoxia led to endotracheal intubation and mechanical ventilation on day 1.
+- Chest X-ray revealed new patchy opacities and small bilateral pleural effusions.
+- Required multiple fluid boluses and continuous epinephrine infusion for hypotension.
+- ECG showed sinus tachycardia; echocardiogram indicated mildly decreased left ventricular function and coronary artery dilation.
+- Developed swollen hands and feet, along with conjunctival injection.
+- Treated for vasculitis on day 4 with aspirin and intravenous immunoglobulin (IVIG), requiring a second IVIG dose due to persistent fever.
+- Remained afebrile following the second IVIG infusion and received antibiotics throughout hospitalization.
+
+**Outcome:**
+The patient showed significant improvement over the next 7 days and was discharged in stable condition.
+
+**Follow-Up:**
+On follow-up visit 2 weeks post-discharge, IgG antibodies for SARS-CoV-2 were positive.
+
+**Recommendations:**
+- Continue monitoring for any residual symptoms.
+- Follow up with pediatrician for ongoing care and assessment.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

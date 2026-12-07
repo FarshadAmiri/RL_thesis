@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- No significant past medical history.
+
+**Chief Complaint:**
+- Fever, visual impairment, and joint pain.
+
+**History of Present Illness:**
+The patient presented with a four-day history of high fever (40℃) accompanied by shaking and chills. On the following day, he developed back pain and pain in the left hand joint. The day prior to admission, he experienced dimming vision in his left eye, which progressed to complete light perception loss. Due to persistent fever and visual loss, he called for an ambulance.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 132/81 mmHg
+- Heart Rate: 118 bpm
+- Temperature: 38.4℃ 
+- SpO2: 97% (ambient air)
+
+**Physical Examination:**
+- Bloodshot conjunctiva
+- Turbid cornea
+- Good oral hygiene
+- No respiratory rales or murmurs
+- Hot and swollen skin over the left hand joint
+
+**Laboratory Findings:**
+- Elevated C-reactive protein levels on admission.
+
+**Diagnosis:**
+- Bacterial endophthalmitis
+- Bacterial arthritis secondary to sepsis (etiology unknown)
+
+**Treatment Initiated:**
+- Empirical antibiotics: Cefmetazole and Vancomycin.
+
+**Hospital Course:**
+- Day 1: Blood cultures revealed S. agalactiae; antibiotic regimen changed to Ampicillin (ABPC) 8 g/day. Antimicrobial susceptibility confirmed effectiveness of ABPC.
+- Imaging: Contrast CT of chest to pelvis and head MRI showed no source of infection or septic emboli. 
+- Transthoracic echocardiography (TTE) did not show vegetation.
+- Joint aspiration of the left hand joint confirmed S. agalactiae.
+- Day 4: Left eye enucleation due to corneal fusion; S. agalactiae detected in the eye.
+- Day 12: Transesophageal echocardiography (TEE) showed noncoronary cusp (NCC) valve prolapse and mild aortic regurgitation; infective endocarditis (IE) suspected.
+- One week later: TTE revealed worsening moderate aortic regurgitation. 
+- Development of dyspnea prompted chest radiograph, indicating heart failure.
+- Day 31: Repeat TEE confirmed severe aortic regurgitation and vegetation; surgical intervention deemed necessary.
+
+**Surgical Intervention:**
+- Aortic valve replacement performed. Noted destruction of the NCC valve tip and a hole at the intercoronary commissure. No bacteria cultured from the extracted valve.
+
+**Postoperative Course:**
+- The patient had an uneventful recovery with no postoperative complications.
+
+**Discharge Condition:**
+- The patient was stable and improved significantly after surgery.
+
+**Follow-Up:**
+- Recommended follow-up with cardiology and ophthalmology for ongoing management.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Instructions:**
+- [Any specific instructions for the patient upon discharge]
+
+**Physician's Signature:**
+- [Physician Name]
+- [Date]

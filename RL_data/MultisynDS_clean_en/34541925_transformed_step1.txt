@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 22 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Lyme carditis with associated myocarditis, non-ST elevation myocardial infarction (NSTEMI)
+
+**History of Present Illness:**
+The patient is a 22-year-old male with a history of morbid obesity (BMI: 40.41) who presented to the emergency department with complaints of chest pain and lightheadedness over the past few days. The chest pain was described as sharp and substernal, with occasional pressure-like episodes, beginning suddenly at rest and radiating to the left shoulder. Symptoms worsened with inspiration. The patient denied any illicit drug use, alcohol consumption, nausea, vomiting, dyspnea, or palpitations.
+
+**Vital Signs on Admission:**
+- Heart Rate: 115 bpm (tachycardia)
+- Blood Pressure: 103/63 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.8°C
+
+**Physical Examination:**
+The patient appeared diaphoretic and tachycardic. A single circular erythematous macular lesion was noted on the left flank, with no other significant abnormalities observed.
+
+**Diagnostic Workup:**
+- **Electrocardiogram (EKG):** Normal sinus rhythm with slight ST segment elevations in the inferolateral leads.
+- **Troponin T Levels:** Elevated at 1.15 ng/mL, increasing to 1.38 ng/mL on repeat testing 6 hours later.
+- **Echocardiogram:** Left ventricular ejection fraction (LVEF) of 49% with mild diffuse hypokinesis and moderate to severe mitral regurgitation.
+- **Lyme Antibody Testing:** Positive IgM, negative IgG.
+- **Coronary CT Angiography:** No significant stenosis or coronary anomalies, Agatston score of 0.
+- **Cardiac MRI:** Nodular subendocardial delayed enhancement suggestive of myocarditis.
+
+**Treatment:**
+The patient was started on intravenous heparin for suspected NSTEMI and admitted to the coronary care unit (CCU). Following the positive Lyme IgM result, the patient was treated with IV Ceftriaxone 2g daily for Lyme carditis, and the heparin infusion was discontinued. The diagnosis was confirmed with positive Borrelia burgdorferi V1sE1/pepC10 antibodies via ELISA.
+
+**Clinical Course:**
+The patient showed significant improvement in symptoms after the initiation of antibiotic therapy. The rash resolved, and subsequent Troponin T levels decreased to 0.95 ng/mL. A repeat echocardiogram demonstrated improvement in mitral regurgitation and normalization of LVEF.
+
+**Discharge Medications:**
+- Oral Doxycycline 100 mg twice daily for a total of 3 weeks.
+
+**Follow-Up:**
+The patient is advised to follow up in 1 month. At that time, he remains asymptomatic and has returned to his baseline health status.
+
+**Instructions:**
+- Complete the full course of antibiotics.
+- Monitor for any recurrence of symptoms.
+- Schedule follow-up appointments as directed.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

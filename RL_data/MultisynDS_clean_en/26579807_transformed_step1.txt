@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 43 years
+- Gender: Male
+- Medical History: Hypertension (8 years), History of smoking
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Dyspnea
+
+**Clinical Findings:**
+- Physical examination and diagnostic tests indicated global heart failure.
+- Coronary angiography revealed significant stenosis in the marginal branch of the circumflex artery.
+- Transthoracic echocardiography showed:
+  - Globally dilated heart (Left Ventricular End-Diastolic Diameter: 64 mm)
+  - Mild left ventricular hypertrophy
+  - Global hypokinesia with prominent posterolateral wall hypokinesis
+  - Left Ventricular Ejection Fraction (LVEF): 28% to 30%
+- Cardiac MRI confirmed dilated cardiomyopathy (DCM) without necrosis.
+- No significant valvular heart disease, pulmonary hypertension, or pericardial effusion noted.
+
+**Endocrine Evaluation:**
+- Clinical signs suggested Cushing's syndrome: easy bruising, reddish-purple striae, proximal myopathy, facial fullness, and abnormal fat distribution.
+- Laboratory tests confirmed:
+  - Severe hypokalemia (2.4 mmol/L)
+  - Urinary-free cortisol (UFC) significantly elevated (2016 nmol/L, N < 138)
+  - Elevated ACTH (178 ng/L, N < 26)
+  - Low-dose dexamethasone suppression test failure.
+- Pituitary MRI identified a macroadenoma (15 mm).
+
+**Diagnosis:**
+- Dilated Cardiomyopathy (DCM) complicating Cushing's Disease (CD).
+
+**Treatment Provided:**
+- Optimal pharmacological management for systolic heart failure was initiated, including:
+  - Beta-blocker
+  - ACE inhibitor
+  - Diuretics (including anti-aldosterone agent)
+- Initiated two adrenolytic agents (metyrapone and ketoconazole) resulting in normalized UFC within 2 months.
+
+**Complications:**
+- Two months post-admission, the patient experienced acute heart failure due to mitral insufficiency from rupture of the mitral valve pillar.
+- Percutaneous transluminal angioplasty and stenting were performed on the obtuse marginal artery.
+- Subsequent cardiac MRI indicated impaired lateral contractility with necrosis.
+- Infective endocarditis was ruled out (negative hemocultures, no vegetation on transesophageal echocardiography).
+
+**Follow-Up and Interventions:**
+- Despite optimal treatment and normalized cortisol levels, LVEF remained unchanged at 30% after 6 months.
+- A single-chamber defibrillator was implanted for primary prevention.
+- Percutaneous mitral valve repair (Mitraclip) was performed for mitral regurgitation.
+
+**Future Considerations:**
+- After 1 year, with persistent LVEF at 30%, cardiac transplantation was discussed.
+- Due to the patient's heart failure, anesthesia for transphenoidal surgery was deemed too risky; therefore, stereotaxic radiotherapy was performed to treat Cushing's Disease 14 months post-admission.
+- Tolerance and efficacy of the adrenolytic agents were acceptable during the waiting period for therapeutic effects of pituitary irradiation.
+
+**Recommendations:**
+- Continued monitoring of cardiac function and cortisol levels.
+- Follow-up appointments for cardiac rehabilitation and endocrine management.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

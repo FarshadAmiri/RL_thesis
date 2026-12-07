@@ -1,0 +1,85 @@
+{
+  "document_id": "31025656",
+  "source_text_file": "31025656_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0349782",
+      "C1261287",
+      "C1276061",
+      "C0012634",
+      "C5395033",
+      "C3531743",
+      "C0264714",
+      "C0003507",
+      "C0035648",
+      "C2047520",
+      "C0020538",
+      "C0748712",
+      "C1510446",
+      "C1704436",
+      "C4255010",
+      "C0175895",
+      "C0003850",
+      "C1265794",
+      "C0022116"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "ischemia": "reduced blood flow to an organ or tissue",
+    "bradycardia": "a heart rate that is slower than normal"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q2",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

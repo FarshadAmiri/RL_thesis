@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 54 years
+- Gender: Female
+- Diagnosis: Heart failure, possibly secondary to Lyme disease
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Length of Stay: 123 days
+
+**Clinical Summary:**
+The patient was admitted with signs of circulatory decompensation and had a history of heart failure. She had previously been evaluated by a cardiac transplant team and was placed on the heart-lung transplant (HLT) waiting list due to significant pulmonary vascular resistance (PVR) and severe left ventricular (LV) cavity dimensions, which precluded left ventricular assist device (LVAD) placement.
+
+During her hospitalization, the patient experienced intermittent episodes of circulatory deterioration and remained catecholamine-dependent, necessitating prolonged hospitalization. A matching donor was identified; however, the donor's lungs were unsuitable for transplantation. After thorough discussions, the decision was made to proceed with orthotopic heart transplantation (OHT) with temporary right ventricular assist device (tRVAD) support.
+
+**Surgical Procedure:**
+OHT was performed using the bicaval technique. A 10mm reinforced graft was placed proximal to the pulmonary trunk bifurcation and connected to a CentriMag outflow tubing line. Venous return was established via a multistage femoral cannula. tRVAD was initiated immediately post-extracorporeal circulation.
+
+**Postoperative Course:**
+The patient was extubated quickly and remained hemodynamically stable. Echocardiography indicated good LV function; however, right ventricular (RV) overload persisted despite treatment adjustments. Levosimendan was introduced on the 11th postoperative day (POD). 
+
+During the first 14 PODs, the patient developed septic shock due to pneumonia, cardiac tamponade leading to cardiac arrest, and massive venous congestion in the lower extremities. Appropriate interventions were implemented, allowing for tRVAD removal on the 16th POD.
+
+Post-explantation, elevated RV pressures and PVR were noted, alongside peripheral edema and recurrent pulmonary infections. Renal replacement therapy was utilized to optimize circulatory status, and medications including macitentan and iloprost were initiated. Severe edema in the right lower extremity progressed to deep venous ulceration, requiring specialized care. The patient received intensive parenteral nutrition and ongoing physiotherapy.
+
+**Discharge Condition:**
+Three months post-OHT, the patient's condition significantly improved. Right heart catheterization demonstrated complete reversal of pulmonary hypertension (RV 72/0–2 mmHg, PVR 1.78 WU), allowing for the withdrawal of pharmacotherapy.
+
+**Follow-Up:**
+The patient is advised to follow up with her cardiologist and transplant team for ongoing management and monitoring.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Instructions:**
+- Continue prescribed medications as directed.
+- Monitor for any signs of infection or complications.
+- Attend all follow-up appointments.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

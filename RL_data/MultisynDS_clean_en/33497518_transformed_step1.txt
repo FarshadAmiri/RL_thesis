@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 51 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Admitting Physician:** [Physician Name]
+- **Diagnosis:** Acute heart failure with cardiogenic shock secondary to LVAD outflow graft stenosis.
+
+**Clinical History:**
+The patient presented to the emergency department with complaints of chest pain and dyspnoea. He has a history of end-stage familial dilated cardiomyopathy, previously treated 24 months ago with a HeartMate 3™ Left Ventricular Assist Device (LVAD) as a bridge to transplantation, achieving complete functional recovery (NYHA Class I).
+
+**Clinical Findings:**
+Upon examination, the patient exhibited signs of acute heart failure with pulmonary oedema. Trans-thoracic echocardiogram revealed worsened left ventricular dilatation, increased aortic valve leaflet movement, and aortic regurgitation. LVAD parameters indicated normal estimated flow, pump power, and pulsatility index. However, haemodynamic ramp tests did not reduce left ventricular end-diastolic diameter. Laboratory tests ruled out significant haemolysis, and CT imaging excluded external compression of the LVAD outflow graft.
+
+**Treatment Course:**
+Initial pharmacological therapy included high doses of furosemide and sodium nitroprusside, leading to mild clinical improvement and reduced LV chamber dimensions. Unfortunately, 48 hours later, the patient's condition deteriorated, presenting with hypotension (systolic BP 80 mmHg), tissue hypoperfusion (lactate levels 4.6 mmol/L), and decreased urine output, indicating cardiogenic shock (SCAI Stage C).
+
+Given the refractory cardiogenic shock and a sudden drop in LVAD flow with multiple low-flow alarms, the patient was taken to the cath lab for urgent intervention. A peripheral veno-arterial ECMO was initiated via surgical cannulation of the right femoral artery and vein. A 14-French sheath was placed in the left femoral artery for potential stenting of the LVAD outflow graft.
+
+Selective retrograde angiography revealed outflow graft stenosis due to twisting. Following a multidisciplinary discussion within the 'Heart Team,' an emergency percutaneous intervention was performed. Multiple balloon dilatations were conducted, culminating in the placement of a balloon-expandable covered stent (34 × 16 mm) to treat the stenosis, resulting in immediate restoration of blood flow through the outflow graft into the aorta.
+
+Due to severe right ventricular failure, the ECMO venous cannula remained in the right atrium, and a 15-French jugular venous cannula was placed in the pulmonary trunk. A right ventricular assist device (RVAD) was utilized to optimize blood oxygenation. The patient was subsequently transferred to the intensive care unit.
+
+**Post-Operative Course:**
+After several days, a follow-up CT scan confirmed the patency of the implanted stent. The patient was successfully weaned off RVAD support and discharged from the intensive care unit within one week. 
+
+**Discharge Condition:**
+At discharge, the patient was in NYHA Class I, with LVAD parameters remaining stable and no further alarms noted. He will continue to receive monthly follow-up care at our center, with this case being monitored closely every two weeks.
+
+**Follow-Up Plan:**
+- Monthly follow-up appointments for clinical examination and LVAD parameter analysis.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Instructions:**
+- [Patient instructions for home care and follow-up]
+
+**Physician Signature:**
+[Physician Name, Title]  
+[Date]

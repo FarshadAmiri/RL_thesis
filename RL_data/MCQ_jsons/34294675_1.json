@@ -1,0 +1,101 @@
+{
+  "document_id": "34294675_1",
+  "source_text_file": "34294675_1_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "metoprolol tartrate",
+      "flecainide",
+      "heparin drip",
+      "Eliquis"
+    ],
+    "prescribed_cuis": [
+      "C0700548",
+      "C0016229",
+      "C3530466"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015967",
+      "C0085593",
+      "C0038984",
+      "C0030252",
+      "C0476273",
+      "C0004238",
+      "C1457887",
+      "C4520800",
+      "C0452410",
+      "C0242973",
+      "C3809869"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take metoprolol tartrate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take flecainide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must follow the recommended diet to support heart recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "shortness of breath": "difficulty breathing",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "troponin": "a blood test that detects heart muscle injury",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "echocardiogram": "an ultrasound scan of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "metoprolol tartrate",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "metoprolol tartrate was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "A racing, pounding, or irregular heartbeat",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 2,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
+      "options": [
+        "The upper heart chambers beat in an irregular, often rapid way",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

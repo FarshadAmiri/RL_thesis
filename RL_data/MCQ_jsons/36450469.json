@@ -1,0 +1,99 @@
+{
+  "document_id": "36450469",
+  "source_text_file": "36450469_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "carvedilol",
+      "azosemide",
+      "Carvedilol",
+      "Azosemide",
+      "Perindopril"
+    ],
+    "prescribed_cuis": [
+      "C0054836",
+      "C0052820",
+      "C0136123"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018801",
+      "C3839346",
+      "C1449563",
+      "C5979960",
+      "C0013264",
+      "C2034534",
+      "C3668940",
+      "C0344911"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take carvedilol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take azosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "dyspnea": "shortness of breath",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "edema": "swelling caused by excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "carvedilol",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New or worsening chest pain or pressure",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

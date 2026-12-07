@@ -1,0 +1,89 @@
+{
+  "document_id": "37596232",
+  "source_text_file": "37596232_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "oral Metformin",
+      "symptomatic treatment post-operation"
+    ],
+    "prescribed_cuis": [
+      "C3215947"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018809",
+      "C2919802",
+      "C5230913",
+      "C0221198",
+      "C5879637",
+      "C0333977",
+      "C4512655"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take oral Metformin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take symptomatic treatment post-operation exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of diabetes mellitus and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart",
+    "tumor-like hyperplasia of fat and striated muscle tissues": "a medical term used in your summary - ask your care team to explain it"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "oral Metformin",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "oral Metformin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'diabetes mellitus' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "Blood sugar levels are higher than normal",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "Blood sugar levels are higher than normal. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

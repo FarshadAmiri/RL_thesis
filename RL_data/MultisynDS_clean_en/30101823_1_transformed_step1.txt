@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 44 years
+- **Gender:** Male
+
+**Medical History:**
+- Congenitally Corrected Transposition of the Great Arteries (CCTGA)
+- Dextrocardia
+- Interrupted Inferior Vena Cava
+- Partial Anomalous Pulmonary Venous Return
+- Atrial Septal Defect (ASD)
+- Ventricular Septal Defect (VSD)
+- History of intracardiac repair during childhood
+- Progressive advanced heart failure with multiple admissions for decompensation episodes
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Duration of Stay:** 6 months
+
+**Procedure:**
+- The patient underwent implantation of a HeartMate II Left Ventricular Assist Device (LVAD) as destination therapy after a comprehensive evaluation determined he was not a candidate for heart and lung transplantation. 
+- Cardiopulmonary bypass was established via the left groin, and the device was positioned below the diaphragm. The inflow cannula was inserted through the right-sided diaphragm and attached to the apex of the systemic ventricle, while the outflow graft was anastomosed to the ascending aorta.
+
+**Postoperative Course:**
+- The patient experienced a prolonged and complicated recovery, including:
+  - Wound infection
+  - Respiratory failure
+- Notable postoperative findings included decreased oxygen saturation levels of 60%-70% due to right-to-left shunting, which was tolerated by the patient. 
+- Serial speed-change echocardiography was performed to adjust pump speed based on septal position, mean arterial pressure, central venous pressure, and oxygen saturation levels.
+
+**Discharge Condition:**
+- The patient was discharged in stable condition after 6 months of hospitalization. 
+
+**Follow-Up:**
+- The patient passed away 8 months post-surgery due to unrelated causes.
+
+**Recommendations:**
+- Continued monitoring and follow-up with cardiology as needed.
+
+**Physician's Signature:**
+- [Physician Name]
+- [Date]

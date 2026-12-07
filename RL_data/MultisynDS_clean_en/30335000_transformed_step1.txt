@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 13 years
+- Gender: Female
+- Height: 151 cm
+- Weight: 41 kg
+- BMI: 18.0
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Heart Failure with Atherosclerosis and Genetic Mutations
+
+**History of Present Illness:**
+The patient, a 13-year-old girl from western China, presented with a 9-day history of edema, oliguria, and dyspnea during exertion, following a recent respiratory infection. Notably, she had a lifelong history of multiple xanthomas since birth, which progressively expanded. Family history revealed no similar conditions among first-degree relatives, and there was no significant family history of congenital heart disease (CHD).
+
+**Physical Examination:**
+- Vital Signs: 
+  - Temperature: 36.8°C
+  - Pulse: 122 bpm
+  - Respiratory Rate: 29 breaths/min
+  - Blood Pressure: 106/64 mm Hg
+- Edema: Mild to moderate in lower limbs
+- Xanthomas: Present around tendons of feet, hands, elbows, patellar region, and buttocks (max diameter 55 mm)
+- Cardiac Exam: Apex beat detected in the left intercostal space, limited range of motion.
+
+**Investigations:**
+- Elevated C-reactive protein: 59 mg/L
+- Elevated procalcitonin: 1.138 ng/mL
+- Plasma lipid profile: Significantly elevated
+- B-type natriuretic peptide (BNP): 558.73 pg/mL
+- Electrocardiogram: ST segment changes noted
+- Echocardiography: Diffuse ventricular and atrial hypertrophy, left ventricular ejection fraction (LVEF) decreased to 31%
+- CT Angiography: Significant atherosclerotic burden with stenosis in coronary arteries (93% left main trunk, 65% LAD, 42% RCA)
+
+**Genetic Testing:**
+Genomic analysis revealed homozygous mutations in the proband and heterozygous mutations in first-degree relatives affecting LDLR function. Additional mutations associated with the phenotype included FGFR2, VWF, DCHS1, TTN, VHL, and DNAJB6.
+
+**Treatment:**
+The patient was started on:
+- Atorvastatin 20 mg/day
+- Ezetimibe 20 mg/day
+- Digoxin
+- Diuretics
+- Angiotensin-converting enzyme inhibitor (ACEI)
+- Aspirin
+- Beta-blockers for ventricular remodeling prevention
+
+**Follow-Up and Outcomes:**
+After 6 months of treatment, the patient showed:
+- Total cholesterol reduction: 11.7% (from 14.73 to 13.0 mmol/L)
+- LDL-C reduction: 14.3% (from 13.44 to 11.52 mmol/L)
+- HDL-C increase: from 0.59 to 0.73 mmol/L
+- Improvement in exercise capacity and functional class (FC) significantly improved.
+- Echocardiography showed nonsignificant improvements in cardiac hypertrophy (left ventricular dilation from 64 mm to 61 mm) and cardiac function (LVEF improved to 43%).
+
+**Discharge Instructions:**
+The patient is advised to continue the prescribed medications and follow up with the cardiology clinic in [insert time frame]. Regular monitoring of lipid levels and cardiac function is recommended.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

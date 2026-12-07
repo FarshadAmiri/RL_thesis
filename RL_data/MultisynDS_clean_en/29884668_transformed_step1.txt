@@ -1,0 +1,68 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Male
+- Ethnicity: African
+
+**Medical History:**
+- Hypertension diagnosed in mid-20s
+- Systolic congestive heart failure (CHF)
+- Non-ischaemic cardiomyopathy
+- Chronic hypokalaemia attributed to furosemide use
+
+**Presenting Complaints:**
+The patient presented with worsening exertional dyspnoea, lower extremity oedema, paroxysmal nocturnal dyspnoea, and orthopnoea for approximately one week.
+
+**Medications:**
+The patient was on six antihypertensive agents, including:
+- Clonidine
+- Hydralazine
+- Isosorbide mononitrate
+- Valsartan
+- Furosemide
+
+**Social History:**
+- Denies tobacco, drug, or alcohol use.
+- No known family history of primary aldosteronism (PA) or uncontrolled hypertension.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 163/103 mm Hg
+- Heart Rate: 74 beats per minute
+- Respiratory Rate: 17 breaths per minute
+- Oxygen Saturation: 95% on 3 L nasal cannula
+
+**Physical Examination Findings:**
+- Jugular venous distention
+- Bilateral lower extremity pitting oedema
+- Bilateral rales
+- Prominent S3 gallop
+
+**Investigations:**
+- **EKG:** No acute ischaemic changes; sinus rhythm with chronic left bundle branch block.
+- **Troponins:** Negative on three consecutive occasions.
+- **Chest X-ray:** Bilateral pulmonary vascular congestion.
+- **Transthoracic Echocardiography:** Moderate left ventricular hypertrophy and dilatation with global hypokinesis; ejection fraction of 10%-15%; no valvular abnormalities.
+- **Cardiac MRI:** Areas of myocardial fibrosis, atypical for ischaemic disease, previous infarct, or amyloidosis.
+- **Laboratory Studies:** Serum potassium 2.6 mmol/L; bicarbonate 34 mmol/L.
+- **Hormonal Testing:** Elevated plasma aldosterone level of 154 ng/dL; decreased plasma renin activity (RA) of less than 2.1 ng/mL/hour; PAC/PRA ratio of 73.3 (ng/dL)/(ng/mL/hour).
+- **Other Tests:** Normal results for overnight dexamethasone suppression test, thyroid function testing, and plasma and urine metanephrines.
+- **CT Abdomen and Pelvis:** 1.2×2.4 cm well-defined, homogeneous adenoma of the left adrenal gland.
+- **Adrenal Vein Sampling:** Confirmed unilateral PA with lateralisation to the left adrenal gland; lateralisation ratio of 6.7 consistent with unilateral disease.
+
+**Treatment:**
+The patient was started on spironolactone treatment, resulting in improvement of blood pressure and hypokalaemia. 
+
+**Plan:**
+The patient has been referred for left adrenalectomy.
+
+**Follow-Up:**
+The patient is advised to follow up with the endocrinology and cardiology teams post-surgery for ongoing management of hypertension and heart failure. 
+
+**Discharge Condition:**
+Stable for discharge with improved symptoms and management plan in place. 
+
+**Date of Discharge:** [Date]  
+**Physician's Signature:** [Physician Name]  
+**Contact Information:** [Contact Information]

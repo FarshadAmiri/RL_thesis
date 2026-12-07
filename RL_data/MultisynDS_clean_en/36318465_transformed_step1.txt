@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Clinical History:**
+The patient has a history of myocarditis secondary to coronavirus disease 2019 (COVID-19), which led to the development of nonischemic cardiomyopathy. At the time of admission, the patient exhibited a severely reduced left ventricular (LV) ejection fraction of 10% to 15%, as evidenced by baseline echocardiogram findings of a severely dilated left ventricle.
+
+**Hospital Course:**
+The patient initially presented with heart failure symptoms and was admitted to an outside hospital. Due to worsening condition, he was transferred to our facility for advanced heart failure management. Upon arrival, the patient suffered a cardiac arrest characterized by refractory ventricular fibrillation. 
+
+In light of his young age and critical condition, venoarterial extracorporeal membrane oxygenation (VA-ECMO) was initiated at the bedside. The patient was subsequently taken to the cardiac catheterization lab for LV unloading using an Impella device, necessitated by inadequate aortic valve opening and the presence of LV smoke.
+
+The following day, the patient experienced low-flow alarms, and echocardiography revealed complete obliteration of the LV cavity. A follow-up echocardiogram confirmed the collapse of the left ventricular cavity post-Impella placement.
+
+During his hospital stay, the patient received 2 units of red blood cells and intravenous fluids, which resulted in an improvement in hemodynamic flow.
+
+**Discharge Condition:**
+The patient is stable and has shown significant improvement in cardiac function following the interventions. 
+
+**Plan:**
+- Continue monitoring cardiac function and adjust medications as necessary.
+- Schedule follow-up appointments for ongoing evaluation of heart function and management of cardiomyopathy.
+- Educate the patient on signs and symptoms of heart failure and when to seek immediate medical attention.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

@@ -1,0 +1,105 @@
+{
+  "document_id": "39098903",
+  "source_text_file": "39098903_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "heparin",
+      "nafamostat mesylate"
+    ],
+    "prescribed_cuis": [
+      "C0019134",
+      "C0207682"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0009566",
+      "C0032961",
+      "C0301609",
+      "C0007876",
+      "C0152451",
+      "C0035078",
+      "C1820858",
+      "C0013404",
+      "C0010200",
+      "C0178898",
+      "C1610672",
+      "C0002913",
+      "C0457391",
+      "C2053584",
+      "C3807623",
+      "C0700148",
+      "C0344911",
+      "C0021890"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take heparin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take nafamostat mesylate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "renal failure": "the kidneys are not working properly",
+    "dyspnea": "shortness of breath",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "congestion": "buildup of fluid in body tissues or organs",
+    "anticoagulant": "a blood thinner that prevents clots",
+    "hypertension": "high blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "heparin",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "heparin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

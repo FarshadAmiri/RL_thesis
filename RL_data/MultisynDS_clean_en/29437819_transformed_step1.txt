@@ -1,0 +1,31 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 67 years
+- Gender: Male
+
+**Medical History:**
+- Non-ischaemic cardiomyopathy (ejection fraction 15%–20%)
+- Previous mechanical aortic valve replacement
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+
+**Reason for Admission:**
+The patient was admitted for HeartMate II left ventricular assist device (LVAD) implantation due to worsening heart failure symptoms classified as New York Heart Association (NYHA) functional class III–IV.
+
+**Procedure Summary:**
+The patient underwent a redo sternotomy. During the procedure, the aortic valve was closed using a prefashioned occluder device. Following the placement of the occluder, the aortic cross-clamp was removed, and transoesophageal echocardiography (TOE) was performed to assess the closure of the valve. Upon confirmation of satisfactory closure, a HeartMate II LVAD was successfully inserted.
+
+**Postoperative Course:**
+The patient tolerated the procedure well and was monitored for any complications. 
+
+**Discharge Instructions:**
+- Follow-up appointments should be scheduled with the cardiology team.
+- Monitor for any signs of heart failure or complications related to the LVAD.
+- Adhere to prescribed medications and lifestyle modifications.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

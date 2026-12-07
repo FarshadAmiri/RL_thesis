@@ -1,0 +1,110 @@
+{
+  "document_id": "28272076",
+  "source_text_file": "28272076_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "glucocorticoids"
+    ],
+    "prescribed_cuis": [
+      "C0017710"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0155919",
+      "C0267446",
+      "C0231230",
+      "C0039070",
+      "C0574066",
+      "C0007193",
+      "C1306063",
+      "C0034063",
+      "C0015672",
+      "C0220870",
+      "C0424561",
+      "C0005841",
+      "C0009269",
+      "C0152158",
+      "C0242342",
+      "C0342377",
+      "C0271801",
+      "C0001623",
+      "C1457887",
+      "C3813622",
+      "C0018801",
+      "C0009264",
+      "C0039239",
+      "C0002871",
+      "C3266753"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take glucocorticoids exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "syncope": "fainting or passing out",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "chest radiograph": "a chest x-ray picture",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "anemia": "a lower-than-normal level of red blood cells"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "glucocorticoids",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "glucocorticoids was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Fainting or passing out",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 1,
+      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

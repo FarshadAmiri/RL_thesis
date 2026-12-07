@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** End-stage heart failure, invasive ductal carcinoma (IDC)
+
+**Clinical Summary:**
+The patient was admitted with cardiogenic shock secondary to end-stage heart failure. During the heart transplant evaluation, a previous mammogram revealed an unevaluated left breast architectural distortion. An inpatient breast ultrasound identified an irregular mass measuring 8 × 6 × 5 mm. A biopsy confirmed the diagnosis of invasive ductal carcinoma (IDC), grade 2, with estrogen and progesterone receptor positivity (>95%) and HER2 2+ negativity by FISH.
+
+Her case was discussed at a multidisciplinary tumor board, which included the cardiac transplant team. The discussion focused on transplant eligibility, cancer treatment options, prognosis, and COVID-19 policies. The team recommended surgical intervention followed by radiation and endocrine therapy.
+
+**Procedures:**
+- Lumpectomy with sentinel lymph node biopsy was performed. Pathology results indicated a 1.8 cm IDC with no lymph node involvement (0/3 nodes, pT1pN0).
+- The patient subsequently received adjuvant accelerated partial breast irradiation (APBI) and initiated treatment with an aromatase inhibitor.
+
+**Post-Treatment Complications:**
+Following the completion of breast cancer treatment, the patient's cardiac condition worsened. She experienced sustained ventricular tachycardia (VT), leading to loss of consciousness, necessitating bystander CPR and defibrillator shocks. Upon readmission, it was determined that the VT was attributed to deteriorating left ventricular (LV) function.
+
+**Heart Transplant Evaluation:**
+The patient was re-evaluated by the Heart Transplant Selection Committee and was approved for heart transplant listing, given her excellent estimated 5-year survival rate for breast cancer.
+
+**Discharge Plan:**
+- Continue monitoring cardiac function and manage heart failure symptoms.
+- Follow-up appointments with oncology for breast cancer management.
+- Regular follow-up with the heart transplant team.
+
+**Instructions:**
+- Adhere to prescribed medications and follow-up schedules.
+- Report any new symptoms, especially related to cardiac function or signs of infection.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

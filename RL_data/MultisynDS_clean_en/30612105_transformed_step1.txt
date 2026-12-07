@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 27 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with progressively worsening shortness of breath and palpitations over the past six years, accompanied by generalized body swelling for the last four years following a febrile illness lasting approximately two weeks.
+
+**Clinical Findings:**
+Upon admission, the patient exhibited signs of right heart failure with atrial fibrillation. Physical examination revealed elevated jugular venous pressure (JVP) and pedal edema. Laboratory tests indicated mild eosinophilia and elevated IgE levels.
+
+**Diagnostic Imaging:**
+- **Chest Radiograph:** Showed an enlarged globular heart with right atrial enlargement.
+- **Electrocardiogram (ECG):** Demonstrated low voltage QRS complexes.
+- **Echocardiography:** Revealed a significantly dilated right atrium (RA) containing a large mass measuring 10×9 cm, with normal-sized left heart chambers.
+- **MRI Findings:** Confirmed right ventricular apical obliteration, a small ventricular cavity, and normal tricuspid valve leaflet attachment. The RA was grossly dilated with a large mass attached to the anterolateral wall, which showed no perfusion uptake or contrast enhancement, leading to a diagnosis of a thrombus. Late post-contrast scans displayed a characteristic three-layered appearance in the right ventricle apex, indicating the presence of thrombus, fibrotic tissue, and nearly normal myocardium. Additionally, ascites, bilateral pleural effusions, and pericardial effusion were noted.
+
+**Treatment and Management:**
+The patient was initiated on oral anticoagulation therapy due to the increased risk of pulmonary thromboembolism associated with the right atrial thrombus. 
+
+**Outcome and Follow-Up:**
+A follow-up transthoracic echocardiogram performed two weeks post-initiation of anticoagulation therapy showed a mild reduction in the size of the right atrial thrombus. The patient continued to receive medical management for heart failure and is scheduled for a bidirectional Glenn procedure.
+
+**Plan:**
+- Continue anticoagulation therapy.
+- Monitor heart failure management.
+- Schedule for bidirectional Glenn surgery.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

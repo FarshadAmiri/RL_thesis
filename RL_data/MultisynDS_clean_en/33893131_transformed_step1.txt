@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 37 years
+- Gender: Male
+- Occupation: Healthcare Worker
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: COVID-19 infection with suspected cardiac and renal complications.
+
+**Clinical History:**
+The patient presented with a history of close contact with a confirmed COVID-19 case. He developed typical COVID-19 symptoms, including high-grade fever, myalgia, and dry cough, approximately 4-5 days post-exposure. His medical history was notable for ureteric calculi, and he is a non-smoker.
+
+**Investigations:**
+Upon admission, the patient exhibited bibasal crackles, gallop rhythm, and resting tachycardia. Initial investigations revealed:
+- Lymphopaenia
+- Elevated C-reactive protein (CRP): 74 mg/L
+- Lactate dehydrogenase: 303 U/L
+- Brain natriuretic peptide (BNP): 247 pg/mL
+- Mildly deranged liver function tests
+- Negative cardiac troponins
+- ECG: Sinus tachycardia
+- Chest X-ray: Minimal bibasal infiltrates
+- Transthoracic echocardiogram (TTE): Ejection fraction estimated at 10%-15%, dilated left ventricle.
+
+**Management:**
+The patient was initially managed with supportive care and antibiotics (ceftriaxone, later switched to piperacillin/tazobactam and vancomycin) due to suspected bacterial superinfection. As renal function deteriorated, he required intermittent hemodialysis and underwent a renal biopsy, which indicated acute tubular injury. 
+
+**Differential Diagnosis:**
+The primary differential diagnoses included COVID-19-induced myocarditis, acute tubular necrosis, and pre-existing cardiomyopathy. Cardiac MRI ruled out myocarditis, and renal impairment was attributed to either viral or drug-induced causes.
+
+**Outcome:**
+The patient showed significant clinical improvement prior to discharge. His ejection fraction increased to 25%-30%, and renal function improved, with no longer requiring dialysis. 
+
+**Discharge Instructions:**
+- The patient is advised to self-isolate according to Health Services Executive Ireland guidelines.
+- Follow-up appointments scheduled:
+  - Heart failure clinic: 1 month
+  - Renal clinic: 6 weeks
+
+**Follow-Up Investigations:**
+A follow-up cardiac MRI indicated an ejection fraction of 46% with moderate left ventricular impairment, and renal function returned to normal ranges.
+
+**Physician's Signature:**
+[Physician Name]  
+[Physician Title]  
+[Date]

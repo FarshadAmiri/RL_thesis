@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 19 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Multi-fenestrated membrane in the left atrium with associated right ventricular hypertrophy and mild valvular regurgitation.
+
+**History of Present Illness:**
+The patient is a 19-year-old female with no prior history of cardiac disease. She presented with mild exertional dyspnea, which she has experienced since the age of 10, but noted a progression in symptoms over the past 6 months.
+
+**Family History:**
+Unremarkable.
+
+**Physical Examination:**
+No significant findings.
+
+**Diagnostic Studies:**
+- **Electrocardiogram (ECG):** Demonstrated sinus rhythm and right ventricular hypertrophy.
+- **Holter Monitoring:** Normal, with rare atrial and ventricular premature beats.
+- **Transthoracic Echocardiography:** Revealed a septation in the left atrium (LA), mild mitral and tricuspid regurgitation (peak regurgitation velocity of 2.6 m/s), and borderline dilation of the right atrium and right ventricle.
+- **Transesophageal Echocardiography:** Confirmed a multi-fenestrated membrane in the LA, separating dilated pulmonary veins from the proper LA, with an intact interatrial septum.
+- **Cardiac Computed Tomography:** Confirmed that all pulmonary veins open into the posterior superior chamber.
+- **Cardiac Magnetic Resonance Imaging (MRI):** Showed a mobile membrane in the LA, along with hypertrophy and dilation of the right ventricle.
+- **Right Heart Catheterization (RHC):** Revealed a pulmonary capillary wedge pressure (PCWP) of 9 mmHg. During exercise testing on a bicycle ergometer, PCWP and diastolic pulmonary pressures were consistent.
+
+**Surgical Intervention:**
+The patient was referred for surgical intervention to resect the membrane. During the operation, the membranous structure located 1 cm above the mitral valve, which divided the LA into distal and proximal parts and had an opening of approximately 1 cm², was successfully resected.
+
+**Informed Consent:**
+An informed consent form was obtained for the use of the patient's clinical information in scientific settings.
+
+**Postoperative Plan:**
+The patient will be monitored for recovery and follow-up appointments will be scheduled to assess cardiac function and overall health.
+
+**Discharge Instructions:**
+- Follow up with the cardiology clinic in [insert time frame].
+- Monitor for any signs of complications such as increased dyspnea, chest pain, or palpitations.
+- Maintain a healthy lifestyle with regular exercise as tolerated and a balanced diet.
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

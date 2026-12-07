@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 49 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a 3-day history of dyspnoea, malaise, nausea, and vomiting.
+
+**Medical History:**
+- Type 2 Diabetes Mellitus (T2DM)
+- Biliary Pancreatitis
+- Paranoid Schizophrenia
+- Bronchial Asthma
+- History of knee and spine surgery
+- Heart Failure with preserved Ejection Fraction (HFpEF) diagnosed 4 years prior
+
+**Medications on Admission:**
+- Insulin
+- Dapagliflozin
+- Atorvastatin
+- Pantoprazole
+- Salbutamol
+- Vilanterol/Fluticasone
+- Quetiapine
+- Alprazolam
+- Tizanidine
+- Venlafaxine
+- Pregabalin
+- Bisoprolol
+
+**Physical Examination:**
+- Alert and oriented
+- Blood Pressure: 120/77 mmHg
+- Body Temperature: 36.6°C
+- Observations: Acetone breath, tachypnoea (Oxygen saturation: 90%), tachycardia (115 bpm), bibasilar inspiratory rales.
+
+**Laboratory Findings:**
+- Severe metabolic acidosis (pH 7.13) with elevated anion gap
+- Blood glucose: 27.1 mmol/L
+- Elevated leucocyte count, C-reactive protein, and N-terminal prohormone of brain natriuretic peptide (765 ng/L)
+- Glycated hemoglobin: 12.6%
+- Chest X-ray: No pathological findings
+
+**Hospital Course:**
+- Admitted to the Intensive Care Unit (ICU) with a diagnosis of Diabetic Ketoacidosis (DKA).
+- Initial treatment included intravenous fluids (0.9% saline with KCl) and continuous intravenous infusion of human insulin (Actrapid®).
+- Empirical antibiotic therapy with ceftriaxone was initiated due to suspected infection.
+- On Day 2, blood glucose levels normalized; however, the patient continued to experience dyspnoea and nausea. Metabolic acidosis persisted, and sodium bicarbonate was administered.
+- Parenteral nutrition support was initiated due to inadequate calorie intake.
+- On Day 3, persistent acidosis was noted, and further adjustments to insulin therapy were made. Consultation with a diabetologist raised concerns about dapagliflozin potentially triggering euDKA.
+- On Day 4, both pH and blood glucose levels returned to normal, but a high anion gap remained. The patient showed marked clinical improvement and was transferred to a regular ward.
+- Continued treatment with intravenous human insulin and oral potassium, followed by the initiation of basal-bolus insulin therapy.
+
+**Discharge Condition:**
+The patient was clinically stable with normalized anion gap and no further complications during hospitalization. 
+
+**Follow-Up:**
+The patient was discharged after 9 days of hospitalization. Follow-up within 3 months showed no further medical encounters.
+
+**Recommendations:**
+- Continue prescribed diabetes management plan.
+- Regular follow-up appointments with endocrinology.
+- Monitor for any recurrence of symptoms.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

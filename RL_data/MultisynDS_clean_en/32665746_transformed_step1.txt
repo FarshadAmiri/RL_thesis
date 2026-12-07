@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 80 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Paroxysmal atrial fibrillation with rapid ventricular response
+- Acute heart failure
+- Arterial hypertension (chronic)
+
+**History of Present Illness:**
+The patient was admitted to the Intensive Care Unit (ICU) due to paroxysmal atrial fibrillation with rapid ventricular response and acute heart failure. She had a history of arterial hypertension for one year but had not adhered to the prescribed antihypertensive therapy (lacidipine 4 mg). Over the two weeks prior to admission, the patient reported increasing effort intolerance and dyspnea.
+
+**Clinical Findings:**
+Upon admission, clinical and radiological assessments confirmed signs of acute heart failure and newly diagnosed atrial fibrillation with ventricular tachyarrhythmia (heart rate up to 200/min). 
+
+**Laboratory Results:**
+- Mild macrocytic anemia: Hemoglobin (Hb) 115 g/L; Mean Corpuscular Volume (MCV) 108
+- Chronic renal insufficiency: Urea 11.1 mmol/L; Creatinine 171 µmol/L; Creatinine clearance (Cockcroft-Gault equation) 30.2 mL/min
+- Mild hypokalemia: 3.7 mmol/L
+- High-sensitivity troponin I (hs-troponin I): 56.1 ng/L
+
+**Initial Treatment:**
+The patient received:
+- Enoxaparin 60 mg subcutaneously
+- Furosemide 40 mg intravenously
+- Potassium supplementation
+- Amiodarone infusion
+
+She was then transferred to the ICU where amiodarone infusion continued. 
+
+**Clinical Course:**
+Shortly after treatment initiation, the ventricular rate decreased to <100/min, and the patient reported symptom relief. Approximately six hours post-amiodarone administration, the patient experienced two episodes of torsades de pointes lasting up to 10 seconds, which resolved spontaneously without the need for resuscitation or electrical cardioversion. 
+
+Following this, intravenous amiodarone was discontinued due to electrolyte imbalances (Mg 0.49 mmol/L, K 3.5 mmol/L) and significant QTc prolongation (569 ms). Another torsades de pointes episode occurred but converted to sinus rhythm spontaneously. Magnesium sulfate was administered (9 mmol i.v. bolus), followed by continuous magnesium infusion, potassium supplementation, and bisoprolol (1.25 mg).
+
+**Stabilization:**
+The patient showed no significant dyspnea or chest pain, and laboratory results indicated no signs of acute coronary syndrome (hs-troponin I levels: 50.3, 36.6 ng/L). An echocardiogram revealed:
+- Mild to moderate mitral regurgitation
+- Left atrium borderline diameter (4.0 cm)
+- Angio 2+ tricuspid regurgitation with right ventricular pressure estimated at 40 mm Hg
+- Non-dilated and non-hypertrophic left ventricle with left ventricular ejection fraction (LVEF) 45%-50%
+
+After correcting electrolyte imbalances (Mg 1.29, K 0.97 mmol/L), there were no further episodes of torsades de pointes. The patient's condition stabilized over the following days, with no signs of acute heart failure and rare short-term paroxysms of atrial fibrillation. Medical therapy was optimized, and warfarin was introduced. The QTc interval gradually decreased to 447 ms, with T wave positivity noted on serial ECG recordings two weeks post-admission.
+
+**Discharge Medications:**
+- Warfarin 1.5 mg
+- Ramipril/Amlodipine 5/5 mg
+- Furosemide 40 mg
+- Eplerenone 50 mg
+- Bisoprolol 1.25 mg
+
+**Discharge Condition:**
+The patient was discharged in stable condition with instructions for follow-up care and medication adherence.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and cardiologist for ongoing management of her cardiovascular health.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

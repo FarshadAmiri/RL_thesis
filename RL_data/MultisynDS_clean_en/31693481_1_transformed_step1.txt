@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 31 years
+- Gravida: Primigravida
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Reason for Admission: Pre-eclampsia with severe hypertension (160/100 mm Hg) at 26 weeks of pregnancy.
+
+**Medical History:**
+- History of pulmonary embolism and multiple deep venous thrombosis during the index pregnancy.
+- Previously on vitamin K antagonists, switched to low-molecular-weight heparin.
+
+**Hospital Course:**
+- The patient was treated with magnesium sulfate and intravenous antihypertensive medications.
+- A primary caesarean section was performed under general anesthesia at 30 weeks of pregnancy due to fetal distress, resulting in the delivery of a growth-restricted, premature female infant weighing 920 g.
+- Postoperatively, the patient experienced severe postpartum hemorrhage with a total blood loss of 5000 mL, complicated by anticoagulation therapy. Blood transfusions were administered.
+
+**Readmission:**
+- Date of Readmission: [Readmission Date]
+- Symptoms: Fatigue, severe dyspnea, and fever.
+- Findings: Pleural effusion and thrombocytopenia.
+- Transferred to cardiac intensive care unit (ICU) due to deterioration of condition.
+- Echocardiogram revealed severe left ventricular dysfunction with mild ventricular dilatation.
+- ECG showed sinus tachycardia with low voltages in extremity leads and a QS pattern in V1–V3.
+- Coronary angiography indicated normal coronary arteries; diagnosed with Peripartum Cardiomyopathy (PPCM).
+
+**Critical Care:**
+- The patient developed cardiogenic shock with elevated lactate levels. 
+- Initiated on high doses of inotropes; however, stabilization was not achieved, leading to the initiation of extracorporeal membrane oxygenation (ECMO).
+- Heart failure medications were started, leading to stabilization, and ECMO was successfully removed after 15 days.
+- Complications from ECMO included severe ischemia of the right foot, necessitating amputation.
+
+**Consultations:**
+- Referred to an immunologist due to the combination of multiple venous emboli, pre-eclampsia with proteinuria, pleural effusion, and thrombocytopenia.
+- Diagnosed with antiphospholipid syndrome and systemic lupus erythematosus (SLE).
+
+**Follow-Up:**
+- Last echocardiogram indicated only mild impairment of left ventricular function.
+- The patient was transferred to a rehabilitation clinic post-discharge.
+
+**Discharge Condition:**
+- The patient was stable at the time of discharge with ongoing management for her conditions.
+
+**Recommendations:**
+- Follow-up with cardiology and immunology as outpatient.
+- Continue heart failure medications and monitor for any signs of complications.
+
+**Discharge Date: [Discharge Date]**  
+**Physician: [Physician Name]**  
+**Signature: [Signature]**

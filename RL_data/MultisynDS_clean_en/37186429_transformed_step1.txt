@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Age:** 2 years
+- **Gender:** [Not specified]
+- **Date of Admission:** [Not specified]
+- **Date of Discharge:** [Not specified]
+
+**Clinical Summary:**
+The patient was born at 39 weeks of gestation via spontaneous delivery to nonconsanguineous parents. The APGAR scores were 9 at both 1 and 5 minutes. Initially, there were no signs of heart failure. However, two weeks post-delivery, the patient was admitted to our facility due to severe heart failure accompanied by a metabolic crisis. There were no additional symptoms such as muscle weakness or hematological issues like neutropenia.
+
+**Investigations:**
+Echocardiography revealed a dilated left ventricle (150% of normal for left ventricular end-diastolic diameter) with severely reduced cardiac function, indicated by a left ventricular ejection fraction of 20%. The presence of prominent left ventricular trabeculae and deep intertrabecular recesses suggested left ventricular noncompaction (LVNC). Blood gas analysis indicated significant metabolic acidosis (pH 6.89, base excess -23.4 mmol/L, lactate 126 mg/dL), raising suspicion for an inborn error of metabolism, including mitochondrial disorders. 
+
+Genetic testing for TAZ was conducted after obtaining informed consent from both the patient and the mother, following local ethics committee guidelines. The patient was found to have a hemizygous C to T substitution (c.640C>T, p.His214Tyr) in exon 8 of TAZ, while the mother was identified as a carrier with the same mutation in a heterozygous form.
+
+**Treatment:**
+The patient received a vitamin cocktail therapy for the metabolic crisis, which significantly improved acute heart failure. Cardiac function gradually improved with the introduction of cardioprotective therapy, including carvedilol and enalapril.
+
+**Current Status:**
+The patient is currently 2 years old, exhibiting no symptoms of heart failure. Although the patient is not yet able to walk independently, there have been no indications of intermittent neutropenia or 3-methylglutaconic aciduria. 
+
+**Further Investigations:**
+Analysis of the patient's mRNA revealed a slightly weaker full-length TAZ cDNA compared to healthy controls, along with an 8 bp deletion at the 3′ end of exon 8. In vitro splicing analysis indicated several splicing variants, with the c.640C>T mutant minigene showing a significant 62% occurrence of the 8 bp deletion in exon 8, compared to 0% in the wild-type minigene.
+
+**Conclusion:**
+The patient has shown significant improvement in cardiac function and overall health status. Continued monitoring and follow-up are recommended to assess ongoing development and manage any potential complications related to the identified genetic condition.
+
+**Follow-Up:**
+- Schedule follow-up appointments for cardiac evaluation and developmental assessment.
+- Monitor for any signs of metabolic disorders or hematological abnormalities.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

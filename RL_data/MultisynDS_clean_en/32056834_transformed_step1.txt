@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 34 years
+- Gender: Male
+- Ethnicity: Caucasian
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Sarcoidosis involving lungs, pleura, and pericardium
+
+**History of Present Illness:**
+The patient presented with a five-month history of worsening exertional dyspnea, productive cough, and lower extremity swelling. He reported associated fatigue, unintentional weight loss of 50 pounds, and early satiety. His past medical history included controlled hypertension managed with hydrochlorothiazide and carvedilol. He had recently started furosemide for lower extremity swelling.
+
+**Social History:**
+- Never smoker
+- No recent travel or relevant exposures
+
+**Vital Signs on Admission:**
+- Oxygen saturation: 92% on 2 L/min supplemental oxygen
+- Mild tachycardia
+
+**Physical Examination:**
+- Diaphoresis
+- Pallor
+- Diminished heart sounds
+- Markedly decreased breath sounds over the right thorax
+- 2+ pitting lower extremity edema
+
+**Diagnostic Workup:**
+- **Pulmonary Function Tests:** Intrinsic restrictive ventilatory defect (FVC: 4.03 L, 59% of predicted; DLCO: 23.3 mL/min/mmHg, 55% of predicted).
+- **Arterial Blood Gas:** Partial pressure of oxygen: 60 mmHg.
+- **High-Resolution Chest CT:** Diffuse pulmonary nodules, mediastinal and hilar lymphadenopathy, moderate to large right pleural effusion, and pericardial effusion with thickening.
+- **Echocardiogram:** Preserved left ventricular systolic function, large circumferential pericardial effusion, concerning for early tamponade physiology.
+
+**Interventions:**
+1. **Pericardiocentesis:** 500 mL of serosanguinous fluid removed, resulting in immediate clinical improvement. Fluid analysis showed monocyte predominance with negative cultures.
+2. **Thoracentesis and Bronchoscopy:** Pleural fluid analysis and BAL showed monocytic predominance with negative cultures. Transbronchial biopsies revealed non-necrotizing granulomas.
+3. **Video-Assisted Thoracoscopic Surgery:** Wedge biopsies of the right lung, pleura, and pericardium. Pathology confirmed non-necrotizing granulomas in lung tissue, consistent with sarcoidosis.
+4. **Emergent Pericardial Window:** Required due to re-accumulation of pericardial effusion and cardiogenic shock.
+
+**Postoperative Course:**
+The patient showed steady clinical improvement following pericardiectomy, with resolution of pleural effusion and lower extremity edema. He was started on prednisone 30 mg daily.
+
+**Discharge Medications:**
+- Prednisone 20 mg daily
+- Methotrexate (steroid-sparing agent)
+
+**Follow-Up:**
+At one-month follow-up, the patient denied dyspnea. Echocardiogram showed normal cardiac chamber size. Pulmonary function tests demonstrated improvement (FVC: 5.52 L, 79% of predicted; DLCO: 24.92 mL/min/mmHg, 57% of predicted).
+
+**Instructions:**
+- Continue medications as prescribed.
+- Follow up with [Primary Care Physician or Specialist] in [time frame].
+- Monitor for any new symptoms and seek medical attention if necessary.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 50 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with shortness of breath, fatigue, and bilateral lower extremity edema.
+
+**History of Present Illness:**
+The patient developed symptoms three weeks prior to presentation. Two weeks after symptom onset, she sought care at a local hospital where transthoracic color Doppler echocardiography identified a large pericardial effusion. An ultrasound-guided pericardiocentesis was performed, yielding over 1200 mL of dark red fluid. Despite treatment with oral diuretics (furosemide and spironolactone), the patient experienced no significant symptom relief.
+
+**Hospital Course:**
+The patient was referred to our facility one week later. Upon admission, vital signs were as follows: temperature 36.6 °C, heart rate 112 bpm, respiratory rate 32 breaths/min, oxygen saturation 91%, and blood pressure 124/70 mmHg. Physical examination revealed jugular vein distention, decreased breath sounds bilaterally, distant heart sounds, mild bilateral lower extremity edema, and elevated venous pressure (41 cmH2O).
+
+Laboratory tests showed no significant hematological or biochemical abnormalities, with an albumin level of 29 g/L. Imaging studies, including transthoracic echocardiography and chest CT, indicated pericardial thickening and effusion, leading to a preliminary diagnosis of tuberculous constrictive pericarditis. 
+
+A midline chest exploration and partial pericardiectomy were performed. Intraoperative findings included brittle, grayish-white pericardial masses with significant vascularity and calcification. Post-operatively, the patient's central venous pressure decreased from 26 cm H2O to 7 cm H2O, and symptoms of fatigue and shortness of breath improved.
+
+**Pathological Findings:**
+Histological examination revealed clusters of epithelioid tumor cells with eosinophilic cytoplasm and focal calcifications. Immunohistochemistry results indicated positivity for cytokeratin, calretinin, CK5/6, WT-1, and D2-40, confirming a diagnosis of primary malignant epithelioid pericardial mesothelioma.
+
+**Post-Operative Management:**
+The patient was discharged on oral diuretics (torsemide 20 mg/day and spironolactone 25 mg/day). However, six weeks post-surgery, she experienced a re-aggravation of cardiac insufficiency and opted to discontinue chemotherapy and radiation therapy.
+
+**Outcome:**
+The patient succumbed to heart failure nine months after the surgical intervention.
+
+**Follow-Up Recommendations:**
+- Regular follow-up with cardiology and oncology for management of symptoms and potential treatment options.
+- Palliative care consultation to address quality of life concerns.
+
+**Prepared by:**
+[Your Name, Title]  
+[Date]

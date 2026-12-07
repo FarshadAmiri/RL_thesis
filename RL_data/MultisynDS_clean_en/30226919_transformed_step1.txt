@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 60 years
+- Gender: Female
+- Admission Date: September 22, 2016
+- Discharge Date: [Discharge Date]
+- Diagnosis: Chagas heart disease, cachexia, heart failure decompensation due to bronchopneumonia.
+
+**Clinical History:**
+The patient has a long-standing history of Chagas heart disease, diagnosed at age 48, with a previous presentation of palpitations managed with amiodarone. She also had systemic arterial hypertension. Over the years, she experienced multiple cardiac events, including a resuscitated cardiac arrest in April 2013, leading to the implantation of an ICD with pacemaker programming. The patient had episodes of upper gastrointestinal bleeding and underwent endoscopy revealing a gastric ulcer.
+
+In 2014, she experienced appropriate shocks from the ICD and underwent a cardiac electrophysiology study, which identified sustained ventricular tachycardia. Follow-up visits indicated persistent symptoms such as dyspnea and dizziness, with echocardiograms showing progressive heart failure.
+
+**Current Admission:**
+The patient was admitted on September 22, 2016, due to decompensated heart failure and bronchopneumonia. She presented with worsening dyspnea, dry cough, lack of appetite, and significant weight loss. Physical examination revealed an emaciated state, tachypnea, hypotension, and lower limb edema.
+
+**Investigations:**
+- **ECG:** Sinus rhythm with signs of right atrial overload and low-voltage QRS complexes.
+- **Chest X-ray:** Pulmonary congestion, opacity suggestive of pneumonia, and cardiomegaly.
+- **Laboratory Tests:** Anemia, leukocytosis, elevated C-reactive protein, and electrolyte imbalances.
+- **Chest Tomography:** Identified a pulmonary nodule and signs of congestion, with no lymph node enlargement.
+
+**Management:**
+The patient was started on ceftriaxone and clarithromycin for pneumonia. Despite initial improvement in dyspnea and edema, she continued to experience episodes of arterial hypotension and persistent cough.
+
+On October 12, 2016, a biopsy of the pulmonary nodule was performed, revealing a granulomatous chronic inflammatory process. The patient experienced a sudden decline in condition post-biopsy, leading to cardiac arrest with pulseless electrical activity. Resuscitation efforts were initiated, but the patient subsequently developed asystole and passed away.
+
+**Disposition:**
+The patient was discharged to the care of her family following the unfortunate event of her passing. The family was provided with information regarding her condition and the events leading to her hospitalization.
+
+**Follow-Up:**
+The family was advised to follow up with their primary care physician for bereavement support and any necessary medical follow-up regarding the patient's history of Chagas heart disease.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

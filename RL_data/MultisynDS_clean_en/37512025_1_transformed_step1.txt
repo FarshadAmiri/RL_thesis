@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 36 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnea and leg edema that began two months prior to hospitalization.
+
+**Medical History:**
+The patient has a history of adult congenital heart disease (ACHD) characterized by pulmonary artery stenosis.
+
+**Hospital Course:**
+Upon admission, the patient underwent a series of diagnostic tests. Urine culture was positive for Staphylococcus. Trans-thoracic echocardiography (TTE) revealed multiple vegetations on the stenotic pulmonic valve. Repeated blood cultures confirmed the presence of Staphylococcus spp. and Corynebacterium sp. 
+
+The patient was started on antibiotic therapy with Vancomycin and Ciprofloxacin. Physical examination showed leg edema and diffuse petechiae on the abdomen, legs, and oral mucosa. Cardiac auscultation revealed both systolic and diastolic murmurs over the pulmonic valve, while lung auscultation indicated pleural effusion due to absent breath sounds in the basal and mid-lung areas.
+
+Laboratory results indicated:
+- Leucocyte count: 10.72 [ref. 4–10] × 10^9
+- Hemoglobin: 79 [ref. 120–170] g/L
+- C-reactive protein (CRP): 50 [ref. 0–5] mg/L
+- Procalcitonin: 0.96 [ref. 0.0–0.05] ng/mL
+- Creatinine: [ref. 50–120]
+- eGFR: 40 mL/min/1.73 m²
+
+A chest X-ray suggested pleural effusion, and diagnostic thoracocentesis confirmed the fluid as exudate. TTE showed multiple floating vegetations (up to 2 cm) at the right ventricular outflow tract, pulmonary valve, and pulmonary artery walls, with significant pulmonary valve stenosis (transpulmonary valve gradient of 55 mmHg) and moderate pulmonary valve regurgitation. The left ventricular ejection fraction (EF) was preserved, but right ventricular systolic pressure was severely elevated at 108 mmHg.
+
+A thoracic CT scan revealed multiple septic embolizations in the lung parenchyma, atelectasis, pleural effusion, and floating vegetations in the pulmonary artery. Despite optimized antibiotic therapy over two weeks, the patient exhibited persistent clinical and laboratory signs of sepsis and worsening renal function. A follow-up TTE showed no changes in the size or distribution of vegetations but indicated left (EF dropped to 30%) and right ventricular failure.
+
+The hospital's endocarditis team recommended surgical intervention with homograft implantation. Due to the unavailability of homografts in the country, the patient was referred for cardiac surgery in Croatia, where a homograft was successfully placed, and the stenotic and infected infundibulum was resected. The postoperative course was uneventful, with TTE showing normal trans-pulmonic valvular gradients, improved left ventricular EF (from 35% to 50%), moderate tricuspid regurgitation, and a floating filamentous formation attached to the septal cusp of the tricuspid valve.
+
+Post-surgery, the patient returned to our hospital, where transesophageal echocardiography (TOE) identified the filamentous formation as a thrombotic mass. Treatment continued with parenteral antibiotics and anticoagulant therapy. After 54 days post-surgery, TTE confirmed the resolution of the thrombus.
+
+**Discharge Condition:**
+The patient was discharged in good condition on the 57th postoperative day. 
+
+**Follow-Up:**
+Five years post-discharge, the patient remains asymptomatic and is able to handle physical activities without issues.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Monitor for any signs of recurrence or complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

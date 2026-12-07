@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+
+**Medical History:**
+- Primary diagnosis: Idiopathic Pulmonary Arterial Hypertension (IPAH) diagnosed 16 years ago via right heart catheterization following a collapse post-childbirth.
+- Previous management: Intravenous iloprost (1300 μg once daily), maintaining WHO functional class II for several years.
+- Notable findings: Computed tomography pulmonary angiogram in 2013 revealed a 5.5 cm pulmonary artery aneurysm (PAA) affecting the main and left pulmonary arteries.
+
+**Recent Clinical Course:**
+- In 2019, the patient presented with worsening shortness of breath (WHO functional class III-IV) and left shoulder pain.
+- Echocardiography indicated significant progression of the PAA, severe pulmonary regurgitation, right ventricular impairment, moderate tricuspid regurgitation, and a 4 cm pericardial effusion.
+- Estimated pulmonary artery pressure was > 65 mmHg.
+- Imaging studies confirmed a 12 cm PAA and a 6 cm right pulmonary artery aneurysm, with cardiac MRI showing a right ventricular ejection fraction of 23%.
+
+**Surgical Intervention:**
+- The patient was listed for heart-lung transplantation due to the presence of a giant PAA, severe pulmonary regurgitation, and pericardial effusion.
+- Surgery was performed via median sternotomy, revealing a large translucent aneurysm sac causing significant displacement of the aorta and heart.
+- Cardiopulmonary bypass was established, and the recipient heart and lungs were successfully explanted and replaced with a donor heart-lung block.
+- Post-operative management included induction immunosuppressive therapy.
+
+**Post-Operative Course:**
+- The patient was transferred to the cardiac intensive care unit in stable condition.
+- A post-operative chest x-ray was normal.
+- The only significant complication was a below-knee deep vein thrombosis, managed with enoxaparin.
+
+**Discharge Information:**
+- Date of discharge: [Discharge Date]
+- Follow-up: The patient has been monitored for 13 months post-discharge, showing good progress.
+
+**Plan:**
+- Continue follow-up with the transplant team.
+- Adhere to immunosuppressive regimen and monitor for any signs of rejection or complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

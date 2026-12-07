@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 50 years
+- Medical History: Heart transplantation six years ago due to dilated cardiomyopathy.
+
+**Admission Details:**
+- Date of Admission: March 2020
+- Reason for Admission: Fever (38.5 °C), dyspnea, malaise, desaturation (92%), and bilateral crepitations in basal lung fields.
+- Initial Assessment: Chest CT indicated high suspicion for SARS-CoV-2 infection (CO-RADS 5, severity score 15). Nasopharyngeal swab confirmed positive for SARS-CoV-2 RNA via RT-PCR.
+
+**Treatment During Admission:**
+- Mycophenolate mofetil was temporarily discontinued.
+- Increased prednisone dosage; tacrolimus continued.
+- Administered chloroquine: 600 mg loading dose, followed by 300 mg after 12 hours, then 300 mg twice daily for five days.
+- Supplemental oxygen provided (maximum of five liters).
+- No intubation required.
+- Length of Stay: 6 days.
+
+**Follow-Up:**
+- Date: June 2020
+- Findings: Positive serology for SARS-CoV-2 (Wantai SARS-CoV-2 Ab ELISA and IgM ELISA), NT-proBNP slightly elevated at 113 pmol/l (previously 26 pmol/l).
+- Transthoracic echocardiography: Normal left and right ventricular function, E:E′ increased from 9 to 15, no valvular abnormalities.
+- Coronary CT: Agatston calcium score of 0, small eccentric plaque in proximal left anterior descending artery, no significant stenoses.
+- Lung evaluation: No persistent abnormalities.
+
+**Subsequent Events:**
+- Six weeks later, patient presented with acute cardiac decompensation: NT-proBNP increased from 212 pmol/l to 519 pmol/l, high-sensitivity troponin at 55 ng/l.
+- Transthoracic echocardiography: Biventricular failure and congestion.
+- Treatment: Methylprednisolone 1 g daily for three days, intravenous diuretics.
+- Biopsy: Focal subendocardial fibrosis, no clinically relevant rejection (grade 1R). Negative donor-specific antibodies.
+
+**Further Investigation:**
+- Cardiovascular magnetic resonance imaging (CMR): LVEF 22%, right ventricular ejection fraction 35%, extensive subepicardial enhancement, no myocardial edema, normal T1 values and extracellular volume.
+- Viral myocarditis work-up: Negative for HIV, hepatitis viruses, cytomegalovirus, and other viral infections. PCR negative for SARS-CoV-2 RNA.
+
+**Diagnosis:**
+- Suspected COVID-19-related post-myocarditis state.
+
+**Discharge Medications:**
+- Initiated on heart failure medication.
+- Implantable cardioverter-defibrillator implanted due to non-sustained ventricular tachycardias.
+
+**Discharge Condition:**
+- NT-proBNP at discharge: 49 pmol/l.
+- Follow-up: Two months post-discharge, LVEF partially recovered to 46%.
+
+**Plan:**
+- Continued monitoring and follow-up appointments scheduled to assess cardiac function and medication management.

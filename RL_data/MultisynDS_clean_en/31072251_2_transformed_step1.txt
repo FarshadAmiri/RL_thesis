@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 23 months
+- Gender: Female
+
+**Medical History:**
+The patient has a history of non-compacted dilated cardiomyopathy, which has progressed unfavorably. She was enrolled in the cardiac transplant program and required a Levitronix Centrimag ventricular assist device. She was on a regimen of double antiplatelet therapy and anticoagulants.
+
+**Presenting Complaint:**
+At 23 months of age, the patient presented with irritability and acute right hemiparesis, indicative of occlusion of the left internal carotid artery. This diagnosis was confirmed through CT imaging and subsequent angiography.
+
+**Laboratory Findings:**
+- Red blood cells: 3.41 × 10^6 µ/L
+- Hemoglobin: 9.2 g/dL
+- APTT: 134 seconds
+- INR: 1.2
+
+**Treatment:**
+Due to the patient's ongoing double antiplatelet and anticoagulant therapy with full-dose heparin, intravenous fibrinolytic treatment was contraindicated. Instead, intra-arterial treatment was planned. The patient was noted to be in the third percentile for weight (9.3 kg).
+
+**Procedure:**
+The same intra-arterial technique as previously described was employed. The vessel was successfully opened in one pass, revealing a disseminated embolus in segment A2 of the left anterior cerebral artery during angiographic control. A follow-up CT scan at 24 hours post-procedure indicated an established infarct in the territory of the anterior division of the middle cerebral artery (MCA) and the left anterior cerebral artery. Neurological examination revealed right-sided hypertonia.
+
+**Transplantation:**
+At 30 months of age, the patient underwent cardiac transplantation, which resulted in a favorable immediate postoperative outcome. However, three weeks post-transplant, right ventricular dysfunction was identified. As of the time of this report, the patient remains in the intensive care unit for ongoing monitoring and management.
+
+**Plan:**
+Continued intensive care support and monitoring for right ventricular function. Further evaluation and management will be guided by the patient's clinical status and response to treatment.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

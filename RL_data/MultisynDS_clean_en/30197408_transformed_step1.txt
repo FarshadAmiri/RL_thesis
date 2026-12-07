@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Referring Physician:** [Referring Physician's Name]
+
+**Chief Complaint:**
+The patient was referred for evaluation of exertional angina.
+
+**Clinical Findings:**
+- The exercise stress test revealed broad redistribution of thallium-201 uptake accompanied by ST-segment depression on the electrocardiogram.
+- Coronary angiography demonstrated no stenotic lesions.
+
+**Diagnosis:**
+The patient was diagnosed with exertional angina, with a possible underlying condition of coronary artery spasm or microvascular angina. Despite receiving maximum pharmacotherapy, the patient continued to experience angina.
+
+**Clinical Course:**
+The patient unfortunately succumbed to progressive heart failure 14 months after the initial visit.
+
+**Autopsy Findings:**
+- Macroscopic examination revealed dilation of both cardiac ventricles, indicative of cardiac failure.
+- Histopathological analysis showed AL and lambda-type amyloid fibril deposits primarily located in the intramural coronary arteries and partially within the myocardial interstitium.
+- There was an unequal distribution of amyloid deposition in the vascular walls, with minimal deposits in the subepicardial coronary arteries and significant deposit-filled cavities in the occluded subendocardial coronary arteries.
+
+**Conclusion:**
+The patient’s clinical presentation and autopsy findings suggest a complex interplay of cardiac failure and amyloid deposition, contributing to her exertional angina and subsequent heart failure.
+
+**Recommendations:**
+Further studies on amyloid-related cardiac conditions may be warranted to enhance understanding and management of similar cases in the future.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

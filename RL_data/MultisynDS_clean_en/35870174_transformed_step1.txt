@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Severe COVID pneumonia
+
+**Clinical Course:**
+The patient presented to an outside hospital with shortness of breath, fever, and cough, subsequently diagnosed with severe COVID pneumonia. Initial treatment included Tocilizumab, Remdesivir, and intravenous Dexamethasone. On hospital day 9, the patient required intubation due to severe refractory hypoxemia. 
+
+Conventional ARDS treatments were ineffective, prompting consultation with the ECMO team. The patient was cannulated via the right femoral vein and right internal jugular vein for venovenous ECMO support. Initial echocardiography indicated mildly decreased and dilated right ventricular (RV) function. 
+
+Over the following weeks, the patient underwent multiple cycles of prone positioning and sedation management. Despite improvements in lung compliance and weaning of ECMO settings, the patient experienced self-induced lung injury and subsequent ARDS exacerbations, requiring increased ECMO support and repeat paralysis.
+
+Bronchoalveolar lavage revealed Serratia pneumonia, treated with Cefepime. The patient’s hemodynamic status was closely monitored, revealing elevated pulmonary artery pressures and central venous pressure, indicating significant pulmonary vascular resistance and RV dysfunction.
+
+On ECMO day 53, the patient underwent conversion to an oxy-RVAD using a dual-stage dual lumen cannula. Following stabilization, a new vascular access site was established, and the patient was transitioned to the oxy-RVAD. 
+
+Over the next two weeks, the patient underwent a third cycle of proning to address lung consolidation. Anticoagulation was maintained, and gradual improvements in lung compliance were noted. The oxy-RVAD settings were reduced, and the patient actively participated in physical therapy without significant complications.
+
+The oxy-RVAD was successfully weaned on ECMO day 73, and the patient transitioned to a HemoLung RAS to manage residual hypercarbia. The HemoLung device was removed after the patient was liberated from mechanical ventilation, awake, and ambulating.
+
+**Discharge Condition:**
+The patient was discharged to short-term rehabilitation on hospital day 99, in stable condition and able to participate in physical therapy.
+
+**Follow-Up:**
+- Recommended follow-up with pulmonary and rehabilitation services.
+- Monitor for any respiratory complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

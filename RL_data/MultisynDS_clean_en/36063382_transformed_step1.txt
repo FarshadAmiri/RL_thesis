@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 9 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a three-day history of fever, neck swelling, and dysphagia.
+
+**History of Present Illness:**
+The patient was previously healthy and had received appropriate immunizations until the age of two. He exhibited significant anterior neck and facial swelling and was in respiratory distress with audible stridor upon presentation at the local clinic.
+
+**Clinical Findings:**
+- Physical examination revealed extensive, tender swelling of the neck.
+- Radiographs indicated severe laryngeal narrowing.
+- Due to airway compromise, the patient was referred to the nearest hospital for immediate intubation. A white pseudomembrane was observed coating the pharynx and vocal cords, with significant edema limiting the passage of an endotracheal tube.
+
+**Hospital Course:**
+- Post-intubation chest radiograph revealed consolidation/collapse of the right upper lobe, likely due to dislodgement of the pseudomembrane and subsequent bronchial obstruction.
+- Upon arrival at the ICU, the patient was in shock (BP 88/50 mmHg, pulse 132 bpm), anuric, and hypoglycemic.
+- Laboratory tests confirmed sepsis, with elevated white cell count, C-reactive protein, and procalcitonin levels. Features of disseminated intravascular coagulopathy were noted, including anemia, red cell fragmentation, thrombocytopenia, and an elevated international normalized ratio (INR).
+- Blood chemistry indicated acute kidney injury with hyperkalemia and metabolic acidosis, alongside elevated liver enzymes.
+
+**Management:**
+- Resuscitation efforts included intravenous fluids, inotropes, blood products, and initiation of cephalosporin antibiotics. Diphtheria antitoxin was not immediately available.
+- Plans for tracheostomy and dialysis were made.
+- Unfortunately, the patient developed ventricular tachycardia, which progressed to ventricular fibrillation shortly after ICU admission. Attempts at defibrillation and cardiopulmonary resuscitation were unsuccessful.
+
+**Post-Mortem Findings:**
+- Multi-organ involvement consistent with fulminant systemic diphtheria was confirmed.
+- Notable findings included:
+  - Bull neck with significant oropharyngeal soft tissue edema.
+  - Inflammatory cell infiltrate, necrosis, pseudomembrane formation, and bacterial colonies in the tonsils, pharynx, pharyngeal lymph nodes, and epiglottis.
+  - Myocarditis with myocytolysis and lipid accumulation in the heart.
+  - Renal changes consistent with acute tubular necrosis.
+  - Cutaneous ulceration in the foot revealed superficial exudate, confirmed to be toxin-producing Corynebacterium diphtheriae.
+
+**Microbiological Findings:**
+- Tonsils and skin ulcer cultures confirmed C. diphtheriae, biotype mitis, toxin-producing.
+
+**Conclusion:**
+The patient succumbed to complications arising from systemic diphtheria, despite aggressive resuscitation efforts. 
+
+**Recommendations:**
+- Continued surveillance and vaccination efforts for diphtheria in the community are crucial to prevent similar cases.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

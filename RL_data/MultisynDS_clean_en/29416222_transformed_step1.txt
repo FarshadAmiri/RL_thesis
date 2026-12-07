@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: A.P.
+- Gender: Female
+- Date of Birth: 1979
+
+**Diagnosis:**
+- Dilated Cardiomyopathy
+
+**History of Present Illness:**
+The patient was diagnosed with dilated cardiomyopathy in 1996, initially presenting with tonsillitis and possible myocarditis, leading to significant heart failure symptoms. Upon hospitalization, the left ventricular ejection fraction (LVEF) was recorded at 10%, indicating severe congestive heart failure. The patient underwent a prolonged hospitalization of 10 months and 9 days, receiving standard therapy for critically ill patients, including oxygen support, intensive monitoring, and various medications (ACE inhibitor - ramipril, cardiotonic - digoxin, beta-blockers - metoprolol, and diuretics - furosemide and spironolactone). Heart transplantation was indicated.
+
+**Clinical Course:**
+The patient showed clinical improvement, with LVEF gradually increasing to 48-57% by age 21, entering a stabilization phase. Over the next four years, therapy remained unchanged. However, in June 2004, following an episode of low immunity, LVEF decreased to 25%, necessitating a two-month hospitalization. Upon stabilization, the patient was discharged on the same medication regimen, excluding the cardiotonic, with LVEF stabilizing at 50% by 2006.
+
+At age 27, the patient successfully completed her first pregnancy while on metoprolol. Post-pregnancy, LVEF was 40%, and treatment was adjusted to include eplerenone (25 mg) instead of spironolactone, maintaining LVEF above 45%.
+
+In late 2015, the patient became pregnant for the second time. The pregnancy progressed normally until the eighth month, when she was admitted urgently due to dyspnea and mobility issues. LVEF dropped to 18%, with a brain natriuretic peptide (BNP) level of 2600 pg/mL. Despite the risks, the decision was made to continue the pregnancy, culminating in a cesarean section at 39 weeks. The patient's condition stabilized after 20 days.
+
+**Current Medications:**
+As of October 2016, the patient’s medication regimen was updated to include:
+- Ramipril (2.5 mg, morning)
+- Metoprolol (47.5 mg, morning)
+- Spironolactone (50 mg, once daily)
+- Ivabradine (5 mg, twice daily)
+- Torasemide (5 mg, once daily)
+
+A LifeVest Defibrillator was utilized from December 6, 2016, to February 27, 2017. Upon removal, LVEF was assessed at 44%. The patient continued with a modified medication regimen:
+- Ramipril (1.25 mg)
+- Metoprolol (23.75 mg)
+- Torasemide (5 mg)
+- Spironolactone (25 mg)
+- Ivabradine (7.5 mg, twice daily)
+- Potassium supplements
+
+**Echocardiographic Findings:**
+In March 2017, echocardiography revealed left ventricular dilation with moderately reduced function and hypokinesia, LVEF at 44%, and insignificant pericardial effusion. Doppler sonography indicated slight mitral valve insufficiency with a dilated annulus.
+
+**Recommendations:**
+- No indication for implantable cardioverter defibrillator (ICD) at this time.
+- Continue conservative management and medication therapy.
+- Regular follow-ups for weight management, renal function, and electrolyte monitoring.
+- The patient is currently managed under the diagnosis of dilated cardiomyopathy and NYHA stage II heart failure, with no indication for prophylactic ICD implantation.
+
+**Discharge Condition:**
+Stable, with ongoing outpatient management planned.

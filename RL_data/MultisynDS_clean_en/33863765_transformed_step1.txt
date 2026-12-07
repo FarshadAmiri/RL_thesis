@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 77 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with worsening shortness of breath, weakness, and fatigue.
+
+**History of Present Illness:**
+The patient has a history of severe aortic stenosis (AS) and was awaiting elective surgical aortic valve replacement (SAVR). He experienced worsening dyspnoea over the past 7 weeks, with a decline in exercise tolerance, progressing from New York Heart Association (NYHA) class II to IV. He had minimal oral intake prior to admission and was treated for a presumed lower respiratory tract infection with coamoxiclav without symptom improvement.
+
+**Past Medical History:**
+- Severe aortic stenosis (under surveillance for 12 years)
+- Stage 1 prostate cancer (under surveillance)
+- Osteoporosis
+- Pernicious anaemia
+- Lumbar spinal stenosis
+
+**Social History:**
+- Non-smoker
+- Alcohol intake: 7 units/week
+- Lives with partner, independent in activities of daily living
+
+**Vital Signs on Admission:**
+- Heart Rate: 105 bpm (sinus tachycardia)
+- Blood Pressure: [Blood Pressure]
+- Other vital signs: Within normal limits
+
+**Physical Examination:**
+- Fine bibasal end-inspiratory crackles
+- Elevated jugular venous pressure (JVP)
+- Bipedal oedema to shins
+- Loud ejection systolic murmur over aortic area
+
+**Investigations:**
+- Echocardiogram: Severe low flow/low gradient AS
+- Laboratory results: 
+  - Troponin: 181 ng/L
+  - NT-proBNP: 26,323 ng/L
+  - Sodium: 116 mmol/L
+  - Creatinine: [Creatinine Level]
+  - Other biochemistry: Within normal limits
+
+**Diagnosis:**
+1. Severe bicuspid aortic stenosis with cardiogenic shock
+2. Cardiorenal syndrome
+
+**Hospital Course:**
+The patient underwent diuresis with intravenous furosemide and was monitored closely. He developed atrial fibrillation requiring transfer to the coronary care unit for intravenous amiodarone. Despite treatment, his clinical status deteriorated, leading to the decision to perform an emergency transcatheter aortic valve implantation (eTAVI) after discussions with the patient and family regarding the risks involved.
+
+**Procedure:**
+- eTAVI was performed under general anaesthesia with transeoesophageal echocardiogram guidance. A 34 mm Core Valve Evolut Pro was successfully deployed. The procedure was well-tolerated with no significant complications.
+
+**Post-Procedure Outcome:**
+The patient showed improvement in left ventricular ejection fraction (LVEF) from 20% to 30% post-eTAVI. He was monitored in the cardiac care unit and showed normalization of blood pressure and improvement in renal function over the course of admission. He underwent haemodialysis on days 7, 8, and 11.
+
+**Discharge Condition:**
+The patient was discharged after a 21-day admission, having returned to baseline function. His discharge echocardiogram revealed an EF of 40% with a mild paravalvular leak. He is currently living independently at home and is scheduled for outpatient rehabilitation.
+
+**Follow-Up:**
+- Outpatient follow-up with cardiology in [time frame]
+- Continue monitoring renal function and cardiac status
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

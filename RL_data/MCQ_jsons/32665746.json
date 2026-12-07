@@ -1,0 +1,111 @@
+{
+  "document_id": "32665746",
+  "source_text_file": "32665746_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Enoxaparin",
+      "Furosemide",
+      "Potassium supplementation",
+      "Amiodarone infusion",
+      "Magnesium sulfate",
+      "bisoprolol",
+      "Warfarin",
+      "Ramipril/Amlodipine",
+      "Eplerenone",
+      "Bisoprolol"
+    ],
+    "prescribed_cuis": [
+      "C0206460",
+      "C0016860",
+      "C0304475",
+      "C0024480",
+      "C0053799",
+      "C0043031",
+      "C3652715",
+      "C0961485"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0235480",
+      "C0748243",
+      "C0264714",
+      "C0745114",
+      "C0020538",
+      "C0232197",
+      "C5574657",
+      "C0403447",
+      "C0020621",
+      "C0342579"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Enoxaparin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "hypokalemia": "a lower-than-normal level of potassium in the blood",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "hypertension": "high blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Enoxaparin",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "Enoxaparin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

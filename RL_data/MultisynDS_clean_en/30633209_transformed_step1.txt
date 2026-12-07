@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 41 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Left ventricular thrombus, atrial fibrillation, embolic stroke
+
+**History of Present Illness:**
+The patient was previously in good health but presented with progressive exertional dyspnea. He was initially evaluated at a local outpatient department and subsequently transferred to our facility due to the discovery of a left ventricular (LV) thrombus on transthoracic echocardiogram.
+
+**Hospital Course:**
+Upon admission, a transthoracic echocardiogram revealed global hypokinesis of the LV with an ejection fraction (EF) of 28%, dilated LV size, and a pedunculated apical thrombus measuring 1.75 × 1.68 cm. A coronary angiogram was performed to exclude ischemic cardiomyopathy, which showed no significant obstructive lesions. The patient was discharged on warfarin 3.75 mg/day for atrial fibrillation and LV thrombus management.
+
+One month post-discharge, the patient experienced sudden onset of right-hand clumsiness and expressive aphasia, accompanied by blurred vision in the right eye and drooling from the right mouth angle. He was promptly evaluated in the emergency department, where laboratory tests revealed a supratherapeutic prothrombin time and an international normalized ratio (INR) of 7.64. His neurological symptoms resolved within 24 hours; however, brain magnetic resonance imaging (MRI) indicated multiple acute infarctions in the bilateral frontal lobes, left parietal lobe, and bilateral central semiovale, consistent with an embolic stroke. A transthoracic echocardiogram performed on the same day confirmed the presence of LV thrombus measuring 1.27 × 0.90 cm.
+
+Given the acute infarction despite elevated INR levels, warfarin was discontinued, and the patient was transitioned to edoxaban (60 mg/day) once the INR decreased to below 2.
+
+**Follow-Up:**
+Remarkably, follow-up echocardiography after 23 days of edoxaban therapy demonstrated complete resolution of the LV thrombus. The patient tolerated edoxaban well and has not experienced any recurrent strokes over the subsequent 6 months.
+
+**Medications at Discharge:**
+- Edoxaban 60 mg/day
+
+**Follow-Up Instructions:**
+- Continue edoxaban as prescribed.
+- Schedule follow-up appointments for monitoring INR and echocardiography.
+- Report any new neurological symptoms immediately.
+
+**Conclusion:**
+The patient is stable at the time of discharge and has shown significant improvement in cardiac and neurological status. 
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

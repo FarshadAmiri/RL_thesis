@@ -1,0 +1,110 @@
+{
+  "document_id": "33190387",
+  "source_text_file": "33190387_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "hydroxychloroquine",
+      "methylprednisolone",
+      "intravenous immunoglobulin",
+      "antibiotics"
+    ],
+    "prescribed_cuis": [
+      "C0020336",
+      "C0025815",
+      "C0085297",
+      "C0003232"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0027497",
+      "C0042963",
+      "C1532281",
+      "C0277925",
+      "C0009676",
+      "C0034063",
+      "C2887484",
+      "C0013687",
+      "C0005779",
+      "C0035410",
+      "C0039239",
+      "C3665444",
+      "C3163633",
+      "C5979967",
+      "C2609414",
+      "C0440752",
+      "C0027540",
+      "C0009566",
+      "C0018801"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take hydroxychloroquine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take methylprednisolone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "nausea": "feeling sick to the stomach",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "necrosis": "death of tissue cells",
+    "pulmonary edema": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "hydroxychloroquine",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "hydroxychloroquine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

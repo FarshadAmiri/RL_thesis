@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 60s
+- Gender: Male
+
+**Date of Admission:** [Insert Admission Date]  
+**Date of Discharge:** [Insert Discharge Date]  
+**Attending Physician:** [Insert Physician Name]  
+**Diagnosis:** Ruptured Right Isolated Common Iliac Artery Aneurysm (CIAA) with Inferior Vena Cava (IVC) Fistula
+
+**History of Present Illness:**
+The patient presented with lower back pain following weight lifting one month prior to admission. Over the last ten days, he experienced worsening bilateral lower extremity edema and episodes of paroxysmal dyspnea.
+
+**Physical Examination Findings:**
+- Pulsating masses palpated in the lower abdomen.
+- Rales auscultated in bilateral lower lung fields.
+- Ejection vascular murmurs detected above the navel and in the right lower abdominal region.
+
+**Diagnostic Imaging:**
+Computed Tomography Angiography (CTA) revealed a ruptured right isolated CIAA measuring 70 x 120 mm with a fistula orifice size of approximately 17 mm into the IVC.
+
+**Surgical Intervention:**
+The patient underwent Endovascular Aneurysm Repair (EVAR) of the CIAA and fistula under general anesthesia. 
+
+**Postoperative Course:**
+The patient recovered well post-surgery and experienced an uneventful recovery. At the 12-month follow-up, he demonstrated normal cardiac function and continued to do well.
+
+**Discussion:**
+CIAA-IVC fistula is an extremely rare condition associated with a high mortality rate. Clinical manifestations can vary significantly. Surgical intervention remains the most effective treatment option. Retrospective studies indicate surgical mortality rates for this condition range from 25% to 60%, with increased risks linked to massive intraoperative blood loss, cardiac decompensation during aortic cross-clamping, and pulmonary embolism. Recent advancements in EVAR have made it a preferred minimally invasive treatment option, leading to shorter hospital stays and quicker recovery times.
+
+**Follow-Up Care:**
+The patient is advised to continue regular follow-up appointments to monitor his condition and cardiac health.
+
+**Instructions for Home Care:**
+- Monitor for any signs of complications such as increased pain, swelling, or respiratory issues.
+- Maintain a healthy lifestyle, including regular follow-up with healthcare providers.
+
+**Signature:**  
+[Insert Physician Name]  
+[Insert Title]  
+[Insert Contact Information]

@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 28 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted for evaluation of chronic kidney disease and associated complications.
+
+**Clinical History:**
+The patient initially presented to the emergency room with abdominal pain, where a serum creatinine level of 1.7 mg/dl was noted. An unremarkable past medical history and abdominal ultrasound led to a referral to a Nephrologist due to reduced eGFR and proteinuria (300 mg/24 h).
+
+Subsequently, the patient was admitted to another hospital for abdominal pain and dyspnea, where he was found to have elevated troponin levels (54 ng/ml) and transaminases (GOT 50 U/L; GPT 125 U/L). Cardiac ultrasound revealed severe left ventricular dysfunction with right heart failure. The patient was treated in the coronary intensive care unit, where acute myocarditis was ruled out.
+
+Further imaging studies, including abdominal ultrasound and chest CT, showed pleural effusions and atelectasis. After 11 days, the patient was discharged on diuretics, a beta-blocker, aspirin, and an ACE inhibitor, with a diagnosis of dilated cardiomyopathy and severe left ventricular dysfunction.
+
+The patient was later admitted to the Nephrology Unit for evaluation of chronic kidney disease. Upon admission, he was stable with a blood pressure of 110/60 mmHg and a heart rate of 56 bpm. Laboratory tests indicated increased serum creatinine (1.87 mg/dl), eGFR (48 ml/min/1.73 m²), and hypercalcemia (serum calcium 11.5 mg/dl).
+
+**Investigations:**
+- Thyroid hormones, calcitonin, vitamin D, serum ACE, and urinary excretion rates were normal.
+- PTH was <3 pg/ml.
+- Serum protein electrophoresis and imaging studies ruled out multiple myeloma.
+- A renal biopsy was performed, revealing granulomatous interstitial nephritis due to sarcoidosis.
+
+**Treatment:**
+Following the biopsy, the patient experienced an increase in serum creatinine (3.5 mg/dl) and serum calcium (13.3 mg/dl), necessitating hospitalization. He was treated with pulse methylprednisolone (250 mg/day for three days) followed by a maintenance dose of prednisone (50 mg/day). 
+
+**Outcome:**
+The patient's renal function improved significantly, with serum creatinine normalizing to 1.1 mg/dl and eGFR to 91 ml/min/1.73 m². Cardiac function also improved over two years, with ejection fraction increasing to 49%. Diuretic and cardiologic therapy were reduced, and the steroid dose was tapered to 5 mg/day before discontinuation.
+
+**Discharge Medications:**
+- Furosemide 25 mg/day
+- Beta-blocker (dose as per current regimen)
+- [Other medications as necessary]
+
+**Follow-Up:**
+The patient is advised to continue follow-up with both the Nephrology and Cardiology units to monitor renal and cardiac function.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

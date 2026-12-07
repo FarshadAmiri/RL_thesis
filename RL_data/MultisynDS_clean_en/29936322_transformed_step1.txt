@@ -1,0 +1,76 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 47 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with cognitive deterioration over the past 4 years and an inability to perform activities of daily living.
+
+**History of Present Illness:**
+The patient has a personal history of plaque psoriasis, personality disorders, and brain atrophy. A previous CT scan indicated enlargement of subarachnoid spaces, cerebral atrophy, and extensive leukoencephalopathy. 
+
+**Family History:**
+Unremarkable.
+
+**Clinical Examination:**
+- Slight abdominal sensitivity in the right lower quadrant.
+
+**Laboratory Findings:**
+- Complete Blood Count: 
+  - Leukopenia: 2500 cells/μL
+  - Hemoglobin: 7.4 g/dL
+  - Thrombocytopenia: 129,000 cells/μL
+- Inflammatory Markers: 
+  - ESR: 88 mm/hr
+  - CRP: 2.6 mg/L
+- D-dimer: 5097 ng/mL
+- Positive anticardiolipin antibodies (IgM and IgG)
+- High lupus anticoagulant ratio
+- Thrombophilia test: Negative
+
+**Imaging Studies:**
+- ECG: Normal
+- Chest X-ray: Normal
+- MRI of the Brain: Multiple chronic ischemic changes, extensive leukoencephalopathy, and cerebral atrophy.
+- CT of the Abdomen: Hepatomegaly, splenomegaly, and dilatation of splenic and portal veins.
+
+**Treatment During Admission:**
+- Four units of packed red blood cells were transfused.
+- Patient was discharged afebrile after a complete workup.
+
+**Follow-Up Visit:**
+The patient returned to the Hematology Outpatient clinic one month later with:
+- Pancytopenia: Hemoglobin 8.3 g/dL, leukocyte count 3230 cells/μL, platelet count 13,000 cells/μL.
+- ESR: 96 mm/hr.
+- Developed livedo reticularis.
+- Reported fever (39 °C) and shortness of breath; bilateral crackles noted on auscultation.
+
+**Further Investigations:**
+- Urgent TTE: Bicuspid aortic valve with an echo-dense mass (17 × 10 mm) causing severe aortic valve regurgitation and mildly reduced left ventricle systolic function.
+- Transesophageal echocardiogram confirmed severe aortic valve regurgitation.
+- High titers of anticardiolipin antibodies (IgG: 51 U/mL, IgM: 20.5 U/mL) consistent with Antiphospholipid Syndrome (APS).
+
+**Management:**
+- Initiated IV diuretics for new-onset heart failure with clinical improvement.
+- Cardiac surgical review deemed the patient temporarily inoperable due to malignant hematology profile.
+- Administered IV methylprednisolone (1 g/day for 3 days) followed by IVIG (2 g/kg for 5 days).
+- Second course of methylprednisolone and IVIG two weeks later.
+- Rituximab (375 mg/m²) administered as an IV infusion.
+
+**Complications:**
+One week post-rituximab, the patient developed a hospital-acquired lower respiratory tract infection leading to significant respiratory function deterioration.
+
+**Outcome:**
+The patient was transferred to the Intensive Care Unit (ICU) and unfortunately passed away shortly after.
+
+**Recommendations:**
+- Continued monitoring for patients with similar profiles.
+- Consideration for early intervention in cases of severe aortic regurgitation and hematological abnormalities.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

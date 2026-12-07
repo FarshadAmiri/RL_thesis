@@ -1,0 +1,124 @@
+{
+  "document_id": "30103814",
+  "source_text_file": "30103814_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "captopril",
+      "atorvastatin",
+      "aspirin",
+      "bisoprolol",
+      "furosemide",
+      "diuretics",
+      "glyceryl trinitrate",
+      "Captopril",
+      "Atorvastatin",
+      "Aspirin",
+      "Bisoprolol",
+      "Furosemide",
+      "Oseltamivir"
+    ],
+    "prescribed_cuis": [
+      "C0006938",
+      "C0286651",
+      "C0004057",
+      "C0053799",
+      "C0016860",
+      "C0012798",
+      "C0017887",
+      "C0874161"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013604",
+      "C1276061",
+      "C4255010",
+      "C2004489",
+      "C0036980",
+      "C2169544",
+      "C0020538",
+      "C1510446",
+      "C0018802",
+      "C0277854",
+      "C3830162",
+      "C0857342",
+      "C1707737",
+      "C2220023",
+      "C0032285",
+      "C0034063",
+      "C0018801",
+      "C3551535",
+      "C3266753",
+      "C0856238"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take captopril exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take atorvastatin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new onset dyspnea as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "hypertension": "high blood pressure",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "captopril",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "captopril was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "New onset dyspnea",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "New onset dyspnea can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

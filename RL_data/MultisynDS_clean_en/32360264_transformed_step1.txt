@@ -1,0 +1,30 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Patient 1: Male, 74 years old
+- Patient 2: Male, 83 years old
+
+**Procedure:**
+Both patients underwent successful implantation of the Tricento transcatheter heart valve in 2019 for the treatment of severe tricuspid regurgitation. The procedure was uneventful.
+
+**Pre-Discharge Evaluation:**
+- **Imaging Studies:** Pre-discharge 4-dimensional magnetic resonance imaging (MRI) and echocardiography confirmed normal function of the Tricento transcatheter heart valve system.
+
+**Post-Discharge Follow-Up:**
+Within three months post-implantation, both patients exhibited recurrent signs of right heart failure, despite the adequate functioning of the Tricento valve. Echocardiography indicated that the valvular function of the Tricento outlet remained intact. However, follow-up 4-dimensional MRI scans revealed significant findings:
+
+- **New-Onset Findings:** There was nearly complete systolic compression of the stent graft at the level of the right atrium, which was not present in pre-discharge imaging.
+
+**Imaging Results:**
+- MRI scans displayed horizontal and longitudinal planes showing the new systolic compression of the Tricento transcatheter heart valve stent graft after three months.
+
+**Discussion:**
+The observed decrease in the radial force of the stent graft appears insufficient to maintain full expansion during systole. Additionally, the combination of the anchored covered stent and persistent regurgitation from the native tricuspid valve has led to functional ventricularization of the right atrium, reducing its capacity for venous pooling. This condition significantly diminishes the autoregulatory capabilities of the right ventricular and venous systems, making them susceptible to changes in volume load.
+
+The combination of systolic compression, stent squeezing, and resultant systemic backflow may contribute to the recurrent episodes of right heart failure. Furthermore, the diminished stability of the stent raises concerns regarding the potential for late stent fracture and associated adverse events.
+
+**Recommendations:**
+Given the unresolved issues surrounding stent stability and function, caution is advised for future human implantations of the Tricento transcatheter heart valve until further investigations clarify these concerns. 
+
+**Conclusion:**
+Both patients will require close monitoring and follow-up to address the ongoing issues related to right heart failure and stent function.

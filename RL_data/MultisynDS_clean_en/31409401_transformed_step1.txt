@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 9 months
+- Gender: Male
+- Ethnicity: Local Chinese
+
+**Admission Details:**
+- Date of Admission: [Date]
+- Date of Discharge: [Date]
+- Admitting Physician: [Physician's Name]
+- Admission Diagnosis: Convulsive status epilepticus secondary to acute severe brain injury with bilateral acute subdural hemorrhages, cardiogenic shock, and respiratory failure.
+
+**History of Present Illness:**
+The patient, a previously healthy 9-month-old boy, presented to the emergency department with an acute onset of generalized seizures. One week prior, he exhibited mild upper respiratory symptoms and intermittent low-grade fever. There was no history of trauma. The seizures began at his childcare center after a bath and milk feed. Emergency Medical Services (EMS) were activated, and the childcare teacher initiated chest compressions and rescue breathing prior to EMS arrival.
+
+**Emergency Department Course:**
+Upon arrival at the emergency department, the patient was assessed with vital signs indicating tachycardia (heart rate 144 bpm), hypotension (blood pressure 130/72 mmHg), and hypoxemia (SpO2 83% on bag-valve-mask ventilation). He continued to experience generalized tonic-clonic seizures, necessitating intubation and mechanical ventilation. A fluid bolus of normal saline was administered for persistent tachycardia and poor peripheral perfusion. Midazolam infusion was initiated, and the patient was transferred to the Children’s Emergency for further management.
+
+**Children’s Emergency Findings:**
+Upon arrival at the Children’s Emergency, the patient exhibited severe tachycardia (heart rate 180 bpm) and hypertension (blood pressure 191/120 mmHg). He had frequent desaturations (SpO2 80-90% on FiO2 100%) and required frequent endotracheal tube (ETT) suctioning due to frothy secretions. Neurological examination revealed hypotonia and areflexia. A CT scan of the brain indicated acute subdural hemorrhages. The patient was re-intubated with a larger cuffed ETT due to inadequate ventilation.
+
+**PICU Course:**
+On transfer to the Pediatric Intensive Care Unit (PICU), the patient continued to experience desaturation (SpO2 70-80%) despite adequate ventilation. Chest X-ray revealed bilateral pulmonary edema. The patient was treated for seizures and required inotropic support due to worsening hemodynamics. A bedside echocardiogram showed reduced left ventricular function, and the patient was started on furosemide and milrinone.
+
+Due to persistent respiratory failure and cardiogenic shock, veno-arterial extracorporeal membrane oxygenation (VA-ECMO) was initiated. The patient was successfully decannulated after 57 hours on ECMO, with significant improvement in pulmonary function and echocardiogram findings.
+
+**Investigations:**
+- CT scan: Bilateral acute subdural hemorrhages.
+- MRI brain: Bilateral subdural hematomas, mild sulcal subarachnoid hemorrhage, and diffuse brain injury.
+- Echocardiogram: Moderate to severe reduction in left ventricular systolic function.
+- Laboratory tests: Normal CK and CKMB; elevated troponin I; normal NT-ProBNP.
+
+**Differential Diagnosis:**
+- Acute viral myocarditis
+- Takotsubo cardiomyopathy
+- Possible underlying bleeding diathesis or non-accidental injury
+
+**Final Diagnosis:**
+The patient was diagnosed with convulsive status epilepticus due to acute severe brain injury, cardiogenic shock with pulmonary edema, and respiratory failure.
+
+**Discharge Condition:**
+The patient has shown significant clinical improvement and is stable for discharge. Follow-up appointments with pediatric neurology and cardiology are recommended.
+
+**Follow-Up Instructions:**
+- Monitor for any signs of seizures or respiratory distress.
+- Schedule follow-up appointments with pediatric specialists.
+- Ensure adherence to prescribed medications.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

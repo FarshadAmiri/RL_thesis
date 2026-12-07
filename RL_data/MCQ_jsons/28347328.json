@@ -1,0 +1,94 @@
+{
+  "document_id": "28347328",
+  "source_text_file": "28347328_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "warfarin"
+    ],
+    "prescribed_cuis": [
+      "C0043031"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0235710",
+      "C0700200",
+      "C0152035",
+      "C0086582",
+      "C5926966",
+      "C1261287",
+      "C0040053",
+      "C5942722",
+      "C0087086"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take warfarin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "presyncope": "feeling close to fainting",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "stenosis": "narrowing of a heart valve or blood vessel",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "syncope": "fainting or passing out",
+    "tachycardia": "a heart rate that is faster than normal"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "warfarin",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "warfarin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New or worsening chest pain or pressure",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement",
+        "Ignore new or worsening symptoms"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

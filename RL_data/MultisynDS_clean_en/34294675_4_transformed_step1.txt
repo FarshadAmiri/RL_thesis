@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 79 years
+- Gender: Female
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+
+**Chief Complaint:**  
+Shortness of breath and myalgia.
+
+**History of Present Illness:**  
+The patient is a 79-year-old woman with a significant past medical history including primary hypertension, morbid obesity, gastrointestinal bleed, and lumbar spinal disc herniation. She recently underwent laminectomy and discectomy, which was complicated by postoperative epidural hematoma and abscess. She presented to the emergency department with complaints of shortness of breath and myalgia.
+
+**Vital Signs on Admission:**  
+- Temperature: 37.1°C  
+- Blood Pressure: 159/69 mmHg  
+- Heart Rate: 74 beats per minute  
+- Respiratory Rate: 20 breaths per minute  
+- Oxygen Saturation: 98% on room air  
+
+**Physical Examination:**  
+- Cardiovascular: Regular heart rhythm  
+- Respiratory: Coarse crackles bilaterally  
+- Other systems: Unremarkable  
+
+**Laboratory Results:**  
+- White Blood Cell Count: 4.1  
+- Ferritin: 302 ng/mL  
+- BNP: 53 pg/mL  
+- CRP: 6.5 mg/dL  
+- ESR: 109 mm/h  
+- D-dimer: 1.49 mg/L (elevated, reference range 0–0.52 mg/L)  
+
+**Imaging Studies:**  
+- EKG: Sinus rhythm  
+- Chest CT (pulmonary embolism protocol): Negative for pulmonary embolism; showed patchy ground-glass opacities in both lungs.  
+
+**Additional Studies:**  
+- 4-point venous Doppler ultrasound: Evidence of right-sided basilic venous thrombosis; the patient was asymptomatic.  
+
+**Treatment Provided:**  
+- Supportive care due to history of gastrointestinal bleed and recent epidural hematoma.  
+- Treatment for SARS-CoV-2 infection with intravenous Decadron.  
+
+**Cardiac Evaluation:**  
+No echocardiogram was performed as the patient did not exhibit signs or symptoms of cardiac compromise.
+
+**Clinical Course:**  
+The patient responded well to treatment and showed improvement during her hospital stay.
+
+**Discharge Condition:**  
+Stable, with no acute issues noted at the time of discharge.
+
+**Discharge Instructions:**  
+- Follow up with primary care physician and specialists as needed.  
+- Monitor for any new symptoms, especially related to respiratory distress or bleeding.  
+- Continue prescribed medications and adhere to dietary recommendations for hypertension and obesity.
+
+**Follow-Up Appointment:**  
+[Date and time of follow-up appointment]
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,101 @@
+{
+  "document_id": "32043160_1",
+  "source_text_file": "32043160_1_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "digoxin",
+      "intravenous furosemide",
+      "Digoxin"
+    ],
+    "prescribed_cuis": [
+      "C0012265",
+      "C0016860"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0581377",
+      "C0349782",
+      "C0237125",
+      "C0018802",
+      "C2939069",
+      "C3273929",
+      "C0239019",
+      "C0018800",
+      "C0032227",
+      "C1399214",
+      "C2364172",
+      "C0553741",
+      "C0022116"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take digoxin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must follow the recommended diet to support heart recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "digoxin": "a medication that helps the heart beat more strongly and slowly",
+    "chest radiograph": "a chest x-ray picture",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "cardiomegaly": "an enlarged heart",
+    "pleural effusion": "fluid collection around the lungs",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "digoxin",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "digoxin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

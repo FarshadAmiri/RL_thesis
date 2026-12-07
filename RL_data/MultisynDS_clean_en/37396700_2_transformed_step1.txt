@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 22 years
+- Gender: Female
+- Ethnicity: African
+- Gravida/Para: 0+1
+- Gestational Age: 35 weeks
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+
+**Chief Complaint:**  
+The patient presented with difficulty in breathing, excessive productive cough, easy fatiguability, and bilateral lower limb edema.
+
+**History of Present Illness:**  
+The patient was initially admitted for intrauterine fetal demise of a twin gestation due to twin-to-twin transfusion syndrome at 35 weeks of gestation. Induction of labor was performed, and she was discharged in good health. Eleven days post-discharge, she returned to the emergency department with severe respiratory distress (NYHA class IV), paroxysmal nocturnal dyspnea, and palpitations.
+
+**Past Medical History:**  
+Non-contributory, with complications during the recent pregnancy.
+
+**Physical Examination on Admission:**  
+- Vital Signs:  
+  - Blood Pressure: 149/78 mm Hg  
+  - Heart Rate: 118 beats per minute  
+  - Respiratory Rate: 30 breaths per minute  
+  - Oxygen Saturation: 80% on room air, 89% on 2 L/min of oxygen  
+- General: Obvious respiratory distress  
+- Cardiovascular: Jugular venous distention, systolic murmur  
+- Respiratory: Bilateral fine crepitations  
+- Extremities: Bilateral lower limb pitting edema  
+
+**Laboratory Investigations:**  
+- Hematological levels: Normal  
+- COVID-19 test: Negative  
+- D-dimer levels: Within range  
+
+**Imaging and Studies:**  
+- Chest X-ray: [Results]  
+- Electrocardiogram: [Results]  
+- Echocardiogram: Ejection fraction of 17.1%  
+- Computed Tomography Pulmonary Angiogram: [Results]  
+
+**Diagnosis:**  
+New-onset Peripartum Cardiomyopathy (PPCM) in cardiac failure.
+
+**Treatment During Admission:**  
+The patient was started on medications as summarized in Table 3.
+
+**Clinical Course:**  
+The patient showed significant clinical improvement by day four of admission and was deemed stable for discharge.
+
+**Discharge Condition:**  
+The patient was discharged in good health with no complications reported to date.
+
+**Follow-Up:**  
+The patient remains well and is advised to follow up with her healthcare provider as needed.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

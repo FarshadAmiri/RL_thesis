@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 84 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnea and edema.
+
+**History of Present Illness:**
+The patient has a significant medical history, including a Stanford type A aortic dissection at age 81, for which she underwent hemiarch replacement. She subsequently had two endovascular aortic repair procedures for thoracic aortic aneurysm, the last occurring five months prior to this admission. Two months before this hospitalization, she experienced fluid overload, leading to a weight reduction from 46 kg to 35 kg via diuretics, but her serum creatinine increased from 1.15 to 1.90 mg/dL, with significant proteinuria (3.24 g/day). She was referred for further evaluation of kidney failure and proteinuria.
+
+**Hospital Course:**
+- **Day 5:** Developed atrial fibrillation with tachycardia, resulting in congestive heart failure. Echocardiography indicated a left-ventricular ejection fraction (LVEF) of 30%, severe mitral regurgitation (MR), and other concerning hemodynamic parameters. Treatment involved non-invasive positive pressure ventilation and intravenous furosemide.
+- **Day 14:** A kidney biopsy was performed, revealing segmental sclerosis and double contour of the glomerular basement membrane, leading to a diagnosis of secondary focal segmental glomerular sclerosis.
+- **Re-hospitalization:** Approximately two months post-discharge, she was re-hospitalized for refractory congestive heart failure and severe kidney deterioration. At admission, her weight was 38.7 kg, with significant renal dysfunction (creatinine 4.21 mg/dL) and elevated BNP (2416 pg/ml). Imaging showed bilateral pleural effusion.
+- **Treatment Initiation:** Intravenous furosemide and human atrial natriuretic peptide were initiated, followed by hemodialysis on day 3. Peritoneal dialysis (PD) was started on day 12 after catheter implantation.
+- **Day 30:** Experienced recurrent atrial fibrillation and congestive heart failure; treated with amiodarone and continuous renal replacement therapy (CRRT). Weight decreased to 26 kg.
+- **Day 35:** Continuous cycling PD (CCPD) was initiated. Combination therapy with PD and hemodialysis was started on day 44.
+- **Day 60:** The patient was discharged after achieving stable volume status and improved renal function.
+
+**Post-Discharge Course:**
+After discharge, the patient’s glucose concentration in PD was adjusted due to temporary loss of appetite. Her weight gradually increased from 26 kg to 31 kg, and her BNP levels stabilized around 100-200 pg/ml. There were no episodes of congestive heart failure or encapsulating peritoneal sclerosis (EPS) symptoms noted for approximately 20 months following the initiation of PD. The patient’s family was able to manage PD with breaks every four days.
+
+**Follow-Up:**
+The patient is advised to follow up with her nephrologist and cardiologist regularly to monitor her renal function and cardiac status.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

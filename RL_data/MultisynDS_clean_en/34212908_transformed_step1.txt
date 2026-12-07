@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Date of Birth:** [Patient DOB]
+- **Date of Admission:** 25th August 2020
+- **Date of Discharge:** [Discharge Date]
+- **Attending Physician:** [Physician Name]
+
+**Clinical History:**
+The patient presented with a clinical history beginning on 15th August 2020, characterized by vomiting and coughing. A pediatrician noted right basal hypophonesis upon chest auscultation and subsequently ordered a chest radiograph, suspecting right basal pleuropneumonia. Antibiotic therapy was initiated; however, due to radiographic evidence of an enlarged cardiac silhouette, the patient was transferred to the Pediatric Emergency Department (PED) of another hospital. 
+
+At that facility, the following evaluations were conducted:
+- Blood tests indicated a slight increase in inflammatory markers.
+- COVID-19 nasopharyngeal swab and serological tests returned negative.
+- An echocardiogram revealed severe aortic and mitral steno-insufficiency with a pulmonary artery pressure (PAP) of at least 75 mmHg and significant dilation of the left cardiac cavities.
+
+Given the complexity of the clinical situation, the patient was transferred to our PED on 25th August 2020 with a diagnosis of “right basal pleuropneumonia with newly identified heart disease characterized by severe aortic and mitral steno-insufficiency.”
+
+**Clinical Evaluation:**
+Upon evaluation in our PED, the patient exhibited good cardiovascular and oxygenation compensation. Lung ultrasound (LUS) was performed concurrently with the clinical assessment. Contrary to expectations based on prior evaluations, LUS findings did not indicate an inflammatory process but rather suggested moderate pulmonary imbibition or an early cardiogenic pulmonary edema pattern. The subpleural consolidation observed on chest X-ray exhibited characteristics of atelectasis rather than inflammatory consolidation, and the pleural effusion appeared to be of cardiogenic origin.
+
+During the LUS, further history revealed that the patient had experienced an episode of arthritis in the ankle and knee joints four years prior, which was treated with betamethasone but without further diagnostic evaluation, resulting in reduced exercise capacity.
+
+**Diagnosis:**
+Based on the comprehensive clinical history, LUS findings, and additional evaluations, the diagnostic hypothesis shifted towards undiagnosed and untreated Rheumatic Heart Disease, leading to severe valvulopathy and initial cardiac decompensation with pulmonary sub edema.
+
+Additional findings included:
+- Prolonged PR interval
+- Elevated pro-BNP level (12335 pg/mL), indicating volumetric overload of the left heart compatible with pulmonary imbibition
+- High Antistreptolysin O (ASO) titer
+
+These findings collectively supported the diagnosis of rheumatic disease in accordance with the Jones criteria.
+
+**Plan:**
+- Continue monitoring and management of cardiac function.
+- Initiate appropriate treatment for rheumatic heart disease.
+- Schedule follow-up appointments for ongoing evaluation and management.
+
+**Instructions for Follow-Up:**
+- The patient should be monitored closely for any signs of cardiac decompensation or further pulmonary issues.
+- Regular follow-up with a pediatric cardiologist is recommended.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Female
+- Parity: G2P2
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Progressive dyspnea, orthopnea, and generalized edema following vaginal delivery.
+
+**Clinical History:**
+The patient had an uneventful pregnancy. Three days post-vaginal delivery, she presented with symptoms of progressive dyspnea, orthopnea, and generalized edema. 
+
+**Clinical Examination:**
+Upon examination, the patient exhibited signs consistent with heart failure.
+
+**Investigations:**
+- **ECG:** Sinus tachycardia, ventricular extrasystoles, and inverted T waves in precordial leads.
+- **Echocardiography:** Findings indicated dilated cardiomyopathy with:
+  - Left ventricular end diastolic dimension: 61 mm
+  - Global hypokinesia
+  - Severe left ventricular systolic dysfunction (ejection fraction: 21%)
+  - Elevated left ventricular filling pressure
+  - Mild mitral insufficiency
+  - No left ventricular thrombus observed.
+- **Coronary Angiogram:** Normal coronary arteries.
+- **Laboratory Investigations:**
+  - Hemoglobin: 10.3 g/dl (anemia)
+  - Renal function tests: Normal
+  - Troponin: Normal
+  - Thyroid hormone profile: Normal
+  - Viral serologies (HIV, Hepatitis B, C, Syphilis): Negative
+
+**Treatment:**
+The patient was treated with:
+- Injectable diuretics
+- Angiotensin-converting enzyme (ACE) inhibitor
+- Low-dose beta-blockers
+
+**Discharge Condition:**
+The patient was discharged home 8 days after admission. 
+
+**Follow-up:**
+At a follow-up appointment three months post-discharge, the patient remains asymptomatic. Echocardiography revealed an improvement in left ventricular ejection fraction (LVEF) to 55%.
+
+**Recommendations:**
+- Continue monitoring cardiac function
+- Follow-up with cardiology as needed
+- Maintain adherence to prescribed medications
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

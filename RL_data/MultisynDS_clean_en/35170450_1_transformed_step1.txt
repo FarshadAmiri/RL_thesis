@@ -1,0 +1,80 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 34 years
+- Gender: Male
+- Occupation: Mason
+- Date of Admission: January 22, 2018
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaints:**
+- Dyspnea on exertion
+- Diurnal bilateral leg swelling for 9 months
+- Recurrent palpitations
+- Orthopnea
+- Productive cough with frothy sputum
+
+**Medical History:**
+- No known history of hypertension or diabetes.
+- No family history of similar illnesses.
+- 13-year history of myopia.
+- Participated in acrobatics during school due to flexible joints.
+
+**Physical Examination:**
+- Mild tachypnea observed.
+- Features consistent with Marfan Syndrome: high arched palate, crowded dentition, and Muller's signs.
+- Cardiovascular examination revealed:
+  - Collapsing radial pulse at 78 bpm.
+  - Blood pressure: 110/70 mmHg (right arm, sitting position).
+  - Corrigan sign present.
+  - Displaced apex beat to the 6th left intercostal space, anterior axillary line, with heaving.
+  - Heart sounds: 1st, 2nd, and 4th heart sounds audible.
+  - Grade 2/6 early diastolic murmur at the 3rd left intercostal space.
+  - Grade 2/6 apical pan-systolic murmur noted.
+- Musculoskeletal assessment:
+  - Height: 180 cm
+  - Arm span to height ratio: 1:1
+  - Upper to lower segment ratio: 0.79
+  - Thoraco-lumbar scoliosis, long slender fingers and toes, positive wrist and thumb sign (Steinberg sign), hyper-extension of elbows, fingers, knees, excessive trunk flexion, pes planus, and valgus deformity.
+- Ocular examination:
+  - Bilateral superior temporal lens subluxation.
+  - Bilateral immature cataracts.
+  - Myopia.
+- Chest examination:
+  - Vesicular breath sounds with fine bibasal crepitations.
+  - Other systems unremarkable.
+
+**Diagnosis:**
+- Biventricular failure secondary to severe aortic regurgitation in the context of Marfan Syndrome and aortic aneurysm.
+
+**Investigations:**
+- ECG: Normal sinus rhythm, heart rate 78 bpm, P-mitrale, left axis deviation, inferior myocardial strain, left ventricular hypertrophy.
+- Trans-thoracic echocardiogram: 
+  - Grossly dilated aortic root (80 mm), Aortic Z-score: 16.81.
+  - Severe aortic regurgitation (pressure half-time 328 ms).
+  - Dilated left ventricle (LVIDd: 91 mm, LVIDs: 79 mm).
+  - Left ventricular ejection fraction: 30%.
+  - Mild mitral regurgitation and tricuspid regurgitation (RVSP 40 mmHg).
+  - Left ventricular diastolic dysfunction.
+
+**Surgical Intervention:**
+- Open heart surgery with Bentall procedure performed.
+
+**Post-operative Condition:**
+- Satisfactory recovery noted.
+
+**Discharge Medications:**
+- Spironolactone 25 mg once daily (OD)
+- Frusemide 40 mg OD
+- Losartan 12.5 mg OD
+- Bisoprolol 2.5 mg OD
+- Warfarin (dose determined by INR results)
+
+**Follow-up:**
+- Patient to be followed up on an outpatient basis.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

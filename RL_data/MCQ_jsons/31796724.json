@@ -1,0 +1,114 @@
+{
+  "document_id": "31796724",
+  "source_text_file": "31796724_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Oral spironolactone",
+      "Oral bisoprolol",
+      "Intravenous levofloxacin",
+      "Furosemide",
+      "Bisoprolol",
+      "Spironolactone",
+      "Beraprost sodium",
+      "Warfarin"
+    ],
+    "prescribed_cuis": [
+      "C3215472",
+      "C3209171",
+      "C0282386",
+      "C0016860",
+      "C0053799",
+      "C0037982",
+      "C0526064",
+      "C0043031"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030193",
+      "C0008031",
+      "C0730604",
+      "C0018801",
+      "C0041296",
+      "C0155676",
+      "C0002940",
+      "C0023518",
+      "C0020625",
+      "C0520863",
+      "C5395154",
+      "C5395205",
+      "C5395247",
+      "C0087086",
+      "C1299393"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Oral spironolactone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Oral bisoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Oral spironolactone",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "Oral spironolactone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "New or worsening chest pain or pressure",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste",
+        "Eating only canned and processed foods",
+        "Reducing salt (sodium) in your meals"
+      ],
+      "correct_index": 3,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

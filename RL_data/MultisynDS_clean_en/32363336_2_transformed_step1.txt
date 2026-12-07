@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 26 years
+- Gravida: 3
+- Para: 1
+- Ethnicity: Latin American
+- Gestational Age: 33 weeks and 6 days
+
+**Admission Date:** March 27, 2020  
+**Discharge Date:** April 2, 2020  
+**Hospital Stay Duration:** 7 days  
+**Postoperative Day (POD):** 1
+
+**Chief Complaint:**
+The patient presented with shortness of breath, dyspnea, and decreased fetal movement.
+
+**Medical History:**
+- Previous full-term vaginal delivery
+- Polycystic ovary syndrome
+- Husband diagnosed with COVID-19
+- Current medication: Daily prenatal vitamin
+- BMI: 37 kg/m²
+
+**Initial Vital Signs:**
+- Heart Rate: 130s beats/min
+- Blood Pressure: 110s/70s mm Hg
+- Respiratory Rate: Mid-20 breaths/min
+- SpO2: 95%
+- Temperature: 99.3°F
+
+**Clinical Course:**
+Upon admission, the patient's SpO2 improved to 97% with 2-L nasal cannula. Approximately 8 hours later, her respiratory rate increased to 40 breaths/min, with a heart rate of 130 beats/min and SpO2 of 95%. Arterial blood gas (ABG) analysis revealed:
+- pH: 7.32
+- pCO2: 18 mm Hg
+- pO2: 107 mm Hg
+- HCO3: 14 mEq/L
+- Base Excess: -14 mmol/L
+
+Chest radiograph showed bilateral infiltrates. Workup for metabolic acidosis indicated an anion gap of 19, with elevated beta-hydroxybutyrate (3.61 mmol/L). Other differential diagnoses for anion gap acidosis were ruled out. A respiratory panel was negative for COVID-19, but C-reactive protein was elevated at 7.68 mg/dL. 
+
+COVID-19 testing returned positive on March 28, 2020. The patient was managed with fluid restriction, supplemental oxygen, IV ceftriaxone, and IV azithromycin. An echocardiogram indicated a moderately reduced left ventricular ejection fraction (LVEF) of 40%-45% with global hypokinesis. Despite reduced EF, cardiology did not classify her as being in acute heart failure. Metoprolol was initiated, and telemetry monitoring was established.
+
+**Surgical Intervention:**
+Due to the unknown course of COVID-19 in pregnancy and to prevent critical illness, the patient underwent a primary cesarean delivery on April 1, 2020. Postoperatively, she was stable, meeting surgical goals with improved respiratory status and SpO2 of 96% on room air. 
+
+**Complications:**
+The patient developed supraventricular tachycardia (SVT) overnight, leading to an increase in metoprolol dosage.
+
+**Isolation Precautions:**
+Both the mother and neonate are in negative pressure rooms with droplet isolation as per CDC guidelines.
+
+**Discharge Condition:**
+The patient is stable on POD 1 from cesarean delivery, with no fever >100.4°F during hospitalization.
+
+**Follow-Up:**
+- Cardiology follow-up for SVT management
+- Routine postpartum care
+
+**Recommendations:**
+- Continue monitoring for respiratory status and cardiac function
+- Adhere to isolation protocols as necessary
+
+**Prepared by:** [Your Name, Title]  
+**Date:** April 2, 2020

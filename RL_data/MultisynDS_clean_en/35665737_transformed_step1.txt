@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 92 years
+- Gender: Female
+- ASA Status: III
+
+**Admission Details:**
+- Admission Date: [Admission Date]
+- Procedure: Artificial femoral head replacement for right femoral neck fracture
+
+**Preoperative Assessment:**
+- Significant medical history: 
+  - Atrial fibrillation
+  - Coronary heart disease
+  - Heart failure
+  - Pneumonia
+  - Respiratory failure
+  - Cerebral infarction
+  - Moderate-to-severe pulmonary hypertension
+  - Severe tricuspid regurgitation (valvular disease)
+  - Hypoproteinemia
+- Laboratory Results:
+  - Brain natriuretic peptide: 5958.00 pg/ml
+  - Blood gas analysis: 
+    - Oxygen partial pressure: 52 mm Hg
+    - Blood glucose: 8.5 mmol/L
+    - Hemoglobin: 76 g/L
+- Echocardiography findings: 
+  - Severe tricuspid regurgitation
+  - Pulmonary artery hypertension (PASP: 65 mm Hg)
+  - Left atrial enlargement
+  - Right atrial enlargement
+  - Right ventricular enlargement
+- Pain Assessment: VAS scores ranged from 9 to 10 with slight movement of the injured limb.
+
+**Intraoperative Management:**
+- Monitoring: Standard monitoring with mask oxygen (5 L/min)
+- Analgesia: 
+  - Sufentanil (3 μg) administered intravenously
+  - Continuous infusion of dexmedetomidine (initially at 0.6 μg/kg for 20 minutes, then 0.1 to 0.2 mg/kg/h)
+  - Propofol administered intravenously with bispectral index maintained between 40 and 60
+- Regional Anesthesia Techniques:
+  - Ultrasound-guided iliopsoas block with 20 ml of 0.3% ropivacaine
+  - Sacral plexus block (15 ml of 0.3% ropivacaine)
+  - Thoracic 11 to 12 paravertebral block (10 ml of 0.3% ropivacaine)
+  - Lateral femoral cutaneous block (5 ml of 0.3% ropivacaine)
+- Confirmation of block efficacy: Pinprick test performed 30 minutes post-blocks; VAS score <2 during positioning.
+- Intraoperative hemodynamics: Stable; total sufentanil dosage: 10 μg.
+
+**Postoperative Course:**
+- Post-Anesthesia Care Unit: No additional analgesia required.
+- Quality of Recovery Score (QoR-15) at 24 hours: 125
+- VAS score at 48 hours: <3
+- Lower limb muscle strength on postoperative day 1: 3/5
+- Discharge Date: Postoperative day 5
+- Postoperative Complications: None observed (e.g., delirium)
+- Patient Satisfaction Score: 10/10
+
+**Ethics and Consent:**
+- Study approved by the Ethics Committee of the affiliated hospital of Qingdao University.
+- Written informed consent obtained from the patient for publication of case details.
+
+**Follow-Up:**
+- [Follow-up instructions, if applicable]
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

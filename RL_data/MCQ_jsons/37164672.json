@@ -1,0 +1,96 @@
+{
+  "document_id": "37164672",
+  "source_text_file": "37164672_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Intravenous furosemide",
+      "Intracoronary nitroglycerin"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0017887"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0392685",
+      "C0008031",
+      "C0232431",
+      "C0001975",
+      "C5397849",
+      "C0018801",
+      "C3163633",
+      "C0039239",
+      "C0700148"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Intracoronary nitroglycerin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Chest pain at rest as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "troponin": "a blood test that detects heart muscle injury",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "congestion": "buildup of fluid in body tissues or organs",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Intravenous furosemide",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "Intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Chest pain at rest",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Chest pain at rest can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

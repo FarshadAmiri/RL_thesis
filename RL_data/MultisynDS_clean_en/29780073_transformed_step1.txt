@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 24 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Hospital Stay Duration:** 27 days  
+**ICU Stay Duration:** 16 days  
+
+**Reason for Admission:**  
+The patient presented with persistent chest and back pain following an acute thoracic pain event, treated with analgesics for nearly 2 weeks. 
+
+**Imaging and Diagnosis:**  
+A computed tomography (CT) scan performed at a peripheral hospital revealed an aortic dissection (AAD) compromising the left coronary ostium. Echocardiography indicated a poor left ventricular (LV) ejection fraction, consistent with severely compromised coronary perfusion.
+
+**Surgical Intervention:**  
+The patient was transferred to our facility for surgical intervention. A staged approach was planned, anticipating the need for postoperative mechanical circulatory support.
+
+**Intraoperative Findings:**  
+During surgery, the dissected aorta and LV myocardium showed signs of a prolonged pathological process. The left coronary ostium was found collapsed but not irreversibly occluded. Antegrade cardioplegia was administered via the coronary ostia. 
+
+A supracoronary replacement of the ascending aorta was performed under deep hypothermic circulatory arrest. Due to the failure of the left coronary ostium repair, the left internal thoracic artery was grafted to the narrow left anterior descending artery. Grafting of the circumflex artery was not feasible due to its narrow caliber.
+
+**Postoperative Management:**  
+Weaning from cardiopulmonary bypass (CPB) was unsuccessful, necessitating the initiation of extracorporeal life support (ECLS) via a sidegraft sewn to the aortic prosthesis. The venous cannula was placed in the right femoral vein. The ECLS provided adequate circulatory support, and the patient remained hemodynamically stable. Neurological status was normal upon discontinuation of sedatives.
+
+Given the prolonged coronary malperfusion and significant LV damage (CK: 8816 U/L, CK-MB: 884 U/L, Troponin: 488,899 pg/ml), LVAD implantation was scheduled for the second postoperative day as a bridge to recovery/transplantation.
+
+**Second Surgical Procedure:**  
+After re-sternotomy, the arterial cannula was repositioned from the aorta to the femoral artery, transitioning the patient back to CPB. The HVAD pump was implanted, and the LVAD outflow graft was connected to the aortic prosthesis. Due to massive cardiac edema, chest closure was initially not possible, and the patient was transferred back to the ICU with a temporarily covered sternotomy wound.
+
+**Postoperative Course:**  
+Following a reduction in cardiac edema, chest closure was successfully performed 2 days later. The patient had an unremarkable recovery and was transferred to the ward after 16 days in the ICU.
+
+**Discharge Instructions:**  
+The patient was discharged to a rehabilitation facility for continued recovery and monitoring.
+
+**Follow-Up:**  
+Regular follow-up appointments are recommended to assess cardiac function and monitor the LVAD.
+
+**Prepared by:** [Your Name]  
+**Title:** [Your Title]  
+**Date:** [Date]

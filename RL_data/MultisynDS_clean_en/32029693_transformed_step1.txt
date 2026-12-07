@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 87 years
+- Weight: 45 kg
+- Height: 150 cm
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Diagnosis: Acute heart failure due to severe aortic stenosis (AS)
+- NYHA Functional Classification: Class IV
+
+**Clinical Findings:**
+- Vital Signs upon Admission:
+  - Blood Pressure: 119/59 mmHg
+  - Pulse Rate: 85 beats/min (regular)
+  - Respiratory Rate: 25 breaths/min
+  - SpO2: 95% (on 2 L/min oxygen via nasal cannula)
+  - Body Temperature: 37.3°C
+- Physical Examination: Notable dyspnea and leg edema
+- Chest X-ray: Cardiomegaly, bilateral pleural effusion, intensified pulmonary vascular markings
+- Blood Tests: Elevated BNP at 4319 pg/mL
+- Transthoracic Echocardiography (TTE): 
+  - Aortic valve area: 0.52 cm²
+  - Peak velocity: 4.93 m/s
+  - Mean pressure gradient: 64.8 mmHg
+  - Ejection fraction: 36.6%
+  - Tricuspid regurgitation peak gradient: 40 mmHg (suggestive of mild pulmonary hypertension)
+
+**Hospital Course:**
+- Initial treatment included diuretics and non-invasive positive pressure ventilation (NPPV), leading to weight reduction from 47.3 kg to 45.3 kg and stabilization of respiratory status.
+- Due to persistent low cardiac output, the patient was deemed a high-risk candidate for surgical aortic valve replacement (Society of Thoracic Surgeons score: 30.2%, Logistic-Euro score: 25.5%). Transcatheter aortic valve replacement (TAVR) was scheduled.
+- Preoperative contrast CT indicated worsened respiratory status, necessitating re-initiation of NPPV. Acute heart failure exacerbation was attributed to contrast volume load; treatment included increased dobutamine to 7 μg/kg/min and additional diuretics.
+- TAVR was performed under general anesthesia with elective ECMO support due to acute decompensated heart failure.
+
+**Surgical Procedure:**
+- Date of Procedure: [Procedure Date]
+- Anesthesia: General anesthesia was induced with fentanyl, midazolam, and rocuronium. Intra-arterial monitoring was established via left radial artery cannulation.
+- ECMO was initiated prior to balloon aortic valvuloplasty (BAV) and maintained throughout the procedure.
+- An artificial valve (SAPIEN XT® 23mm) was successfully implanted after BAV.
+- Post-operative vital signs indicated stable hemodynamics, with the need for continued dobutamine and noradrenaline support.
+
+**Postoperative Recovery:**
+- ICU Admission: Post-surgery, the patient was intubated and monitored.
+- Recovery Progress:
+  - Weaned off IABP by day 1 post-TAVR
+  - Extubated by day 2 post-surgery
+  - Weaned off catecholamines by day 14 post-surgery
+- Discharge Date: [Discharge Date]
+
+**Discharge Condition:**
+- NYHA Classification improved from Class IV to Class II; patient able to walk slowly.
+- Chest X-ray: Marked improvement in pulmonary congestion.
+- TTE at discharge:
+  - Aortic valve area: 0.97 cm²
+  - Peak velocity: 2.08 m/s
+  - Mean pressure gradient: 11 mmHg
+  - Ejection fraction: 53%
+- Follow-up: At 6 months post-discharge, the patient remained free of cardiovascular events.
+
+**Follow-Up Recommendations:**
+- Regular follow-up appointments for cardiac evaluation.
+- Monitoring for any signs of heart failure or complications.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

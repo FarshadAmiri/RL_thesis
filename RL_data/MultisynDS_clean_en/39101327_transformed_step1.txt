@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 66 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Presenting Complaint:**
+The patient was referred to the clinic due to severe malnutrition and cardiogenic shock, with a known history of Whipple disease, heart failure with cardiomyopathy, cirrhosis, chronic kidney disease, and pulmonary hypertension.
+
+**Medical History:**
+- Whipple disease diagnosed via intestinal biopsy 2 months prior to admission, treated with 4 weeks of ceftriaxone followed by oral trimethoprim-sulfamethoxazole.
+- History of heart failure, cirrhosis, chronic kidney disease, and pulmonary hypertension.
+
+**Clinical Findings:**
+Upon admission, the patient exhibited anasarca. Differential diagnoses included cardiac issues and hypoalbuminemia secondary to Whipple disease.
+
+**Investigations:**
+- Transthoracic echocardiography: Ejection fraction of 46%, severely reduced right heart function, severe aortic and mitral valve regurgitation, enlarged left ventricular chamber (diastolic dimension 57 mm, systolic dimension 44 mm).
+- Right heart catheterization: Right atrial pressure 32 mm Hg, mean pulmonary arterial pressure 55 mm Hg, pulmonary capillary wedge pressure 27 mm Hg, pulmonary vascular resistance 10 Wood units.
+- Whipple PCR in blood culture: Negative.
+- Right ventricular endomyocardial biopsy: Negative for myocardial inflammation or Whipple disease involvement.
+
+**Management:**
+- Initiated treatment with enoxaparin sodium, intravenous furosemide, dobutamine, and bumetanide.
+- Discontinued trimethoprim-sulfamethoxazole; initiated doxycycline (100 mg every 12 hours) and hydroxychloroquine (200 mg every 8 hours) for a planned duration of 6 months to 1 year.
+- Heart valve intervention was postponed until nutritional status improved and infection was adequately treated.
+
+**Surgical Intervention:**
+The patient underwent definitive surgical treatment after hemodynamic stabilization. Intraoperative findings included postinflammatory changes in both the mitral and aortic valves. The mitral valve was replaced with a 31-mm Epic valve, followed by a 23-mm Inspiris Resilia valve replacement for the aortic valve.
+
+**Postoperative Course:**
+- Postoperative echocardiography showed satisfactory results with no paravalvular leak, mean gradient of 13 mm Hg across the aortic valve, and 5 mm Hg across the mitral valve. Ejection fraction improved to 50%.
+- The postoperative course was uneventful, and the patient was discharged on postoperative day 7.
+
+**Histopathology:**
+- Mitral valve: Postinflammatory mitral valve disease; PCR testing positive for Tropheryma whipplei but no histiocytic infiltrate or strong periodic acid–Schiff stain positivity.
+- Aortic valve: Postinflammatory aortic valve disease; no histiocytic infiltrate or strong periodic acid–Schiff stain positivity observed.
+
+**Follow-Up Plan:**
+- Extended therapy with doxycycline and hydroxychloroquine for one year.
+- Follow-up appointment scheduled in 3 months; the patient is asymptomatic and stable, with no signs of heart failure.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Monitor for any signs of infection or heart failure.
+- Regular follow-up appointments to assess cardiac function and overall health.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

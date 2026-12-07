@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 44 years
+- Gender: Male
+- Diagnosis: Steinert Disease (Myotonic Dystrophy Type 1)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Reason: Exacerbation of congestive heart failure (CHF)
+
+**Clinical History:**
+The patient has been under regular follow-up at the Cardiomyology and Medical Genetics department of the University Hospital “Luigi Vanvitelli” since his diagnosis in 2003. He has a history of frequent hospitalizations due to CHF exacerbations since 2016. The diagnosis of Myotonic Dystrophy Type 1 (DM1) was established based on family history and clinical features, later confirmed by molecular testing revealing a pathological expansion of 500 CTG triplets.
+
+In 2005, the patient underwent implantation of a bicameral pacemaker due to first-degree and second-degree type 2 atrioventricular block, along with episodes of paroxysmal atrial fibrillation. This intervention led to an improvement in symptoms and quality of life. In 2013, the pacemaker was upgraded to a cardioverter defibrillator (ICD) following the detection of non-sustained ventricular tachycardia (NSVT).
+
+During a routine cardiological check three years later, signs of CHF were noted. Transthoracic echocardiography revealed dilated cardiomyopathy with an LVEDD of 7.4 cm and an ejection fraction of 25%. Despite changes in pharmacological treatment, the patient experienced recurrent episodes of acute heart failure over the next 12 months, necessitating further adjustments in therapy.
+
+Ultimately, the patient underwent cardiac resynchronization therapy via an epicardial approach due to right subclavian vein occlusion. However, after six months with no symptom relief or improvement in ejection fraction, the patient was referred for heart transplantation, which was successfully performed in June 2018.
+
+**Postoperative Course:**
+The intraoperative course was uneventful. However, the postoperative period was complicated by transient severe respiratory failure, requiring mechanical ventilation and antibiotic therapy. Invasive ventilation was discontinued three days post-surgery, and antibiotic therapy was extended for 20 days. The patient received immunosuppressive therapy with cyclosporine A, everolimus, and subsequently oral prednisone.
+
+**Follow-Up:**
+At one-month follow-up, the patient demonstrated successful functional rehabilitation and good performance status. No graft dysfunction or progression of muscular impairment was observed at one and three months post-transplant. Cardiological evaluations revealed no symptoms of heart failure, and echocardiography showed normal heart size (LVEDD of 4.2 cm) and systolic function (ejection fraction of 64%). The enlargement of the left atrium was noted as a normal post-transplant finding.
+
+**Discharge Medications:**
+- Cyclosporine A
+- Everolimus
+- Prednisone
+- [Other medications as necessary]
+
+**Follow-Up Appointments:**
+- Cardiology: [Date]
+- Transplant clinic: [Date]
+
+**Recommendations:**
+- Continue immunosuppressive therapy as prescribed.
+- Monitor for any signs of heart failure or graft dysfunction.
+- Engage in regular follow-up with cardiology and transplant teams.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

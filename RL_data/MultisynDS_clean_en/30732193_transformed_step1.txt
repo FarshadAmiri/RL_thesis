@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Diagnosis:** Pulmonary adenocarcinoma, end-stage lung cancer
+
+**Clinical Summary:**
+The patient was diagnosed with pulmonary adenocarcinoma and underwent chemotherapy. Unfortunately, the cancer metastasized, leading to a diagnosis of end-stage lung cancer. The patient experienced significant cancer-related pain, which was managed with oral opioid therapy. The progression of the disease resulted in obstructive jaundice and cholangitis, ultimately causing septic shock.
+
+**Interventions:**
+An emergent endoscopic biliary stent placement was performed to alleviate obstructive jaundice. To maintain blood pressure, a continuous infusion of noradrenaline (0.2 μg/kg/min) was administered through a peripheral vein. Due to repeated attempts at peripheral venous catheter placement, identifying suitable veins became increasingly challenging. The patient also suffered from congestive heart failure, leading to ascites and lower extremity edema.
+
+The patient experienced orthopnea, which hindered his ability to sleep at night. Anesthesiology was consulted to secure a reliable venous access. After evaluating the patient's groin and thighs, the femoral vein was deemed unsuitable due to massive edema. Attempts to position the patient for central venous catheterization were unsuccessful, as supine and reverse Trendelenburg positions exacerbated his dyspnea; the patient could only tolerate a sitting position.
+
+Given the suspected narrowing of the right subclavian vein on CT imaging, a PICC line was successfully placed in the left arm. The medial brachial vein was found to be of adequate size for the procedure. The placement was performed under ultrasound guidance with maximal sterile barrier precautions, and the following steps were taken:
+
+1. The patient was seated comfortably.
+2. Stability was ensured with assistance.
+3. The arm was cleaned with disinfectants.
+4. A sterile drape was placed on the over-bed table.
+5. The arm was positioned on the table.
+6. The arm was abducted to approximately 90°.
+7. The operator donned appropriate sterile attire.
+8. A towel was placed to ensure the arm's medial side faced upwards.
+9. The ultrasound probe was covered with a sterile plastic cover.
+10. Local anesthetic was administered.
+11. A 20-G over-the-needle catheter was inserted.
+12. The vein was accessed using a short-axis out-of-plane approach.
+13. The PICC was placed using the modified Seldinger technique.
+
+The catheter tip was positioned in the left brachiocephalic vein, as attempts to advance it to the inferior vena cava were unsuccessful. Following PICC placement, continuous infusion of noradrenaline and opioid therapy was initiated through the line. The patient's orthopnea improved slightly, allowing him to sleep at night, although he remained in a sitting position.
+
+**Outcome:**
+The patient passed away 11 days after the PICC insertion due to respiratory failure. The PICC was utilized without complications until the time of death.
+
+**Recommendations:**
+- Continued monitoring and supportive care for patients with advanced malignancies.
+- Consideration of palliative care options to manage symptoms effectively.
+
+**Prepared by:**
+[Physician's Name]  
+[Title]  
+[Date]

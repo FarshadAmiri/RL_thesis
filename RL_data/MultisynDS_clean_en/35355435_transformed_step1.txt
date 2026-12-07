@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 28 years
+- **Gender:** Female
+- **Diagnosis:** Congenitally corrected transposition of great arteries (ccTGA) with systemic right ventricle (sRV) failure.
+
+**Clinical History:**
+The patient has a significant medical history including:
+- DDD pacemaker implantation in 2004 due to complete atrioventricular block, upgraded to a biventricular pacing system (CRT-P) in 2006.
+- Mechanical tricuspid valve replacement (TVR) in 2013 due to severe tricuspid regurgitation.
+- Large sRV myocardial infarction in 2014, treated with thrombus aspiration, balloon dilatation, and intracoronary abciximab, with no obstructive coronary artery disease noted.
+- Two episodes of TVR thrombosis in 2016 and 2020, managed with intensified anticoagulation and antiplatelet therapy.
+
+**Current Treatment and Management:**
+- The patient was treated with valsartan, spironolactone, and furosemide, later switched to sacubitril/valsartan but discontinued due to adverse effects.
+- Adjustments to diuretic therapy were made due to episodes of congestion.
+- Device interrogation confirmed effective biventricular capture.
+- The patient underwent heart team evaluation for transplantation eligibility, with invasive hemodynamic assessment showing no obstructive coronary artery disease and stable pulmonary artery pressures.
+
+**Recent Developments:**
+- Initiated treatment with dapagliflozin 10 mg q.d. due to clinical deterioration and emerging evidence for SGLT-2 inhibitors in heart failure.
+- The patient tolerated the treatment well, with no significant adverse effects, and reported improvement in clinical condition at 4 months follow-up.
+
+**Follow-Up and Current Status:**
+- At the outpatient clinic, the patient is in NYHA functional class II, with improved exercise tolerance and stable vital signs.
+- Laboratory results indicate preserved renal function and stable NT-proBNP levels.
+- Echocardiography shows persistent poor function of the sRV but slight improvement in global longitudinal strain (GLS) and fractional area change (FAC).
+
+**Plan:**
+- Continue current heart failure medication regimen.
+- Monitor renal function and NT-proBNP levels regularly.
+- Schedule follow-up appointments to assess ongoing treatment efficacy and adjust management as necessary.
+
+**Conclusion:**
+The patient remains stable with no readmissions in the past 5 months and is advised to maintain adherence to the prescribed treatment plan and lifestyle modifications.

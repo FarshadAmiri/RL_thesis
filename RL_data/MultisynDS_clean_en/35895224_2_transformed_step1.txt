@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 81 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Diagnosis: Persistent atrial fibrillation, chronic heart failure with preserved ejection fraction, predominantly right heart failure, and severe tricuspid regurgitation.
+
+**Clinical Summary:**
+The patient presented with severe fatigue, dyspnea at rest, and appetite loss for one week prior to admission. He had been unable to take his medications for two days before admission. Upon admission, the patient’s vital signs were as follows: 
+- Height: 165.0 cm
+- Weight: 59.6 kg
+- Blood Pressure: 84/62 mmHg
+- Pulse Rate: 79 bpm
+- Oxygen Saturation: 97%
+
+**Investigations:**
+- Chest X-ray revealed cardiomegaly, predominantly due to right heart enlargement, right pleural effusion, and bilateral mild congestion.
+- Electrocardiogram showed atrial fibrillation with a heart rate of 80 bpm.
+- Echocardiogram indicated a left ventricular end-diastolic diameter of 40 mm and an ejection fraction of 68%. Severe tricuspid regurgitation was noted, with an enlarged right heart and dilated inferior vena cava (29 mm expiratory / 24 mm inspiratory).
+- Laboratory results: Plasma B-type natriuretic peptide was 86.0 pg/mL; serum creatinine level was 2.76 mg/dL.
+
+**Treatment:**
+The patient was treated with the following medications:
+- Candesartan 8 mg/day
+- Eplerenone 50 mg/day
+- Azosemide 60 mg/day
+- Tolvaptan 7.5 mg/day (up-titrated)
+
+Due to extreme bilateral leg pitting edema and coldness of limbs, intravenous furosemide and continuous intravenous dobutamine were initiated. On day 6, Goreisan 7.5 g/day was added to the treatment regimen.
+
+**Progress:**
+One day after starting Goreisan, urine output increased from 520 mL to 655 mL. Urine cAMP decreased from 3.87 nmol/mg Cr to 2.53 nmol/mg Cr, and urine aquaporin-2 levels decreased from 0.13 ng/mg Cr to 0.060 ng/mg Cr. Urine osmolality also decreased from 303 mOsm/kg H2O to 287 mOsm/kg H2O, indicating dilution.
+
+Despite transient improvement in heart failure symptoms, systemic hemodynamics gradually deteriorated with the up-titration of dobutamine. The patient and his family expressed a desire for palliative care.
+
+**Outcome:**
+The patient expired peacefully on day 14 of hospitalization.
+
+**Plan:**
+- Palliative care measures were discussed and implemented as per the patient's wishes.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

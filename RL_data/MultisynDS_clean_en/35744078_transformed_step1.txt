@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 68 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted with left-sided paralysis and aphasia.
+
+**Clinical Findings:**
+- Neurological assessment indicated reduced manual muscle testing scores on the left side (upper limbs 5/0, lower limbs 5/1).
+- MRI revealed multiple infarcts in the left middle cerebral artery, right corona radiata, and right internal capsule.
+- Ultrasound of carotid arteries showed 76% stenosis of the right carotid artery and moderate plaque on the left side.
+- Continuous ECG monitoring and transesophageal echocardiography ruled out atrial fibrillation and patent foramen ovale, suggesting artery-to-artery embolism as the primary cause of infarctions.
+
+**Laboratory Results:**
+- Initial blood tests showed:
+  - Normal CBC
+  - Normokalemia (K 3.8 mEq/L)
+  - Normal kidney function (BUN 15.3 mg/dL, creatinine 0.81 mg/dL, eGFR 72.8 mL/min/1.73 m²)
+  - Hyperlipidemia (TG 272 mg/dL)
+  - Hyperglycemia (S-GLU 319 mg/dL, HbA1C 10.0%)
+  - Moderately elevated BNP (97.2 pg/mL)
+- Echocardiography revealed an ejection fraction of 39% with global hypokinesia.
+
+**Treatment During Hospitalization:**
+- Initiated dual antiplatelet therapy: Aspirin 100 mg/day, Clopidogrel 75 mg/day, and Statin 20 mg/day.
+- Administered Carvedilol 2.5 mg/day for hypertension.
+- Started Linagliptin 5 mg/day and Empagliflozin 10 mg/day for hyperglycemia and heart failure.
+- Patient experienced angina pectoris; coronary angiography on day 18 showed 90% stenosis of the left anterior descending artery, treated with a drug-eluting stent on day 31.
+- Oral intake began on day 9, with variable consumption and continued IV fluid supplementation (500 mL to 1500 mL/day) until day 33 when oral intake improved.
+
+**Complications:**
+- On days 15-17, BUN/creatinine levels increased, and serum sodium levels elevated to 149 mEq/L.
+- Patient experienced cardiac arrest on day 40, with ECG showing asystole. CPR was unsuccessful.
+- Blood tests during CPR indicated severe organ damage, including elevated liver enzymes, creatinine, and potassium levels.
+
+**Postmortem Findings:**
+- No evidence of stent thrombosis, coronary artery thrombosis, or other major organ abnormalities.
+- Cause of death suspected to be dehydration due to low food and fluid intake, exacerbated by empagliflozin treatment, leading to acute kidney injury, hyperkalemia, and cardiac arrest.
+
+**Summary:**
+The patient presented with significant neurological deficits due to multiple cerebral infarcts, complicated by cardiovascular issues and metabolic derangements. Despite aggressive management, the patient ultimately succumbed to complications related to dehydration and acute kidney injury.
+
+**Prepared by:**
+[Your Name]  
+[Your Title]  
+[Date]

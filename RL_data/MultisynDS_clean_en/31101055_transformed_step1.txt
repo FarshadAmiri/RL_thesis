@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Height: 172 cm
+- Weight: 120 kg
+- Body Mass Index: 37
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Severe breathlessness in a preshock state with acute heart failure following an episode of chest discomfort 3 weeks prior.
+
+**Medical History:**
+- Smoking habit
+- Hyperlipidemia
+
+**Clinical Findings:**
+- Electrocardiography: Abnormal Q waves and slight ST elevation in aVL, V1, V2, and V3 leads; normal CK and CK-MB levels.
+- Echocardiography: Aneurysmal enlargement of the anterior wall, moderate-to-massive pericardial effusion, and severely reduced left ventricular (LV) wall motion.
+- Emergency coronary angiography: Occluded left anterior descending artery (LAD).
+- Enhanced computed tomography: Extensive aneurysm formation on the anterior LV wall with contrast from the inner cavity to the LV myocardium and moderately accumulated pericardial effusion.
+
+**Surgical Intervention:**
+- Emergency surgery performed due to unstable hemodynamics.
+- Median sternotomy revealed 400 ml of bloody pericardial effusion, relieving cardiac tamponade.
+- Noted large aneurysmal formation on the anterior LV wall with a 5-mm slit-like LV rupture site causing cardiac tamponade.
+- Cardiopulmonary bypass (CPB) established; dissection of the pericardium and removal of hematoma and necrotic tissue.
+- Anterior wall defect measured 10 x 7 cm; repaired with bovine pericardial patch (5 cm x 10 cm) using transmural interrupted mattress sutures.
+- Closure reinforced with Teflon felt strips and running sutures.
+- Cardiopulmonary bypass weaned successfully.
+
+**Postoperative Course:**
+- Extubated the following day; intra-aortic balloon pump (IABP) removed smoothly.
+- Postoperative echocardiography: Improvement in LV function (LVEF: 40%) without mitral regurgitation.
+- Postoperative cardiac magnetic resonance imaging: Well-reconstructed LV.
+
+**Pathological Findings:**
+- Specimen from LV aneurysmal rupture site showed myocardial necrotic tissue with cellular infiltration within the aneurysmal wall, consistent with a pseudo-false aneurysm contained by elements of the ventricular wall.
+
+**Discharge Condition:**
+- The patient was discharged without complications 3 weeks postoperatively.
+
+**Follow-Up:**
+- Recommended follow-up with cardiology for ongoing management of heart function and lifestyle modifications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

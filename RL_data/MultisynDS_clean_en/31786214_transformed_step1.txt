@@ -1,0 +1,30 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 89 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- Heart Failure (HF)
+- Severe Mitral Regurgitation (MR)
+
+**Clinical Summary:**
+The patient was admitted for heart failure management. Upon admission, transthoracic echocardiography indicated severe mitral regurgitation with leaflet tethering. Treatment initiated included diuretics and vasodilators, leading to an improvement in MR to mild levels.
+
+However, the patient was readmitted one week post-discharge due to worsening heart failure symptoms, specifically resting dyspnea. Echocardiographic evaluation revealed that MR had deteriorated back to severe. Following HF treatment, MR improved to mild again. Notably, during stress echocardiography, MR was observed to become severe with exercise, which was classified as exercise-induced MR.
+
+Given the patient's history of recurrent HF admissions and her high operative risk, a MitraClip (Abbott Vascular, Santa Clara, California) implantation was performed. Pre-procedural transesophageal echocardiography indicated only mild MR. To determine the optimal clip placement and procedural endpoint, severe MR was induced using fluid and norepinephrine infusion during the procedure. This approach allowed for successful treatment of MR with a single clip, resulting in a significant reduction in left atrial pressure.
+
+**Post-Procedure Outcome:**
+Post-implantation, MR was reduced to mild, and the patient remained asymptomatic, classified as New York Heart Association functional class I. There have been no further hospitalizations for heart failure since the procedure.
+
+**Follow-Up:**
+The patient is advised to follow up with her cardiologist for ongoing management of her heart condition and monitoring of mitral regurgitation.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

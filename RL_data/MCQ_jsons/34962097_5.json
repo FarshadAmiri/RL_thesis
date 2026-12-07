@@ -1,0 +1,97 @@
+{
+  "document_id": "34962097_5",
+  "source_text_file": "34962097_5_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "amiodarone infusion",
+      "medium-dose epinephrine"
+    ],
+    "prescribed_cuis": [
+      "C0014563"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0581377",
+      "C0340425",
+      "C0043202",
+      "C0012634",
+      "C0600177",
+      "C1609524",
+      "C0039232",
+      "C0039082",
+      "C0281788",
+      "C3887504",
+      "C0035015"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take amiodarone infusion exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take medium-dose epinephrine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypotension": "low blood pressure",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "tachycardia": "a heart rate that is faster than normal",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "amiodarone infusion"
+      ],
+      "correct_index": 3,
+      "explanation": "amiodarone infusion was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

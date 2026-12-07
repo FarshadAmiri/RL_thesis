@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 82 years
+- **Gender:** Male
+
+**Medical History:**
+The patient has a history of heart failure with preserved ejection fraction secondary to hypertensive heart disease. He underwent coronary artery bypass grafting 28 years ago. Additional comorbidities include chronic kidney disease (stage G3b) and dyslipidemia. His current medication regimen includes aspirin 100 mg, famotidine 10 mg, atorvastatin 20 mg, amlodipine 5 mg, and azilsartan 40 mg.
+
+**Clinical Assessment on Referral:**
+- **Height:** 160 cm
+- **Weight:** 60 kg
+- **Blood Pressure:** 143/61 mmHg
+- **Pulse Rate:** 70 bpm
+- **NYHA Functional Class:** II
+- **Chest X-ray:** No cardiomegaly or pulmonary congestion noted.
+- **Electrocardiogram:** Heart rate 76 bpm, sinus rhythm.
+- **Echocardiography:** Left ventricular end-diastolic diameter 49 mm, left ventricular ejection fraction 69%, mild aortic stenosis, E/e’ ratio 13.5.
+- **Plasma B-type Natriuretic Peptide:** 134 pg/mL
+- **Serum Potassium:** 5.5 mEq/L
+- **Estimated Glomerular Filtration Rate:** 42 mL/min/1.73 m² (stage G3b)
+
+**Management Initiated:**
+Calcium polystyrene sulfonate 25 mg was initiated for hyperkalemia, along with dietary potassium restriction. The patient reported no history of constipation prior to referral.
+
+**Follow-Up and Progress:**
+- **Two Months Post-Referral:** Serum potassium decreased to 4.4 mEq/L; however, the patient experienced worsening constipation with abdominal distension (average days per evacuation increased to 3.8, constipation scale 9/16). Sennoside 24 mg was initiated and later up-titrated for refractory constipation.
+  
+- **Eleven Months Post-Referral:** Average days per evacuation increased to 5.6 (constipation scale 13/16). Serum potassium levels remained stable around 5.0 mEq/L. Calcium polystyrene sulfonate was converted to sodium zirconium cyclosilicate (SZC) 5 mg.
+
+- **Fifteen Months Post-Referral:** Following the conversion to SZC, the patient's constipation significantly improved (average days per evacuation reduced to 2.0, constipation scale 4/16). Sennoside was weaned off. Serum potassium levels were well-controlled at approximately 4.5 mEq/L, and plasma B-type natriuretic peptide decreased to 67 pg/mL.
+
+**Discharge Medications:**
+- Sodium zirconium cyclosilicate (SZC) 5 mg
+- Aspirin 100 mg
+- Famotidine 10 mg
+- Atorvastatin 20 mg
+- Amlodipine 5 mg
+- Azilsartan 40 mg
+
+**Follow-Up Recommendations:**
+The patient is advised to continue regular follow-up appointments to monitor heart failure status, renal function, and electrolyte levels. Dietary potassium intake should remain restricted as per guidelines.
+
+**Conclusion:**
+The patient has shown significant improvement in both potassium management and constipation symptoms. He is stable for discharge with a comprehensive management plan in place. 
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

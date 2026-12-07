@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Male
+- **Diagnosis:** Nonischemic cardiomyopathy, end-stage heart failure
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Progressive functional deterioration and worsening end-organ function.
+
+**Surgical Intervention:**
+- The patient was evaluated and deemed suitable for an implantable left ventricular assist device (LVAD) as destination therapy.
+- Preoperative echocardiogram findings included:
+  - Trileaflet aortic valve with central malcoaptation
+  - Mild aortic regurgitation (AR)
+  - Patent foramen ovale (PFO)
+
+**Surgical Procedure:**
+- A median sternotomy was performed, and the patient was placed on cardiopulmonary bypass.
+- The heart was arrested using antegrade cardioplegia, and a low transverse aortotomy was performed to access the aortic valve.
+- The aortic valve was identified as trileaflet with some leaflet laxity but no significant structural abnormalities.
+- Aortic valve ring annuloplasty was performed, and a 21-mm ring (HAART 300 Aortic Annuloplasty Device; Biostable Science & Engineering Inc, Austin, Tex) was utilized.
+- Three commissural ring annuloplasty sutures were placed, and the ring was secured at the nadirs of the annulus with three additional stitches.
+- The aortotomy was closed in two layers, and the crossclamp was removed following adequate de-airing.
+- A HeartWare ST HVAD (HeartWare International Inc, Framingham, Mass) was implanted, with inflow through the left ventricular apex and outflow graft anastomosed to the ascending aorta.
+- Completion echocardiography revealed trace AR.
+- Crossclamp time: 76 minutes; Total bypass time: 151 minutes.
+
+**Postoperative Course:**
+- The patient was transferred to the intensive care unit in stable condition.
+- The postoperative recovery was uneventful.
+- The patient was discharged home 7 days post-surgery.
+
+**Follow-Up:**
+- A routine transthoracic echocardiogram performed 2 months after surgery showed continued resolution of aortic regurgitation.
+
+**Instructions at Discharge:**
+- [Discharge instructions and follow-up appointments]
+
+**Physician Signature:**
+- [Physician Name]
+- [Date]

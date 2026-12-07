@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 40 years
+- Gravida: 4
+- Para: 4
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Referring Physician:** [Referring Physician Name]  
+**Specialty:** Heart Failure
+
+**Chief Complaint:**
+Rapidly progressive symptoms of heart failure in the first week postpartum.
+
+**History of Present Illness:**
+The patient was evaluated at our specialized center following the onset of dyspnea and dry cough on postpartum day five. She experienced rapid deterioration characterized by dyspnea at rest, orthopnea, and paroxysmal nocturnal dyspnea.
+
+**Obstetric History:**
+- Previous pregnancies: Unremarkable
+- Last pregnancy: Uncomplicated, delivered via cesarean section due to nuchal cord during term spontaneous labor.
+
+**Medical History:**
+- No significant past medical history noted.
+
+**Investigations:**
+- **Echocardiography:** LVEF of 10%, severe left ventricular dilatation (LVESD of 58 mm), moderate functional mitral regurgitation.
+- **Electrocardiogram:** Sinus rhythm with new onset left bundle branch block (LBBB), QRS width of 158 ms.
+- **Coronary Angiogram:** Normal findings.
+- **Swan-Ganz Catheterization:** Cardiac index of 1.71 L/min on inotropic support; normal pulmonary artery and capillary wedge pressures.
+- **Cardiac MRI:** No signs of inflammation or fibrosis.
+
+**Differential Diagnosis:**
+- Peripartum cardiomyopathy
+- Idiopathic dilated cardiomyopathy (less likely due to acute onset in the postpartum period)
+
+**Treatment:**
+- Initiated on Dobutamine and intravenous Furosemide.
+- Valsartan 40 mg PO twice daily and Eplerenone 25 mg PO daily were started.
+- Slow weaning of Dobutamine was completed after five days; small dose Metoprolol was added.
+- Discussed Bromocriptine but not initiated due to breastfeeding preference.
+- Complete pre-transplant assessment performed.
+
+**Procedures:**
+- CRT implantation was attempted but failed due to unfavorable anatomy and ostial stenosis of the two posterolateral branches.
+- A minimally invasive thoracotomy was performed to successfully implant a left ventricular pacing lead.
+
+**Post-Intervention Status:**
+- Improved to NYHA functional class II.
+- Control echocardiography showed resolution of mitral regurgitation and an increase in LVEF to 15%.
+
+**Follow-Up and Medications:**
+- Followed at the specialized heart failure outpatient clinic.
+- Optimized medical therapy included:
+  - Sacubitril-Valsartan 49–51 mg PO twice daily
+  - Bisoprolol 10 mg PO daily
+  - Aldactone 25 mg PO daily
+- Echocardiography follow-up demonstrated an increase in LVEF to 35% at seven months and 50% at thirteen months.
+
+**Discharge Medications:**
+- Sacubitril-Valsartan
+- Bisoprolol
+- Aldactone
+
+**Follow-Up Appointment:**
+- Scheduled for [Follow-Up Date] at the heart failure outpatient clinic.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

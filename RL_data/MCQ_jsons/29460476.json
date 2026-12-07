@@ -1,0 +1,118 @@
+{
+  "document_id": "29460476",
+  "source_text_file": "29460476_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "chloroquine",
+      "Bisoprolol",
+      "Furosemide",
+      "CQ"
+    ],
+    "prescribed_cuis": [
+      "C0053799",
+      "C0016860"
+    ],
+    "contraindicated_cuis": [
+      "C0003015",
+      "C1579268"
+    ],
+    "diagnoses_cuis": [
+      "C0574002",
+      "C0043094",
+      "C0015672",
+      "C0085619",
+      "C0013404",
+      "C0085574",
+      "C0026987",
+      "C0030252",
+      "C0700200",
+      "C0002962",
+      "C1845208",
+      "C0748712",
+      "C2609414",
+      "C0042484",
+      "C0018801",
+      "C5194214",
+      "C0851638",
+      "C5927896",
+      "C2364172",
+      "C0035078",
+      "C0264914",
+      "C0281788",
+      "C5393825",
+      "C0007196",
+      "C0333963",
+      "C3279654"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take chloroquine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Bisoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "orthopnea": "shortness of breath when lying flat",
+    "dyspnea": "shortness of breath",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "presyncope": "feeling close to fainting"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "chloroquine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "chloroquine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

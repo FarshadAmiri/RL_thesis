@@ -1,0 +1,106 @@
+{
+  "document_id": "34253533",
+  "source_text_file": "34253533_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous diuretics",
+      "rate-control agents",
+      "ACE inhibitor",
+      "mineralocorticoid antagonist"
+    ],
+    "prescribed_cuis": [
+      "C0012798",
+      "C0003015",
+      "C1579268"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030252",
+      "C0013404",
+      "C0018802",
+      "C0748243",
+      "C1960445",
+      "C0349782",
+      "C0027059",
+      "C0008031",
+      "C0004238",
+      "C3163633",
+      "C0264714",
+      "C0013687",
+      "C1611184",
+      "C0012634",
+      "C0013604",
+      "C6097191"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take rate-control agents exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "dyspnea": "shortness of breath",
+    "syncope": "fainting or passing out",
+    "tachycardia": "a heart rate that is faster than normal",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "intravenous diuretics",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "intravenous diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "A racing, pounding, or irregular heartbeat",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

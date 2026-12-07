@@ -1,0 +1,99 @@
+{
+  "document_id": "32605611",
+  "source_text_file": "32605611_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "cyclosporine A"
+    ],
+    "prescribed_cuis": [
+      "C0010592"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0080309",
+      "C5927898",
+      "C0020538",
+      "C0271680",
+      "C0264936",
+      "C0015695",
+      "C0007193",
+      "C0027059",
+      "C0006035",
+      "C0241407",
+      "C0011860",
+      "C0441730",
+      "C5393825",
+      "C1261287"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take cyclosporine A exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "myocarditis": "inflammation of the heart muscle",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "stenosis": "narrowing of a heart valve or blood vessel",
+    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+    "pci": "a balloon or stent procedure to open narrowed heart arteries"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "cyclosporine A",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "cyclosporine A was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

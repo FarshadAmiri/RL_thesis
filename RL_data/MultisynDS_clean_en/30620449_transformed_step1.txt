@@ -1,0 +1,81 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with symptoms indicative of right heart failure, including progressive dyspnoea, leg swelling, chronic fatigue, and vertigo.
+
+**History of Present Illness:**
+The patient was admitted for evaluation of suspected liver tumors following a 6-month history of diarrhoea, abdominal pain, and a weight loss of 7 kg. Clinical examination revealed peripheral cyanosis, a systolic heart murmur, an arrhythmic pulse, lower extremity swelling, and mild ascites. She also experienced daily fever episodes and night sweats.
+
+**Past Medical History:**
+- Ischaemic stroke (14 years ago)
+- Arterial hypertension
+- Osteoporosis
+- Mild tricuspid regurgitation
+- Moderate mitral valve regurgitation
+- Multiple hemangiomas of the liver
+- Permanent atrial fibrillation (on acenocumarol)
+
+**Examination Findings:**
+- **Vital Signs:** [Insert vital signs]
+- **Physical Exam:** Notable for peripheral cyanosis, leg swelling, and signs of heart failure.
+
+**Laboratory Results:**
+- Hypokalaemia: Potassium 3.0 mmol/L
+- Troponin: 15 ng/L
+- NT-proBNP: 1387 pg/mL
+- Thrombocyte count: 131 g/L
+- Urinary 5-HIAA: 87 mg/24 h
+- Serum serotonin: 596 U/L
+- Chromogranin A: 486 U/L
+
+**Imaging Studies:**
+- **ECG:** Atrial fibrillation, heart rate 88 bpm, right axis deviation.
+- **Echocardiography:** 
+  - Left ventricular ejection fraction: 42%
+  - Severe tricuspid regurgitation
+  - Right atrial dilatation (volume 202 mL)
+  - PFO detected.
+- **Coronary Angiography:** Minor plaque in proximal left circumflex artery.
+- **DOPA-PET:** Neoplasm in terminal ileum, liver metastases, and mesenteric lymph nodes.
+
+**Diagnosis:**
+- Neuroendocrine tumor (NET) with liver metastases confirmed by biopsy.
+
+**Treatment:**
+- Initiated on subcutaneous somatostatin (lanreotide) and neurohumoral therapy.
+- Open-heart surgery performed on December 12, 2015, included:
+  - Tricuspid valve replacement (Edwards St. Jude Epic, 33 mm bioprosthesis)
+  - Mitral valve reconstruction (Edwards Physio Ring, 30 mm)
+  - Closure of PFO.
+
+**Postoperative Course:**
+The patient showed initial recovery with decreasing NT-proBNP levels. However, she was readmitted two weeks post-discharge due to peripheral oedema and treated with loop diuretics. 
+
+**Subsequent Procedures:**
+- Right hemicolectomy, cholecystectomy, and liver segment resections performed in February 2016.
+- Continued somatostatin therapy post-surgery.
+
+**Follow-Up:**
+- One year post-abdominal surgery: Echocardiography showed adequate function of the mitral and tricuspid valves; patient in NYHA Stage II.
+- September 2017: Liver lesion suspicious for metastasis confirmed; atypical liver resection performed.
+- February 2018: New neoplastic enhancement in infrarenal lymph nodes detected; therapy with everolimus initiated.
+
+**Current Status:**
+The patient remains clinically stable and is under regular follow-up.
+
+**Recommendations:**
+- Continue regular follow-up appointments.
+- Monitor cardiac function and liver status.
+- Adhere to somatostatin therapy as prescribed.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 50 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with exertional breathlessness and abdominal fullness for the past 4 months.
+
+**History of Present Illness:**
+The patient has no significant past medical history. He was hospitalized due to suspected heart failure associated with constrictive pericarditis (CP). Initial imaging studies, including chest X-ray and CT, revealed pericardial calcification and abdominal CT showed ascites.
+
+**Physical Examination:**
+Upon admission, the patient exhibited mild bilateral lower leg edema. No other significant findings were noted.
+
+**Diagnostic Workup:**
+- Blood Tests: Slightly elevated C-reactive protein (CRP) at 1.71 mg/dL; normal tumor markers; negative T-SPOTⓇ.TB test.
+- Transthoracic Echocardiography (TTE): Normal cardiac function, septal bounce, increased pericardial thickness, and dilated inferior vena cava.
+- Pulsed-Wave Doppler Echocardiography: Notable inspiratory changes in mitral and tricuspid E-wave velocities.
+- Cardiac Catheterization: Prominent Y descents and dip and plateau in RV diastolic pressure tracings confirmed diagnosis of CP.
+
+**Treatment:**
+The patient was treated with diuretics (furosemide 80 mg/day and spironolactone 25 mg/day), leading to improvement in symptoms. He was discharged with plans for elective surgery.
+
+**Post-Operative Course:**
+Two weeks post-discharge, the patient presented with lower abdominal pain and elevated CRP (14.55 mg/dL). Abdominal CT revealed exudative ascites, and neutrophils in the ascites increased to 1,400 /μL, leading to a diagnosis of spontaneous bacterial peritonitis (SBP). 
+
+The patient was readmitted, and antibiotic therapy was initiated. Gastrointestinal endoscopy showed no significant abnormalities. Following resolution of peritonitis, the patient underwent pericardiectomy and waffle procedure without complications. 
+
+**Surgical Details:**
+- Duration of Surgery: 220 minutes
+- Total Blood Loss: 255 mL
+
+**Postoperative Recovery:**
+The patient was transferred out of the ICU the day after surgery and had an uneventful recovery. Cardiac catheterization 12 days post-surgery showed resolution of previous pressure abnormalities.
+
+**Discharge Condition:**
+The patient was discharged 16 days post-surgery in stable condition. Follow-up CT performed eight months later indicated resolution of ascites with no recurrence of symptoms.
+
+**Follow-Up:**
+The patient is advised to follow up in the outpatient department for ongoing monitoring and management.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 46 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Pulmonary Artery Intimal Sarcoma (PAIS)
+
+**Chief Complaint:**  
+The patient presented with dyspnea.
+
+**Clinical Findings:**  
+- Contrast-enhanced chest CT revealed defects in the pulmonary artery, initially raising suspicion for pulmonary embolism. 
+- Echocardiography showed no signs of right ventricular pressure overload.
+- CT findings suggested irregularities within the defect, leading to a suspicion of pulmonary sarcoma.
+
+**Surgical Intervention:**  
+A mass was resected from the pulmonary artery, and intraoperative rapid histopathological analysis confirmed the diagnosis of PAIS. The patient underwent the following procedures:
+- Right pneumonectomy
+- Right pulmonary artery resection
+- Left pulmonary angioplasty
+
+**Postoperative Course:**  
+Four months post-surgery, the patient was readmitted due to recurrent dyspnea, presenting in cardiogenic shock and severe hypoxia. Chest CT indicated recurrent PAIS compressing the left atrium (LA) and left superior pulmonary vein (LSPV), with no impact on the left pulmonary artery. The patient was intubated and experienced cardiac arrest, attributed to obstructive shock from severely stenotic left pulmonary veins.
+
+**Resuscitation and ECMO:**  
+Immediate cardiopulmonary resuscitation was initiated, followed by venoarterial extracorporeal membrane oxygenation (VA-ECMO). The patient regained consciousness on day 5 in the intensive care unit, but obstructive shock persisted, necessitating continued VA-ECMO support. Due to the poor prognosis associated with PAIS, surgical re-resection was deemed inappropriate, and effective chemotherapy options were limited.
+
+**Intervention for Hemodynamic Improvement:**  
+To alleviate hemodynamic compromise, intravenous stenting was performed to address the PAIS compressing the pulmonary veins. Successful stenting of the LSPV and left inferior pulmonary vein (LIPV) was achieved, with intravascular ultrasound confirming no neoplastic invasion and intact intimal continuity. Self-expandable stents (10.0×40 mm and 8.0×40 mm) were placed from the LIPV and LSPV to the LA body, resulting in improved pressure gradients and stable hemodynamic parameters.
+
+**Recovery and Discharge:**  
+Pulmonary congestion improved after four days, leading to the removal of VA-ECMO. The patient was placed on dual antiplatelet therapy (aspirin and clopidogrel) for one month. Chemotherapy with pazopanib commenced on postoperative day 19. The patient was discharged on foot on postoperative day 93.
+
+**Follow-Up:**  
+The patient unfortunately passed away six months post-discharge; however, there was no evidence of stent restenosis, and hemodynamic stability was maintained until the end of life.
+
+**Recommendations:**  
+- Continue monitoring for any signs of recurrence or complications.
+- Follow-up with oncology for ongoing management of PAIS.
+
+**Prepared by:**  
+[Your Name]  
+[Your Title]  
+[Date]

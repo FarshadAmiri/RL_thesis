@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 74 years
+- Gender: Female
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Diagnosis: Acute heart failure secondary to mediastinal adenopathy and suspected primary cardiac lymphoma.
+
+**History of Present Illness:**
+The patient presented to the emergency department with complaints of progressive dyspnea and weakness over the past week. She has a known history of membranous glomerulonephritis.
+
+**Physical Examination:**
+- Vital Signs: Hypotension, tachypnea
+- Neck: Jugular vein distention
+- Respiratory: Desaturation noted
+
+**Laboratory Findings:**
+- Anemia
+- Lymphocytopenia
+- Lactic acidosis
+- Increased lactate dehydrogenase
+
+**Diagnostic Imaging:**
+- Electrocardiogram: Rapid atrial fibrillation with low-voltage QRS complexes.
+- Echocardiogram: Severe pericardial effusion and diffuse heterogeneous thickening of the ventricular and atrial walls.
+- Cardiovascular Magnetic Resonance Imaging (CMR): Septal bounce indicating restrictive physiology; heterogeneous isointense mass surrounding the ventricular and atrial walls with late gadolinium enhancement of the myocardium and hypoenhancement of the tumor.
+
+**Interventions:**
+- Mechanical ventilation and inotropic support were initiated.
+- Therapeutic pericardiocentesis was performed but did not result in clinical improvement.
+
+**Final Diagnosis:**
+- Large B-cell lymphoma confirmed via flow cytometry of the pericardial fluid.
+
+**Outcome:**
+The patient unfortunately passed away prior to the initiation of chemotherapy.
+
+**Recommendations:**
+- [Any follow-up or recommendations if applicable]
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

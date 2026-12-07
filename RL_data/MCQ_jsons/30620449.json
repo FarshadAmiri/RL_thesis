@@ -1,0 +1,115 @@
+{
+  "document_id": "30620449",
+  "source_text_file": "30620449_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "subcutaneous somatostatin",
+      "loop diuretics",
+      "somatostatin",
+      "everolimus"
+    ],
+    "prescribed_cuis": [
+      "C0037659",
+      "C0354100",
+      "C0541315"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0235527",
+      "C0013404",
+      "C0424811",
+      "C0518656",
+      "C0042571",
+      "C0023903",
+      "C0011991",
+      "C0948008",
+      "C0235532",
+      "C0018801",
+      "C4296893",
+      "C0494165",
+      "C0085649",
+      "C4255448",
+      "C0581394",
+      "C0029456",
+      "C3279654",
+      "C5395151",
+      "C0238246",
+      "C2586056",
+      "C0020621",
+      "C0004238",
+      "C5395154",
+      "C0344709",
+      "C4243546"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take subcutaneous somatostatin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take loop diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "ascites": "fluid accumulation in the abdomen",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "hypokalemia": "a lower-than-normal level of potassium in the blood",
+    "troponin": "a blood test that detects heart muscle injury",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "subcutaneous somatostatin"
+      ],
+      "correct_index": 3,
+      "explanation": "subcutaneous somatostatin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

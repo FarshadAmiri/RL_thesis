@@ -1,0 +1,94 @@
+{
+  "document_id": "34294675_2",
+  "source_text_file": "34294675_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Intravenous remdesivir",
+      "intravenous dexamethasone"
+    ],
+    "prescribed_cuis": [
+      "C4726677",
+      "C0011777"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0231807",
+      "C4534306",
+      "C0483415",
+      "C1457887",
+      "C5574851",
+      "C0020564",
+      "C0013687"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Intravenous remdesivir exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take intravenous dexamethasone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "troponin": "a blood test that detects heart muscle injury",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "hypertrophy": "thickening of the heart muscle"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Intravenous remdesivir",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "Intravenous remdesivir was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Dyspnea on exertion",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Ignore new or worsening symptoms",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

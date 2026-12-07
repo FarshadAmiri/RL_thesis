@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Species: Domestic Shorthair Cat
+- Age: 2 years
+
+**Presenting Condition:**
+The cat was presented with congestive heart failure (CHF) characterized by lung edema and pleural effusion.
+
+**Diagnostic Findings:**
+Echocardiography revealed:
+- Asymmetric left ventricular myocardial thickening
+- Severe left atrial dilation
+
+**Hospitalization and Initial Treatment:**
+The cat was hospitalized and received the following treatments:
+- Oxygen therapy
+- Intravenous furosemide
+- Clopidogrel
+
+**Post-Discharge Plan:**
+Upon discharge, the administration of furosemide was transitioned from intravenous to oral. 
+
+**Follow-Up and Complications:**
+Over the next two weeks, the cat experienced two relapses of lung edema despite:
+- Increasing the furosemide dose
+- Adding spironolactone
+- Adherence to the therapeutic protocol by the owners
+
+Due to ongoing issues, the furosemide dose was further increased, and the route of administration was changed from oral to parenteral. As the owner was unable to administer intramuscular injections, a subcutaneous formulation (SF) was prescribed, which successfully prevented further episodes of lung edema.
+
+**Adverse Reaction:**
+Two weeks later, the cat developed multiple well-defined circular, crusted ulcerative cutaneous lesions with alopecia at the injection sites of furosemide. After ruling out differential diagnoses, a rare side effect of furosemide was suspected.
+
+**Treatment Adjustment:**
+The injectable formulation of furosemide was discontinued and replaced with an alternative brand, maintaining the same dose and route of administration. 
+
+**Outcome:**
+Following this change, the dermal ulcerations resolved within one month. The cat has not experienced any further skin issues or recurrence of lung edema.
+
+**Recommendations:**
+Continued monitoring of the cat’s condition is advised, with regular follow-ups to ensure stability and address any emerging concerns.

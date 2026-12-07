@@ -1,0 +1,102 @@
+{
+  "document_id": "34066321",
+  "source_text_file": "34066321_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Furosemide",
+      "Eplerenone",
+      "bisoprolol"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0961485",
+      "C0053799"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0002726",
+      "C0039070",
+      "C0013604",
+      "C0032227",
+      "C0149721",
+      "C0007177",
+      "C2751492",
+      "C0268381",
+      "C0026764",
+      "C0497535",
+      "C0747635",
+      "C0578736",
+      "C0085610"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Eplerenone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "syncope": "fainting or passing out",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart",
+    "echocardiogram": "an ultrasound scan of the heart",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "edema": "swelling caused by excess fluid",
+    "pleural effusion": "fluid collection around the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Furosemide",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "Furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Fainting or passing out",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
+      ],
+      "correct_index": 3,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

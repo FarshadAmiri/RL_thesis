@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 66 years
+- **Gender:** Female
+- **Admission Date:** October 7, 2021
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- Acute heart failure secondary to severe aortic and mitral stenosis
+- Infective endocarditis with Enterococcus faecalis
+- Atrioventricular block
+- Acute kidney injury
+- Hypoxemic respiratory failure
+
+**Surgical History:**
+1. **Initial Procedure:** 
+   - Date: October 7, 2021
+   - Procedure: Combined mitral and aortic valve replacement with bioprosthetic valves (29-mm Epic St Jude Medical and 21-mm Trifecta GT St Jude Medical).
+   - Post-operative course: 10-day hospitalization.
+
+2. **Re-admission:**
+   - Date: November 7, 2021
+   - Reason: Asthenia and fever.
+   - Findings: Diagnosed with paroxystic third-degree atrioventricular block and positive blood cultures for Enterococcus faecalis. TTE revealed double supracentimetric endocarditis on prosthetic valves and an aortic root abscess.
+   - Treatment: Antibiotic therapy with Ceftriaxone and Amoxicillin.
+
+3. **Second Procedure:**
+   - Date: November 7, 2021
+   - Procedure: Replacement of aortic and mitral prosthetic valves and implantation of a leadless pacemaker.
+   - Findings: Large vegetations on both prosthetic valves and significant destruction of the mitral annulus. A 21-mm Edwards Magna Ease valve was placed in the aortic position and a 31-mm Edwards Magna Ease valve was placed in the supra-annular mitral position.
+   - Post-operative outcome: Satisfactory function of new prosthetic valves; extubated the following day.
+
+**Post-operative Complications:**
+- Developed acute kidney injury requiring continuous renal replacement therapy.
+- One week post-surgery, the patient experienced severe hypoxemic respiratory failure due to pulmonary edema, necessitating mechanical ventilation.
+- TEE findings indicated left atrial wall dissection and formation of a false aneurysm, with significant mass effect on the left atrium.
+
+**Imaging Studies:**
+- Contrast-enhanced cardiac CT confirmed a false aneurysm measuring 65 × 40 x 30 mm behind the left atrium, communicating with the left ventricle outflow tract through a 23-mm defect.
+
+**Clinical Course:**
+- Despite attempts, weaning from mechanical ventilation was unsuccessful. Given the high risk of a third surgical intervention and the deteriorating clinical condition, a decision for palliative care support was made.
+
+**Outcome:**
+- The patient ultimately passed away due to complications related to her condition.
+
+**Recommendations:**
+- Continued palliative care and support for the family.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]
