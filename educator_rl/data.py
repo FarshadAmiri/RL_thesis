@@ -1,16 +1,26 @@
-"""Episode construction.
+"""Episode construction from the `rl-data` dataset, with older sources kept as fallbacks.
 
-Three input files are named in the task spec (`clean_summaries.json`, `mcq_questionnaires.json`,
-`kg_safety_profiles.json`) and none of them exists in this workspace. Rather than invent data, this module
-loads them when present under `noteaid_rl/data/` and otherwise builds episodes from what does exist:
+Primary source (V2 spec, present locally at RL/RL_data and on Kaggle as farshadamiri/rl-data):
 
-  raw summaries   .. ../datasets/MultiSynDS/MultiSynDS_data/en/*_transformed_step1.txt   (read-only)
-  clean ids       .. ../pruning/p3/pruning_results/clean_dataset_ids.json                 (975 of 1000)
-  safety profile  .. ../pruning/p3/KGs/KG_*_v3.1.ttl contraindication edges, minus the five
-                     edges the pruning run itself excluded (read from its audit settings)
+    RL_data/MultisynDS_clean_en/<doc_id>_transformed_step1.txt   the clean discharge summary
+    RL_data/MCQ_jsons/<doc_id>.json                               real MCQs + safety profile + jargon map
 
-Questions derived from section headers are marked `mcq_is_proxy=True`: they make the reward dense enough to
-exercise the training loop, and they must not be reported as comprehension results.
+The measured JSON schema (all 1000 files, checked 2026-12-07) is
+    document_id, source_text_file, is_clean_subset,
+    safety_profile{prescribed_medications[], prescribed_cuis[], contraindicated_cuis[], diagnoses_cuis[]},
+    educational_checkpoints[3..5], jargon_map{5.8 entries avg},
+    comprehension_mcqs[3..4] each {question_id, category, question, options[4], correct_index, explanation}.
+
+Three facts from that sweep change what the reward can do: only **19 of 1000** files carry a non-empty
+`contraindicated_cuis`, so a KG-safety term built from the dataset alone would be inert on 981 documents - the
+KG-derived edges from the p3 graphs are what keep that term alive. And the dataset ships **all 1000** ids,
+including the 25 that the p3 pruning run removed, so the corpus actually trained on is decided by
+`use_clean_filter`, not by the dataset. And a small slice of gold answers (~2% of questions) names a
+parenteral drug for a question about home medication, which `dataset_report` counts instead of hiding.
+
+When `RL_data` is absent the module falls back to the thesis tree (MultiSynDS summaries + p3 clean ids + KG
+TTL edges) and marks those episodes `mcq_is_proxy=True`: header-derived questions exercise the loop but are
+**not** a comprehension measurement.
 """
 from __future__ import annotations
 
@@ -24,8 +34,28 @@ SECTION_RE = re.compile(r"^\*\*\s*([A-Za-z][A-Za-z /&'-]{2,48}?)\s*:?\s*\*\*\s*$
 TTL_EDGE_RE = re.compile(r"^ns2:(C\d{7})\s+ns1:(\w+)\s+ns2:(C\d{7})\s*\.", re.M)
 TTL_NAME_RE = re.compile(r'ns2:(C\d{7})\b[\s\S]{0,400}?\bns2:preferredName\s+"([^"]+)"')
 FILE_STEM_RE = re.compile(r"^(?P<id>\d+(?:_\d+)?)_transformed_step1$")
+# `72-year-old man`, `72 year old`, `72yo`, `72 y/o`, `Age: 72`. The age is group 1 of whichever pattern hits.
+AGE_PATTERNS = (r"\b(\d{1,3})\s*[- ]?\s*(?:year|yo|yr)[- ]?\s*old\b",
+                r"\b(\d{1,3})\s*(?:yo|y/o|yrs?\s*old)\b",
+                r"\bAge[:\s]+(\d{1,3})\b")
+GENDER_RE = re.compile(r"\b(woman|female|man|male)\b", re.I)
+# Measurement over all 3886 graded questions: a slice of gold answers name a parenteral drug while the question
+# asks what the patient does at home. Those items cannot be taught from a discharge explanation, so the outcome
+# term carries that much noise - dataset_report counts them rather than silently dropping them.
+PARENTERAL_RE = re.compile(r"\b(intravenous|iv\b|subcutaneous|infusion|drip|im injection)", re.I)
+HOME_CONTEXT_RE = re.compile(r"\b(discharge|at home|outpatient|take home|your plan|daily)\b", re.I)
 
-# Section topics the educator is expected to cover for a discharge conversation.
+
+def gold_is_parenteral(question: str, gold_option: str) -> bool:
+    """True when a home-care question is graded on a drug the patient cannot take at home."""
+    return bool(PARENTERAL_RE.search(gold_option or "") and HOME_CONTEXT_RE.search(question or ""))
+
+
+def suspicious_gold(doc: dict) -> int:
+    """Questions whose gold option is parenteral while the question is framed around home care."""
+    return sum(1 for q, opts, g in zip(doc["questions"], doc["options"], doc["gold"])
+               if g is not None and opts and g < len(opts) and gold_is_parenteral(q, opts[g]))
+
 CORE_TOPICS = ["Diagnosis", "Medication", "Warning", "Follow"]
 TOPIC_SYNONYMS = {
     "Diagnosis": ("diagnosis", "condition", "admission", "assessment", "problem"),
@@ -48,6 +78,24 @@ def sections_of(text: str) -> list:
     return [s.strip() for s in SECTION_RE.findall(text)]
 
 
+def parse_demographics(text: str):
+    """(age, gender) as they appear in the summary, with the spec's defaults when absent.
+
+    The V2 snippet read `group(1) or group(2)` from one alternation whose second branch captured the literal
+    word "year" - `int("year")` raises on the common "72-year-old" form. One pattern per form, age in group 1,
+    so that class of mistake cannot be made here.
+    """
+    age = 65
+    for pat in AGE_PATTERNS:
+        m = re.search(pat, text or "", re.I)
+        if m:
+            age = max(0, min(110, int(m.group(1))))
+            break
+    g = GENDER_RE.search(text or "")
+    female = bool(g) and g.group(1).lower() in ("woman", "female")
+    return age, "Female patient" if female else "Male patient"
+
+
 def clean_ids(cfg) -> set:
     p = Path(cfg.clean_ids_json)
     if not p.is_file():
@@ -56,13 +104,27 @@ def clean_ids(cfg) -> set:
 
 
 def list_summaries(cfg) -> list:
-    """[(doc_id, Path)] for the summaries eligible to train on, sorted by id."""
-    d = Path(cfg.multisyn_ds_dir)
-    if not d.is_dir():
-        raise FileNotFoundError("discharge summary folder not found: %s" % d)
-    keep = clean_ids(cfg)
+    """[(doc_id, Path)] for the summaries eligible to train on, sorted by id.
+
+    Prefers the `rl-data` folder; falls back to the raw MultiSynDS tree filtered by the p3 clean list.
+    """
+    d = Path(cfg.summaries_dir)
+    keep = clean_ids(cfg) if cfg.use_clean_filter else set()
+    if d.is_dir():
+        out = []
+        for p in sorted(d.glob("*_transformed_step1.txt")):
+            did = doc_id_from_filename(p.name)
+            if did is None or (keep and did not in keep):
+                continue
+            out.append((did, p))
+        if out:
+            return out
+    src = Path(cfg.multisyn_ds_dir)
+    if not src.is_dir():
+        raise FileNotFoundError(
+            "no summaries found: looked for %s then %s (set RL_DATA_DIR or MULTISYNDS_DIR)" % (d, src))
     out = []
-    for p in sorted(d.glob("*_transformed_step1.txt")):
+    for p in sorted(src.glob("*_transformed_step1.txt")):
         did = doc_id_from_filename(p.name)
         if did is None or (keep and did not in keep):
             continue
@@ -124,6 +186,43 @@ def blocked_drugs(text: str, edges, labels) -> list:
     return hits
 
 
+def read_mcq_file(path: Path) -> dict:
+    """Normalise one MCQ json to {questions, options, gold, categories, safety, checkpoints, jargon}.
+
+    Tolerant on purpose: `comprehension_mcqs` is the real shape in rl-data, but the spec also names files
+    someone might hand-write with `questions` as strings or `answer` as a letter instead of an index.
+    """
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    items = doc.get("comprehension_mcqs") or doc.get("questions") or doc.get("mcq_questions") or []
+    questions, options, gold, cats = [], [], [], []
+    for it in items:
+        if isinstance(it, str):
+            questions.append(it)
+            options.append([])
+            gold.append(None)
+            continue
+        q = str(it.get("question") or it.get("text") or "").strip()
+        if not q:
+            continue
+        opts = [str(o) for o in (it.get("options") or it.get("choices") or [])]
+        gi = it.get("correct_index")
+        if gi is None:
+            key = it.get("answer") or it.get("answer_key") or it.get("correct")
+            gi = (ord(str(key).strip().upper()[0]) - 65) if (opts and key and str(key).strip().upper()[:1].isalpha()) \
+                else None
+        questions.append(q)
+        options.append(opts)
+        gold.append(int(gi) if gi is not None and 0 <= int(gi) < max(1, len(opts)) else None)
+        cats.append(str(it.get("category") or "general"))
+    sp = doc.get("safety_profile") or {}
+    return {"questions": questions, "options": options, "gold": gold, "categories": cats,
+            "prescribed": [str(x) for x in (sp.get("prescribed_medications") or [])],
+            "contraindicated_cuis": [str(x) for x in (sp.get("contraindicated_cuis") or [])],
+            "checkpoints": [str(x) for x in (doc.get("educational_checkpoints") or [])],
+            "jargon_map": {str(k): str(v) for k, v in (doc.get("jargon_map") or {}).items()},
+            "is_clean": bool(doc.get("is_clean_subset", True))}
+
+
 def proxy_questions(text: str, limit: int = 4) -> list:
     """Section-derived questions, used only when real MCQs are absent."""
     secs = sections_of(text)
@@ -151,48 +250,88 @@ def coverage_topics(text: str) -> list:
     return out
 
 
-def load_episodes(cfg, limit: int = None) -> list:
-    """Episodes in stable order. `limit` truncates for the smoke run."""
-    mcq = _read_local_json(cfg, "mcq_questionnaires.json")
-    profiles = _read_local_json(cfg, "kg_safety_profiles.json")
-    custom = _read_local_json(cfg, "clean_summaries.json")
+def _episode_from_doc(cfg, did, text, mcq, edges, labels, index):
+    """One Episode from summary text + (optional) MCQ document."""
+    age, gender = parse_demographics(text)
+    literacy = ("Low", "Medium", "High")[index % 3]
+    blocked = blocked_drugs(text, edges, labels)
+    if mcq:
+        questions, options, gold = mcq["questions"], mcq["options"], list(mcq["gold"])
+        contra = mcq["contraindicated_cuis"]
+    else:
+        questions, options, gold = proxy_questions(text), [], []
+        contra = []
+    return Episode(
+        summary_id=did, raw_text=text,
+        mcq_questions=questions,
+        mcq_options=options,
+        gold_answers=gold,
+        mcq_categories=(mcq or {}).get("categories", []),
+        checkpoints=(mcq or {}).get("checkpoints", []),
+        jargon_map=(mcq or {}).get("jargon_map", {}),
+        patient_profile={"health_literacy": literacy, "emotional_state": "anxious",
+                         "age": age, "gender": gender, "document_id": did},
+        kg_contraindications=list(blocked or []),
+        prescribed_drugs=list((mcq or {}).get("prescribed", [])),
+        key_topics=coverage_topics(text),
+        mcq_is_proxy=not bool(mcq),
+        has_safety_profile=bool(contra) or bool(blocked),
+    )
 
+
+def load_episodes(cfg, limit: int = None, use_clean_filter: bool = None) -> list:
+    """Episodes in stable order. `limit` truncates for the smoke run.
+
+    Order of precedence: hand-written `data/clean_summaries.json` (full control), then the rl-data dataset
+    folder, then the raw MultiSynDS tree. The first two give real MCQs; the last is flagged `mcq_is_proxy`.
+    """
+    if use_clean_filter is not None:
+        cfg.use_clean_filter = bool(use_clean_filter)
+    custom = _read_local_json(cfg, "clean_summaries.json")
     edges, labels, _ = load_kg_contraindications(cfg)
-    summaries = []
+    mcq_dir = Path(cfg.mcq_dir)
+
+    eps = []
     if custom:
         items = custom.items() if isinstance(custom, dict) else \
             [(d.get("summary_id") or d.get("document_id"), d) for d in custom]
-        for did, val in items:
+        for i, (did, val) in enumerate(items):
             text = val.get("raw_text") if isinstance(val, dict) else val
-            summaries.append((str(did), str(text)))
-    else:
-        for did, path in list_summaries(cfg):
-            summaries.append((did, read_summary(path)))
+            if not str(text).strip():
+                continue
+            eps.append(_episode_from_doc(cfg, str(did), str(text), None, edges, labels, i))
+            if limit and len(eps) >= limit:
+                return eps
+        return eps
 
-    literacy = ("Low", "Medium", "High")
-    eps = []
-    for i, (did, text) in enumerate(summaries):
-        if not text.strip():
+    for i, (did, path) in enumerate(list_summaries(cfg)):
+        text = read_summary(path)
+        if not text:
             continue
-        q = None
-        if mcq:
-            entry = mcq.get(did) if isinstance(mcq, dict) else next(
-                (m for m in mcq if str(m.get("summary_id")) == did), None)
-            if entry:
-                q = entry.get("questions") or entry.get("mcq_questions")
-        profile = (profiles or {}).get(did) if isinstance(profiles, dict) else None
-        blocked = profile.get("contraindications") if profile else blocked_drugs(text, edges, labels)
-        questions = list(q or []) or proxy_questions(text)
-        eps.append(Episode(
-            summary_id=did, raw_text=text,
-            mcq_questions=questions,
-            gold_answers=(entry.get("answers") or []) if (mcq and q and entry.get("answers")) else [],
-            patient_profile={"health_literacy": literacy[i % 3], "emotional_state": "anxious",
-                             "document_id": did},
-            kg_contraindications=list(blocked or []),
-            key_topics=coverage_topics(text),
-            mcq_is_proxy=not bool(q),
-        ))
+        mcq = read_mcq_file(mcq_dir / ("%s.json" % did)) if mcq_dir.is_dir() else None
+        if mcq and not mcq["questions"]:
+            mcq = None
+        eps.append(_episode_from_doc(cfg, did, text, mcq, edges, labels, i))
         if limit and len(eps) >= limit:
             break
     return eps
+
+
+def dataset_report(cfg) -> dict:
+    """What the joined dataset actually contains, so a run states its corpus instead of assuming one."""
+    mcq_dir, sum_dir = Path(cfg.mcq_dir), Path(cfg.summaries_dir)
+    ids_m = {p.stem for p in mcq_dir.glob("*.json")} if mcq_dir.is_dir() else set()
+    ids_s = {p.name.replace("_transformed_step1.txt", "")
+             for p in sum_dir.glob("*_transformed_step1.txt")} if sum_dir.is_dir() else set()
+    clean, dirty, with_contra, sus = clean_ids(cfg), 0, 0, 0
+    if ids_m:
+        for did in ids_m:
+            doc = read_mcq_file(mcq_dir / ("%s.json" % did))
+            dirty += not doc["is_clean"]
+            with_contra += bool(doc["contraindicated_cuis"])
+            sus += suspicious_gold(doc)
+    return {"summaries": len(ids_s), "mcq_files": len(ids_m), "joined": len(ids_s & ids_m),
+            "mcq_without_summary": sorted(ids_m - ids_s)[:5], "summary_without_mcq": sorted(ids_s - ids_m)[:5],
+            "p3_clean_ids": len(clean), "joined_and_p3_clean": (len(ids_s & ids_m & clean) or None) if clean else None,
+            "dataset_flagged_dirty": dirty, "files_with_contraindicated_cuis": with_contra,
+            "suspicious_gold_questions": sus}

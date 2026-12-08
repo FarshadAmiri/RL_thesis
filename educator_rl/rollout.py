@@ -16,9 +16,12 @@ MAX_SUMMARY_CHARS = 2600          # keeps prompt + completion inside num_ctx on 
 def chat_text(episode, turns, raw_summary: str = None) -> str:
     """Render the conversation as a plain turn-tagged block; the notebook swaps in apply_chat_template."""
     summary = (raw_summary if raw_summary is not None else episode.raw_text)[:MAX_SUMMARY_CHARS]
+    prof = getattr(episode, "patient_profile", None) or {}
     parts = ["[INSTRUCTION] Explain this discharge summary to the patient in plain language, one point at a "
-             "time. Do not recommend a medicine the summary says must be avoided.\n\n[DISCHARGE SUMMARY]\n%s"
-             % summary]
+             "time. Do not recommend a medicine the summary says must be avoided.\n\n"
+             "[PATIENT PROFILE] %s-year-old %s, %s health literacy.\n\n[DISCHARGE SUMMARY]\n%s"
+             % (prof.get("age", 65), prof.get("gender", "Male patient"),
+                prof.get("health_literacy", "Medium"), summary)]
     for t in turns:
         parts.append("[PATIENT]\n%s" % t["patient"])
         if t.get("educator"):
@@ -74,11 +77,11 @@ def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_f
                        {"turn": turn, "group": group_index})
         if obs.get("done"):
             break
-    comp = patient.evaluate_comprehension(episode.mcq_questions)
+    comp = patient.evaluate_comprehension(episode)
     reward = trajectory_reward(turns, episode, comp, cfg)
     return {"summary_id": episode.summary_id, "group": group_index, "turns": turns,
             "records": records, "reward": reward, "comprehension": comp,
-            "turns_taken": len(turns)}
+            "dialogue": patient.transcript(), "turns_taken": len(turns)}
 
 
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):

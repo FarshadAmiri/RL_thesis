@@ -1,24 +1,32 @@
 """NoteAid Educator Agent - multi-turn GRPO training with LoRA.
 
-Offline-importable: `config`, `data`, `patient.MockPatient`, `rewards`, `grpo.group_advantages` need no GPU,
-no peft and no trl. `train.build_policy` and `rollout.generate_turn` need torch + a real checkpoint.
+Offline-importable: `config`, `data`, `patient.MockPatient`, `rewards`, `grpo.group_advantages`, `monitor` need
+no GPU, no peft and no trl. `train.build_policy` and `rollout.generate_turn` need torch + a real checkpoint.
 """
 from .config import ALLOWED_WRITE_ROOT, Config, Episode, assert_writable
-from .data import (blocked_drugs, clean_ids, coverage_topics, list_summaries, load_episodes,
-                   load_kg_contraindications, proxy_questions, read_summary, sections_of)
+from .data import (blocked_drugs, clean_ids, coverage_topics, dataset_report, doc_id_from_filename,
+                   list_summaries, load_episodes, load_kg_contraindications, parse_demographics,
+                   proxy_questions, read_mcq_file, read_summary, sections_of, suspicious_gold,
+                   gold_is_parenteral)
 from .grpo import group_advantages, grpo_loss, per_token_kl, token_logprobs
-from .patient import MockPatient, OpenAIPatient, PatientAgent, make_patient
-from .rewards import (flesch_kincaid_grade, length_term, readability_term, safety_breaches,
-                      trajectory_reward, word_count)
+from .monitor import log_paths, log_step, read_rows
+from .patient import (MockPatient, OpenAIPatient, PatientAgent, jargon_hits, make_patient,
+                      parse_answers, letter_to_index)
+from .rewards import (flesch_kincaid_grade, length_term, mcq_accuracy, readability_band,
+                      safety_breaches, trajectory_reward, word_count)
 from .rollout import chat_text, run_group, run_rollout
 
 __all__ = [
     "ALLOWED_WRITE_ROOT", "Config", "Episode", "assert_writable",
-    "blocked_drugs", "clean_ids", "coverage_topics", "list_summaries", "load_episodes",
-    "load_kg_contraindications", "proxy_questions", "read_summary", "sections_of",
+    "blocked_drugs", "clean_ids", "coverage_topics", "dataset_report", "doc_id_from_filename",
+    "list_summaries", "load_episodes", "load_kg_contraindications", "parse_demographics",
+    "proxy_questions", "read_mcq_file", "read_summary", "sections_of", "suspicious_gold",
+    "gold_is_parenteral",
     "group_advantages", "grpo_loss", "per_token_kl", "token_logprobs",
-    "MockPatient", "OpenAIPatient", "PatientAgent", "make_patient",
-    "flesch_kincaid_grade", "length_term", "readability_term", "safety_breaches",
+    "log_paths", "log_step", "read_rows",
+    "MockPatient", "OpenAIPatient", "PatientAgent", "make_patient", "parse_answers", "letter_to_index",
+    "jargon_hits",
+    "flesch_kincaid_grade", "length_term", "mcq_accuracy", "readability_band", "safety_breaches",
     "trajectory_reward", "word_count",
     "chat_text", "run_group", "run_rollout",
 ]
