@@ -45,8 +45,71 @@ def step_of_checkpoint(path) -> int:
     return int(m.group(1)) if m else 0
 
 
+# Checkpoints whose architecture this runtime cannot build yet, and the first transformers release that can.
+MIN_TRANSFORMERS = {"gemma4": "5.5"}
+
+
+def model_support(model_id: str, token: str = None) -> dict:
+    """What the checkpoint asks for versus what this runtime offers, without downloading weights.
+
+    Reads config.json from the hub (or from a local folder) so a 16 GB download is not the first thing that
+    tells you the installed transformers has no `gemma4` module.
+    """
+    import json
+    from pathlib import Path
+    from transformers.models.auto.configuration_auto import CONFIG_MAPPING
+    import transformers
+
+    local = Path(model_id) / "config.json"
+    if local.is_file():
+        conf = json.loads(local.read_text(encoding="utf-8"))
+    else:
+        from huggingface_hub import hf_hub_download
+        got = hf_hub_download(model_id, "config.json", token=token or os.environ.get("HF_TOKEN"))
+        conf = json.loads(Path(got).read_text(encoding="utf-8"))
+    mtype = str(conf.get("model_type", ""))
+    out = {"model_id": model_id, "model_type": mtype,
+           "architectures": list(conf.get("architectures") or []),
+           "declared_transformers": str(conf.get("transformers_version") or ""),
+           "transformers": transformers.__version__,
+           "supported": bool(mtype) and mtype in CONFIG_MAPPING,
+           "needs_upgrade": MIN_TRANSFORMERS.get(mtype, ""),
+           "weights_gb_bf16": 0.0}
+    try:                                        # the hub reports the parameter count; a local folder does not
+        from huggingface_hub import HfApi
+        st = HfApi().model_info(model_id, token=token or os.environ.get("HF_TOKEN")).safetensors
+        nparam = sum((st or {}).get("parameters", {}).values())
+        out["weights_gb_bf16"] = round(nparam * 2 / 1e9, 2)      # 2 bytes per bf16 weight
+    except Exception:                           # noqa: BLE001 - size is a convenience, not a requirement
+        pass
+    return out
+
+
+def _load_hint(mid: str, exc: Exception) -> str:
+    """Turn a model-load failure into the two sentences that say what to do next."""
+    out = ["could not load %s (%s: %s)" % (mid, type(exc).__name__, str(exc).strip()[:180])]
+    try:
+        s = model_support(mid)
+        if not s["supported"]:
+            need = s["needs_upgrade"] or "newer than %s" % s["transformers"]
+            out.append("this runtime has transformers %s with no '%s' architecture; the checkpoint needs %s "
+                       "(its config declares %s). After upgrading: Restart -> Run All, because an imported "
+                       "transformers cannot be hot-swapped inside a live kernel."
+                       % (s["transformers"], s["model_type"], need, s["declared_transformers"] or "no version"))
+    except Exception as exc2:                                # noqa: BLE001 - the hint must never mask the cause
+        out.append("config.json was unreadable (%s), which usually means no access or no network."
+                   % type(exc2).__name__)
+    out.append("If the checkpoint is gated, HF_TOKEN must be in the environment - on Kaggle a Secret read by "
+               "load_secrets() in cell 1, with the licence accepted on huggingface.co as the same account.")
+    out.append("Elsewhere in the same family: 'google/medgemma-4b-it' or ungated 'qwen/Qwen2.5-3B-Instruct'.")
+    return " | ".join(out)
+
+
 def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool = None):
     """Load the educator. bf16 on CUDA, fp32 on CPU; LoRA only when peft is installed.
+
+    `cfg.load_4bit` loads the base weights in int4 (bitsandbytes), which is how an 8B educator fits a 16 GB T4;
+    the LoRA adapters still train in fp32/bf16, so the gradient path is unchanged.
 
     Returns (model, tokenizer, info). `info["resumed_from"]` names the adapter it continued from, which is
     the difference between a real resume and silently training a second copy from scratch.
@@ -58,20 +121,25 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     mid = model_id or cfg.educator_model_id
     device = "cuda" if (cfg.device == "auto" and torch.cuda.is_available()) else cfg.device or "cpu"
     dtype = torch.bfloat16 if (cfg.bf16 and device == "cuda") else torch.float32
-    kw = {"token": os.environ["HF_TOKEN"]} if os.environ.get("HF_TOKEN") else {}  # gated: gemma, llama
+    kw = {"token": os.environ["HF_TOKEN"]} if os.environ.get("HF_TOKEN") else {}  # gated: gemma, medgemma, llama
     try:
         tok = AutoTokenizer.from_pretrained(mid, **kw)
     except Exception as exc:                                       # noqa: BLE001 - HF raises many types
-        raise RuntimeError(
-            "could not load %s (%s: %s). If the checkpoint is gated, HF_TOKEN must be in the environment - on "
-            "Kaggle that means a Secret named HF_TOKEN, read by load_secrets() in cell 1, plus the licence "
-            "accepted on huggingface.co as the same account. Ungated alternative: "
-            "EDUCATOR_MODEL_ID='qwen/Qwen2.5-3B-Instruct'." % (mid, type(exc).__name__, str(exc)[:200])
-        ) from exc
+        raise RuntimeError(_load_hint(mid, exc)) from exc
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    base = AutoModelForCausalLM.from_pretrained(mid, torch_dtype=dtype, **kw)
-    base = base.to(device)
+    try:
+        if getattr(cfg, "load_4bit", False) and device == "cuda":
+            from transformers import BitsAndBytesConfig
+            base = AutoModelForCausalLM.from_pretrained(
+                mid, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype,
+                                                            bnb_4bit_use_double_quant=True,
+                                                            bnb_4bit_quant_type="nf4"),
+                device_map="auto", **kw)
+        else:
+            base = AutoModelForCausalLM.from_pretrained(mid, torch_dtype=dtype, **kw).to(device)
+    except Exception as exc:                                       # noqa: BLE001 - HF raises many types
+        raise RuntimeError(_load_hint(mid, exc)) from exc
     base.config.pad_token_id = tok.pad_token_id
     want_resume = cfg.resume if resume is None else resume
     ckpt = get_latest_checkpoint(cfg) if want_resume else None
@@ -79,6 +147,12 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     if use_lora:
         try:
             from peft import LoraConfig, PeftModel, TaskType, get_peft_model
+            if getattr(cfg, "load_4bit", False) and getattr(base, "quantization_method", None) is not None:
+                try:
+                    from peft import prepare_model_for_kbit_training
+                    base = prepare_model_for_kbit_training(base)   # lays off the lm_head and fixes norms
+                except ImportError:
+                    print("[policy] quantised base but peft lacks prepare_model_for_kbit_training")
             if ckpt is not None:
                 base = PeftModel.from_pretrained(base, str(ckpt), is_trainable=True)
                 resumed = str(ckpt)
@@ -92,8 +166,13 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
             ckpt = None
             resumed = None
     base.train()
-    return base, tok, {"device": device, "dtype": str(dtype), "lora": wrapped,
-                       "resumed_from": resumed, "start_step": step_of_checkpoint(ckpt)}
+    info = {"device": device, "dtype": str(dtype), "lora": wrapped, "resumed_from": resumed,
+            "start_step": step_of_checkpoint(ckpt),
+            "quantized": getattr(base, "quantization_method", None)}
+    if device == "cuda":
+        free, total = torch.cuda.mem_get_info()
+        info["vram_gb"], info["vram_free_gb"] = round(total / 1e9, 1), round(free / 1e9, 1)
+    return base, tok, info
 
 
 def _tensors(tok, rec, device):

@@ -373,12 +373,151 @@ def main():
     check("no writes outside RL/output", all(cfg.out_dir in p.parents for p in stray),
           "%d files under output" % len(stray))
 
-    # ---------------------------------------------------------------- 11. notebook: one file, and it runs
+    # ------------------------------------------------- 11. Kaggle Secrets: one read path, presence-only output
     import build_rl_notebook as B
     nb_path = B.build()
     nb = json.loads(nb_path.read_text(encoding="utf-8"))
     cells = ["".join(c["source"]) for c in nb["cells"]]
     kinds = [c["cell_type"] for c in nb["cells"]]
+    code_idx = [i for i, k in enumerate(kinds) if k == "code"]
+    cell1 = cells[code_idx[0]]
+    cell2 = cells[code_idx[1]]
+
+    # A Kaggle Secret is not an environment variable, so the notebook must go through UserSecretsClient. The
+    # fake module below is that API: values arrive only by name, and the checks prove the values never print.
+    import contextlib
+    import io
+    SENT = {"RL_THESIS_REPO": "https://github.com/private-owner/RL_thesis", "HF_TOKEN": "hf_SENTINELx9Q7"}
+    fake = types.ModuleType("kaggle_secrets")
+
+    class _Client:
+        def get_secret(self, name):
+            if name in SENT:
+                return SENT[name]
+            raise KeyError("Secret not found: " + name)
+
+    fake.UserSecretsClient = _Client
+    sys.modules["kaggle_secrets"] = fake
+
+    def strip(src):
+        # Cell sources carry a "!pip" line, which is a notebook magic rather than Python.
+        return "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
+
+    check("notebook cell 1 is the secret read path", "UserSecretsClient" in cell1 and "get_secret(" in cell1)
+    check("cell 2 reuses that loader instead of its own", "load_secrets()" in cell2
+          and "get_secret(" not in cell2)
+    for n in ("RL_THESIS_REPO", "HF_TOKEN", "OPENAI_API_KEY"):
+        os.environ.pop(n, None)
+    os.environ["RL_THESIS_LINK"] = "0"               # no network during the offline pass
+    buf = io.StringIO()
+    ns1 = {}
+    with contextlib.redirect_stdout(buf):
+        exec(compile(strip(cell1), "<cell1>", "exec"), ns1)
+    out1 = buf.getvalue()
+    check("secret values land in os.environ for transformers/openai",
+          all(os.environ.get(k) == v for k, v in SENT.items()),
+          "|".join(sorted(SENT)))
+    status = ns1["load_secrets"]()
+    check("a secret is reported as 'secret', an absent one as 'missing'",
+          status["HF_TOKEN"] == "secret" and status["OPENAI_API_KEY"] == "missing", str(status))
+    check("no cell output ever contains a secret value",
+          not any(v in out1 or v.split("_")[-1] in out1 for v in SENT.values()),
+          "%d chars of cell-1 output scanned" % len(out1))
+    check("a RL_THESIS_REPO secret overrides the public default", ns1["REPO_URL"] == SENT["RL_THESIS_REPO"])
+    check("the clone URL is credential-redacted before printing",
+          ns1["redact"]("https://user:tok@github.com/x/y") == "https://***@github.com/x/y",
+          ns1["redact"]("https://user:tok@github.com/x/y"))
+    check("RL_THESIS_LINK=0 skips the network entirely", "repo link skipped" in out1, out1.strip()[-58:])
+
+    buf = io.StringIO()
+    ns2 = {}
+    for n in SENT:
+        os.environ.pop(n, None)
+    del sys.modules["kaggle_secrets"]                 # off-Kaggle: no module, environment only
+    with contextlib.redirect_stdout(buf):
+        exec(compile(strip(cell1), "<cell1b>", "exec"), ns2)
+    out1b = buf.getvalue()
+    check("with no kaggle_secrets module the public repo URL is the fallback",
+          ns2["REPO_URL"] == ns2["DEFAULT_REPO_URL"] and "not importable" in out1b, ns2["REPO_URL"])
+    check("the fallback URL is also exported so Config sees it",
+          os.environ.get("RL_THESIS_REPO") == ns2["DEFAULT_REPO_URL"])
+
+    # Cell 2 on its own, with the loader stubbed empty, so the two hints are tested by environment, not order.
+    base_ns = {"os": os, "sys": sys, "json": json, "Path": Path, "redact": ns1["redact"],
+               "load_secrets": lambda names=None: {}}
+    buf = io.StringIO()
+    ns3 = dict(base_ns)
+    with contextlib.redirect_stdout(buf):
+        exec(compile(strip(cell2).replace('EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"',
+                                          'EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"'), "<cell2>", "exec"),
+             ns3)
+    out2 = buf.getvalue()
+    check("ungated educator + mock patient triggers no secret hint", "FIX:" not in out2, out2.strip()[-52:])
+    os.environ.pop("HF_TOKEN", None)
+    buf = io.StringIO()
+    ns4 = dict(base_ns)
+    with contextlib.redirect_stdout(buf):
+        exec(compile(strip(cell2), "<cell2b>", "exec"), ns4)
+    out3 = buf.getvalue()
+    check("gated educator without HF_TOKEN says secret plus licence, not a bare 401",
+          "FIX:" in out3 and "HF_TOKEN" in out3 and "licence" in out3,
+          [l for l in out3.splitlines() if l.startswith("FIX")][:1])
+    buf = io.StringIO()
+    ns5 = dict(base_ns)
+    ns5.pop("load_secrets")                           # the user ran cell 2 without cell 1
+    with contextlib.redirect_stdout(buf):
+        exec(compile(strip(cell2), "<cell2c>", "exec"), ns5)
+    check("skipping cell 1 is caught and explained", "cell 1 was not run" in buf.getvalue())
+    os.environ.pop("OPENAI_API_KEY", None)
+    try:
+        make_patient(Config(patient_backend="openai"))
+        msg = ""
+    except RuntimeError as exc:                           # noqa: BLE001
+        msg = str(exc)
+    check("an openai patient with no key names the secret to add",
+          "OPENAI_API_KEY" in msg and "Secret" in msg, msg[:56] + "...")
+
+    # ------------------------------------------- 12. plain defaults: no environment in the knob path
+    all_code = "".join(cells[i] for i in code_idx)
+    b1 = next(cells[i] for i in code_idx if "cfg = Config(" in cells[i])
+    check("no hyper-parameter travels through os.environ", "os.environ[_k]" not in all_code
+          and "GRPO_GROUP_SIZE" not in os.environ, "%d chars of code scanned" % len(all_code))
+    check("B.1 wires cell 2 into Config by name",
+          "educator_model_id=EDUCATOR_MODEL_ID" in b1 and "num_generations=GRPO_GROUP_SIZE" in b1
+          and "beta_kl=KL_BETA" in b1 and "gradient_accumulation_steps=GRADIENT_ACCUMULATION_STEPS" in b1)
+    d = Config()
+    check("Config defaults are the V2 spec values",
+          (d.num_generations, d.max_turns, d.learning_rate, d.beta_kl, d.clip_epsilon, d.lora_r, d.lora_alpha,
+           d.gradient_accumulation_steps, d.max_prompt_len, d.max_completion_len, d.save_every_steps,
+           d.max_episodes) == (4, 5, 5e-6, 0.04, 0.2, 16, 32, 4, 1024, 256, 50, 20),
+          "and %d target modules" % len(d.lora_target_modules))
+    check("the educator default is MedGemma-2-E4B with an int4 switch",
+          d.educator_model_id == "google/medgemma-2-E4B-it" and d.load_4bit is False)
+    check("cell 1 pins the transformers floor the checkpoint needs", 'transformers>=5.5' in cell1)
+    check("Part A refuses to run before cell 2", "GRPO_GROUP_SIZE' in globals()" in cells[code_idx[2]])
+    bogus = touch(Path(cfg.out_dir) / "ms_probe" / "config.json",
+                  json.dumps({"model_type": "gemma4", "architectures": ["Gemma4ForConditionalGeneration"],
+                              "transformers_version": "5.5.0"}))
+    from educator_rl.train import MIN_TRANSFORMERS, _load_hint, model_support
+    sup = model_support(str(bogus.parent))          # a local config.json: no hub, no token, no download
+    check("model_support reads a checkpoint config offline", sup["model_type"] == "gemma4"
+          and sup["architectures"] == ["Gemma4ForConditionalGeneration"], str(sup["transformers"]))
+    check("an unsupported architecture is named with the version that adds it",
+          sup["supported"] is False and sup["needs_upgrade"] == MIN_TRANSFORMERS["gemma4"] == "5.5",
+          "needs >= %s" % sup["needs_upgrade"])
+    hint = _load_hint(str(bogus.parent), RuntimeError("Could not import module 'Gemma4Config'"))
+    check("the load error says upgrade and restart, not just 'could not load'",
+          "Restart -> Run All" in hint and "gemma4" in hint and "5.5" in hint, hint[:74] + "...")
+    remote = _load_hint("google/medgemma-2-E4B-it", RuntimeError("gated"))
+    check("an unreadable hub config still points at HF_TOKEN and the licence",
+          "config.json was unreadable" in remote and "HF_TOKEN" in remote and "licence" in remote,
+          remote[-70:] + "...")
+    train_src = (HERE / "educator_rl" / "train.py").read_text(encoding="utf-8")
+    check("int4 loading is implemented, with the kbit peft preparation",
+          "load_in_4bit=True" in train_src and "prepare_model_for_kbit_training" in train_src
+          and "BitsAndBytesConfig" in train_src)
+
+    # ------------------------------------------------------------- 13. notebook: one file, and it runs
     check("notebook regenerates: strict md/code alternation",
           all(a != b for a, b in zip(kinds, kinds[1:])) and kinds[0] == "markdown",
           "%d cells" % len(kinds))
@@ -402,16 +541,16 @@ def main():
           "%d modules inlined" % len(B.LIBRARY))
     check("notebook carries the V2 spec blocks in order (clone, config, data, demographics, resume, patient, "
           "reward, loop)",
-          [n for n in ("git clone", "EDUCATOR_MODEL_ID = ", "load_episodes", "parse_demographics",
+          [n for n in ('"git", "clone"', "EDUCATOR_MODEL_ID = ", "load_episodes", "parse_demographics",
                        "get_latest_checkpoint", "class PatientAgent", "def trajectory_reward",
                        "SAVE_EVERY_STEPS") if n in "".join(cells)] ==
-          ["git clone", "EDUCATOR_MODEL_ID = ", "load_episodes", "parse_demographics",
+          ['"git", "clone"', "EDUCATOR_MODEL_ID = ", "load_episodes", "parse_demographics",
            "get_latest_checkpoint", "class PatientAgent", "def trajectory_reward", "SAVE_EVERY_STEPS"],
           "spec sections present")
 
     for _p in (Path(cfg.log_dir) / "rl_metrics_log.csv", Path(cfg.log_dir) / "verbose_dialogues.jsonl"):
         _p.unlink(missing_ok=True)      # the notebook run must show its own rows, not section 10's
-    os.environ.update(MPLBACKEND="Agg", PATIENT_BACKEND="mock")
+    os.environ.update(MPLBACKEND="Agg", RL_THESIS_LINK="0")
     # @dataclass resolves string annotations through sys.modules[cls.__module__].__dict__, so the exec
     # namespace must be a registered module or Config/Episode blow up inside the notebook.
     ns_mod = types.ModuleType("__nbexec__")
@@ -420,23 +559,16 @@ def main():
     SMALL = {"GRPO_GROUP_SIZE": 2, "MAX_TURNS": 2, "MAX_EPISODES": 2, "MAX_PROMPT_LEN": 160,
              "MAX_COMPLETION_LEN": 12, "GRADIENT_ACCUMULATION_STEPS": 2, "SAVE_EVERY_STEPS": 1,
              "RESUME": False}
-    ENV_KEY = {"GRPO_GROUP_SIZE": "GRPO_GROUP_SIZE", "MAX_TURNS": "MAX_DIALOGUE_TURNS",
-               "MAX_EPISODES": "MAX_EPISODES", "MAX_PROMPT_LEN": "MAX_PROMPT_LEN",
-               "MAX_COMPLETION_LEN": "MAX_COMPLETION_LEN",
-               "GRADIENT_ACCUMULATION_STEPS": "GRAD_ACCUM", "SAVE_EVERY_STEPS": "SAVE_EVERY_STEPS",
-               "RESUME": "RESUME"}
-    # Cell 2 writes its constants into os.environ, and Config (inlined in A.1) reads them as defaults, so the
-    # dry run is made cheap by editing the namespace *after* cell 2 and re-exporting - the same single-source
-    # path the real run uses, at smoke size.
+    # Cell 2 holds plain constants and B.1 hands them to Config by name, so the dry run is made cheap by
+    # overwriting those names immediately after cell 2 - the same wiring a real run uses, at smoke size.
     cfg.out_dir.mkdir(parents=True, exist_ok=True)
     ran, err = 0, None
     for src, kind in zip(cells, kinds):
         if kind != "code":
             continue
         body = "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
-        if "EDUCATOR_MODEL_ID = " in body and "os.environ[_k]" in body:
-            body += "\n" + "\n".join("%s = %r" % (k, v) for k, v in SMALL.items()) + "\n" + \
-                    "\n".join("os.environ[%r] = str(%s)" % (ENV_KEY[k], k) for k in SMALL) + "\n"
+        if "GRPO_GROUP_SIZE, MAX_TURNS" in body:
+            body += "\n" + "\n".join("%s = %r" % (k, v) for k, v in SMALL.items()) + "\n"
         if "def load_episodes(" in body:                 # cap the corpus read to keep the dry run seconds
             body += ("\n_real_load_episodes = load_episodes\n"
                      "def load_episodes(cfg, limit=None, **kw):\n"
@@ -454,9 +586,11 @@ def main():
     check("notebook executes top-to-bottom (stubbed policy, CPU, G=2)", err is None,
           err or "%d code cells ran, skip_rate %.2f, episodes %s"
           % (ran, ns.get("agg", {}).get("skip_rate", -1), ns.get("agg", {}).get("episodes")))
-    check("B.1 proved cell 2 reaches Config (asserts in the executed notebook)", "cfg" in ns,
-          "G=%s turns=%s" % (ns.get("cfg").num_generations if ns.get("cfg") else "-",
-                             ns.get("cfg").max_turns if ns.get("cfg") else "-"))
+    check("the executed notebook resolved G=2 from cell 2 through Config kwargs",
+          ns.get("cfg") and (ns["cfg"].num_generations, ns["cfg"].max_turns, ns["cfg"].max_episodes) == (2, 2, 2),
+          "G=%s turns=%s eps=%s" % (getattr(ns.get("cfg"), "num_generations", "-"),
+                                    getattr(ns.get("cfg"), "max_turns", "-"),
+                                    getattr(ns.get("cfg"), "max_episodes", "-")))
     check("notebook wrote its adapter, metrics, logs and chart inside the authorised folder",
           all((Path(ns["ALLOWED_WRITE_ROOT"]) / n).exists() for n in
               ("final_adapter", "grpo_metrics.json", "grpo_curves.png", "logs/rl_metrics_log.csv",

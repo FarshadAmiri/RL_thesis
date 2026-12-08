@@ -25,9 +25,9 @@ MAGIC = re.compile(r"^\s*!")
 
 LIBRARY = [
     ("config.py", "A.1 Configuration and the write guard", """
-Every knob in the V2 spec is a field here, env-overridable, so the same notebook drives a 20-episode smoke and
-the full run without editing code. Cell 2 above writes the plain constants into the environment, which is what
-this dataclass reads, so there is exactly one place to change a value.
+Every V2 knob is a field with a literal default here, and B.1 passes the cell 2 values in by name - no
+environment indirection for hyper-parameters. Paths are the exception in mechanism: `_data_dir()` looks for the
+dataset mount, the clone, or the local checkout when a `Config` is built, so one class serves laptop and Kaggle.
 
 `ALLOWED_WRITE_ROOT` + `assert_writable()` enforce the project rule that nothing is written outside the
 authorised output folder - including the step checkpoints and the logs."""),
@@ -72,37 +72,58 @@ Credit assignment is trajectory-level - the group advantage is broadcast to ever
 trajectory. Per-turn credit is the obvious alternative and needs a per-turn reward model this pipeline does not
 have, so it is a known limitation rather than a half-implementation.
 
-`MAX_SUMMARY_CHARS` caps the note so prompt + completion stay inside the context of a 4B model on a 16 GB T4."""),
+`MAX_SUMMARY_CHARS` caps the note so prompt + completion stay inside the context budget of one T4 rollout."""),
     ("monitor.py", "A.7 Step logging", """
 One CSV row per episode for the curves, one append-only JSONL record per rollout for the transcripts. The V2
 snippet read and rewrote a single growing `verbose_dialogues.json` on every step: a session that dies
 mid-write loses the whole history, and the cost grows with the run."""),
     ("train.py", "A.8 Policy, LoRA, resume and the update step", """
-`build_policy` loads the educator in bf16 on CUDA and wraps it in LoRA (`r=16, alpha=32, dropout=0.05`, the
-seven attention/MLP projections the spec lists). **Resumability**: `get_latest_checkpoint` prefers a mounted
-previous adapter (`PREV_CKPT_DIR`) and otherwise the newest `checkpoints/checkpoint_step_*`, loads it with
-`is_trainable=True`, and reports the step it continues from - so a capped Kaggle session extends the run
-instead of restarting it.
+`model_support(model_id)` reads the checkpoint's `config.json` from the hub without downloading weights and
+reports its `model_type`, whether this `transformers` has that architecture, and its bf16 size. That is the
+preflight which turns `ModuleNotFoundError: Could not import module 'Gemma4Config'` into a sentence: MedGemma-2
+is `gemma4`, supported from transformers 5.5.0 onward, and 8.0 B parameters is ~16 GB - more than a T4 gives
+you, which is what `LOAD_4BIT` is for.
+
+`build_policy` loads the educator in bf16 on CUDA (or int4 when `LOAD_4BIT` is set, with
+`prepare_model_for_kbit_training`) and wraps it in LoRA (`r=16, alpha=32, dropout=0.05`, the seven
+attention/MLP projections the spec lists). **Resumability**: `get_latest_checkpoint` prefers a mounted previous
+adapter and otherwise the newest `checkpoints/checkpoint_step_*`, loads it with `is_trainable=True`, and reports
+the step it continues from - so a capped Kaggle session extends the run instead of restarting it.
 
 The reference log-probs come from the same weights with the adapters disabled, which is what makes LoRA GRPO
-affordable: no second 4B model in VRAM. Gradient accumulation 4, clip 0.2, KL weight 0.04, AdamW, grad-norm 1.0."""),
+affordable: no second copy of the model in VRAM. Gradient accumulation 4, clip 0.2, KL weight 0.04, AdamW,
+grad-norm 1.0."""),
 ]
 
 CELLS = [
     ("# NoteAid Educator Agent - multi-turn GRPO training (Kaggle T4 / P100 / L4)", """
 Self-contained: every function is defined in this notebook, so uploading the single `.ipynb` to Kaggle is
-enough. Trains an **Educator** (default `google/gemma-2-4b-it`, swappable to `meta-llama/Llama-3.2-3B-Instruct`
-or `qwen/Qwen2.5-3B-Instruct`) to explain cardiology discharge summaries to a simulated **Patient**, with GRPO +
-LoRA, against the `farshadamiri/rl-data` MCQ dataset.
+enough. Trains an **Educator** (default `google/medgemma-2-E4B-it` - `model_type gemma4`, so it needs
+transformers >= 5.5, the `HF_TOKEN` secret and either a 24 GB L4 or `LOAD_4BIT = True`; swaps to
+`google/medgemma-4b-it` or ungated `qwen/Qwen2.5-3B-Instruct` in cell 2) to explain cardiology discharge
+summaries to a simulated **Patient**, with GRPO + LoRA, against the `farshadamiri/rl-data` MCQ dataset.
+
+**Secrets, before anything else.** A Kaggle Secret is *not* an environment variable: `os.environ.get("MY_KEY")`
+returns empty for a key you added in the UI, which is the usual reason a notebook says "secret not found". The
+only supported read path is `kaggle_secrets.UserSecretsClient().get_secret(name)`. Cell 1 therefore loads every
+secret in `SECRET_NAMES` into `os.environ` once, up front, so that later code - and libraries like
+`transformers` (which reads `HF_TOKEN`) and the OpenAI SDK - see them normally. Add a new secret by adding its
+name to that list; nothing else needs to change. Only presence is ever printed, never a value, and the clone URL
+is redacted so a future `https://user:token@` private URL cannot leak into the saved notebook output.
+
+The clone is convenience, not a dependency: the repo carries `educator_rl/` and `RL_data/`, but this notebook
+defines its own copy of every module in Part A and only reads the data folder from the clone. Set
+`RL_THESIS_LINK=0` in the environment to skip it (that is how the offline smoke pass avoids the network).
 
 Deliberate deviations from the V2 spec, each with a reason:
 
 | spec | here | why |
 |---|---|---|
+| `os.environ`-style secret access | `UserSecretsClient` then `os.environ` | Kaggle injects secrets through the API only; env lookup finds nothing |
 | patient at `temperature=0.7` | `PATIENT_TEMPERATURE=0.0` + transcript cache | group members must face the same patient, or `A_i` measures patient luck |
 | `evaluate_comprehension` with `response_format=json_object` and an *array* reply asked for | `{"answers": ["A", ...]}` | that combination is rejected by the API; the run would have failed at the first MCQ |
-| `parse_demographics` reads `group(1) or group(2)` | group 1, or group 3 for `Age: n` | group 2 is the literal word "year", and `int("year")` raises |
-| verbose transcripts rewritten into one growing `.json` each step | append-only `.jsonl` | a mid-write session death would otherwise erase the whole transcript history |
+| `parse_demographics` reads `group(1) or group(2)` | one pattern per age form, age in group 1 | group 2 is the literal word "year", and `int("year")` raises |
+| verbose transcripts rewritten into one growing `.json` each step | append-only `.jsonl` | a mid-write session death would otherwise erase the transcript history |
 | no GRPO detail beyond "apply the loss" | per-token ratio + per-token clip + k3 KL, unit-tested | sequence-level ratios are not GRPO |
 | GPT-4o-mini both plays the patient and grades comprehension | the grader is the gold `correct_index`, not the model's self-report | a judge that is also the conversant is lenient |
 
@@ -111,116 +132,175 @@ alpha=32 / dropout 0.05, FKGL band 6-8 weighted 0.2, length penalty above 200 wo
 every 50 steps.
 
 **Before the first GPU minute** run `python smoke.py` next to this notebook: reward math, advantage math, one
-real gradient step, the dataset join, the resume picker, the write guard, and this notebook executed
-top-to-bottom against a stubbed policy.""", """
-!pip install -q -U torch transformers peft datasets accelerate sentencepiece textstat openai tiktoken pandas matplotlib seaborn
+real gradient step, the dataset join, the resume picker, the secret loader, the write guard, and this notebook
+executed top-to-bottom against a stubbed policy.""", """
+# transformers>=5.5 is a hard floor for the default educator: google/medgemma-2-E4B-it declares
+# model_type "gemma4", and no transformers before 5.5 ships a Gemma4Config. Upgrading is not enough on its own -
+# if transformers was already imported in this kernel, use Restart -> Run All, or the old module stays in memory.
+!pip install -q -U "transformers>=5.5" torch peft bitsandbytes datasets accelerate sentencepiece textstat openai tiktoken pandas matplotlib seaborn
 # trl is intentionally NOT required: GRPOTrainer cannot run the patient environment between the G rollouts of
 # a group, so the objective is implemented in section A.5 and tested offline.
-import os, sys, json, random
+import os, sys, json, random, re, subprocess
 from pathlib import Path
 import numpy as np, torch
 
-# Optional: link the RL_thesis repo if it holds extra prompts or loaders. Left empty = skipped, because this
-# notebook does not need it to run. Set RL_THESIS_REPO to a clone URL to enable.
-REPO_URL = os.environ.get("RL_THESIS_REPO", "")
+# --- Kaggle Secrets -> os.environ, in one place, before any cell needs them -----------------
+# Only credentials live here. Everything else is a plain constant in cell 2.
+SECRET_NAMES = ["RL_THESIS_REPO", "HF_TOKEN", "OPENAI_API_KEY"]
+# Default is the public thesis repo, so a broken secret cannot stop the run; a secret of the same name wins.
+DEFAULT_REPO_URL = "https://github.com/FarshadAmiri/RL_thesis"
+
+
+def redact(url):
+    # Strip credentials from a URL before it is printed (a private clone URL can carry a token).
+    return re.sub(r"//[^/@]*@", "//***@", url or "")
+
+
+def load_secrets(names=SECRET_NAMES):
+    # Pull Kaggle Secrets into os.environ and report presence only - never a value. Returns
+    # {name: 'secret' | 'env' | 'missing'}. Off Kaggle there is no kaggle_secrets module, so a plain exported
+    # environment variable is the supported local path.
+    try:
+        client = UserSecretsClient()          # noqa: F821 - injected just above when the module exists
+    except Exception:                          # noqa: BLE001 - NameError off Kaggle
+        client = None
+    status = {}
+    for name in names:
+        value = None
+        if client is not None:
+            try:
+                value = client.get_secret(name)
+            except Exception:                  # noqa: BLE001 - a missing secret raises, not returns None
+                value = None
+        if value:
+            os.environ[name] = value.strip()
+        status[name] = "secret" if value else ("env" if os.environ.get(name) else "missing")
+    return status
+
+
+try:
+    from kaggle_secrets import UserSecretsClient
+except ImportError:
+    print("kaggle_secrets not importable - not on Kaggle; using the exported environment only.")
+
+print("secret sources:", load_secrets())
+print("never print a secret; if a name above reads 'missing', add it under Input & output -> Add-ons -> Secrets.")
+
+# --- optional link to the RL_thesis repo (data + prior art live there; this notebook does not need them) -----
+REPO_URL = os.environ.get("RL_THESIS_REPO") or DEFAULT_REPO_URL
+os.environ.setdefault("RL_THESIS_REPO", REPO_URL)
 REPO_DIR = "./RL_thesis"
-if REPO_URL:
-    !git clone $REPO_URL $REPO_DIR 2>/dev/null || (cd $REPO_DIR && git pull)
-    sys.path.append(REPO_DIR)
-    print("RL_thesis linked:", REPO_DIR)
+LINK_REPO = os.environ.get("RL_THESIS_LINK", "1") not in ("0", "false", "False")
+if LINK_REPO:
+    if Path(REPO_DIR).is_dir():
+        cmd = ["git", "-C", REPO_DIR, "pull", "--quiet"]
+    else:
+        cmd = ["git", "clone", "--quiet", "--depth", "1", REPO_URL, REPO_DIR]
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    sha = subprocess.run(["git", "-C", REPO_DIR, "rev-parse", "--short", "HEAD"],
+                         capture_output=True, text=True).stdout.strip() if res.returncode == 0 else "?"
+    print("repo:", redact(REPO_URL), "->", "ok at commit", sha if res.returncode == 0 else "FAILED: " + res.stderr.strip()[:120])
+    sys.path.append(str(Path(REPO_DIR).resolve()))
 else:
-    print("RL_thesis not linked (RL_THESIS_REPO unset) - the notebook is self-contained.")
+    print("repo link skipped (RL_THESIS_LINK=0) - the notebook is self-contained.")
 print('python', sys.version.split()[0], '| torch', torch.__version__,
       '| cuda', os.environ.get('CUDA_VISIBLE_DEVICES', 'unset'))"""),
 
     ("Cell 2 - Global configuration block (second code cell)", """
-One place controls the educator model, the patient API, the dataset location and every GRPO/LoRA
-hyper-parameter. The values are written into the environment because the `Config` dataclass in A.1 reads its
-defaults from there - change them here and only here.
+The only cell you edit for a normal run, and it is plain Python values - no environment variables. B.1 passes
+them to `Config(...)` by name, so a typo or a deleted knob fails at construction instead of silently training on
+a default. Credentials are the one thing that stays in the environment, because `transformers` and the OpenAI
+SDK read them from there; cell 1 loaded them, and this cell only re-checks the two missing-secret cases that
+actually break a run.""", """
+# --- 1. EDUCATOR ----------------------------------------------------------------
+EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"     # gated; model_type gemma4; 8.0B params = ~16 GB of bf16
+LOAD_4BIT = False                               # True -> int4 base weights, which fits a 16 GB T4
+# EDUCATOR_MODEL_ID = "google/medgemma-4b-it"   # same family on the older code path: gemma3, 4.3B, ~8.6 GB
+# EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"   # ungated: no licence step, loads on transformers 4.x
 
-The API key comes from **Add-ons -> Secrets**; it is put into the environment and never printed.""", """
-# --- 1. EDUCATOR MODEL ----------------------------------------------------------
-EDUCATOR_MODEL_ID = "google/gemma-2-4b-it"      # gated: needs an HF_TOKEN secret
-# EDUCATOR_MODEL_ID = "meta-llama/Llama-3.2-3B-Instruct"   # gated, smaller
-# EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"           # ungated
-
-# --- 2. PATIENT SIMULATOR API ---------------------------------------------------
-PATIENT_API_PROVIDER = "openai"
-PATIENT_API_MODEL = "gpt-4o-mini"               # swappable: claude-3-haiku, gpt-4o-mini, ...
-PATIENT_BACKEND = "mock"                        # mock = offline + deterministic, openai = live
-PATIENT_TEMPERATURE = 0.0                       # 0.7 in the spec; see the deviation table
+# --- 2. PATIENT SIMULATOR -------------------------------------------------------
+PATIENT_MODEL = "gpt-4o-mini"                   # swappable: any chat model that follows a persona prompt
+PATIENT_BACKEND = "mock"                        # mock = offline and deterministic, openai = live API
+PATIENT_TEMPERATURE = 0.0                       # 0.7 in the spec; see the deviation table above
 
 # --- 3. DATA --------------------------------------------------------------------
-RL_DATA_DIR = "/kaggle/input/rl-data" if Path("/kaggle/input/rl-data").is_dir() else str(Path.cwd() / "RL_data")
-USE_CLEAN_FILTER = True                         # the dataset ships 1000 ids; p3 pruned 25 of them
-PREV_CKPT_DIR = "/kaggle/input/rl-educator-previous-checkpoint"   # mount a previous adapter here to resume
+USE_CLEAN_FILTER = True                         # rl-data ships 1000 ids, the p3 pruning run kept 975
 
-# --- 4. GRPO & LORA -------------------------------------------------------------
+# --- 4. GRPO AND LORA (the V2 spec values) --------------------------------------
+GRPO_GROUP_SIZE, MAX_TURNS = 4, 5               # G rollouts per episode, educator turns per rollout
+LEARNING_RATE, KL_BETA, CLIP_EPSILON = 5e-6, 0.04, 0.2
+GRADIENT_ACCUMULATION_STEPS = 4
+MAX_PROMPT_LEN, MAX_COMPLETION_LEN = 1024, 256  # per turn; A.6 caps the note at MAX_SUMMARY_CHARS
 LORA_R, LORA_ALPHA, LORA_DROPOUT = 16, 32, 0.05
 LORA_TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
-GRPO_GROUP_SIZE = 4                             # G trajectories per episode
-MAX_TURNS = 5
-LEARNING_RATE = 5e-6
-KL_BETA = 0.04
-CLIP_EPSILON = 0.2
-GRADIENT_ACCUMULATION_STEPS = 4
-MAX_PROMPT_LEN, MAX_COMPLETION_LEN = 1024, 256
-SAVE_EVERY_STEPS = 50
-MAX_EPISODES = 20                               # smoke first, then raise
-RESUME = True                                   # continue from the newest checkpoint when one exists
 
-for _k, _v in {"EDUCATOR_MODEL": EDUCATOR_MODEL_ID, "PATIENT_MODEL": PATIENT_API_MODEL,
-               "PATIENT_BACKEND": PATIENT_BACKEND, "PATIENT_TEMPERATURE": PATIENT_TEMPERATURE,
-               "RL_DATA_DIR": RL_DATA_DIR, "USE_CLEAN_FILTER": int(USE_CLEAN_FILTER),
-               "PREV_CKPT_DIR": PREV_CKPT_DIR,
-               "LORA_R": LORA_R, "LORA_ALPHA": LORA_ALPHA, "LORA_DROPOUT": LORA_DROPOUT,
-               "LORA_TARGETS": ",".join(LORA_TARGET_MODULES),
-               "GRPO_GROUP_SIZE": GRPO_GROUP_SIZE, "MAX_DIALOGUE_TURNS": MAX_TURNS,
-               "GRPO_LR": LEARNING_RATE, "GRPO_BETA": KL_BETA, "GRPO_CLIP": CLIP_EPSILON,
-               "GRAD_ACCUM": GRADIENT_ACCUMULATION_STEPS,
-               "MAX_PROMPT_LEN": MAX_PROMPT_LEN, "MAX_COMPLETION_LEN": MAX_COMPLETION_LEN,
-               "MAX_EPISODES": MAX_EPISODES, "SAVE_EVERY_STEPS": SAVE_EVERY_STEPS,
-               "RESUME": int(RESUME)}.items():
-    os.environ[_k] = str(_v)
+# --- 5. RUN ---------------------------------------------------------------------
+MAX_EPISODES = 20                               # project rule: 20-unit smoke before any scaling run
+SAVE_EVERY_STEPS = 50                           # episodes between adapter checkpoints
+RESUME = True                                   # continue from the newest adapter when one exists
 
-# --- 5. SECRETS (never printed) -------------------------------------------------
-try:
-    from kaggle_secrets import UserSecretsClient
-    for _s in ("OPENAI_API_KEY", "HF_TOKEN"):
-        try:
-            os.environ[_s] = UserSecretsClient().get_secret(_s)
-        except Exception:
-            pass
-except ImportError:
-    pass
-print("OPENAI_API_KEY set:", bool(os.environ.get("OPENAI_API_KEY")),
-      "| HF_TOKEN set:", bool(os.environ.get("HF_TOKEN")))
-print("educator:", EDUCATOR_MODEL_ID, "| patient:", PATIENT_API_MODEL, "via", PATIENT_API_PROVIDER,
-      "| data:", RL_DATA_DIR)"""),
+# --- 6. SECRET PRECHECK (names and presence only, never a value) -----------------
+if "load_secrets" in globals():
+    SECRET_STATUS = load_secrets()
+else:
+    SECRET_STATUS = {n: ("env" if os.environ.get(n) else "missing")
+                     for n in ["RL_THESIS_REPO", "HF_TOKEN", "OPENAI_API_KEY"]}
+    print("FIX: cell 1 was not run, so Kaggle Secrets cannot be read - they are not plain env vars.")
+print("secret sources:", SECRET_STATUS)
+if PATIENT_BACKEND == "openai" and not os.environ.get("OPENAI_API_KEY"):
+    print("FIX: PATIENT_BACKEND='openai' with no OPENAI_API_KEY secret -> use 'mock', or add the secret and "
+          "re-run cell 1.")
+if EDUCATOR_MODEL_ID.startswith(("google/", "meta-llama/")) and not os.environ.get("HF_TOKEN"):
+    print("FIX: %s is gated and there is no HF_TOKEN secret -> add it under Add-ons -> Secrets, accept the "
+          "licence on huggingface.co with the same account, then re-run cell 1." % EDUCATOR_MODEL_ID)
+print("educator:", EDUCATOR_MODEL_ID, "| int4:", LOAD_4BIT, "| patient:", PATIENT_BACKEND, PATIENT_MODEL,
+      "| G:", GRPO_GROUP_SIZE)"""),
 
     ("B.1 Resolved configuration", """
-Build `Config` from the block above and assert that what it resolved equals what cell 2 declared - if a knob
-stops flowing through the environment, this cell fails loudly instead of quietly training on the default. Then
-print what the run will actually do, including the folder it is allowed to write to.""", """
-cfg = Config()
+Wire cell 2 into `Config` **by name** - no environment indirection, so a renamed or deleted knob raises here
+instead of quietly training on a default. Then ask the hub what the educator actually needs, before any weight is
+downloaded: its architecture, whether this `transformers` can build it, and whether its bf16 size fits the
+accelerator. MedGemma-2-E4B is 8.0 B parameters, about 16 GB in bf16, which is over the ~15 GB usable on a T4.""", """
+cfg = Config(
+    educator_model_id=EDUCATOR_MODEL_ID, load_4bit=LOAD_4BIT,
+    patient_model=PATIENT_MODEL, patient_backend=PATIENT_BACKEND, patient_temperature=PATIENT_TEMPERATURE,
+    use_clean_filter=USE_CLEAN_FILTER,
+    num_generations=GRPO_GROUP_SIZE, max_turns=MAX_TURNS, learning_rate=LEARNING_RATE, beta_kl=KL_BETA,
+    clip_epsilon=CLIP_EPSILON, gradient_accumulation_steps=GRADIENT_ACCUMULATION_STEPS,
+    max_prompt_len=MAX_PROMPT_LEN, max_completion_len=MAX_COMPLETION_LEN,
+    lora_r=LORA_R, lora_alpha=LORA_ALPHA, lora_dropout=LORA_DROPOUT,
+    lora_target_modules=tuple(LORA_TARGET_MODULES),
+    max_episodes=MAX_EPISODES, save_every_steps=SAVE_EVERY_STEPS, resume=RESUME)
 torch.manual_seed(cfg.seed); np.random.seed(cfg.seed); random.seed(cfg.seed)
-assert (cfg.educator_model_id, cfg.patient_model, cfg.patient_backend) == \\
-    (EDUCATOR_MODEL_ID, PATIENT_API_MODEL, PATIENT_BACKEND), 'cell 2 did not reach Config'
-assert (cfg.num_generations, cfg.max_turns, cfg.learning_rate, cfg.beta_kl, cfg.clip_epsilon) == \\
-    (GRPO_GROUP_SIZE, MAX_TURNS, float(LEARNING_RATE), float(KL_BETA), float(CLIP_EPSILON)), 'cell 2 did not reach Config'
-assert (cfg.lora_r, cfg.lora_alpha, tuple(cfg.lora_target_modules)) == \\
-    (LORA_R, LORA_ALPHA, tuple(LORA_TARGET_MODULES)), 'cell 2 did not reach Config'
-print('educator      ', cfg.educator_model_id)
+on_gpu = torch.cuda.is_available()
+total_gb = free_gb = 0.0
+if on_gpu:
+    free_gb, total_gb = (v / 1e9 for v in torch.cuda.mem_get_info())
+print('educator      ', cfg.educator_model_id, '| int4', cfg.load_4bit)
 print('patient       ', cfg.patient_backend, cfg.patient_model, 'temp', cfg.patient_temperature)
-print('device        ', 'cuda' if torch.cuda.is_available() else 'cpu',
-      torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')
+print('device        ', (torch.cuda.get_device_name(0) + ' | %.1f GB total, %.1f GB free' % (total_gb, free_gb))
+      if on_gpu else 'cpu')
 print('G / turns / lr', cfg.num_generations, cfg.max_turns, cfg.learning_rate, '| beta', cfg.beta_kl,
       '| accum', cfg.gradient_accumulation_steps, '| ctx', cfg.max_prompt_len, '+', cfg.max_completion_len)
-print('rl-data       ', cfg.summaries_dir.name, cfg.summaries_dir.is_dir(), '|',
-      cfg.mcq_dir.name, cfg.mcq_dir.is_dir(), '| clean filter', cfg.use_clean_filter)
-print('writes allowed', str(ALLOWED_WRITE_ROOT))
-print('resume        ', cfg.resume, '| would continue from', get_latest_checkpoint(cfg))
-if not torch.cuda.is_available():
+print('rl-data       ', str(cfg.rl_data_dir), '| summaries', cfg.summaries_dir.is_dir(), '| mcqs',
+      cfg.mcq_dir.is_dir(), '| clean filter', cfg.use_clean_filter)
+print('secrets       ', SECRET_STATUS if 'SECRET_STATUS' in globals() else 'cell 2 not run')
+print('writes allowed', str(ALLOWED_WRITE_ROOT), '| resume', cfg.resume, '->', get_latest_checkpoint(cfg))
+try:                                            # needs the hub; an offline dry run only loses these lines
+    sup = model_support(cfg.educator_model_id)
+    print('checkpoint    ', sup['model_type'], sup['architectures'], '| transformers', sup['transformers'],
+          'supports' if sup['supported'] else 'CANNOT BUILD', '| needs >= %s' % (sup['needs_upgrade'] or 'any'),
+          '| bf16 weights %.1f GB' % sup['weights_gb_bf16'])
+    if not sup['supported']:
+        print('FIX: cell 1 installs transformers>=%s, then Restart -> Run All - an imported transformers cannot be '
+              'hot-swapped in a live kernel.' % (sup['needs_upgrade'] or 'latest'))
+    elif on_gpu and not cfg.load_4bit and sup['weights_gb_bf16'] * 1.05 > total_gb:
+        print('FIX: %.1f GB of bf16 weights will not fit %.1f GB of VRAM. Set LOAD_4BIT = True in cell 2 (the '
+              'LoRA adapters still train in bf16) or use a smaller educator.'
+              % (sup['weights_gb_bf16'], total_gb))
+except Exception as exc:                        # noqa: BLE001 - no token or no network is a reporting gap, not a bug
+    print('checkpoint    ', 'not queried (%s)' % type(exc).__name__)
+if not on_gpu:
     print('WARNING: no GPU - B.7 to B.9 need a Kaggle T4/P100/L4 accelerator for the policy run.')"""),
 
     ("B.2 Dataset join and corpus", """
@@ -235,7 +315,7 @@ print(json.dumps(rep, indent=1))
 edges, labels, excluded = load_kg_contraindications(cfg)
 print('KG contraindication edges:', len(edges), '| excluded by the pruning audit:', len(excluded))
 episodes = load_episodes(cfg, limit=cfg.max_episodes)
-assert episodes, 'no episodes - set RL_DATA_DIR in cell 2'
+assert episodes, 'no episodes - attach farshadamiri/rl-data, or let cell 1 clone the repo for RL_data'
 full = load_episodes(cfg)
 sus = sum(1 for e in full for q, o, g in zip(e.mcq_questions, e.mcq_options, e.gold_answers)
           if g is not None and o and g < len(o) and gold_is_parenteral(q, o[g]))
@@ -394,10 +474,20 @@ def code_cells():
     yield (intro + "\n\n" + blurb.strip(), first)
     for title, md, code in CELLS[1:2]:
         yield ("## " + title + "\n" + md.strip(), code)
+    bridge = "\n".join([
+        "import transformers",
+        "# The library reads nothing from the environment except credentials, so the two things worth checking",
+        "# before it loads are: cell 2 ran, and this kernel has a transformers that knows the educator arch.",
+        "assert 'GRPO_GROUP_SIZE' in globals(), 'run cell 2 (the configuration block) before Part A'",
+        "print('runtime      python', sys.version.split()[0], '| torch', torch.__version__,",
+        "      '| transformers', transformers.__version__, '| at', Path(transformers.__file__).parent)",
+        "print('accelerator  ', torch.cuda.get_device_name(0) if torch.cuda.is_available()",
+        "      else 'cpu (B.7 to B.9 need a Kaggle GPU)')",
+    ])
     yield ("## Part A - the library, inlined\n\n"
            "Each cell below is one module of `educator_rl/` copied verbatim, minus its relative imports, so "
            "this notebook is a single file. Edit `educator_rl/` and rebuild; do not hand-edit these cells.",
-           "# cell 2 above wrote the knobs into os.environ; the dataclass below reads them as defaults.")
+           bridge)
     for mod, title, md in LIBRARY:
         yield ("## %s\n%s" % (title, md.strip()), inline(mod))
     yield ("## Part B - orchestration\n\n"
