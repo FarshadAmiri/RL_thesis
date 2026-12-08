@@ -59,7 +59,15 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     device = "cuda" if (cfg.device == "auto" and torch.cuda.is_available()) else cfg.device or "cpu"
     dtype = torch.bfloat16 if (cfg.bf16 and device == "cuda") else torch.float32
     kw = {"token": os.environ["HF_TOKEN"]} if os.environ.get("HF_TOKEN") else {}  # gated: gemma, llama
-    tok = AutoTokenizer.from_pretrained(mid, **kw)
+    try:
+        tok = AutoTokenizer.from_pretrained(mid, **kw)
+    except Exception as exc:                                       # noqa: BLE001 - HF raises many types
+        raise RuntimeError(
+            "could not load %s (%s: %s). If the checkpoint is gated, HF_TOKEN must be in the environment - on "
+            "Kaggle that means a Secret named HF_TOKEN, read by load_secrets() in cell 1, plus the licence "
+            "accepted on huggingface.co as the same account. Ungated alternative: "
+            "EDUCATOR_MODEL_ID='qwen/Qwen2.5-3B-Instruct'." % (mid, type(exc).__name__, str(exc)[:200])
+        ) from exc
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     base = AutoModelForCausalLM.from_pretrained(mid, torch_dtype=dtype, **kw)

@@ -346,6 +346,11 @@ class OpenAIPatient(PatientAgent):
 
 def make_patient(cfg) -> PatientAgent:
     if cfg.patient_backend == "openai":
+        if not os.environ.get("OPENAI_API_KEY"):
+            raise RuntimeError(
+                "PATIENT_BACKEND='openai' but OPENAI_API_KEY is not in the environment. On Kaggle a Secret is "
+                "not an env var until load_secrets() copies it there (notebook cell 1); off-Kaggle export it. "
+                "For a deterministic offline run use PATIENT_BACKEND='mock'.")
         cache = Path(cfg.out_dir) / "patient_cache"
         cache.mkdir(parents=True, exist_ok=True)
         return OpenAIPatient(model=cfg.patient_model, cache_dir=str(cache),
