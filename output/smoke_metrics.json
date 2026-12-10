@@ -4,7 +4,7 @@
   "step": 0,
   "summary_id": "25350173",
   "sequential_id": 0,
-  "started": 1796896754.9117322,
+  "started": 1796901998.3343372,
   "steps": 2,
   "skipped": false,
   "loss": 0.00018180906772613525,
@@ -56,7 +56,7 @@
   "hallu_concepts": 1,
   "safety_unmeasured": 1,
   "hallucination_unmeasured": 0,
-  "seconds": 0.17,
+  "seconds": 0.18,
   "checkpoint": "D:\\Git_repos\\CS_Thesis\\project\\code_Qoder\\RL\\output\\checkpoints\\checkpoint_step_1"
  },
  {
@@ -64,7 +64,7 @@
   "step": 1,
   "summary_id": "25531204",
   "sequential_id": 1,
-  "started": 1796896755.0967095,
+  "started": 1796901998.5203376,
   "steps": 2,
   "skipped": false,
   "loss": 3.841519355773926e-05,

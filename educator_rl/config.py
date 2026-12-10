@@ -223,6 +223,11 @@ class Config:
     previous_run_checkpoint: Path = field(default_factory=lambda: Path("/kaggle/input/rl-educator-previous-checkpoint"))
     out_dir: Path = field(default_factory=lambda: ALLOWED_WRITE_ROOT)
 
+    # --- experiment tracking --------------------------------------------------
+    wandb_project: str = "NoteAid-RL-Educator"
+    # A mock run is a plumbing check, so it stays local unless this is raised deliberately.
+    wandb_force: bool = False
+
     # --- runtime --------------------------------------------------------------
     seed: int = 1234
     max_episodes: int = 20                                # the project rule: smoke at 20 units first
