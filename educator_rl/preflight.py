@@ -194,6 +194,18 @@ def report(cfg: Config) -> None:
         if meta.get('max_turns') and meta.get('max_turns') != cfg.max_turns:
             print('note          that checkpoint ran MAX_TURNS=%s, this run is %s - a resumed window is fine, '
                   'but the curve now spans two settings' % (meta['max_turns'], cfg.max_turns))
+    # A directory with adapter weights but no config cannot be loaded by peft; name it here instead of
+    # letting B.7 die on "Can't find 'adapter_config.json'".
+    stale = []
+    for base in (Path(cfg.checkpoint_dir), Path(cfg.previous_run_checkpoint)):
+        if base.is_dir():
+            stale += [p for p in [base] + list(base.iterdir())
+                      if p.is_dir() and any(p.glob('adapter_model*'))
+                      and not (p / 'adapter_config.json').is_file()]
+    if stale:
+        print('IGNORED       %s - adapter weights without adapter_config.json are not a loadable peft '
+              'checkpoint (a full-model dump, not an adapter). Delete the folder or re-export it with '
+              'save_adapter.' % ', '.join(str(p) for p in stale[:3]))
     try:                                                     # needs the hub; an offline dry run loses these lines
         sup = model_support(cfg.educator_model_id)
         print('checkpoint    ', sup['model_type'], sup['architectures'], '| transformers', sup['transformers'],

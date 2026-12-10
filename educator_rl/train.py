@@ -20,15 +20,26 @@ from .grpo import grpo_loss, token_logprobs
 from .rollout import run_group
 
 
+def is_peft_checkpoint(path) -> bool:
+    """A directory peft can actually load: adapter_config.json plus the adapter weights beside it.
+
+    `adapter_model*` alone is not enough - a full-model dump written by `save_pretrained` on a plain model
+    carries no adapter_config.json, and PeftModel.from_pretrained fails on it with "Can't find
+    'adapter_config.json'". A directory that fails this test must be a fresh start, not a session-ending error.
+    """
+    p = Path(path)
+    return (p / "adapter_config.json").is_file() and any(p.glob("adapter_model*"))
+
+
 def get_latest_checkpoint(cfg):
     """Where to resume from, or None for a fresh run. Mounted input wins over this session's checkpoints."""
     mounted = Path(cfg.previous_run_checkpoint) if cfg.previous_run_checkpoint else None
     if mounted and mounted.is_dir():
-        if any(mounted.glob("adapter_model*")):
+        if is_peft_checkpoint(mounted):
             return mounted
         # A dataset built from output/ keeps its folder tree, so the checkpoint sits below the mount root.
         # Highest step first, same rule as the working-dir scan below.
-        nested = [p.parent for p in mounted.rglob("adapter_model*")]
+        nested = [p.parent for p in mounted.rglob("adapter_model*") if is_peft_checkpoint(p.parent)]
         if nested:
             return max(nested, key=lambda p: (step_of_checkpoint(p), p.stat().st_mtime))
     cdir = Path(cfg.checkpoint_dir)
@@ -36,7 +47,7 @@ def get_latest_checkpoint(cfg):
         return None
     cands = [p for p in cdir.iterdir()
              if p.is_dir() and (p.name.startswith("checkpoint_step_") or p.name == "final_adapter")
-             and any(p.glob("adapter_model*"))]
+             and is_peft_checkpoint(p)]
     if not cands:
         return None
     # Highest step number first, mtime only as a tie-break: two checkpoints written in the same clock tick

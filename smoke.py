@@ -732,20 +732,28 @@ def main():
     check("fresh run: no checkpoint found", get_latest_checkpoint(rc) is None)
     touch(rc.checkpoint_dir / "notes" / "readme.txt")
     touch(rc.checkpoint_dir / "checkpoint_step_3" / "adapter_model.safetensors")
+    touch(rc.checkpoint_dir / "checkpoint_step_3" / "adapter_config.json")
     touch(rc.checkpoint_dir / "checkpoint_step_7" / "adapter_model.bin")
+    touch(rc.checkpoint_dir / "checkpoint_step_7" / "adapter_config.json")
+    # a full-model dump carries adapter weights but no adapter_config.json; peft cannot load it
+    touch(rc.checkpoint_dir / "checkpoint_step_9" / "adapter_model.safetensors")
     newest = get_latest_checkpoint(rc)
-    check("newest step checkpoint wins; a dir without adapter weights is ignored",
+    check("newest loadable peft checkpoint wins; weights without adapter_config.json are skipped",
           newest is not None and newest.name == "checkpoint_step_7", str(newest))
     check("step recovered from the directory name", step_of_checkpoint(newest) == 7
           and step_of_checkpoint(rc.checkpoint_dir / "final_adapter") == 0)
     touch(rc.previous_run_checkpoint / "adapter_model.safetensors")
+    touch(rc.previous_run_checkpoint / "adapter_config.json")
     check("a mounted previous adapter outranks this session's checkpoints",
           get_latest_checkpoint(rc) == rc.previous_run_checkpoint, str(rc.previous_run_checkpoint))
     rc.previous_run_checkpoint = cfg.out_dir / "ck_mount2"
     nested9 = rc.previous_run_checkpoint / "RL_thesis" / "output" / "checkpoints" / "checkpoint_step_9"
     touch(nested9 / "adapter_model.safetensors")
+    touch(nested9 / "adapter_config.json")
     touch(rc.previous_run_checkpoint / "RL_thesis" / "output" / "checkpoints" / "checkpoint_step_4"
           / "adapter_model.safetensors")
+    touch(rc.previous_run_checkpoint / "RL_thesis" / "output" / "checkpoints" / "checkpoint_step_4"
+          / "adapter_config.json")
     check("a dataset that keeps output/'s folder tree resumes from its highest step",
           get_latest_checkpoint(rc) == nested9, str(nested9))
     from educator_rl.train import build_policy
@@ -865,6 +873,7 @@ def main():
     check("a full-weights dump is not mistaken for a resumable adapter",
           get_latest_checkpoint(cfg) is None, "save_pretrained wrote model.safetensors, not adapter_model.*")
     touch(Path(cfg.checkpoint_dir) / "checkpoint_step_2" / "adapter_model.safetensors")
+    touch(Path(cfg.checkpoint_dir) / "checkpoint_step_2" / "adapter_config.json")
     check("the loop's own step checkpoint is what the resume picker finds",
           str(get_latest_checkpoint(cfg) or "").endswith("checkpoint_step_2"),
           str(get_latest_checkpoint(cfg)))
@@ -1045,6 +1054,7 @@ def main():
           [l for l in out_fresh.splitlines() if l.startswith("resume")][:1])
     mount_dir = cfg.out_dir / "ck_b1"
     touch(mount_dir / "adapter_model.safetensors")
+    touch(mount_dir / "adapter_config.json")
     touch(mount_dir / "optimizer_state.pt")
     touch(mount_dir / "training_state.json", json.dumps({"step": 7, "episode_index": 3}))
     out_resumed = report_out({"resume": True, "previous_run_checkpoint": mount_dir,
@@ -1053,6 +1063,14 @@ def main():
           "continue from" in out_resumed and "step 7" in out_resumed
           and "next episode index 3" in out_resumed and "optimiser + scheduler restore" in out_resumed,
           [l for l in out_resumed.splitlines() if l.startswith("resume")][:1])
+    stale_dir = cfg.out_dir / "ck_stale"
+    touch(stale_dir / "adapter_model.safetensors")
+    out_stale = report_out({"resume": True, "previous_run_checkpoint": stale_dir,
+                            "checkpoint_dir": empty_dir})
+    check("B.1 names a weights-only folder as IGNORED instead of letting B.7 crash on it",
+          "IGNORED" in out_stale and "adapter_config.json" in out_stale
+          and "fresh run" in out_stale,
+          [l for l in out_stale.splitlines() if l.startswith("IGNORED")][:1])
     try:
         preflight.build({"EDUCATOR_MODEL_ID": "google/medgemma-2-E4B-it"})
         _missing = ""
