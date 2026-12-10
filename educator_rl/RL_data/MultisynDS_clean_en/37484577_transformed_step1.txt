@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 3 months
+- **Gender:** Male
+- **Siblings:** Second of two siblings
+- **Mother's Age:** 27 years
+- **Family History:** Non-consanguineous marriage, no significant pathological history
+- **Blood Group:** B+
+- **Pregnancy History:** Poorly monitored, delivered at 35 weeks gestation, negative infectious history
+- **Delivery Method:** Medical vaginal delivery
+- **Birth Weight:** 1600g
+- **Vaccination Status:** Vaccinated against viral hepatitis B only
+- **Previous Hospitalization:** Admitted at 20 days of life for hemangiomatosis miliaris
+
+**Clinical Findings:**
+- **General Condition:** Icteric, apyretic
+- **Weight:** 4900g
+- **Height:** 50cm
+- **Cerebral Circumference:** 35cm
+- **Vital Signs:**
+  - Blood Pressure: 102/64 mmHg
+  - Heart Rate: 150 bpm
+  - Respiratory Rate: 66 c/min
+  - Cardiac Resynchronization Therapy: <3 sec
+  - Oxygen Saturation: 88% on room air
+- **Respiratory Assessment:** Signs of respiratory distress including suprasternal, subcostal, and intercostal retractions; cardiac murmur and diffuse snoring noted on auscultation
+- **Abdomen:** Distended with collateral venous circulation; liver and spleen difficult to palpate
+- **Skin Findings:** Small red tumors with sharp borders, tense surface, firm consistency, varying from a few millimeters to 2 cm, located on the body, soles, palms, and lips
+- **Genital Examination:** Well-differentiated male external genitalia with left hydrocele
+
+**Diagnostic Approach:**
+- **Laboratory Results:**
+  - Hepatic Cytolysis: ASAT = 564 IU/L (16xN), ALAT = 175 IU/L (7xN), PAL = 1159 IU/L, GGT = 63 U/L, Bilirubin Total = 217 mg/L
+  - Normal renal function; infection work-up negative
+  - PT = 60%, APTT = 1.3
+  - Hemoglobin = 11 g/dL, WBC = 6460/mm³, PLQ = 285,000/mm³
+- **Imaging Studies:**
+  - Chest X-ray: Cardiomegaly
+  - Cardiac Echo: Grade III mitral insufficiency, moderate tricuspid insufficiency, tiny trabeculated inferior vena cava
+  - Abdominal Ultrasound: Enlarged liver with multiple hypo-echoic, hyper-vascularized lesions; presence of arteriovenous and veno-venous shunts
+  - CT Scans: Enlarged liver with multiple hypodense lesions; evidence of arteriovenous fistulas and left pyloric ectasia; pelvic intraperitoneal effusion
+  - Cerebral CT: No abnormalities
+  - Ultrascrotal Examination: Left inguino-scrotal hernia with signs of pain
+
+**Therapeutic Intervention and Follow-Up:**
+- **Medications Administered:**
+  - Hydrocortisone hemisuccinate (5 mg/kg/6h)
+  - Propranolol (2 mg/kg/day)
+  - Furosemide (1 mg/kg/8h)
+  - Vitamin K
+- **Clinical Course:** The patient experienced rectorrhagia of small abundance, followed by worsening respiratory distress and subsequent cardio-respiratory arrest.
+
+**Patient Outcome:**
+- The infant succumbed to hepatocellular failure complicated by a hemorrhagic syndrome.
+
+**Discharge Status:**
+- **Date of Discharge:** [Date]
+- **Discharge Condition:** Deceased
+
+**Prepared by:**
+[Physician's Name]  
+[Title]  
+[Date]

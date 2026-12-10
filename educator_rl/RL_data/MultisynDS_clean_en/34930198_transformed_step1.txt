@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 45 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+Worsening dyspnea, cough, and hypoxemia.
+
+**History of Present Illness:**
+The patient presented to the pulmonary clinic with a history of worsening respiratory symptoms over the past three months. She has a significant medical history of limited cutaneous systemic sclerosis (lcSSc), pulmonary arterial hypertension (PAH), and interstitial lung disease (ILD). PAH was diagnosed seven years ago, and she had been stable on dual therapy with tadalafil and macitentan until the recent exacerbation of symptoms.
+
+**Past Medical History:**
+- Limited cutaneous systemic sclerosis (lcSSc)
+- Pulmonary arterial hypertension (PAH)
+- Interstitial lung disease (ILD)
+
+**Medications:**
+- Tadalafil
+- Macitentan
+- Albuterol inhaler as needed
+
+**Social History:**
+The patient reported taking oral helminth therapy as an alternative treatment for lcSSc, which she discontinued due to concerns about reactivating Lyme disease.
+
+**Physical Examination:**
+- Respiratory distress with a respiratory rate of 24 breaths per minute
+- Oxygen requirement of 6–8 L/min via nasal cannula
+- Tachycardia (104 beats/min)
+- Jugular venous distension
+- Severe lower extremity pitting edema
+- Auscultation revealed bibasilar rales
+- Dermatologic exam showed scattered telangiectasias
+
+**Laboratory Findings:**
+- Complete blood count: leukocytosis (13.5 × 10^3/uL) with 10% eosinophils
+- Basic metabolic profile: elevated creatinine (1.31 mg/dL)
+- Serum brain natriuretic peptide: elevated at 578 ng/L
+- Elevated IgE at 1372.9 IU/mL
+- Positive IgG antibodies to Strongyloides
+- Multiple stool analyses: negative for ova and parasites
+- Pulmonary function tests: FVC of 2.03 L (49% predicted)
+
+**Imaging Studies:**
+- High-resolution computed tomography (HRCT) of the chest: worsened subpleural reticulations, traction bronchiectasis, and diffuse ground glass opacities consistent with chronic pulmonary fibrosis and progressive ILD.
+- Transthoracic echocardiogram: preserved left ventricular function, severely dilated right-sided chambers, estimated right ventricular systolic pressure of 90 mmHg.
+- Right heart catheterization (RHC): mean PA pressure of 73 mmHg, worsened pulmonary capillary wedge pressure (PCWP) of 17 mmHg.
+
+**Hospital Course:**
+The patient was treated with albendazole and corticosteroids for presumed Löffler’s syndrome, with transient improvement in symptoms. However, she experienced progressive hypoxemia and signs of decompensated right heart failure, leading to her admission to the hospital. Despite aggressive medical management in the intensive care unit, including intravenous diuresis and treprostinil, her respiratory failure progressed, and she was not a candidate for lung transplantation due to comorbidities.
+
+**Outcome:**
+The patient transitioned to comfort-focused care and passed away shortly thereafter. A post-mortem examination was declined by her family.
+
+**Follow-Up:**
+No follow-up is planned due to the patient's passing.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

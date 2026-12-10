@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 56 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Acute exacerbation of chronic congestive heart failure
+
+**Medical History:**
+- Biventricular reduced ejection fraction (EF) secondary to prior chemotherapy
+- Single vessel left anterior descending artery stenosis with previous stent placement
+- Left bundle branch block
+- Type 2 diabetes mellitus
+- Hyperlipidemia
+
+**Clinical Course:**
+The patient was admitted with a left ventricular ejection fraction (EF) of 15%. Initial management included inotropic support, which was escalated to an Impella CP device. During the preoperative assessment, a transesophageal echocardiogram (TEE) revealed the Impella CP device positioned across the aortic valve between the noncoronary and right coronary cusps, with no initial evidence of aortic insufficiency (AI). However, upon initiation of cardiopulmonary bypass and removal of the Impella, mild AI was identified with two jets: a larger central jet and a smaller commissural jet.
+
+**Surgical Intervention:**
+The Impella CP was placed via right axillary artery cutdown under fluoroscopic and TEE guidance. The patient underwent HeartMate 3 LVAD implantation with inflow from the left ventricular apex and outflow to the right lateral wall of the aorta. Prior to the outflow anastomosis, an aortic valve repair was performed using a 19 mm aortic annuloplasty ring. The ring was secured with trans-annular horizontal mattress sutures and buried ring posts to enhance leaflet coaptation. Noncoronary cusp prolapse was addressed through leaflet plication.
+
+A surgical centrimag RVAD was also placed. The aorta was clamped, and cardioplegia was administered while performing the aortic valve repair and LVAD graft anastomosis to the ascending aorta during a single cross-clamp period. The total cardiopulmonary bypass time was 196 minutes, with an aortic cross-clamp time of 96 minutes.
+
+**Postoperative Findings:**
+Postoperatively, TEE demonstrated a well-seated annuloplasty ring with trivial AI and a small central jet. The aortic valve leaflets did not open during systole, preventing gradient measurement. However, at the 3-month follow-up, the aortic valve was opening appropriately without evidence of AI. 
+
+**Follow-Up:**
+The patient is scheduled for follow-up appointments to monitor cardiac function and assess the performance of the LVAD and aortic valve.
+
+**Recommendations:**
+- Continue monitoring cardiac function
+- Regular follow-up with cardiology
+- Manage diabetes and hyperlipidemia as per standard protocols
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]  
+[Contact Information]

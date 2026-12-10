@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient ID:** Patient 2 (P2)  
+**Date of Admission:** [Insert Admission Date]  
+**Date of Discharge:** [Insert Discharge Date]  
+**Age at Discharge:** 3 months  
+
+**Reason for Admission:**  
+P2 was transferred to our Neonatal Intensive Care Unit (NICU) from a 1st level hospital due to suspected congenital heart disease, indicated by the presence of a systolic murmur and desaturations at birth.
+
+**Clinical Findings:**  
+Upon admission, echocardiography and cranial ultrasound revealed high-output heart failure and a muscular ventricular septal defect (VSD). Additionally, a choroidal type vascular malformation (VGAM) was confirmed via brain MRI.
+
+**Initial Management:**  
+P2 was initially on prostaglandin infusion, which was discontinued upon NICU admission. Heart failure management included continuous infusion of diuretics (etacrynic acid at 0.2 mg/kg/h) and milrinone (0.75 mcg/kg/min). The patient experienced mild pulmonary hemorrhage, which improved with high-frequency oscillatory ventilation and frozen plasma transfusions.
+
+**Therapeutic Interventions:**  
+Levosimendan infusion (0.1 mcg/kg/min) was administered for 72 hours, resulting in improved clinical stability and hemodynamic parameters, as monitored by MostCare-Up®. P2 underwent two embolization procedures for the VGAM at 10 and 18 days of age, respectively. The postoperative course was uneventful, and extubation occurred at 35 days of life.
+
+**Ventilation and Respiratory Support:**  
+P2 required a total of 35 days of mechanical ventilation followed by 26 days of non-invasive respiratory support.
+
+**Feeding and Nutritional Status:**  
+The infant experienced transient difficulties with enteral feedings due to chronic tachypnea, which contributed to the prolonged hospital stay.
+
+**Discharge Condition:**  
+P2 was discharged home in stable condition at 3 months of life.
+
+**Follow-Up Recommendations:**  
+[Insert follow-up care instructions and any necessary referrals]
+
+**Prepared by:** [Insert Name and Title]  
+**Date:** [Insert Date]

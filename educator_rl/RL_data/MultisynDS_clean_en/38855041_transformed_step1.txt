@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Stage D Heart Failure
+- Ascending Aortic Aneurysm with Dissection
+- Descending Aortic Aneurysm
+
+**History:**
+The patient has a significant medical history of stage D heart failure, for which she underwent Heartmate 3 (Abbott Cardiovascular) LVAD placement six years ago. There is a notable family history of aortic disease affecting her mother and two brothers. At the time of LVAD insertion, her ascending and descending aorta measured 3.6 cm and 3.4 cm, respectively.
+
+Recent follow-up CT scans revealed the development of an aneurysmal dilatation of the ascending aorta, which remained stable until a 2023 CT scan indicated a dissection in the ascending aortic aneurysm, now measuring 7.1 cm. The dissection extended from the cannula-aorta anastomosis to the distal ascending aorta and involved the proximal aortic arch. Additionally, the patient exhibited aneurysmal dilatation of the descending aorta measuring 7.2 cm.
+
+**Surgical Intervention:**
+Following a departmental meeting, the decision was made to proceed with high-risk surgery to correct the ascending aortic and arch dilation, followed by endovascular management of the descending aorta.
+
+**Surgical Procedure:**
+- A left subcostal incision was made to access the outflow graft.
+- Arterial cannulation was established via the axillary artery and femoral vein for cardiopulmonary bypass.
+- The LVAD was turned off, and the outflow graft was clamped.
+- A median sternotomy was performed, and the patient was cooled to 24°C for hypothermic arrest.
+- The ascending aorta was opened and resected, with the outflow graft detached.
+- Deep hypothermic circulatory arrest was achieved, and selective antegrade cerebral perfusion was administered.
+- The aortic arch was reconstructed using a Dacron graft with side branches, ensuring careful handling of the left recurrent laryngeal nerve.
+- The proximal aortic anastomosis was performed, and the LVAD outflow graft was attached to the proximal ascending aorta.
+
+**Postoperative Plan:**
+The patient is scheduled for endovascular repair of the descending aortic aneurysm six months post-surgery.
+
+**Discharge Instructions:**
+- Follow-up appointments should be scheduled to monitor recovery and plan for the upcoming endovascular procedure.
+- The patient should be advised on signs of complications, including chest pain, shortness of breath, or neurological changes, and instructed to seek immediate medical attention if these occur.
+
+**Conclusion:**
+The patient tolerated the procedure well and is stable for discharge with appropriate follow-up care planned. 
+
+**Physician Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

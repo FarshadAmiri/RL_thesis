@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 43 years
+- Gender: Male
+- Admission Date: September 2020
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- End-stage heart failure (HF)
+- COVID-19 infection
+
+**History of Present Illness:**
+The patient was admitted to the emergency department 14 months post-Left Ventricular Assist Device (LVAD) implantation (Heartmate-2 Abbott, Thoratec, Pleasanton, CA) with complaints of dyspnea, fatigue, and body numbness. 
+
+**Physical Examination:**
+- Vital Signs: Hemodynamically stable, SpO2 95% on room air, respiratory rate 18 breaths per minute, body temperature 36.5 °C.
+- Notable Findings: Bilateral pretibial edema.
+
+**Investigations:**
+- Laboratory Tests: 
+  - Leukocyte count: 8.8 × 10³/μL (normal)
+  - D-dimer: 1.42 μg/mL FEU (elevated)
+  - C-reactive protein (CRP): 55 mg/L (elevated)
+  - Ferritin: 44 ng/mL (normal)
+  - Creatinine: 1.32 mg/dL (mild renal insufficiency)
+  - INR: 2.3 (elevated due to warfarin)
+  - Interleukin-6: 36 pg/mL (elevated)
+
+- Imaging:
+  - Transthoracic Echocardiogram (TTE): No signs of pump-induced left ventricular suction; TAPSE at 12 mm; stable cardiac function.
+  - Thoracic CT: Initially no signs of COVID-19; however, repeat CT on day 4 showed bilateral sub-pleural and peripheral hazy ground-glass opacities.
+
+- COVID-19 PCR Tests: Positive on admission and day 3.
+
+**Treatment:**
+- Antiviral therapy with favipiravir was initiated.
+- Managed mild fever (37 °C) with paracetamol.
+- Supplemental oxygen (2 L/min via nasal cannula) was provided during episodes of mild dyspnea and decreased SpO2 (< 90%).
+
+**Hospital Course:**
+The patient remained stable throughout hospitalization. His symptoms regressed, and he did not develop any further fever. He was monitored closely, and his vital signs remained stable.
+
+**Discharge Condition:**
+The patient was discharged on the seventh day of hospitalization. The final COVID-19 PCR test was negative. 
+
+**Discharge Instructions:**
+- Continue isolation precautions at home.
+- Follow-up will be conducted via phone calls.
+
+**Follow-Up:**
+- Scheduled follow-up through telecommunication to monitor recovery and any potential complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

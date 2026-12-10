@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 81 years
+- **Gender:** Male
+- **Admission Date:** July 2019
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with chest pain and shortness of breath.
+
+**Medical History:**
+- **Aortic Valve Replacement:** The patient underwent aortic valve replacement with a biological valve 13 years ago.
+- **Acute Myocardial Infarction:** Two years prior to admission, the patient experienced chest pain and was diagnosed with acute myocardial infarction, leading to stent implantation and regular medication adherence.
+
+**Clinical Course:**
+The patient experienced recurrent episodes of post-activity shortness of breath, paroxysmal nocturnal dyspnea, orthopnea, and general fatigue. He was hospitalized multiple times with elevated troponin, creatine kinase, and creatine kinase isoenzyme levels. 
+
+**Diagnostic Findings:**
+- **Echocardiography:** Revealed status of aortic valve replacement with normal valve function, global heart enlargement, moderate pulmonary hypertension, and a reduced left ventricular ejection fraction (LVEF) of 31%.
+- **Chest CT:** Showed interstitial changes in both lungs.
+- **Coronary Angiography:** No severe coronary artery stenosis was identified upon reexamination.
+- **Dermatological Examination:** Noted highly keratinized, rough, and pigmented skin on the radial and volar surfaces of the fingers, along with symmetrical shedding and pigmentation in the joints of the limbs and back. The patient exhibited a hunchback posture and had difficulty lifting his head and bending his neck backward.
+- **Autoantibody Tests:** Positive results for RO-52, anti-histone antibody, anti-PL-7 antibody, antinuclear antibody, and anti-M1-2α.
+- **CT Examination:** No tumors detected in the head, chest, or abdomen.
+
+**Diagnosis:**
+The patient was diagnosed with anti-synthetase syndrome (ASS), affecting the myocardium, lungs, and proximal muscles.
+
+**Treatment:**
+The patient received a 3-day course of immunoglobulin therapy, followed by a long-term regimen of oral medications including prednisone, methotrexate, and folic acid.
+
+**Outcome:**
+At the time of discharge, the patient reported slight improvement in symptoms of chest pain and shortness of breath over the past three months.
+
+**Follow-Up:**
+The patient is advised to follow up with their primary care physician and specialists as needed for ongoing management of their condition.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

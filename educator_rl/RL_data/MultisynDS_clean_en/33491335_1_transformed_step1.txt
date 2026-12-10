@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 29 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Morbid obesity (BMI 59.05 kg/m²)
+- Asthma
+- Hypertension
+- Chronic systolic heart failure (HF)
+
+**Admission Details:**
+The patient was admitted to an outside facility due to worsening dyspnoea. His hypertension was managed with angiotensin-converting enzyme inhibitors and beta-blockers as part of guideline-directed medical therapy for chronic systolic heart failure. 
+
+**Diagnostic Evaluation:**
+- Clinical symptoms, laboratory results, and echocardiograms were utilized for HF diagnosis per standard guidelines.
+- Echocardiogram findings: Dilated cardiac chambers with severe reduction in left ventricular (LV) systolic function (LVEF 20-25%).
+- Diagnostic coronary angiography showed no precipitating or reversible causes of HF.
+
+**Transfer to Our Facility:**
+Due to worsening symptoms despite optimal medical therapy, the patient was transferred for advanced therapy options.
+
+**Invasive Hemodynamics:**
+Advanced heart failure was confirmed. The medical review board approved the patient for a left ventricular assist device (LVAD). Given the patient's morbid obesity, a concomitant laparoscopic sleeve gastrectomy (LSG) was performed to facilitate weight loss and improve candidacy for future heart transplantation.
+
+**Surgical Procedure:**
+- Procedure: Heartmate II™ LVAD placement with concomitant LSG
+- Total operative time: 6 hours and 58 minutes
+- Post-operative course: The patient was extubated on post-operative Day 2 and had an uneventful recovery.
+
+**Discharge Plan:**
+The patient was discharged home on post-operative Day 11. He was advised to continue standard guideline therapy for heart failure, with medication adjustments based on his hemodynamics and symptoms.
+
+**Follow-Up and Outcomes:**
+- 10 months post-operation: Repeat echocardiogram showed normal LV systolic function (LVEF 50-55%). The patient had lost 57.8 kg, resulting in a BMI of 35.6 kg/m².
+- 13 months post-operation: Continued normalization of systolic function was observed.
+- 16 months post-surgery: The decision was made for LVAD explantation due to sustained myocardial recovery and tolerability of guideline-directed medical therapy. At this time, the patient's BMI was 34.44 kg/m².
+- Last follow-up (5 months post-explantation): The patient was doing well with a BMI of 35.24 kg/m², achieving a total weight loss of 74.8 kg.
+
+**Recommendations:**
+- Continue monitoring and follow-up for heart function and weight management.
+- Adhere to prescribed medications and lifestyle modifications.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

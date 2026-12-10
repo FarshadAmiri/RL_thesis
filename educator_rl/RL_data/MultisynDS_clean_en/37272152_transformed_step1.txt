@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 45 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician Name]
+- Reason for Admission: Acute-onset, heavy compressive retrosternal chest pain.
+
+**Clinical Summary:**
+The patient presented to the emergency department with acute retrosternal chest pain. Initial evaluation, including a 12-lead electrocardiogram, showed broad ST-segment depression in leads V1-V6 without ST-elevation. A bedside transthoracic echocardiogram revealed hypokinesia of the posterolateral left ventricle and mild mitral regurgitation. The patient remained hemodynamically stable, but chest pain persisted despite treatment with intravenous nitroglycerin.
+
+**Interventions:**
+Due to ongoing symptoms, urgent coronary angiography was performed via left transradial access, revealing an 80% occlusion of the distal left-main coronary artery (LMCA) into the circumflex artery (CX) and critical stenosis in the proximal to mid-left anterior descending artery (LAD). The right coronary artery was non-dominant with 80% narrowing in the mid-segment.
+
+Following a discussion with the heart team, it was decided to proceed with ad-hoc percutaneous coronary intervention (PCI) given the patient's unstable status and favorable anatomy. After administering a loading dose of 60 mg of prasugrel, an intra-aortic balloon pump (IABP) was inserted for hemodynamic support during PCI. Successful PCI was performed using three drug-eluting stents with a mini-crush technique in the LMCA, CX, and LAD.
+
+Post-procedure, the patient was transferred to the coronary intensive care unit for advanced medical management. IABP support continued, and low-dose dopamine was initiated. 
+
+**Post-Operative Course:**
+On the day following the procedure, the patient experienced decreased blood pressure, shortness of breath, and orthopnea. Inotropic support was increased, and intravenous furosemide was started. A bedside echocardiogram showed a left ventricular ejection fraction (LVEF) of 40%, akinesia of the posterior and lateral walls, and severe functional mitral regurgitation (FMR).
+
+Despite intensive medical therapy, non-invasive ventilatory support, and continued IABP for five days, the patient did not achieve hemodynamic stability or improvement in FMR or pulmonary edema. The patient also experienced arrhythmias, including ventricular tachycardia and atrial fibrillation, leading to hemodynamic instability.
+
+A transesophageal echocardiogram was performed to rule out thrombus prior to cardioversion, revealing severe eccentric FMR suitable for transcatheter edge-to-edge repair (TEER). The heart team decided to proceed with TEER using the MitraClip system due to the patient's poor hemodynamic status and high surgical risk.
+
+Intraoperative TEE confirmed severe posterior eccentric FMR, and TEER was successfully performed with the implantation of three MitraClips. A significant reduction in FMR was noted post-procedure, with a mean gradient of 4 mmHg. The patient exhibited dramatic hemodynamic and clinical improvement, leading to a gradual decrease in inotropic and diuretic support. Pulmonary edema resolved, and IABP was weaned successfully two days later.
+
+**Discharge Condition:**
+The patient was discharged within one week post-TEER, having completed nearly one year of follow-up uneventfully while on medical therapy, maintaining a favorable functional class with mild FMR.
+
+**Follow-Up:**
+- Follow-up appointments scheduled with cardiology for ongoing management.
+- Continue prescribed medications and monitor for any new symptoms.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

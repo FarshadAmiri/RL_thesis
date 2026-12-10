@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 28 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Acute Myeloid Leukemia, Chronic Graft-Versus-Host Disease, Respiratory Failure, Atrial Septal Defect
+
+**Procedure:** Allogeneic Hematopoietic Stem Cell Transplantation (HSCT) from a matched unrelated donor
+
+**Clinical Course:**
+The patient underwent allogeneic HSCT for acute myeloid leukemia. Post-transplant, she developed chronic graft-versus-host disease affecting the skin and liver. Five months post-transplant, she presented with progressive dyspnea and facial edema, leading to her admission.
+
+Initial work-up for infectious diseases returned negative. A transthoracic echocardiogram (TTE) indicated normal left ventricular function and no right ventricular (RV) dysfunction. Due to severe dyspnea, pulmonary function tests could not be conducted. Chest CT revealed multifocal patchy peribronchial and subpleural ground-glass opacities, leading to a clinical diagnosis of Cryptogenic Organizing Pneumonia (COP).
+
+Despite intensified systemic corticosteroid therapy, the patient's condition worsened, necessitating invasive mechanical ventilation on hospital day 9 and venovenous ECMO on hospital day 16. The patient's respiratory failure progressed, and systemic hypotension developed by hospital day 23. A subsequent TTE showed RV enlargement and diminished function.
+
+In light of the progressive RV failure and hypotension, an atrial septostomy was performed on hospital day 24. Post-cannulation TTE confirmed the presence of an atrial septal defect (ASD) and improved RV function, allowing for the weaning off inotropes. On post-cannulation day 7, the patient successfully underwent double lung transplantation, with simultaneous closure of the ASD. Pathological examination of the pneumonectomy specimen confirmed COP.
+
+Postoperatively, the patient was weaned off ECMO by postoperative day 2, with no bleeding or primary graft dysfunction noted within the first 72 hours. She was transferred to the general ward on postoperative day 27 and liberated from mechanical ventilation 7 days later. Follow-up echocardiography demonstrated decreased RV chamber size and improved RV systolic function.
+
+**Discharge Condition:**
+The patient was discharged home at 2 months post-transplantation without complications.
+
+**Follow-Up:**
+The patient is advised to follow up with her hematology and transplant teams for ongoing monitoring and management.
+
+**Physician Signature:**  
+[Physician Name]  
+[Date]

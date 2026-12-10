@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Date of Admission:** July 2019
+- **Date of Discharge:** [Discharge Date]
+
+**Clinical Summary:**
+The patient was admitted to the clinic in July 2019 due to decompensation of chronic heart failure (HF), presenting with severe dyspnoea during mild exertion, classified as NYHA class III. His medical history includes:
+- Ischaemic heart disease with a non-ST elevation myocardial infarction (NSTEMI) in 2009 and percutaneous coronary interventions (PCIs) in 2005 and 2007.
+- Hypertension.
+- A transient ischaemic attack (2018).
+- Implantation of an implantable cardioverter-defibrillator (ICD) in 2006, upgraded to a cardiac resynchronization therapy-defibrillator (CRT-D) in 2013.
+
+**Investigations:**
+Upon admission, echocardiography revealed a left ventricular ejection fraction (LVEF) of 20%. Laboratory tests indicated:
+- Elevated B-type natriuretic peptide (BNP) at 2,767 pg/ml.
+- Creatinine level at 172 μmol/l.
+- Decreased glomerular filtration rate (GFR) at 37 ml/min.
+
+**Treatment:**
+The patient required intensive diuretic therapy. Due to inadequate response, dobutamine (7–15 mcg/kg/min) and noradrenaline were initiated, leading to slight clinical and hemodynamic improvement. Levosimendan was administered at a dose of 12.5 mg/24 hours, resulting in further clinical improvement. Subsequent laboratory results showed:
+- GFR increased to 52 ml/min.
+- Creatinine decreased to 127 μmol/l.
+- BNP reduced to 2,535 pg/ml.
+- LVEF improved to 30%.
+
+The patient was discharged in a stable condition, classified as NYHA class II.
+
+**Follow-Up:**
+In October 2019, the patient experienced another exacerbation of HF symptoms, presenting with paroxysmal dyspnoea and nausea (NYHA class III). At this time, LVEF was again measured at 20%, with laboratory results indicating:
+- GFR decreased to 31 ml/min.
+- Creatinine increased to 178 μmol/l.
+- BNP level at 2,863 pg/ml.
+
+Due to poor response to diuretics and catecholamines, levosimendan was re-administered (12.5 mg/24-hour infusion). Although the response was not as robust as during the previous hospitalization, it was satisfactory, with results showing:
+- BNP decreased to 2,781 pg/ml.
+- LVEF increased to 25%.
+- GFR improved to 43 ml/min.
+- Creatinine decreased to 150 μmol/l.
+
+Despite moderate improvements in BNP and LVEF, the patient's clinical symptoms improved to NYHA class II.
+
+**Conclusion:**
+This case illustrates that even in the absence of significant echocardiographic or biochemical parameter improvements, clinical status can improve following levosimendan administration.
+
+**Recommendations:**
+- Continue monitoring cardiac function and renal parameters.
+- Follow up with cardiology for ongoing management of heart failure.
+- Educate the patient on recognizing symptoms of exacerbation and the importance of adherence to treatment.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

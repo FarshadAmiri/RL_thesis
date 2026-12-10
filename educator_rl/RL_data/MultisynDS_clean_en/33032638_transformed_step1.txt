@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 57 years
+- Gender: Female
+- Medical History: Type 2 Diabetes Mellitus
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+
+**Chief Complaint:**  
+The patient presented with typical anginal chest pain for 2 years, exacerbated by physical activity and occasionally occurring at rest.
+
+**History of Present Illness:**  
+The patient reported variable duration of anginal episodes, associated with dyspnea and dizziness. Over the last 6 months, the frequency of symptoms increased to daily occurrences despite optimal medical management.
+
+**Physical Examination:**  
+Unremarkable.
+
+**Diagnostic Workup:**
+- **Electrocardiogram:** Normal sinus rhythm, no ST changes.
+- **Trans-thoracic Echocardiogram:** Doppler analysis revealed a small jet flow in the main pulmonary trunk without a definitive source.
+- **Nuclear Stress Test:** Indicated antero-apical wall defect with normal left systolic function.
+- **Coronary Angiogram:** Demonstrated a tortuous and dilated left anterior descending artery (LAD) to pulmonary artery (PA) coronary artery fistula (CAF) with significant caliber reduction distal to the fistula, indicative of a "steal phenomenon." The proximal LAD was dilated. Classified as Type A according to Sakakibara classification.
+- **3-D Coronary Computed Tomography Angiography (CCTA):** Confirmed the isolated aberrant branch (fistula) originating from the LAD, measuring 9.96 cm in length and communicating with the left anterior surface of the pulmonary trunk.
+
+**Surgical Intervention:**  
+Due to the anatomical characteristics and severity of symptoms, surgical closure of the fistula was indicated. The operation was performed via standard median sternotomy, off-pump, on a beating heart.
+
+**Surgical Findings:**  
+The fistula was identified on the right ventricle surface, reaching the proximal main pulmonary trunk. The vessel wall appeared friable, leading to the decision to close the fistula using multiple 5/0 polypropylene stitches with pledgets, rather than dissection and clip closure. Additional stitches were placed on small branches suspected to be collaterals. A branch supplying the right ventricular outflow tract (RVOT) was preserved.
+
+**Postoperative Course:**  
+The patient had an uneventful recovery with no perioperative myocardial infarction or complications. 
+
+**Follow-Up:**  
+The patient was discharged on the fourth postoperative day, pain-free and without dyspnea. Follow-up at 5 months post-surgery showed continued absence of symptoms.
+
+**Recommendations:**  
+- Continue regular follow-up with cardiology.
+- Monitor for any recurrence of symptoms.
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]

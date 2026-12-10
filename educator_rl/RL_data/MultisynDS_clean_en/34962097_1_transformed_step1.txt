@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 55 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Diagnosis:** Hypertrophic Cardiomyopathy (CM) with Ejection Fraction (EF) of 45%
+
+**Clinical Course:**
+The patient was admitted to the Intensive Cardiac Care Unit (ICCU) due to episodes of sustained ventricular tachycardia (VT) and ventricular fibrillation (VF), necessitating multiple interventions from an implantable cardioverter-defibrillator (ICD). Upon arrival, the patient was experiencing an uncontrolled arrhythmic storm despite receiving amiodarone infusion.
+
+To manage the arrhythmia, landiolol infusion was initiated at a rate of 10 μg/kg/min, which proved to be rapidly effective in restoring and maintaining sinus rhythm (SR) without any further arrhythmic episodes. The prolonged arrhythmic storm resulted in acute decompensated heart failure (ADHF), with a significant deterioration of EF down to 15%.
+
+In response to the patient's condition, non-invasive mechanical ventilation (NIMV) was commenced, along with the administration of furosemide and vasodilators. The patient tolerated landiolol well, with no episodes of hypotension noted. Subsequent improvements were observed in tissue perfusion, pulmonary congestion, and EF. Additionally, there was a significant decrease in central venous pressure (CVP), venous oxygen saturation (SvO2), and N-terminal prohormone of brain natriuretic peptide (NT-proBNP) levels.
+
+**Procedures:**
+On Day 4 of hospitalization, the patient underwent a successful transcatheter VT ablation.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology clinic in [specify time frame] for ongoing management of hypertrophic cardiomyopathy and monitoring of cardiac function.
+
+**Conclusion:**
+The patient was discharged in stable condition on Day 10 of hospitalization, with improved cardiac function and no ongoing arrhythmic events.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

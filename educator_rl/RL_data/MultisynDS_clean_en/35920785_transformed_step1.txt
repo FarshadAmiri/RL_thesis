@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Prolapsed mitral valve with severe regurgitation, major diaphragm eventration, and cardiac arrhythmia.
+
+**Clinical Summary:**
+The patient presented with two episodes of cardiac failure, which were attributed to a prolapsed mitral valve causing significant regurgitation (regurgitant orifice area of 47 mm²). Echocardiography revealed a left ventricular function of 52% and a dilated left atrium measuring 66 mm in diameter. Due to major diaphragm eventration, as confirmed by dynamic magnetic resonance imaging, surgical intervention was initially delayed.
+
+The patient experienced severe dyspnoea with limited exertion due to the combined effects of cardiac and diaphragmatic conditions. Pulmonary function tests indicated a forced expiratory flow-volume in 1 second and vital capacity at 32% and 33% of theoretical values, respectively, which decreased to 20% and 30% in the supine position.
+
+**Surgical Interventions:**
+1. **Diaphragm Plication:** The first surgical procedure focused on diaphragm plication to address the eventration, which was performed successfully. The postoperative course was uneventful, except for the development of left basal pneumonia.
+   
+2. **Cardiac Surgery:** Three months later, the patient underwent cardiac surgery, which included mitral valve repair, annuloplasty of both the mitral and tricuspid valves, and cryoablation of the pulmonary veins. The postoperative period was complicated by reversible cardiogenic shock, necessitating temporary non-invasive ventilation.
+
+**Postoperative Outcomes:**
+Six months following the second surgical procedure, the patient demonstrated complete recovery. Cardiac and pulmonary assessments showed excellent results, with normalized cardiac rhythm and improved respiratory function. The left diaphragm was observed in a normal position on follow-up imaging. Pulmonary function tests indicated a forced expiratory flow-volume in 1 second and vital capacity at 58% and 55%, respectively.
+
+**Follow-Up:**
+The patient is now capable of walking for several hours without respiratory distress. She has provided written informed consent for this report.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology and pulmonology.
+- Monitor for any signs of respiratory distress or cardiac complications.
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

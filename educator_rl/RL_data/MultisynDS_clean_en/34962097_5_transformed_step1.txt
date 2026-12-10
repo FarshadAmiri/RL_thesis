@@ -1,0 +1,41 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 20 years
+- **Gender:** Female
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Referring Physician:** [Referring Physician Name]
+- **Diagnosis:** Acute Decompensated Heart Failure (ADHF) secondary to non-obstructive hypertrophic cardiomyopathy and Wolff–Parkinson–White syndrome, consistent with Danon disease.
+
+**Clinical History:**
+The patient has a significant cardiovascular history beginning two years prior to admission, characterized by a diagnosis of non-obstructive hypertrophic cardiomyopathy and Wolff–Parkinson–White syndrome. Due to rapid clinical deterioration, she was placed on the heart transplant waiting list.
+
+**ICCU Course:**
+Upon arrival at the Intensive Cardiac Care Unit (ICCU), the patient presented with an atrial rhythm at a heart rate of 100–130 beats per minute, experiencing frequent episodes of atrioventricular nodal re-entrant tachycardia at 160 beats per minute, accompanied by hypotension (systolic blood pressure of 85 mmHg). Initial treatment with amiodarone infusion was ineffective, leading to further deterioration into low cardiac output syndrome.
+
+Echocardiography revealed biventricular hypertrophy with severe dysfunction and a low estimated stroke volume index (SVi) of 20 mL/m². In response, intravenous infusions of medium-dose epinephrine and low-dose landiolol (6 μg/kg/min) were initiated. Two hours post-initiation of landiolol, sinus rhythm was restored. The combination of landiolol and epinephrine was well tolerated, with no recurrence of prolonged supraventricular tachycardia episodes and an improvement in SVi to 30 mL/m².
+
+Laboratory tests indicated a decrease in NT-proBNP levels and an increase in SvO2, correlating with enhanced tissue perfusion. Consequently, a gradual reduction in epinephrine dosage was implemented. 
+
+By Day 5 of ICCU admission, the patient remained stable but dependent on inotropic support. 
+
+**Surgical Intervention:**
+The patient successfully underwent heart transplant on Day 45 of her hospital stay.
+
+**Discharge Medications:**
+- [List of medications prescribed at discharge]
+
+**Follow-Up:**
+- Follow-up appointment scheduled with [Cardiologist/Transplant Team] on [Date].
+
+**Recommendations:**
+- Continue monitoring for signs of rejection and manage immunosuppressive therapy as per transplant protocol.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

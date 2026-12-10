@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 33 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Diagnosis: Acute exacerbation of chronic heart failure (CHF) with suspected aortic dissection (AAD, Stanford A type)
+
+**Clinical Course:**
+The patient was admitted to the Coronary Care Unit (CCU) due to an acute attack of CHF characterized by elevated blood pressure, chest distress, shortness of breath, unexplained diarrhea, widened mediastinum on X-ray, increased D-dimer levels, and a small amount of pericardial effusion. 
+
+Two days post-admission, the patient developed aphasia and fine motor disability in the left limbs. Imaging studies indicated cerebral infarction due to embolism rather than thrombosis in situ. Further evaluation through echocardiography and aortic computed tomography angiography (CTA) confirmed the diagnosis of a Stanford A type aortic dissection.
+
+**Management:**
+Upon diagnosis, the management plan was adjusted. The patient was instructed to maintain absolute bedrest and minimize activity. Blood pressure was effectively controlled at ≤120/70 mmHg, and heart rate was maintained between 55 to 65 bpm. The patient was initiated on dual antiplatelet therapy with aspirin and clopidogrel for the management of cerebral infarction.
+
+**Progress:**
+The patient's condition gradually stabilized. Chest distress and shortness of breath were completely alleviated, and neurological symptoms resolved promptly. Follow-up aortic CTA performed four weeks later demonstrated a reduction in the size of the false lumen.
+
+**Discharge Condition:**
+The patient has refused surgical intervention and has remained in good health at the time of discharge.
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology and neurology for ongoing management and monitoring of his condition.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

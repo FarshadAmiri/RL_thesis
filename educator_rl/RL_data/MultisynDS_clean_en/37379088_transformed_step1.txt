@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 82 years
+- Gender: Female
+- Height: 147 cm
+- Weight: 42.9 kg
+- Body Mass Index: 19.85 kg/m²
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Procedure:** Partial Glossectomy for T1N0M0 Squamous Cell Carcinoma of the Tongue
+
+**Medical History:**
+- Hypertension
+- History of stroke
+- End-stage kidney disease (on hemodialysis for 4 years)
+- Acute heart failure (11 years prior)
+- Atrial fibrillation (under cardiology care)
+
+**Medications on Admission:**
+- Amlodipine 2.5 mg/day
+- Diltiazem 200 mg/day
+- Clopidogrel
+- Ascorbic acid/pantothenic acid combination tablets
+- Enterococcus faecium/Clostridium butyricum/Bacillus subtilis combination powder
+- Lanthanum carbonate
+- Sennoside A+B
+- Nalfurafine
+
+**Preoperative Assessment:**
+- Electrocardiogram: Atrial fibrillation and cardiomegaly noted.
+- Chest Radiograph: No significant findings.
+- Brain Natriuretic Peptide (BNP): 882 pg/mL (normal <18.4 pg/mL).
+- Echocardiography: Preserved left ventricular function (ejection fraction 70%), diastolic dysfunction, no signs of congestive heart failure. Stable heart function deemed suitable for surgery.
+
+**Surgical Details:**
+- Date of Surgery: [Surgery Date]
+- Anesthesia: General anesthesia induced with remimazolam and remifentanil. Arterial line placed for monitoring.
+- Vital Signs Pre-Induction: BP 167/69 mm Hg, HR 65 bpm.
+- Surgical Duration: 1 hour and 13 minutes; total anesthesia time 2 hours and 21 minutes.
+- Postoperative Analgesia: 600 mg IV acetaminophen administered at the end of surgery, with additional doses every 6 hours.
+
+**Postoperative Course:**
+- Observed modest tachycardia (HR 100-120 bpm) managed with diltiazem (100 mg).
+- Cardiovascular condition stabilized with HR maintained around 70-80 bpm.
+- Recovery was otherwise unremarkable.
+
+**Discharge Condition:**
+- The patient was discharged 12 days post-surgery in stable condition, with adequate pain control and no significant complications.
+
+**Follow-Up:**
+- Continue regular medications as prescribed.
+- Follow-up appointment with cardiologist and oncologist as scheduled.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]  
+[Contact Information]

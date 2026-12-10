@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Admission Details:**
+- Admission Date: February 17, 2020
+- Admission Location: Intensive Care Unit
+- Primary Diagnosis: Severe acute respiratory syndrome secondary to COVID-19
+
+**Clinical Findings:**
+- Initial Symptoms: Dyspnoea without fever or cough, consistent with acute heart failure.
+- Diagnostic Tests:
+  - Throat swab: Negative for respiratory syncytial virus and influenza A and B.
+  - Blood tests: Elevated markers of myocyte injury (high-sensitivity troponin T: 83.6 pg/ml, CK: 125 U/l, CK-MB: 43 U/l).
+  - Transthoracic echocardiography: Severe diastolic dysfunction III, increased wall thickness (interventricular septum: 14 mm), minimal pericardial effusion.
+
+**Intervention:**
+- Endomyocardial biopsy (EMB) performed via left ventricular catheterization 4 weeks after onset of pulmonary symptoms due to progressive heart failure.
+
+**Pathological Findings:**
+- Positive detection of SARS-CoV-2 RNA in EMB tissue via RT-qPCR (Ct value: 33.4 ± 1.9).
+- Immunohistochemical analysis revealed significant intramyocardial inflammation without necrosis.
+- Increased inflammatory cell counts: 
+  - CD45R0+ T memory cells: 96.15 cells/mm²
+  - CD3+ cells: 20.54 cells/mm²
+  - CD11a+ cells: 24.36 cells/mm²
+  - CD11b+ cells: 91.56 cells/mm²
+  - CD54+ cells: Area fraction 1.91%
+- Histological evaluation: Hypertrophied myocytes (diameter: 31 μm). Active myocarditis per Dallas criteria could not be confirmed.
+- Negative results for other common cardiotropic infectious agents.
+
+**Follow-Up:**
+- Nasopharyngeal swab specimens post-EMB: Negative for SARS-CoV-2 RNA.
+- Follow-up EMB (3 weeks post-initial EMB): Reduced inflammatory cell infiltration (CD45R0+: 81.43 cells/mm², CD3+: 13.6 cells/mm², CD11a+: 12.49 cells/mm², CD11b+: 28.43 cells/mm²) and negative for SARS-CoV-2 RNA, correlating with clinical improvement.
+
+**Discharge Condition:**
+- The patient has shown significant clinical improvement and is stable for discharge.
+
+**Recommendations:**
+- Continue monitoring for any recurrence of symptoms.
+- Follow-up appointments as scheduled.
+
+**Discharge Date:** [Discharge Date]
+
+**Physician's Signature:** [Physician Name]  
+**Date:** [Date]

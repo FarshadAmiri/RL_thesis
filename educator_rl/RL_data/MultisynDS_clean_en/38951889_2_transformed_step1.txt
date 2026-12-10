@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 51 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with shortness of breath for 2 years, which worsened over the past 10 days.
+
+**Clinical Findings:**
+- NYHA Classification: Class 3
+- Transthoracic Echocardiography Findings:
+  - Tendon rupture of the mitral valve
+  - Anterior mitral valve prolapse in zone A3
+  - Severe mitral regurgitation
+  - Left ventricular ejection fraction (EF): 65%
+  - Normal size and function of the right atrium and right ventricle with minimal tricuspid regurgitation
+
+**Surgical Intervention:**
+- Procedure: Thoracoscopic mitral valve repair
+- Cardioplegia: Del Nido solution
+- Duration of Cardiopulmonary Bypass: 300 minutes
+- Duration of Aortic Cross-Clamping: 239 minutes
+- Notable Events: Two unsuccessful attempts to withdraw from cardiopulmonary bypass before successful weaning.
+
+**Postoperative Course:**
+- Transferred to the Intensive Care Unit (ICU) post-surgery.
+- Initiated cardiac stimulants:
+  - Epinephrine: 0.2 µg/kg/min
+  - Dobutamine: 20 µg/kg/min
+  - Norepinephrine: 0.1 µg/kg/min
+- Hemodynamic Monitoring (Swan-Ganz Catheter):
+  - Mean Pulmonary Artery Pressure (MPAP): 25 mmHg
+  - Pulmonary Artery Wedge Pressure (PAWP): 12 mmHg
+  - Cardiac Index: 2.12 L/min/m²
+- Echocardiography in ICU:
+  - Normal left ventricular systolic function
+  - Decline in right ventricular systolic function
+  - Moderate regurgitation in mitral and tricuspid valves
+  - Evidence of impaired hepatic and renal function
+
+**Complications:**
+- Due to persistent vital sign instability and right ventricular dysfunction, VA-ECMO was initiated on postoperative day 1.
+- Metabolic acidosis was corrected with VA-ECMO support, leading to stabilization of vital signs.
+- Patient became dependent on VA-ECMO after 6 days of support.
+
+**Further Interventions:**
+- Coronary Angiography on postoperative day 8: No lesions in all three coronary arteries.
+- Balloon Atrial Septostomy performed concurrently.
+- Follow-up echocardiography showed:
+  - Reduced activity in the right ventricular free wall (TAPSE: 0.87 cm)
+  - Tricuspid valve regurgitation
+  - Bidirectional split blood flow at the atrial septum (0.87 cm)
+
+**Weaning and Recovery:**
+- Weaning from VA-ECMO initiated on postoperative day 9.
+- Transferred from ICU after one month.
+- Discharged home 48 days postoperatively.
+
+**Follow-Up:**
+- The patient is advised to follow up with the cardiology team for ongoing management and monitoring of cardiac function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

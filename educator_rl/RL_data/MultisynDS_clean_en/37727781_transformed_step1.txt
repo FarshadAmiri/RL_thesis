@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+1. Aortic valve stenosis secondary to calcified bicuspid valve
+2. Aortic valve replacement with mechanical valve
+3. Acute decompensated heart failure
+4. History of infective endocarditis
+5. Aortic regurgitation
+
+**Procedure:**
+- Aortic valve replacement with a 21 mm Carbomedics® mechanical valve.
+
+**Hospital Course:**
+The patient was admitted following a diagnosis of aortic valve stenosis three years prior. He underwent an uncomplicated aortic valve replacement and was started on warfarin therapy with a target INR of 2.0–3.0.
+
+Postoperatively, the patient experienced multiple admissions for acute decompensated heart failure, managed with intravenous diuretics. He also had an episode of acute cholecystitis, which was treated with laparoscopic cholecystectomy, during which oral anticoagulation was temporarily replaced with intravenous heparin.
+
+Approximately one year after the valve replacement, the patient was admitted with suspected infective endocarditis, presenting with fatigue and exertional dyspnea, but without fever or other signs of infection. Transesophageal echocardiography revealed multiple vegetations on the mitral valve, severe right ventricular impairment, and significant aortic regurgitation. He received six weeks of antibiotic therapy and was discharged in a clinically improved state.
+
+Despite modifications to his warfarin dosage, the patient had recurrent sub-therapeutic INR readings. A follow-up echocardiogram showed aortic valve regurgitation but no vegetations.
+
+Four months later, he was readmitted for acute decompensated heart failure, presenting with severe shortness of breath. His condition improved with IV diuretics, and echocardiography showed stable ejection fraction and aortic valve regurgitation. Cinefluoroscopy indicated a stuck leaflet, but surgery was deemed too risky. The patient continued anticoagulation and diuretics, leading to significant improvement.
+
+At discharge, the patient weighed 72.1 kg (weight loss of 11.5 kg) with an INR of 3.6. He was advised to continue warfarin therapy with a target INR of 2.5–3.5.
+
+**Follow-Up:**
+After six months of close follow-up, cinefluoroscopy showed normal motion of both PVR leaflets. A subsequent echocardiogram indicated stable ejection fraction, Grade II aortic prosthetic valve leakage, and no signs of vegetation or thrombus.
+
+**Current Status:**
+The patient is in fair condition, classified as New York Heart Association functional class I.
+
+**Medications at Discharge:**
+- Warfarin therapy with a target INR of 2.5–3.5
+
+**Follow-Up Appointments:**
+- [Specify follow-up appointment details]
+
+**Recommendations:**
+- Continue monitoring INR levels regularly.
+- Adhere to prescribed medications.
+- Report any new symptoms promptly.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

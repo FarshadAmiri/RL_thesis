@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 104 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with worsening dyspnoea.
+
+**Medical History:**
+- Sick sinus syndrome (status post pacemaker placement in 2005, generator change and atrial lead revision in 2009)
+- Hypertension
+- Hyperlipidaemia
+- Diabetes mellitus type 2
+- Hypothyroidism
+
+**History of Present Illness:**
+The patient reported a 3-week history of dyspnoea on exertion, which acutely worsened at rest on the day of admission. She denied chest pain, cough, fever, chills, or any sick contacts. There was no history of tobacco use.
+
+**Emergency Department Findings:**
+- Vital Signs: HR 65 bpm, RR 21 breaths/min, BP 103/59 mm Hg, SpO2 96% on room air.
+- Lung Examination: Crackles in lower lobes bilaterally; pitting oedema in lower shins bilaterally.
+- Heart Examination: Unremarkable; no jugular venous distension noted.
+- Oxygen Therapy: Administered 2 L Nasal Cannula O2 with improvement in dyspnoea.
+
+**Investigations:**
+- Labs: D-dimer 2285 ng/mL, NT-proBNP 5208 pg/mL; CBC, BMP, and troponins were unremarkable.
+- ECG: Ventricular paced rhythm with accelerated junctional rhythm; no ST segment changes.
+- Chest X-ray: Mild cardiac enlargement, bilateral interstitial prominence, and trace bilateral pleural effusions.
+- CT Chest Angiogram: No evidence of pulmonary embolism.
+- Transthoracic Echocardiogram: Ejection fraction 60%, normal RV size and function, E-A ratio 0.78, trivial mitral regurgitation.
+
+**Differential Diagnosis:**
+- Acute heart failure exacerbation (met Framingham criteria)
+- Underlying respiratory infection (ruled out due to lack of fever, chills, or sputum)
+- Arrhythmias (no significant findings on ECG)
+
+**Treatment:**
+- Initial diuretics were administered with minimal improvement.
+- Pacemaker interrogation revealed the device was in elective replacement mode, switching from DDDR to VVI pacing.
+- Pacemaker battery exchange was performed, resulting in significant symptom improvement.
+
+**Outcome and Follow-Up:**
+Post-procedure, the patient reported resolution of dyspnoea and felt back to baseline. She was discharged to her independent living facility one day later with a planned outpatient cardiology follow-up. A follow-up contact at 6 months indicated the patient continues to do well.
+
+**Recommendations:**
+- Continue outpatient cardiology follow-up.
+- Monitor for any recurrence of symptoms.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

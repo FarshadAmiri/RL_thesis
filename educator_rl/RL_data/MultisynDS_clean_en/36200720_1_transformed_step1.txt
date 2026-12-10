@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Age:** 6 years at initial admission
+- **Family History:** First child of a consanguineous family (first-degree cousin marriage)
+
+**Admission Details:**
+- **Date of Admission:** [Insert Date]
+- **Reason for Admission:** Weakness and general illness
+
+**Clinical History:**
+- At age 7, the patient was referred to a pediatric metabolism clinic due to symptoms of heart failure.
+- **Physical Examination Findings:** 
+  - Sinus bradycardia
+  - Hepatomegaly
+  - Normal motor-mental development
+
+**Diagnostic Workup:**
+- **Echocardiogram:** Revealed dilated cardiomyopathy (CMP) with a left ventricular ejection fraction (LVEF) of 40%.
+- **Tandem Mass Spectrometry Results:**
+  - Low free-carnitine levels (1.38 μmol/L; normal range: 7-80 μmol/L)
+  - Low acyl carnitine levels:
+    - C2 carnitine: 2.19 μmol/L (N: 9-80 μmol/L)
+    - C3 carnitine: 0.25 μmol/L (0.6-7 μmol/L)
+    - C16 carnitine: 0.03 μmol/L (0.5-8 μmol/L)
+- **Fibroblast Analysis:** Carnitine uptake was low at 0.03 pmol/min mg (control: 1.01 ± 0.26 pmol/min mg).
+- **Genetic Testing:** Organic cation transporter-2 (SLC22A5) gene analysis showed homozygous c.506G>A (p. R169Q) mutation, confirming the diagnosis of carnitine transport deficiency.
+
+**Treatment:**
+- Initiated on oral carnitine therapy at a dose of 4 g/day, later increased to 6 g/day.
+- Additional medications included:
+  - Angiotensin-converting enzyme inhibitor (ramipril 5 mg)
+  - Beta-blocker (metoprolol 50 mg)
+
+**Follow-Up:**
+- The patient remained asymptomatic on carnitine therapy for 1 year.
+- One year later, he presented with severe exertional dyspnea (functional capacity class 2-3) after discontinuing carnitine supplementation for 2 months.
+- Reinstated oral carnitine therapy, resulting in symptom resolution within a few days.
+- The patient has been completely asymptomatic on carnitine therapy for the past 3 years.
+
+**Discharge Condition:**
+- The patient is stable and asymptomatic at discharge.
+
+**Follow-Up Recommendations:**
+- Continue oral carnitine therapy as prescribed.
+- Regular follow-up appointments to monitor cardiac function and overall health.
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

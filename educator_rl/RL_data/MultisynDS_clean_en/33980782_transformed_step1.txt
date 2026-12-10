@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 16 years
+- **Gender:** Male
+- **Ethnicity:** Japanese
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Transfer From:** Local Hospital
+- **Reason for Transfer:** Shock secondary to COVID-19 infection
+
+**Clinical History:**
+The patient was previously healthy with no significant past medical history until January 2020, when he was diagnosed with COVID-19 confirmed by PCR after exposure to a positive case. He remained asymptomatic for 20 days post-diagnosis but subsequently developed general fatigue, abdominal pain, high fever (up to 40℃), severe watery diarrhea, and a generalized rash.
+
+On day 23 post-COVID-19 confirmation, he was admitted to a local hospital with suspected mesenteric lymphadenitis. Initial treatment with antibiotics was initiated, but his condition deteriorated, leading to severe hypotension and transfer to our ICU on day 26.
+
+**ICU Admission Findings:**
+- **Initial Vital Signs:**
+  - Blood Pressure: 100/66 mmHg (on dobutamine support)
+  - Heart Rate: 103 beats/min
+  - Respiratory Rate: 19 breaths/min
+  - Oxygen Saturation: 96% (room air)
+  - Temperature: 37.1℃, later rising to 40℃
+
+- **Physical Examination:**
+  - High fever, generalized rash, bilateral non-purulent conjunctival injection
+  - No signs of Kawasaki disease
+  - Cardiac examination revealed an accentuated third heart sound and a grade III systolic murmur.
+
+**Laboratory and Imaging Results:**
+- Elevated inflammatory markers (CRP, procalcitonin, ferritin)
+- Elevated troponin T, normal CK and CK-MB
+- Chest X-ray: Enlarged cardiac silhouette, bilateral pleural effusion
+- ECG: ST-segment elevation in multiple leads
+- Echocardiography: Reduced left ventricular function, right ventricular hypokinesis, tricuspid and mitral regurgitation, pericardial effusion
+- Endomyocardial biopsy: Active lymphocytic myocarditis with fibrosis
+
+**Diagnosis:**
+Multisystem inflammatory syndrome in children (MIS-C) secondary to COVID-19 infection.
+
+**Treatment Course:**
+- ICU management included dobutamine and noradrenaline for shock, oxygen therapy, and IV albumin.
+- IV immunoglobulin (IVIg) was administered on ICU day 5, leading to rapid improvement in fever, rash, and cardiac function.
+- Supportive care continued, with gradual weaning off inotropic support and diuretics.
+
+**Progress and Discharge:**
+- Significant clinical improvement noted by ICU day 10, with resolution of pleural effusion and normalization of cardiac function by ICU day 13.
+- Transferred to the general ward for continued monitoring on ICU day 14.
+- Final chest X-ray on ICU day 21 showed further improvement, and echocardiography revealed stable coronary artery size.
+
+**Discharge Condition:**
+The patient was discharged from the hospital on ICU day 22 in stable condition, with follow-up scheduled for heart failure management.
+
+**Follow-Up Recommendations:**
+- Regular cardiology follow-up to monitor cardiac function.
+- Continued observation for any potential late complications related to COVID-19 or MIS-C.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

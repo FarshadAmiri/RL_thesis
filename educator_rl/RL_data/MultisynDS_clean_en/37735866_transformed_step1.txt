@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Male
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Heart failure secondary to aortic regurgitation and coronary artery disease.
+
+**Chief Complaint:**
+The patient presented with worsening shortness of breath on exertion over the past week.
+
+**Medical History:**
+- No significant past medical history.
+- No family history of cardiac disease.
+- No history of radiation therapy.
+
+**Vital Signs on Admission:**
+- Temperature: 36.7 °C
+- Blood Pressure: 94/66 mmHg
+- Heart Rate: 112 bpm
+- SpO2: 97%
+- Respiratory Rate: 18 breaths/min
+
+**Physical Examination:**
+- General appearance: Good, with noted low blood pressure and tachycardia.
+- No edema in lower extremities.
+- No significant murmurs on auscultation.
+- No skin rash or signs of arthritis.
+
+**Investigations:**
+- **Chest X-ray:** Enlarged heart and pulmonary congestion.
+- **Electrocardiogram:** Mild ST segment elevations in aVR and horizontal ST depression in leads V1 to V6; sinus rhythm.
+- **Laboratory Tests:** Normal blood counts, no electrolyte abnormalities, normal renal function. Elevated creatine kinase (1011 U/L), creatine kinase-MB (182 U/L), lactate dehydrogenase (512 U/L), and N-terminal prohormone of brain natriuretic peptide (1386 pg/mL).
+- **Echocardiography:** LVEF of 18%, full circumferential wall motion impairment, moderate aortic regurgitation.
+
+**Hospital Course:**
+The patient was diagnosed with heart failure and initiated on intravenous furosemide. However, his respiratory status deteriorated, leading to emergency intubation and coronary angiography, during which he experienced cardiopulmonary arrest but was successfully resuscitated.
+
+Coronary angiography revealed 99% stenosis in the left coronary artery and occlusion of the right coronary artery. The decision was made for percutaneous coronary intervention (PCI) due to the patient's critical condition. A stent was successfully placed in the left main coronary artery, and intra-aortic balloon pump support was initiated.
+
+The patient was transferred to the Intensive Care Unit, where he showed significant improvement. By day 6, he was stable enough to discontinue mechanical support and was extubated by day 8. Medical therapy was initiated with enalapril, bisoprolol, spironolactone, and rosuvastatin, and diuretics were transitioned to oral administration.
+
+**Follow-Up:**
+Two months post-discharge, echocardiography showed improvement in LVEF to 37% and a reduction in aortic regurgitation from moderate to mild. PCI was performed on the right coronary artery with successful outcomes. 
+
+**Final Diagnosis:**
+Cardiovascular syphilis was diagnosed based on positive serological tests.
+
+**Discharge Medications:**
+- Enalapril
+- Bisoprolol
+- Spironolactone
+- Rosuvastatin
+- Oral diuretics
+
+**Recommendations:**
+- Follow-up with cardiology for ongoing management of heart failure and aortic regurgitation.
+- Monitor for any signs of infection or complications related to cardiovascular syphilis.
+- Regular follow-up echocardiograms to assess cardiac function.
+
+**Patient Condition at Discharge:**
+The patient was stable, ambulating independently, and educated on his condition and medications. He was advised to seek immediate medical attention for any worsening symptoms.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 28 years
+- **Gender:** Male
+- **Date of Admission:** February 2019
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with episodes of greyout in vision, bradycardia (heart rate of 40 BPM), and reduced tolerance for physical exertion.
+
+**Clinical History:**
+The patient has a significant family history of cardiovascular events, including a fatal stroke in an uncle at age 50 and the grandfather's death at age 53. He does not smoke, consume alcohol, or follow a special diet but engages in regular moderate exercise.
+
+**Medical History:**
+- Notable for complete right bundle branch block (RBBB) and frequent premature supraventricular beats (PSBs) since age 23.
+- Episodes of transient second-degree AV block since 2017, leading to the initiation of paroxetine for depressive disorder.
+- Hospitalization in November 2018 for congestive heart failure (CHF) decompensation with ascites and hydrothorax.
+
+**Investigations:**
+- **ECG:** Bifascicular block, RBBB, and episodes of AV block.
+- **Echocardiography:** Moderate left ventricular hypertrophy, left atrial dilation, and diastolic dysfunction.
+- **Cardiac MRI:** Left ventricular ejection fraction (EF) of 53%, thickened endocardium, and late gadolinium enhancement.
+- **Liver Imaging:** MRI confirmed hepatomegaly.
+- **Blood Tests:** Elevated serum iron and transferrin saturation; slightly elevated liver function tests.
+
+**Genetic Testing:**
+Whole exome sequencing identified a heterozygous mutation in the desmin (DES) gene, classified as likely pathogenic. A recessive mutation in the HFE1 gene associated with hemochromatosis was also found in a heterozygous state.
+
+**Diagnosis:**
+- Primary restrictive cardiomyopathy (RCM).
+- Heterozygous hemochromatosis.
+
+**Treatment:**
+- Implantation of a cardioverter defibrillator (ICD) due to the risk of ventricular rhythm abnormalities.
+- CHF management with bisoprolol, torasemide, and spironolactone.
+- Dietary recommendations to restrict iron intake.
+
+**Follow-Up:**
+The patient was readmitted in December 2019 for treatment adjustment. He exhibited episodes of irregular heartbeat and hepatomegaly. Holter monitoring revealed a reduction in PSBs following the introduction of lappaconitine hydrobromide. Blood tests indicated an increase in hemoglobin and normalization of serum iron levels, although hemochromatosis could not be ruled out.
+
+**Liver Biopsy Findings:**
+The biopsy revealed morphological changes consistent with drug exposure, signs of CHF, and mild hemosiderin accumulation.
+
+**Current Status:**
+As of [Current Date], the patient remains relatively stable and is on the waiting list for heart transplantation should his condition deteriorate.
+
+**Recommendations:**
+- Continue monitoring cardiac function and liver status.
+- Adhere to dietary restrictions and medication regimen.
+- Regular follow-up appointments to assess heart function and manage symptoms.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

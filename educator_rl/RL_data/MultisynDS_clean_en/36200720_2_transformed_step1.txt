@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Diagnosis: Carnitine Transport Deficiency
+- Age at Diagnosis: 11 years
+
+**Clinical Findings:**
+- ECG and echocardiographic evaluations: Normal
+- Cranial MRI: Normal
+- Tandem Mass Spectrometry Results:
+  - Free Carnitine Level: 0.74 μmol/L (Normal Range: 7-80 μmol/L)
+  - Acylcarnitine Levels:
+    - C2 Carnitine: 3.93 μmol/L (Normal Range: 9-80 μmol/L)
+    - C3 Carnitine: 0.11 μmol/L (Normal Range: 0.6-7 μmol/L)
+    - C16 Carnitine: 0.02 μmol/L (Normal Range: 0.5-8 μmol/L)
+- Fibroblast Analysis: Low Carnitine Uptake of 0.03 pmol/min mg (Control: 1.01 ± 0.26)
+- Genetic Analysis: Homozygous c.506G>A (p.R169Q) mutation in the SLC22A5 gene
+
+**Treatment:**
+- Initial Oral Carnitine Dose: 4 g/day, increased to 6 g/day
+
+**Follow-Up:**
+- The patient was admitted to the adult cardiology unit with syncope after discontinuing carnitine therapy for 2-3 months.
+- Upon resuming oral carnitine replacement, the patient became completely asymptomatic.
+
+**Compliance and Education:**
+- Poor compliance with carnitine treatment was identified as a significant factor contributing to clinical deterioration in both brothers.
+- Extensive discussions were held to enhance their understanding of the importance of carnitine supplementation for cardiovascular health and overall well-being.
+
+**Monitoring:**
+- Holter ECG recordings during carnitine therapy showed normal results with no episodes of life-threatening arrhythmias.
+
+**Conclusion:**
+- No additional therapy for cardiomyopathy (CMP) is required at this time. The patient is advised to maintain adherence to carnitine supplementation for optimal health outcomes. 
+
+**Follow-Up Appointment:**
+- Schedule as needed for ongoing monitoring and support.

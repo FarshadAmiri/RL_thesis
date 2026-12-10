@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Male
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Effusive-constrictive pericarditis secondary to patent AV fistula
+
+**History of Present Illness:**
+The patient is a 61-year-old male with a significant medical history, including coronary artery disease with a prior bare-metal stent placement in the ramus branch of the left circumflex artery, and end-stage renal disease due to long-term vesicoureteral reflux. He underwent a living donor renal transplantation 6 years ago, which has been stable on tacrolimus and mycophenolate mofetil. He also has a patent left brachiocephalic AV fistula created for hemodialysis 3 years prior to transplantation.
+
+The patient presented to the cardiology clinic with progressive shortness of breath and bilateral lower extremity edema lasting 4 months. Initial echocardiogram findings indicated moderate pericardial effusion, dilated atria, and severe tricuspid regurgitation. Laboratory tests, including an autoimmune panel and renal function tests, were within normal limits, with a glomerular filtration rate (GFR) of 61 mL/min/1.73 m². 
+
+**Treatment Course:**
+Furosemide was initiated, providing partial symptomatic relief; however, the pericardial effusion persisted. Tacrolimus was suspected to contribute to the effusion and was switched to cyclosporine, but the patient's symptoms continued, and GFR declined to 40 mL/min/1.73 m². Tacrolimus was reinstated to prevent transplant rejection.
+
+Due to ongoing symptoms of right heart failure and persistent pericardial effusion, the patient underwent a pericardial window and was placed on a steroid taper as per nephrology's advice. Pericardial fluid analysis indicated a transudate negative for malignancy, and pathology revealed reactive mesothelial changes. Although symptoms improved initially, they recurred after 2 months.
+
+Cardiac magnetic resonance imaging (CMR) demonstrated moderate pericardial effusion and signs of constrictive physiology. Cardiac catheterization confirmed equalization of diastolic pressures and prominent right ventricular filling. Coronary angiography revealed total occlusion of the nondominant right coronary artery.
+
+The findings suggested effusive-constrictive pericarditis, leading to a referral for possible total pericardiectomy. However, prior to surgery, the patient's patent AV fistula was closed based on the cardiac surgeon's recommendation. Remarkably, the patient's symptoms resolved shortly after the closure.
+
+**Follow-Up:**
+An echocardiogram post-closure showed only a small amount of pericardial effusion and mild tricuspid regurgitation. Repeat cardiac catheterization indicated resolution of constrictive physiology with normalized hemodynamics. The patient has remained asymptomatic during follow-up approximately 1 year later.
+
+**Plan:**
+- Continue monitoring renal function and cardiac status.
+- Follow-up appointments with nephrology and cardiology as needed.
+- Patient education on signs and symptoms of potential complications.
+
+**Discharge Medications:**
+- Tacrolimus (as per transplant protocol)
+- Mycophenolate mofetil
+- Furosemide (as needed)
+
+**Patient Instructions:**
+The patient is advised to maintain regular follow-up appointments and report any new symptoms such as shortness of breath, edema, or changes in renal function.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

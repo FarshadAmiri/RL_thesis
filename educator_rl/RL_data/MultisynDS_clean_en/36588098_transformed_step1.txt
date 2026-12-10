@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 78 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- Anterior non-ST elevated myocardial infarction
+
+**Procedure Summary:**
+The patient was admitted for management of an anterior non-ST elevated myocardial infarction. Coronary angiography revealed critical stenosis in both the proximal and distal segments of the left anterior descending artery (LAD). 
+
+**Interventions:**
+1. **Coronary Angioplasty and Stenting:**
+   - The distal LAD was predilated and subsequently stented with two overlapping drug-eluting stents (DES): 
+     - Xience Sierra 2.5 x 38 mm
+     - Xience Sierra 2.5 x 28 mm
+   - The proximal LAD was also predilated and stented with one DES:
+     - Xience Sierra 3 x 28 mm
+
+2. **Optical Coherence Tomography (OCT):**
+   - Performed using the Dragonfly Optis imaging catheter, which confirmed no stent edge dissections and good strut apposition in the distal LAD stent.
+
+**Complications:**
+Post-procedure, the patient experienced severe hypotension and pulseless electrical activity, necessitating cardiopulmonary resuscitation. Angiography revealed a perforation in the distal LAD, and echocardiography confirmed cardiac tamponade.
+
+**Emergency Intervention:**
+- Immediate pericardiocentesis was performed, followed by the deployment of two covered stents:
+  - BeGraft coronary stent 3 x 16 mm
+  - BeGraft coronary stent 3 x 18 mm
+- Successful closure of the perforation was achieved, and the patient's hemodynamics stabilized. Final angiography showed no contrast streaming.
+
+**Findings:**
+A review of the OCT images indicated that the initial coronary perforation was visible as an abrupt interruption of the intimal tissue, with a crater formation allowing blood to reach the external layers of the vessel wall. The perforation was likely caused by overstretching of the vessel wall in an intramural segment of the LAD. This complication, while rare, is a known risk associated with percutaneous transluminal coronary angioplasty.
+
+**Conclusion:**
+The patient has shown significant improvement and is stable for discharge. Follow-up appointments and further management plans will be discussed during the outpatient visit.
+
+**Recommendations:**
+- Close monitoring of cardiac symptoms
+- Adherence to prescribed medications
+- Follow-up with cardiology as scheduled
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

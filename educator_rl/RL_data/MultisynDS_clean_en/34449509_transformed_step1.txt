@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gravida: 3
+- Para: 2
+- Abortions: 1
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted for acute dyspnea and leg edema.
+
+**Medical History:**
+- No history of diabetes, hypertension, or cardiovascular disease.
+- Previous pregnancy: Preterm delivery at 36 weeks of gestation, no cervical cerclage or tocolysis required.
+- Family history: Father had hypertension.
+
+**Obstetric History:**
+- Presented at 21 weeks of gestation for cervical length <19 mm; underwent cervical cerclage.
+- Received tocolytic therapy (ritodrine, nifedipine, diclofenac) for 100 days until vaginal delivery at 37 weeks of gestation.
+- Mild dyspnea and increased leg swelling noted in the last week of pregnancy.
+
+**Clinical Presentation:**
+Three days postpartum, the patient presented to the emergency department with:
+- Progressive dyspnea
+- Orthopnea
+- Significant bilateral leg swelling
+
+**Vital Signs on Admission:**
+- Blood Pressure: 161/110 mmHg
+- Respiratory Rate: 30/min
+- Heart Rate: 118/min (tachycardia)
+
+**Laboratory and Imaging Results:**
+- Troponin T: 0.13 µg/L
+- N-terminal pro-brain natriuretic peptide: 5,430 pg/ml
+- Chest imaging: Pulmonary edema and bilateral pleural effusion
+- CT pulmonary angiogram: Negative for pulmonary emboli
+- Electrocardiogram: Sinus tachycardia
+- Echocardiogram: Generalized hypokinesia of left ventricular wall motion, ejection fraction of 34%
+
+**Diagnosis:**
+Peripartum Cardiomyopathy (PPCM)
+
+**Treatment:**
+The patient received standard therapy for acute heart failure, including:
+- Inotropes
+- Vasodilators
+- ACE-inhibitors
+- Beta-blockers
+- Diuretics
+
+**Clinical Course:**
+The patient showed clinical improvement, with pulmonary edema clearing by the fifth day of hospitalization. She was fully ambulatory by the time of discharge.
+
+**Follow-Up:**
+- Follow-up echocardiograms at 3 months and 12 months post-discharge demonstrated normalization of ejection fraction to 64% and 80%, respectively.
+- The patient has shown complete recovery from PPCM and remains asymptomatic.
+
+**Discharge Instructions:**
+- Follow up with cardiology in [specific time frame].
+- Monitor for any symptoms of heart failure.
+- Maintain a healthy lifestyle and adhere to prescribed medications.
+
+**Physician Signature:**
+[Physician Name]
+[Date]

@@ -1,0 +1,68 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 55 years
+- Gender: Female
+- Smoking Status: Non-smoker
+- Medical History: No significant medical history
+
+**Diagnosis:**
+- Estrogen receptor/progesterone receptor-negative, HER2-positive ductal carcinoma of the left breast (T2N0M0 stage IIA)
+
+**Initial Evaluation:**
+- Cardiovascular evaluation revealed:
+  - Enlarged left ventricle (LVIDD: 59 mm)
+  - Preserved left ventricular ejection fraction (LVEF: 54%)
+  - Normal NT-proBNP, troponin levels, ECG, and coronary angiography
+
+**Treatment Course:**
+1. **Surgical Intervention:**
+   - Radical mastectomy performed.
+
+2. **Chemotherapy:**
+   - Initiated AC (epirubicin and cyclophosphamide) chemotherapy.
+   - Cardiac protective therapy initiated with:
+     - Perindopril 2 mg daily
+     - Metoprolol 25 mg twice daily
+     - Spironolactone 20 mg daily
+   - Doses were titrated to:
+     - Perindopril 8 mg daily
+     - Metoprolol 50 mg twice daily
+     - Spironolactone 40 mg twice daily
+   - Received four cycles of chemotherapy (epirubicin 130 mg and cyclophosphamide 900 mg).
+
+3. **Follow-Up Echocardiogram:**
+   - 1.5 months post-chemotherapy: LVIDD 59 mm, LVEF 52%.
+
+4. **Subsequent Chemotherapy:**
+   - Four cycles of paclitaxel and trastuzumab followed by four cycles of trastuzumab alone.
+
+**Complications:**
+- 6.5 months post-initiation of chemotherapy, the patient reported worsening dyspnea and fatigue (NYHA class II).
+- Elevated NT-proBNP (2012 ng/L) and reduced LVEF (35%).
+- Chemotherapy with trastuzumab was discontinued due to worsening symptoms and cardiac function.
+
+**Management During Hospitalization:**
+- Administered furosemide and hydrochlorothiazide for volume management.
+- Transitioned from perindopril to sacubitril/valsartan, titrated to 100 mg twice daily.
+
+**Recovery:**
+- Within 4 weeks of sacubitril/valsartan initiation, the patient reported resolution of dyspnea and fatigue without significant hypotension, renal dysfunction, or hyperkalemia.
+- Repeat echocardiogram 4 months later showed improved left ventricular function (LVEF: 46%) and LVIDD (52 mm).
+
+**Resumption of Chemotherapy:**
+- Restarted chemotherapy approximately 4 months after initiating sacubitril/valsartan, completing six cycles of trastuzumab over 3.5 months.
+- Echocardiogram post-chemotherapy indicated normalization of left ventricular function (LVEF: 59%) and NT-proBNP returned to normal.
+
+**Current Medications at Discharge:**
+- Sacubitril/valsartan 100 mg twice daily
+- Metoprolol 50 mg twice daily
+- Spironolactone 40 mg daily
+
+**Follow-Up:**
+- The patient is stable and will continue to be monitored by the cardio-oncology team. Further follow-up appointments are recommended to assess ongoing cardiac function and cancer treatment response. 
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

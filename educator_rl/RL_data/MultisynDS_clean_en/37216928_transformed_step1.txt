@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Female
+- Marital Status: Nulliparous
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with primary infertility, abnormal uterine bleeding, and dysmenorrhea.
+
+**Clinical History:**
+The patient was evaluated for abnormal uterine bleeding and dysmenorrhea, during which several intrauterine masses were identified. An elective hysterectomy was planned, and a routine echocardiogram revealed intracardiac masses, leading to a change in management to urgent open-heart surgery.
+
+**Surgical History:**
+- **Open-Heart Surgery:** Multiple masses were excised from the pulmonary artery, right ventricle, and right atrium, extending to the inferior vena cava. Histopathological examination revealed a low-grade spindle cell tumor consistent with smooth muscle origin (leiomyoma).
+- **Total Abdominal Hysterectomy with Bilateral Salpingo-Oophorectomy:** Performed two years later due to severe menometorrhagia. Multiple benign leiomyomas were identified without malignancy.
+
+**Follow-Up:**
+The patient was lost to follow-up after the second procedure but returned four years later with symptoms of lower extremity pitting edema and shortness of breath. Echocardiography indicated significant cardiac dysfunction and severe pulmonary hypertension.
+
+**Diagnostic Imaging:**
+- **CT Angiography:** Showed dilated pulmonary arteries and mosaic lung attenuation with small nodules.
+- **Abdominal CT Scan:** Revealed ascites, dilation of the inferior vena cava, and a large pelvic mass with vascular structures.
+
+**Biopsy Findings:**
+Core needle biopsy indicated bland blood vessels and smooth muscle fibers in a fibrotic stroma. Magnetic resonance angiography confirmed a highly vascular lesion in the pelvic cavity.
+
+**Diagnosis:**
+The patient was diagnosed with intravenous leiomyomatosis (IVL) complicated by high-output heart failure likely due to an arterio-venous shunt.
+
+**Management:**
+Due to high surgical risk, the patient was scheduled for percutaneous treatment and medical palliative care. Despite medical management with diuretics and inotropes, the patient experienced recurrent decompensated heart failure, ascites, and renal failure, requiring hemodialysis.
+
+**Final Admission:**
+The patient was admitted for COVID-19 pneumonia, sepsis, and hepatic failure and passed away in 2021, eight years after her initial surgery. No autopsy was performed.
+
+**Condition at Discharge:**
+The patient was discharged in a stable condition following her last hospitalization but continued to experience significant health challenges leading to her eventual demise.
+
+**Recommendations:**
+- Continued medical management and follow-up were advised prior to her passing.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

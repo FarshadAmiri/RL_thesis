@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted for acute decompensated heart failure secondary to drug-resistant hypertension.
+
+**History of Present Illness:**
+The patient has a history of hypertension managed with three antihypertensive medications prescribed by her primary care physician. Upon admission, she presented with pulmonary congestion and cardiac enlargement as evidenced by chest X-ray. Echocardiography revealed left ventricular hypertrophy, akinesis of the antero-septal wall, and an apical aneurysm with a mural thrombus.
+
+**Hospital Course:**
+- **Initial Treatment:** The patient was treated with non-invasive positive-pressure ventilation, vasodilators, and anticoagulation with a vitamin K antagonist. 
+- **Complication:** On hospital day 23, she developed sudden abdominal pain and entered shock. A contrast-enhanced CT scan revealed a dilated and ruptured left epigastric artery and narrowing of the thoracic descending aorta. Transcatheter arterial embolization was performed, successfully resolving the hemorrhagic shock.
+- **Rehabilitation:** The patient was discharged on hospital day 51 after completing rehabilitation.
+
+**Post-Discharge Follow-Up:**
+After discharge, the patient’s blood pressure remained elevated despite treatment with a calcium-channel blocker, beta blocker, diuretics, and an angiotensin II receptor blocker. She experienced claudication and was re-hospitalized for further evaluation.
+
+**Physical Examination:**
+- **Blood Pressure:** 168/62 mmHg
+- **Heart Rate:** 50 bpm
+- **Auscultation:** Grade 3/6 ejection systolic murmur at the right sternal border; abdominal bruit noted.
+- **Pulsation:** Weakened bilaterally in femoro-popliteal arteries.
+
+**Diagnostic Imaging and Laboratory Results:**
+- **ECG:** Left ventricular hypertrophy with inverted T waves in leads V2-V6.
+- **Chest X-ray:** Cardiomegaly (cardiothoracic ratio 60%) without pulmonary congestion.
+- **Laboratory:** Serum creatinine 1.31 mg/dL; NT-pro BNP 5,470.0 pg/mL; other inflammatory and hormonal markers within normal limits.
+- **MRI:** Transmural late gadolinium enhancement in the apex of the antero-septal wall and thrombus in the left ventricular apex.
+- **Brain MRI:** 3-mm cerebral aneurysm.
+- **Coronary Angiogram:** 90% narrowing of the left anterior descending artery; 75% narrowing of the left main trunk.
+- **Aortogram:** 90% stenosis of the distal thoracic descending aorta.
+
+**Diagnosis:**
+The patient was diagnosed with hypertension induced by mid-aortic syndrome (MAS), which was determined to be the primary cause of her heart failure, myocardial infarction, left ventricular thrombus, and vascular complications.
+
+**Treatment Plan:**
+Revascularization of the coronary artery and aorta was planned, consisting of:
+1. **Percutaneous Coronary Intervention (PCI):** Co-Cr everolimus-eluting stents were implanted in the left main bifurcation using the culotte stenting technique.
+2. **Surgical Repair:** Descending aorta-abdominal aorta bypass surgery was performed one month post-PCI. The procedure was completed without complications.
+
+**Post-Surgical Outcome:**
+- **Discharge Day:** 13 post-surgery.
+- **Blood Pressure Stabilization:** Reduced from 150 mmHg to 120 mmHg.
+- **Medication Adjustment:** Antihypertensive regimen reduced from five agents to two.
+- **Laboratory Improvement:** Serum creatinine improved to 1.00 mg/dL; NT-pro BNP decreased to 300 pg/mL.
+- **ABI Improvement:** Right ABI improved to 1.19; left ABI improved to 1.05.
+
+**Follow-Up Recommendations:**
+The patient is advised to continue regular follow-up appointments for blood pressure monitoring and management of her cardiovascular health.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

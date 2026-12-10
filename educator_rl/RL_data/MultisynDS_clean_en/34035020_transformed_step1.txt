@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Infant's Name]
+- **Age:** 5 months
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Attending Physician:** [Physician's Name]
+
+**Reason for Admission:**
+The infant was admitted to the emergency department due to respiratory distress and feeding intolerance, accompanied by poor weight gain.
+
+**Clinical Findings:**
+- **Vital Signs:** Tachypnoea noted upon examination.
+- **Respiratory Examination:** Wheezing present.
+- **Cardiac Examination:** Grade II/VI holosystolic murmur detected at the left lower sternal border, with radiation to the axilla.
+- **Abdominal Examination:** Liver palpable 4 cm below the right costal margin.
+
+**Investigations:**
+- **Chest X-ray:** Revealed cardiomegaly (cardiothoracic index of 70%).
+- **ECG:** Showed repolarisation anomalies in the left precordial leads, indicating left ventricular dilation; no signs of ischaemia.
+- **Echocardiogram:** Confirmed left ventricular dilation (diastolic diameter of 46 mm, Z-score +12), ejection fraction of 25%, and moderate mitral regurgitation due to poor leaflet coaptation. Notably, the left coronary artery was found to originate from the main pulmonary artery with retrograde flow in the left anterior descending artery.
+
+**Surgical Intervention:**
+The infant was referred for cardiac surgery based on the above findings. The surgical procedure was performed via median sternotomy with circulatory support. Myocardial protection was achieved through hypothermia and cardioplegic solution administration, along with aortic cross-clamping. 
+
+- **Surgical Findings:**
+  - Marked dilation of the right coronary artery.
+  - Transection of the pulmonary trunk above the left coronary artery.
+  - Dissection and reimplantation of the left coronary artery button into the aorta, creating a double flap.
+  - End-to-end anastomosis of the pulmonary artery with direct suture.
+
+**Postoperative Course:**
+The infant was transferred to the intensive care unit on mechanical ventilation and inotropic support. A postoperative echocardiogram indicated left ventricular dilation with severe dysfunction but improved segmental contractility, anterograde flow in the anterior descending artery, mild mitral regurgitation, and good right ventricular function.
+
+**Outcome:**
+Despite being hemodynamically stable in the hours following surgery, the infant experienced a cardiorespiratory arrest during aspiration of respiratory secretions and could not be resuscitated.
+
+**Plan:**
+- Follow-up with pediatric cardiology as needed.
+- Family support and counseling provided.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

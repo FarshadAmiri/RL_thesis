@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Severe tricuspid regurgitation due to aseptic vegetation, large fundal fibroid with cystic degeneration.
+
+**History of Present Illness:**
+The patient presented with a 3-week history of progressive lower extremity swelling, associated with pain and tenderness upon palpation, but without warmth or erythema. She reported a history of regular heavy menses for 5 years, which ceased 2 years ago after menopause. The patient denied any chest pain, shortness of breath, cough, fever, weight loss, or dysuria. There was no history of intravenous drug use.
+
+**Physical Examination:**
+- Vital Signs: Afebrile
+- Cardiovascular: Jugular vein distention, +3 bilateral lower limb edema, grade III/VI holosystolic murmur at the left lower sternal border.
+- Respiratory: Lungs clear to auscultation.
+- Abdominal: Distended but soft, mild tenderness in the suprapubic area, active bowel sounds.
+- No skin rashes or signs of chronic liver disease were noted.
+
+**Investigations:**
+- Initial labs: Mild thrombocytopenia, normal erythrocyte sedimentation rate, and C-reactive protein.
+- Electrocardiogram: Sinus rhythm with incomplete right bundle branch block.
+- Transthoracic echocardiogram: Severe tricuspid regurgitation and tricuspid valve vegetation with normal ejection fraction.
+- CT pulmonary angiogram: Filling defect in the left lower pulmonary artery suspicious for calcified embolus, multiple bilateral sub-centimeter pulmonary nodules.
+- Transesophageal echocardiogram: Large vegetation oscillating between the right ventricle and right atrium, small vegetations on the anterior leaflet of the tricuspid valve.
+- Infectious workup: Multiple blood cultures and various serologies were negative.
+- Abdominal imaging: CT and MRI revealed a large fundal fibroid with cystic degeneration and an exophytic fibroid.
+
+**Surgical Intervention:**
+Due to severe symptomatic primary tricuspid regurgitation from aseptic vegetation, the patient underwent cardiothoracic surgery. Intraoperatively, a discrete mass measuring 2.37 cm × 1.15 cm was found attached to the tricuspid valve, with severe degeneration of all valve leaflets. The valve was replaced with a #31 Epic St Jude tissue valve. The patient tolerated the procedure well without complications.
+
+**Pathology Report:**
+Microscopic examination revealed a smooth muscle neoplasm without significant nuclear atypia, mitosis, or necrosis. There was diffuse positivity for desmin, smooth muscle antibodies, estrogen, progesterone, and Wilms tumor gene 1, suggesting a likely uterine origin.
+
+**Post-Operative Plan:**
+The patient showed significant improvement in symptoms of shortness of breath and lower limb swelling during follow-up. A total hysterectomy is planned, along with a discussion regarding the risks and benefits of hormonal blocking agents.
+
+**Follow-Up:**
+The patient is advised to follow up in the cardiology clinic and gynecology for further management.
+
+**Discharge Instructions:**
+- Monitor for any signs of infection or complications.
+- Follow up with cardiology and gynecology as scheduled.
+- Maintain a healthy diet and lifestyle to manage underlying conditions.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** Early 50s
+- **Diagnosis:** End-stage chronic heart failure
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Procedure:** HeartMate 3 implantation
+- **Date of Procedure:** February 2017
+- **Consent:** Obtained for treatment
+
+**Preoperative Assessment:**
+- Coagulation function was evaluated through standard preoperative coagulation screening, revealing no abnormalities.
+
+**Postoperative Management:**
+- Postoperative anticoagulation was initiated with unfractionated heparin, achieving a target activated partial thromboplastin time (aPTT) of 50 to 55 seconds.
+- Prolonged postoperative care was necessitated due to challenges in managing INR levels, which remained at 1.5 despite administration of up to 10 warfarin tablets daily.
+
+**Investigations:**
+- Hematological tests and genetic investigations were conducted, indicating decreased levels of all vitamin K-dependent parameters (prothrombin time, factors II, VII, and X) under warfarin therapy, while blood platelet counts remained normal. Notably, factor X levels were lower than factors II and VII.
+
+**Therapeutic Changes:**
+- Following an interdisciplinary discussion, anticoagulation therapy was adjusted to a combination of warfarin and clopidogrel (75 mg daily).
+- Therapy was further optimized based on coagulation findings, and vitamin K supplements were administered to stabilize the patient's condition.
+- Due to poorly controlled coagulation, the patient required multiple long-term hospitalizations with intravenous heparin bridging.
+
+**Psychiatric Considerations:**
+- The patient experienced depressive episodes, necessitating psychiatric intervention.
+
+**Final Therapeutic Adjustment:**
+- Therapy was switched to rivaroxaban combined with clopidogrel, and the patient remained off warfarin for four years.
+
+**Outcome:**
+- The patient ultimately succumbed to septic multiorgan failure secondary to a driveline infection. 
+- Serial transthoracic echocardiography, blood tests, and chest computed tomography conducted in the outpatient clinic ruled out thrombosis of the LVAD at that time.
+- A postmortem examination was not performed.
+
+**Compliance:**
+- This case report adheres to the CARE guidelines.
+
+**Prepared by:**
+- [Your Name]
+- [Your Title]
+- [Date]

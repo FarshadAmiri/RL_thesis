@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 59 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted due to recurrent mitral stenosis.
+
+**Medical History:**
+The patient has a history of mitral valve replacement surgery performed three decades ago, with the specific type and size of the prosthetic valve unknown.
+
+**Clinical Findings:**
+- Transesophageal echocardiography revealed:
+  - Significant mitral valve stenosis
+  - Mild tricuspid regurgitation
+  - Pulmonary hypertension (PASP: 57 mmHg)
+  - Impaired right heart function (TAPSE: 1.33 cm, RV FAC: 25%)
+
+**Procedures:**
+The patient underwent a mitral valve replacement procedure, during which it was determined that the mitral stenosis was due to pannus formation beneath the mechanical prosthesis.
+
+**Postoperative Course:**
+The patient had a satisfactory recovery and was discharged after one week. However, one month post-discharge, she presented with symptoms of pleural effusion, fatigue, oliguria, and impaired liver and renal function.
+
+**Treatment:**
+- Diuretics, vasoactive, and inotropic agents were administered, leading to a positive systemic response and improved condition.
+- Transthoracic echocardiogram showed:
+  - Normal transmitral pressure gradient
+  - Severe tricuspid regurgitation
+  - Pulmonary hypertension (PASP: 56 mmHg, TAPSE: 1.6 cm)
+
+**Complications:**
+Three weeks after admission, the patient experienced hypotension due to recurrent atrial tachycardia. Despite increased doses of vasoactive and inotropic agents, her condition worsened, with signs of liver and kidney insufficiency.
+
+**Monitoring and Interventions:**
+- Swan-Ganz monitoring indicated:
+  - CVP: 30 mmHg
+  - PAP: 60/34 mmHg
+  - Cardiac output: 3.3 L/min
+  - Cardiac index: 2.1 (min·m)²
+  - PAWP: 12 mmHg
+- The patient underwent femoral arterial and venous cannulation for VA-ECMO and continuous renal replacement therapy.
+
+**Stabilization:**
+After achieving stable mean arterial pressure (50-70 mmHg) and restoring normal sinus rhythm (heart rate: 70-110 bpm), a gradual reduction of vasoactive agents was initiated. However, attempts to reduce the flow rate to 1.5 L/min led to increased CVP and decreased blood pressure, necessitating balloon atrial septostomy.
+
+**Final Complications:**
+Echocardiography revealed significant tricuspid regurgitation, and the patient developed a lung infection leading to septic shock on the 8th day of VA-ECMO support. The family requested to discontinue VA-ECMO due to the inability to maintain blood pressure, resulting in the termination of treatment.
+
+**Disposition:**
+The patient was discharged under the care of her family with recommendations for follow-up and palliative care as needed.
+
+**Follow-Up:**
+- Schedule follow-up appointments with cardiology and nephrology.
+- Monitor for signs of infection and organ function.
+
+**Physician Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

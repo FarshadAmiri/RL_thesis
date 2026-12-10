@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Date of Birth:** [DOB]
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a large, painful lump in the right shoulder, loss of motor function in the right shoulder, and asthenia.
+
+**Medical History:**
+- Hypertension
+- Type-2 diabetes
+- Transient ischemic attack (4 years prior)
+
+**Clinical Findings:**
+- Physical examination revealed a prominent and painful right scapular mass.
+- Auscultation of the mass indicated a continuous murmur.
+
+**Investigations:**
+1. **MRI:** Identified a 13 cm tissue lesion with extensive osteolysis of the right scapula, invading soft tissue and glenohumeral capsule.
+2. **Microbiopsies:** Confirmed tumor proliferation of medium-sized, quadrangular cells consistent with renal cell carcinoma (RCC).
+3. **PET Scan:** Showed a large mass in the right kidney (15 x 9 x 12 cm), peritoneal carcinomatosis nodules, and invasion of the left lateral pedicle of the sixth cervical vertebra.
+4. **Blood Tests:** Normal serum albumin, creatinine, liver function tests, and no proteinuria. NT-proBNP was 665 ng/L; troponins were 0.07 μg/L.
+5. **ECG:** Normal with a heart rate of 91 bpm.
+6. **Echocardiogram:** Non-dilated left ventricle, estimated ejection fraction of 60%, elevated left ventricular filling pressures, and high-output heart failure (HF) indicated by a cardiac output of 9.8 L/min.
+
+**Treatment:**
+- Multidisciplinary consultation recommended radiotherapy (20 gray in 13 sessions) targeting the right scapula and spinal cord, along with systemic treatment using axitinib and pembrolizumab.
+- Initial blood pressure destabilization was managed effectively.
+- Due to the development of ankle swelling, fatigue, and significant weight gain, axitinib was discontinued due to cardiovascular concerns, and furosemide was initiated at 40 mg/day.
+- The patient completed all planned radiotherapy sessions.
+
+**Progress:**
+- After three months, a half-dose of axitinib was reintroduced, and furosemide was reduced by half.
+- The patient reported improvement in symptoms, including reduced dyspnea, less pain, and improved motor function in the right arm.
+- NT-proBNP levels decreased to 411 ng/L, and echocardiogram showed improved cardiac output (8.6 L/min) and normal left ventricular filling pressures.
+- Subsequent PET scan indicated a significant reduction in right scapular hypermetabolism.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with no recurrence of heart failure symptoms. 
+
+**Follow-Up:**
+- Continue monitoring blood pressure and heart function.
+- Schedule follow-up appointments for ongoing cancer treatment and management of comorbidities.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

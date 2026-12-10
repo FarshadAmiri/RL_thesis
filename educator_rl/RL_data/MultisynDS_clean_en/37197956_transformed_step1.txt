@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 78 years
+- Height: 160 cm
+- Weight: 45 kg
+- Body Mass Index: 17.5 kg/m²
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Details:**
+The patient was admitted to the emergency department from a nursing home with complaints of vomiting and dyspnea following lunch. He had a history of vascular dementia and was undergoing androgen deprivation therapy for prostate cancer (T3bM1N0).
+
+**Clinical Findings:**
+- Vital Signs at Admission:
+  - Blood Pressure: 140/63 mmHg
+  - Pulse Rate: 89 beats per minute
+  - Respiration Rate: 32 breaths per minute
+  - Temperature: 36.5°C
+  - Oxygen Saturation: 96% on 4 L/min oxygen via nasal cannula
+
+- Physical Examination:
+  - Tachypnea noted; no complaints of nausea or abdominal pain.
+  - Abdominal distension present without tenderness.
+
+**Laboratory and Imaging Studies:**
+- Laboratory evaluation indicated significant metabolic acidosis.
+- Electrocardiography showed temporary atrial fibrillation without ST elevation.
+- Chest radiography revealed a postcardiac air-fluid level, indicating air and water presence in the mediastinum.
+- Computed tomography confirmed gastric air distension and incarceration of the duodenal bulb into the posterior mediastinum via the esophageal hiatus, compressing the right side of the heart.
+
+**Intervention:**
+Despite nasogastric tube placement, abdominal distension persisted, and the patient exhibited low blood pressure (86/69 mmHg). A diagnosis of obstructive shock due to gastric volvulus was made. Given the patient's limited tolerance for urgent surgery, endoscopic reduction and air aspiration were deemed the most viable options. After thorough discussion of the procedure and associated risks, consent was obtained from the family for esophagogastroduodenoscopy (EGD).
+
+**Procedure Findings:**
+EGD revealed no stenosis in the upper gastric body, but gastric fluid and food were present. Two stenoses were identified in the cardia and prepyloric regions, contradicting initial assumptions. The prepyloric region was narrow, limiting visibility of the pyloric ring. The endoscopist successfully navigated the narrowing and straightened the stomach by pulling the endoscope. Treatment of the hiatal hernia resulted in normalization of the distended superficial veins of the stomach.
+
+**Post-Procedure Course:**
+The patient was admitted to the hospital post-procedure and began oral intake the following day. He did not experience further dyspnea or cardiac failure during this time.
+
+**Outcome:**
+Unfortunately, the patient succumbed to progressive prostate cancer 30 days after admission.
+
+**Recommendations:**
+- Continued monitoring and management of prostate cancer.
+- Palliative care considerations for quality of life.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

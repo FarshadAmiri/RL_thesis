@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 16 years
+- Gender: Male
+- Medical History: No significant past medical history
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Presenting Complaints: Sudden fever, chest pain, loss of consciousness, and subsequent cardiopulmonary arrest.
+
+**Clinical Course:**
+The patient was initially transferred from another hospital in a state of cardiopulmonary arrest. Upon arrival, he underwent ECMO and intra-aortic balloon pump insertion. Return of spontaneous circulation was achieved; however, ventricular tachycardia (VT) remained uncontrolled. 
+
+Upon admission to our facility, laboratory tests indicated elevated levels of creatinine kinase and lactate. Transthoracic echocardiogram (TTE) demonstrated severely impaired left ventricular function (LVEF: 14%). Despite aggressive treatment with high doses of inotropic agents, the VT storm persisted.
+
+Blood cultures revealed the presence of Coxsackievirus A4, leading to a diagnosis of fulminant myocarditis. Due to the patient's unstable vital signs and drug-resistant arrhythmia, an Impella 5.0 device was implanted via a prosthetic graft to the right axillary artery after the removal of the intra-aortic balloon pump and insertion of ECMO.
+
+**Treatment Response:**
+Following the initiation of Impella support, hemodynamic parameters and lactate levels showed significant improvement within the first 48 hours. The Impella device was successfully removed 5 days post-implantation. Post-removal, the patient's LVEF improved to 59%.
+
+**Rehabilitation and Discharge:**
+The patient commenced cardiac rehabilitation and demonstrated stable progress. He was discharged on day 23 of hospitalization without any serious complications.
+
+**Follow-Up:**
+- Follow-up appointments should be scheduled to monitor cardiac function and overall recovery.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Instructions:**
+- [Post-discharge instructions for the patient and family]
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

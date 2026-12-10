@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Medical History:**
+- Insulin-dependent type 2 diabetes mellitus
+- Hypertension
+- Hyperlipidemia
+- New-onset atrial fibrillation (AF)
+
+**Reason for Admission:**
+The patient was admitted with aphasia and right upper-extremity weakness. A CT scan revealed a large left middle cerebral artery territory ischemic infarction.
+
+**Hospital Course:**
+- The patient underwent a successful thrombectomy with no postoperative neurologic deficits.
+- Further evaluation revealed a CHA2DS2-VASc score of 8, indicating a high risk for stroke.
+- A transthoracic echocardiogram (TTE) showed mildly reduced left ventricular (LV) systolic function (LVEF 48%), a dyskinetic apex, and a large apical pseudoaneurysm (8.7 × 7.6 cm) with two large thrombi.
+- The patient was discharged on carvedilol, amiodarone, atorvastatin, furosemide, and apixaban.
+
+**Post-Discharge Events:**
+In the subsequent 5 months, the patient experienced three episodes of AF with rapid ventricular response and acute-on-chronic systolic heart failure exacerbations, requiring intravenous diuresis.
+
+**Readmission:**
+The patient was readmitted 5 months post-index admission with chest pain and palpitations. Upon evaluation:
+- Presenting rhythm was AF, which converted to normal sinus rhythm.
+- Cardiac enzymes were mildly elevated (troponin T levels: 0.148 ng/mL and 0.138 ng/mL).
+- An N-terminal pro b-type natriuretic peptide level was significantly elevated (9,379 pg/mL).
+- Repeat TTE showed LVEF of 40%, a large apical pseudoaneurysm, and resolved prior thrombi.
+
+**Coronary Angiography Findings:**
+- Triple-vessel coronary artery disease:
+  - 70% lesion in the proximal left anterior descending artery
+  - 30% stenosis in the mid left circumflex artery
+  - 50% stenosis in the mid-right coronary artery
+
+**Surgical Intervention:**
+The patient underwent urgent surgery within 24 hours, which included:
+- LV pseudoaneurysm resection and repair using a Gore-Tex patch
+- 2-vessel coronary artery bypass grafting
+- Transseptal mitral valve repair
+- Cryoablation of the left and right atria
+- Left atrial appendage closure device implantation
+
+**Intraoperative Findings:**
+An anomalous course of the right coronary artery was noted, which was unroofed prior to bypass grafting. Pathology from the LV pseudoaneurysm sac revealed granulation tissue and organizing thrombus.
+
+**Postoperative Course:**
+The patient was extubated the following day and weaned off catecholamine support by postoperative day 7. A repeat TTE on postoperative day 3 showed LV repair with LVEF of 33% and an LV end-diastolic diameter of 6.7 cm.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology and primary care for ongoing management of her cardiovascular health and diabetes.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

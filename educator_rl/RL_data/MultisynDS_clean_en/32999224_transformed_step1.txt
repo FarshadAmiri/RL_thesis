@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 44 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Acute decompensated heart failure (HF)
+- Idiopathic dilated cardiomyopathy (DCM)
+
+**History:**
+The patient has a significant medical history of hypertension and was first admitted for acute decompensated HF seven years prior to this admission. At that time, his blood pressure was recorded at 140/80 mmHg without medication.
+
+**Clinical Findings:**
+- Echocardiogram: Left ventricular (LV) systolic dysfunction and dilatation, mild mitral regurgitation, LV wall thickness of 8.0 mm.
+- Blood tests: No evidence of secondary or infiltrative cardiomyopathy; notable results included white blood cell count of 9,900/μL and normal thyroid function tests.
+- Coronary Angiography: No significant coronary artery disease.
+- Imaging Studies: 18F-fluorodeoxyglucose PET and 67Ga-scintigraphy showed no abnormal LV uptake. Cardiac MRI (CMR) revealed no high-intensity regions or late gadolinium enhancement. An endomyocardial biopsy indicated myocardial degeneration and mild interstitial fibrosis, confirming the diagnosis of idiopathic DCM.
+
+**Treatment History:**
+- Initial treatment included beta-blockers (carvedilol 10 mg/day) and RAAS inhibitors (perindopril 8 mg/day; spironolactone 25 mg/day), resulting in improved LV function (LVEF increased from 10% to 67%) and reduced LV diastolic diameter (from 60 mm to 51 mm).
+- Three years post-initial admission, the patient discontinued medication against medical advice, leading to a decline in LVEF (from 67% to 25%) and an increase in LV diastolic diameter (from 51 mm to 72 mm). Blood pressure rose from 131 to 162 mmHg.
+- Follow-up evaluations, including CMR and endomyocardial biopsy, indicated worsening cardiac condition with the appearance of linear late gadolinium enhancement and increased interstitial fibrosis.
+
+**Hospital Course:**
+The patient was readmitted multiple times due to worsening HF. Despite reintroduction of medications and good compliance, LV performance deteriorated, and B-type natriuretic peptide levels rose. Due to first-degree and temporary complete atrioventricular block, beta-blocker dosage could not be increased. Adaptive servo-ventilation was attempted but yielded poor results.
+
+**Plan:**
+The patient was considered for cardiac resynchronization therapy (CRT) but did not receive an implantable device due to uncertain outcomes regarding reverse remodeling. Options for a ventricular assist device and heart transplantation were discussed, but the patient declined these interventions.
+
+**Outcome:**
+The patient ultimately succumbed to worsening heart failure four years after the last admission.
+
+**Recommendations:**
+- Continued monitoring and management of heart failure symptoms.
+- Consideration of palliative care options as needed.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

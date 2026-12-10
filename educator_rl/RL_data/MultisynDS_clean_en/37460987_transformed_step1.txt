@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 43 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with chest tightness and shortness of breath that had worsened over the past 5 hours.
+
+**Medical History:**
+The patient has a history of Left Ventricular Non-Compaction (LVNC) and has previously been treated with furosemide, spironolactone, digoxin, amiodarone hydrochloride, metoprolol tartrate, and perindopril tert-butylamine. He denies any family history of heart disease.
+
+**Admission Examination:**
+- Pulse Rate: 100 beats/min
+- Blood Pressure: 113/85 mmHg
+- Lung Auscultation: Signs of pulmonary edema
+- Cardiac Examination: 
+  - Irregular heart rhythm
+  - Unequal strength of the first heart sound
+  - Low heart sounds with premature beats
+  - No murmurs detected
+
+**Diagnostic Imaging:**
+- Bedside Chest X-ray: Pulmonary congestion
+- Echocardiogram: 
+  - Findings consistent with LVNC (increased myofascicular echogenicity, myocardial laxity, crypt-like changes)
+  - Reduced left ventricular systolic function (LVEF: 19%)
+  - Left ventricular dilatation (End-systolic diameter: 63 mm; End-diastolic diameter: 68 mm)
+  - Trivial aortic regurgitation, moderate mitral regurgitation, mild tricuspid regurgitation
+  - Increased pulmonary artery pressure (47 mmHg)
+  - Left ventricular diastolic dysfunction
+
+**Electrocardiogram:**
+- Atrial fibrillation with tachycardia
+
+**Laboratory Results:**
+- Amino-terminal B-type natriuretic peptide precursor: 6559 pg/ml (normal range < 300 pg/ml)
+- Genetic Testing: Variant in the TTN gene (c.87857G > A, p. Trp29286*), indicating a heterozygous nonsense mutation.
+
+**Diagnosis:**
+- Left Ventricular Non-Compaction (LVNC)
+- Heart Failure, NYHA Class IV
+- Arrhythmia (Atrial Fibrillation)
+
+**Treatment During Hospitalization:**
+The patient was treated with:
+- Rivaroxaban 20 mg once daily (qd) for anticoagulation
+- Bumetanide 1 mg twice daily (bid) as a diuretic
+- Sacubitril/valsartan and spironolactone 20 mg qd to inhibit ventricular remodeling
+- Amiodarone hydrochloride 0.2 g qd to control ventricular rate
+
+**Discharge Condition:**
+The patient was discharged in stable condition. Follow-up appointments were scheduled for 1 month and 3 months post-discharge. During follow-up, the patient reported significant relief of chest tightness and shortness of breath, improved activity tolerance, and was classified as NYHA Class I.
+
+**Follow-Up Echocardiography (3 months post-discharge):**
+- LVNC confirmed
+- Reduced left ventricular systolic function (LVEF: 33%)
+- Left ventricular dilatation (End-systolic diameter: 56 mm; End-diastolic diameter: 67 mm)
+- Increased pulmonary artery pressure (39 mmHg)
+
+**Recommendations:**
+The patient is advised to continue with prescribed medications and attend regular follow-up appointments to monitor heart function and manage symptoms effectively.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

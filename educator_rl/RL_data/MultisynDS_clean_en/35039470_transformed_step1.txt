@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 34 years
+- Gender: Male
+- Nationality: Thai
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Residual VSD patch leakage with valvular and supravalvular pulmonary stenosis (PS) as long-term complications of D-TGA with VSD and pulmonary atresia post-Rastelli-type operation.
+
+**History of Present Illness:**
+The patient presented with dyspnea on moderate exertion for 2 months. He has a significant medical history including D-TGA with VSD and pulmonary atresia, for which he underwent a modified right Blalock-Taussig shunt at age 3, a right frontal craniotomy and ventriculoperitoneal shunt for a brain abscess at age 9, and a Rastelli-type operation at age 10.
+
+**Physical Examination:**
+- Respiratory Rate: 24 breaths/min (mild tachypnea)
+- Oxygen Saturation: 96% on room air
+- Cardiovascular: Median sternal surgical scar, parasternal heave, grade III systolic ejection murmur at the left upper parasternal border, single second heart sound.
+- No finger clubbing or crepitations noted.
+- Mild pitting edema (1+) in the pretibial area of both legs.
+
+**Investigations:**
+- **ECG:** Sinus tachycardia, right axis deviation, deep S wave in V6 lead (consistent with RV hypertrophy and complete right bundle branch block).
+- **Echocardiography:** 
+  - Degenerative calcification of the pulmonary valve (RV-PA conduit).
+  - Severe PS (maximum velocity 3.25 m/s), marked RV hypertrophy and dilatation, mildly impaired RV systolic function, and tricuspid regurgitation (maximum velocity 5.1 m/s).
+  - Evidence of VSD patch leakage.
+- **CT Scan:** 
+  - Calcified RV-PA conduit, focal luminal narrowing at the origins of the right and left pulmonary arteries (6 mm and 11 mm, respectively).
+  - Three-dimensional reconstruction confirmed stenosis locations.
+- **Right-Left Heart Catheterization:** 
+  - RVSP: 120 mmHg, systolic main PA pressure: 106 mmHg, significant valvular and supravalvular PS confirmed, and a step-up in mean oxygen saturation from the right atrium to RV (63% to 71%).
+
+**Surgical Intervention:**
+The patient underwent a third reoperation to address long-term complications. Intraoperative findings included a severely calcified pulmonary homograft, bilateral proximal right PA stenosis, left PA stenosis, and VSD patch leakage. Surgical procedures included VSD closure and RV-to-PA reconstruction with a 24 mm polytetrafluoroethylene graft and PA plasty.
+
+**Postoperative Course:**
+The patient was monitored for 2 months post-surgery. Echocardiographic evaluation indicated improved RV function. 
+
+**Current Status:**
+At discharge, the patient is in partial recovery with mild limitations in physical activity (NYHA Class II). He is scheduled for regular follow-up at the cardiology outpatient clinic.
+
+**Follow-Up Plan:**
+- Regular cardiology follow-up appointments
+- Monitoring of physical activity levels
+- Continued assessment of cardiac function
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]  
+[Contact Information]

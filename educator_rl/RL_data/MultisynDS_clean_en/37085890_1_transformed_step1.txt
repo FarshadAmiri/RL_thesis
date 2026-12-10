@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 27 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnea at rest, fatigue, nausea, poor appetite, and palpitations.
+
+**History of Present Illness:**
+The patient experienced a gradual increase in symptoms over several weeks prior to admission. She has a history of controlled asthma managed with inhaled corticosteroids for the past ten years.
+
+**Physical Examination:**
+- Blood Pressure: 100/60 mmHg
+- Heart Rate: 103 bpm
+- Respiratory Rate: 30 breaths/min
+- Temperature: 36.7°C
+- Oxygen Saturation: 96% on room air
+- Elevated jugular venous pressure (JVP)
+- Systolic murmur noted at the lower left sternal border and cardiac apex
+- Reduced breath sounds in the basal lung regions
+- Bilateral lower limb pitting edema
+
+**Laboratory and Imaging Studies:**
+- CBC: Hb 12.7 g/dL, Platelets 109,000/µL, WBC 13,500/µL (elevated eosinophils at 4185/µL, 31% of WBCs)
+- Chest X-ray: Bilateral pleural effusion
+- Pleural Fluid Analysis: Protein 1200 mg/dL, LDH 297 U/L, Albumin 800 mg/dL (transudate effusion)
+- Serum LDH: 558 U/L, Total Protein: 6.4 g/dL, Albumin: 3.6 g/dL
+- Spirometry: FEV1 37%, FVC 39%, FEV1/FVC ratio 92% (mixed obstructive and restrictive pattern)
+- Echocardiography: LVEF 55%, severe functional mitral stenosis (mean gradient 16 mmHg), severe mitral regurgitation, and severe tricuspid regurgitation.
+
+**Diagnosis:**
+The patient was diagnosed with Hypereosinophilia Syndrome (HES) based on elevated eosinophil count and echocardiographic findings.
+
+**Treatment Course:**
+- Initiated corticosteroid therapy and intravenous heparin, leading to initial symptom improvement.
+- Clinical deterioration occurred with reduced oxygen saturation to 80%. 
+- Chest CT revealed ground glass opacification consistent with COVID-19, confirmed by positive PCR.
+- Supportive care was provided, but the patient developed end-organ hypoperfusion, necessitating norepinephrine administration.
+- Repeated echocardiography indicated significant right ventricular dysfunction and torrential tricuspid and severe mitral regurgitation.
+- The patient underwent cardiac surgery for bioprosthetic tricuspid and mitral valve replacement.
+
+**Hospital Course:**
+Post-surgery, the patient had an uneventful recovery and was monitored for one week before discharge.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology and primary care within [specify time frame] for ongoing management and monitoring.
+
+**Conclusion:**
+The patient was discharged in stable condition with improved symptoms and a comprehensive discharge plan.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

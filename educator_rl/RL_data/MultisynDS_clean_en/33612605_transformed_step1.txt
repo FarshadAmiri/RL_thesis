@@ -1,0 +1,86 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 80 years
+- **Gender:** Male
+- **Admission Date:** December 2019
+- **Discharge Date:** [Discharge Date]
+- **Hospital:** Wahidin Sudirohusodo Hospital, Makassar, Indonesia
+
+**Admission Diagnosis:**
+- Cardiogenic shock
+- Non-ST segment elevation myocardial infarction (NSTEMI)
+- Severe aortic stenosis
+- Severe mitral stenosis
+- Community-Acquired Pneumonia (CAP)
+- Mild hyperkalemia
+- Normalization of ventricular rhythm (NVR) Atrial Fibrillation
+- Acute Kidney Injury (AKI) secondary to chronic kidney disease (CKD)
+
+**Medical History:**
+- Hypertension and heart disease for six years
+- Prostate surgery fifteen years ago
+- Passive smoker, no alcohol consumption
+
+**Clinical Findings at Admission:**
+- Vital Signs: BP 110/70 mm Hg (on dobutamine 5 mcg/kg/min), HR 120–150 bpm, Temp 36.5˚C, RR 28 breaths/min
+- Symptoms: Productive cough, dyspnea, loss of appetite
+- Urination: 200 mL/12 hours via catheter; no bowel movement for three days
+
+**Nutritional Assessment:**
+- **Anthropometric Measurements:**
+  - Knee Height: 50 cm
+  - Estimated Height: 162 cm
+  - Ideal Body Weight: 55.8 kg
+  - Mid Arm Circumference: 30 cm
+  - Estimated Body Weight: 63.6 kg
+- **Biochemical Data:**
+  - Mild hyperkalemia, leukocytosis, moderate immune system depletion, decreased kidney function, mild hypoalbuminemia, dyslipidemia, hyperuricemia
+  - Echocardiogram: Ejection fraction 51%
+  - Abdominal ultrasound: First grade fatty liver, bilateral PNC, cystitis
+
+**Dietary History:**
+- Regular intake of three meals per day prior to admission, primarily consisting of white rice, side dishes, vegetables, and fruits.
+- Inadequate intake noted during hospitalization with energy intake of 287.5 kcal (18% of needs).
+
+**Nutrition Diagnosis:**
+1. Moderate protein-energy malnutrition (SGA score B)
+2. Dyslipidemia, hyperkalemia, and hyperuricemia due to CKD
+3. Leukocytosis, immune system depletion, and hypoalbuminemia due to hypercatabolic state
+4. Excessive carbohydrate and protein intake related to lack of nutritional knowledge
+
+**Estimated Nutritional Requirements:**
+- Energy: 20–25 kcal/kg body weight/day (1,300–1,600 kcal/day)
+- Protein: 1.2 g/kg/day in ICU; 0.6 g/kg/day upon transfer to general ward
+
+**Nutrition Interventions:**
+- Goals:
+  1. Improve nutritional status with adequate energy and protein intake.
+  2. Address malnutrition, hyperkalemia, leukocytosis, and renal function impairment.
+  3. Educate patient and family on dietary choices.
+  4. Monitor and evaluate nutritional progress.
+
+**Nutrition Prescription:**
+- Macronutrient Distribution: 45–50% carbohydrates, 7–16.7% protein, 36–38.3% lipids
+- Fluid: No restriction
+- Parenteral nutrition initiated; encouraged six small meals per day with adequate protein intake.
+- Recommended elimination of high potassium and uric acid foods; continued nutrient supplementation.
+
+**Nutrition Education:**
+- Provided education on the importance of medical nutrition therapy for CKD.
+- Discussed risks associated with high potassium and uric acid foods and provided affordable food options.
+- Suggested high biological value protein sources and provided a sample menu.
+
+**Monitoring and Follow-Up:**
+- Continuous daily monitoring of nutritional compliance and clinical signs throughout the 13-day hospitalization.
+- Regular review of vital signs, laboratory reports, fluid balance, and dietary intake.
+
+**Discharge Instructions:**
+- Follow-up with primary care physician and nutritionist for ongoing management of nutritional needs and chronic conditions.
+- Adhere to dietary recommendations and monitor symptoms related to kidney function and overall health.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

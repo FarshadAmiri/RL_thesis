@@ -1,0 +1,33 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Patient ID:** Patient 1 (P1)
+- **Date of Birth:** [Insert Date]
+- **Date of Discharge:** [Insert Date]
+- **Gestational Age at Birth:** 33 weeks
+- **Delivery Method:** Cesarean section
+
+**Clinical Summary:**
+P1 was prenatally diagnosed with suspected Vein of Galen Aneurysmal Malformation (VGAM). Due to pathological umbilical artery Doppler parameters and fetal heart failure with right heart enlargement, the patient was delivered preterm via cesarean section. Upon birth, P1 exhibited respiratory distress and required mechanical ventilation.
+
+**Investigations:**
+A brain MRI conducted shortly after birth revealed a dural sinus malformation (DSM) in the posterior cranial fossa, accompanied by venous congestion.
+
+**Treatment:**
+P1 was managed with continuous infusions of diuretics (etacrynic acid at 0.2 mg/kg/h) and milrinone (0.75 mcg/kg/min) to stabilize hemodynamics. Due to ongoing instability, levosimendan (0.1 mcg/kg/min) was administered for 72 hours, leading to a transient improvement in hemodynamic parameters as monitored by MostCare-Up®, including enhancements in cardiac index and oxygen delivery index.
+
+At 5 days of age, P1 underwent the first embolization of the arteriovenous shunt (AVS). However, at 8 days of age, the patient developed pulmonary hemorrhage secondary to pulmonary edema, alongside gradual multiorgan failure characterized by renal failure and coagulation abnormalities. This necessitated serial transfusions of frozen plasma, antithrombin, and vitamin K.
+
+A second embolization procedure was considered but could not be performed due to the patient's clinical instability.
+
+**Outcome:**
+Unfortunately, P1 passed away after 19 days of life.
+
+**Recommendations:**
+- Continued monitoring and support for similar cases in the future.
+- Consideration of early intervention strategies for patients with prenatal diagnoses of VGAM.
+
+**Prepared by:**
+[Insert Name]
+[Insert Title]
+[Insert Date]

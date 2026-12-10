@@ -1,0 +1,61 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 58 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician's Name]
+- Reason for Admission: Sudden onset of shortness of breath, mid-back pain, and productive cough.
+
+**History of Present Illness:**
+The patient is a 58-year-old fairly active male with a long-standing history of untreated severe psoriasis and psoriatic arthritis (PsA). He presented to the Emergency Department (ED) with acute shortness of breath, mid-back pain, and a productive cough that began approximately 5 hours prior to admission.
+
+**Clinical Findings:**
+Upon examination, the patient exhibited extensive skin psoriasis covering more than 50% of his body, along with joint deformities in the hands and feet due to PsA. Vital signs on admission included:
+- Temperature: 37.1°C
+- Blood Pressure: 211/128 mmHg
+- Heart Rate: 136 bpm
+- Respiratory Rate: 35 breaths/min
+- Oxygen Saturation: 89% on room air
+
+Physical examination revealed increased work of breathing, bilateral rales on lung auscultation, and deformities of the distal interphalangeal joints with restricted range of motion. A scaly, silvery, erythematous rash with sharply defined margins was noted on the patient's extremities and abdomen.
+
+**Laboratory and Imaging Results:**
+- B-type natriuretic peptide (BNP): 865 pg/mL (normal: 0–100 pg/mL)
+- Troponins: Negative
+- Electrocardiogram: Sinus tachycardia with left bundle branch block
+- Chest X-ray: Acute bilateral pulmonary edema
+- CT Angiogram: Ruling out aortic dissection and pulmonary embolism; showed ground-glass opacities and dependent atelectatic changes.
+
+**Hospital Course:**
+The patient was initiated on bilevel positive airway pressure and received furosemide and labetalol in the ED. Cardiology and Rheumatology consultations were obtained. An echocardiogram revealed severely reduced left ventricular systolic function (EF 21-25%), grade III diastolic dysfunction, and severe global hypokinesis. 
+
+During hospitalization, the patient was maintained on 40 mg of furosemide and was weaned off supplemental oxygen. Rheumatology work-up indicated elevated C-reactive protein (1.83 mg/dL), erythrocyte sedimentation rate (29 mm/h), and a negative antinuclear antibody count. Due to the severity of his skin condition, treatment options included IL-17, IL-12/23 inhibitors, or phosphodiesterase-4 inhibitors, avoiding TNF inhibitors due to cardiomyopathy.
+
+A cardiac catheterization on day 4 showed normal coronary vasculature but confirmed severe left ventricular dysfunction. The patient was started on guideline-directed medical therapy (GDMT) including losartan, carvedilol, and spironolactone. He was discharged with a LifeVest defibrillator and outpatient follow-up appointments with cardiology and rheumatology.
+
+**Follow-Up:**
+At the cardiology follow-up, cardiac magnetic resonance imaging indicated mild biventricular nonischemic cardiomyopathy without hypertrophy or ischemia. The left ventricle was mildly dilated. During a subsequent rheumatology appointment, the patient began treatment with secukinumab (anti-IL-17A monoclonal antibody) at a dosage of 300 mg weekly for 5 weeks, then monthly.
+
+At the 3-month follow-up, the patient reported significant improvement in cardiac symptoms, with a BNP of 8.1 pg/mL, resolution of psoriatic skin lesions, and an improved EF of 41-45% on repeat echocardiogram.
+
+**Discharge Medications:**
+- Furosemide
+- Losartan
+- Carvedilol
+- Spironolactone
+- Secukinumab (as per rheumatology follow-up)
+
+**Recommendations:**
+- Continue outpatient follow-up with cardiology and rheumatology.
+- Monitor for any new or worsening symptoms.
+- Adhere to prescribed medication regimen.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

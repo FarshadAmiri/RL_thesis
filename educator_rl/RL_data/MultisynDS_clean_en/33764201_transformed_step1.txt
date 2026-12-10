@@ -1,0 +1,76 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 45 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Medical History:**
+- Crohn’s disease
+- Breast cancer (status post chemotherapy and radiation therapy one year ago)
+- Bilateral mastectomy with reconstruction (2 months ago)
+- Chronic pain
+
+**Chief Complaint:**
+The patient presented after a syncope episode.
+
+**History of Present Illness:**
+The patient experienced a passing out episode lasting 6 hours, preceded by diffuse body aches, particularly right-sided pain, fatigue, and generalized weakness. She had been taking kratom for pain management related to a burn injury from a heating pad used postoperatively. Initially, she took 6 capsules daily, which she escalated to over 10 capsules per day due to uncontrolled pain. Two days prior to admission, she took additional kratom pills, leading to her acute presentation. She reported worsening right lower extremity pain and swelling, difficulty ambulating, and an acute decrease in hearing. The patient denied fever, chills, chest pain, cough, shortness of breath, nausea, vomiting, abdominal pain, seizures, or focal neurological deficits.
+
+**Surgical History:**
+- Appendectomy
+- Hysterectomy
+- Koch ileostomy
+- Proctocolectomy
+- Carpal tunnel release
+- Ureteral stents
+- Surgery for bowel obstruction
+- Breast reconstruction surgery
+- Burn wound (status post debridement)
+
+**Allergies:**
+- Penicillins
+- Cephalosporins
+- Vancomycin
+- Sulfa drugs
+
+**Family History:**
+Reviewed and non-contributory.
+
+**Social History:**
+Denies smoking, alcohol use, or illicit drug use.
+
+**Vital Signs on Admission:**
+- Temperature: 37.2 °C
+- Respiratory Rate: 20 breaths/min
+- Blood Pressure: 124/92 mm Hg
+- Heart Rate: 99 beats/min
+- Oxygen Saturation: 95% on room air
+- BMI: 22 kg/m²
+
+**Physical Examination:**
+- Decreased right-sided hearing
+- Significant swelling and tenderness of the right lower extremity
+- Weakness on the right side
+- Decreased pulse in the right lower extremity (noted on Doppler ultrasound)
+- Other systems unremarkable
+
+**Diagnostic Workup:**
+- CT brain: No acute findings
+- CT neck: Nonspecific inflammatory changes in the sternocleidomastoid muscle
+- CT thorax, abdomen, pelvis: Pneumonia and probable colitis
+
+**Clinical Course:**
+Upon admission, the patient underwent an ultrasound of the lower extremity, which ruled out deep vein thrombosis. Surgical consultation diagnosed compartment syndrome of the right lower extremity, leading to an emergent 4-compartment fasciotomy with wound vacuum-assisted closure. Postoperatively, the patient developed hypoxia and required intubation and mechanical ventilation. She exhibited worsening liver and renal function tests, with an echocardiogram revealing an ejection fraction (EF) <15%. The patient developed severe rhabdomyolysis and acute kidney injury, necessitating emergent hemodialysis. Following aggressive hydration and dialysis, her mental status improved, hearing loss resolved, and she was extubated with improved liver function tests and creatinine phosphokinase levels. The patient underwent multiple debridements of the right lower extremity, culminating in final wound closure with a skin graft. A repeat echocardiogram showed a return to normal EF of 55%.
+
+**Discharge Plan:**
+The patient was discharged home with home health care services to assist with recovery and ongoing management of her medical conditions.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and specialists as needed for ongoing management of her health issues. 
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

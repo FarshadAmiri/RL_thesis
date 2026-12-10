@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 6 years
+- Gender: Female
+- Diagnosis: Cat Eye Syndrome (supernumerary iso-chromosome 22q11.2)
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Hospital:** [Hospital Name]
+
+**History of Present Illness:**
+The patient is a 6-year-old female with a complex medical history, including Cat Eye Syndrome and significant congenital heart defects. She was admitted with symptoms of cyanosis and fatigability. Her cardiac history includes functional single ventricle due to tricuspid atresia, large ventricular septal defect, supracardic total anomalous pulmonary venous return, and other associated anomalies. 
+
+**Past Surgical History:**
+- Pulmonary artery banding and aortic arch reconstruction in infancy
+- Arch revision and repair of total anomalous pulmonary venous return at 6 months
+- Damus-Kaye-Stansel procedure and modified Blalock-Taussig shunt at 13 months
+- Hemi-Fontan procedure at 3 years 1 month
+- Left hemi diaphragm plication and left lung decortication for empyema
+
+**Current Medical Management:**
+The patient has been receiving monthly intravenous immunoglobulin infusions for hypogammaglobinemia and is dependent on a gastrostomy tube. She has also been chronically tracheostomy and ventilator dependent due to left bronchomalacia.
+
+**Clinical Findings:**
+Upon evaluation, the patient was not a candidate for further surgical intervention due to inadequate hemodynamics for completion of Fontan. Cardiac output measurements indicated low output with evidence of pulmonary vasoreactivity. Imaging revealed hypoplastic left pulmonary artery and significant lung ventilation and perfusion deficits.
+
+**Treatment and Surgical Intervention:**
+To enhance the patient’s quality of life and address recurrent infections, a decision was made to perform a left pneumonectomy. The procedure was conducted via redo left posterior thoracotomy. Post-surgery, the patient was assessed for candidacy for orthotopic heart transplant (OHT) and was listed as status 1A.
+
+**Postoperative Course:**
+Approximately 2 months post-pneumonectomy, the patient underwent an uneventful OHT. Follow-up echocardiograms showed good biventricular function and normal right ventricular pressures. The patient was discharged home 3 weeks post-transplant on pre-transplant ventilator settings.
+
+**Recovery and Follow-Up:**
+The patient demonstrated rapid respiratory improvement, with tracheostomy removal at 7 months post-OHT and successful stoma closure at 10 months without the need for tracheal reconstruction. At 13 months post-OHT, she developed EBV-associated posttransplant lymphoproliferative disorder, which was effectively treated with rituximab therapy.
+
+**Current Status:**
+The patient is now 18 months post-OHT, exhibiting excellent cardiac function and quality of life, with no respiratory support required and complete resolution of cyanosis and clubbing.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Follow-Up Appointments:**
+- [Follow-up appointment details]
+
+**Instructions:**
+- Monitor for any signs of infection or respiratory distress.
+- Continue regular follow-up with cardiology and pulmonology.
+
+**Physician Signature:**  
+[Physician Name]  
+[Date]

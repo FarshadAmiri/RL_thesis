@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 36 years
+- Gender: Female
+- Gravida/Para: G4P4
+
+**Admission Details:**
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Reason for Admission: Dyspnea at rest, palpitation, and significant lower limb edema, occurring three days post vaginal delivery of the fourth healthy child.
+
+**Clinical Findings:**
+- Upon examination, the patient exhibited signs of heart failure.
+- Electrocardiogram: Sinus tachycardia at 100 beats/min with secondary repolarization abnormalities.
+- Chest Radiograph: Cardiomegaly with pulmonary congestion.
+- Transthoracic Echocardiography: Diagnosis of dilated cardiomyopathy with global hypokinesia of the left ventricle and severe left ventricular systolic dysfunction (ejection fraction of 22%). No left ventricular thrombus observed.
+- Doppler Studies: Minimal mitral regurgitation and tricuspid insufficiency noted.
+- CT Pulmonary Angiography: Negative for pulmonary embolism.
+- Laboratory Tests: Thyroid hormone profile normal; viral serologies (HIV, hepatitis B, C, syphilis, EBV) negative.
+
+**Treatment Provided:**
+- Medications administered included injectable diuretics, angiotensin-converting enzyme inhibitors, spironolactone, and low-dose beta-blockers.
+- The patient demonstrated non-adherence to the prescribed medication regimen and continued to experience symptoms consistent with NYHA Class II dyspnea.
+
+**Follow-Up:**
+- At the 12-month follow-up, there was a slight improvement in left ventricular ejection fraction, increasing from 22% to 35%.
+
+**Discharge Instructions:**
+- The patient is advised to adhere strictly to the medication regimen and follow up with her cardiologist for ongoing management of her condition.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

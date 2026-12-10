@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with severe respiratory distress and wheezing.
+
+**Clinical Findings:**
+Upon admission, the following vital signs were recorded:
+- Temperature: 36.4 °C
+- Respiratory Rate: 33 bpm
+- Heart Rate: 111 bpm
+- Blood Pressure: 106/71 mmHg (previously 150 mmHg systolic)
+
+Laboratory results indicated:
+- Blood Gas Analysis: pH 7.33, PaO2 38.5 mmHg, PaCO2 105.2 mmHg, SpO2 61%, PaO2/FiO2 183 mmHg, Lactic Acid 2.6 mmol/L
+- B-type Natriuretic Peptide: >9000 pg/mL
+- D-dimer: 2.56 mg/L FEU
+- Creatinine: 89 μmol/L
+- Glucose: 5.43 mmol/L
+- White Blood Cells: 3.75 × 10^9/L
+- Creatine Kinase Isoenzyme MB: 10.3 U/L
+- Troponin T: <40 ng/L
+
+No myocardial infarction was detected on bedside electrocardiography.
+
+**Assessment:**
+The emergency physicians suspected acute left heart failure or pulmonary embolism (PE) as the cause of the patient's acute respiratory failure. An ultrasound examination was performed, revealing:
+1. Dilated and fixed inferior vena cava (IVC), indicating inadequate cardiac function.
+2. Right ventricle (RV) dilatation and systolic dysfunction, suggesting increased RV afterload.
+3. Dilated pulmonary artery with elevated pulmonary artery pressure, indicating high pulmonary circulation resistance.
+4. Lung ultrasound showed A-lines and minimal B-lines, excluding cardiogenic pulmonary edema.
+5. Normal left atrium and left ventricle size and function, with insufficient evidence for left ventricular diastolic dysfunction.
+
+The ultrasound findings indicated no primary left heart issues, leading to the conclusion that pulmonary circulation dysfunction due to lung disease caused right heart dysfunction. A thrombus was identified in the left fibular vein and bilateral calf intermuscular veins, raising suspicion for PE.
+
+**Interventions:**
+Chest CT angiography (CTA) was recommended. During examination, it was noted that pleural sliding was inconsistent, with diminished breath sounds on the left side. Further evaluation revealed consolidation signs and an “air bronchogram” indicative of obstructive pulmonary atelectasis.
+
+The patient was prepared for bronchoscopy; however, due to low oxygen saturation, noninvasive ventilation was not feasible. After slight improvement, the patient underwent CT examination, which showed:
+1. No signs of PE in the bilateral pulmonary artery.
+2. Blockage of the left main bronchus by a sputum mass, indicating infection and atelectasis.
+3. A small amount of pleural effusion on the left side.
+
+**Treatment Plan:**
+The initial plan for anticoagulation and thrombolytic therapy was discontinued. Instead, the patient received sputum suction, anti-infection therapy, and volume reduction. A repeat blood gas analysis showed improvement in SpO2 (from 61% to 92%), but airway obstruction persisted, and dyspnea continued.
+
+**Disposition:**
+The patient’s family declined endotracheal intubation and requested transfer to their local hospital for further treatment.
+
+**Follow-Up:**
+The patient should follow up with a local healthcare provider for ongoing management of respiratory issues and any necessary interventions.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

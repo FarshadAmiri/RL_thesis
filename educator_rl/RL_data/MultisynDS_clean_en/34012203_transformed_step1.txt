@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 77 years
+- Gender: Female
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician's Name]  
+**Diagnosis:** Cardiac myxoma with right heart failure
+
+**History of Present Illness:**
+The patient presented to the polyclinic for a cardiological evaluation, reporting a history of hypertension for the past 11 years and obesity. She experienced exertional dyspnea that progressively worsened, along with palpitations, vertigo, occasional cardiac arrhythmias, and bilateral pitting ankle edema. There were no signs of pulmonary edema noted during the examination.
+
+**Physical Examination:**
+- Blood Pressure: 150/90 mmHg
+- Pulse: 114 beats/min
+- Oxygen Saturation: 95% on room air
+- Respiratory Rate: 20 breaths/min
+- Cardiovascular Examination: Regular but tachycardic heartbeat, diastolic murmur (grade 2/6), early diastolic "plop" at the left parasternal edge, mild jugular venous congestion, and signs of right heart failure (jugular venous distension, hepatomegaly of 2 cm, bilateral pitting ankle edema).
+
+**Investigations:**
+- Electrocardiogram: Sinus rhythm, nonspecific findings.
+- Transthoracic Echocardiography: Poor quality due to obesity; however, subcostal echocardiography revealed a large right atrial mass.
+- Complete Blood Count and Basic Biochemical Parameters: Within normal limits.
+- Sedimentation Rate: 14 mm/h
+- High-Sensitivity C-Reactive Protein (CRP-hs): 14.9 mg/l
+
+**Transesophageal Echocardiography (TEE):**
+Performed after several hours, confirming a multilobulated, well-defined, smooth, mobile echogenic mass suggestive of myxoma, measuring 6.83 x 1.94 x 5.06 cm. The mass was attached to the fossa ovalis of the interatrial septum and prolapsed through the tricuspid valve into the right ventricle, causing diastolic obstruction.
+
+**Surgical Intervention:**
+The patient underwent an open-heart operation for en-bloc excision of the mass along with the interatrial septum. The septum was closed directly with polypropylene. Post-operative recovery showed significant improvement in symptoms.
+
+**Pathology Report:**
+Resected tumor dimensions: 7.0 × 2.1 × 5.1 cm, with a nodular hemorrhagic surface and mucoid glistening variegated cut surface with focal hemorrhage. Microscopic examination (H&E stain) revealed typical findings for cardiac myxoma, including stellated, fusiform, and polygonal cells arranged singly, in rings, or cords around capillaries.
+
+**Post-Operative Condition:**
+The patient demonstrated significant improvement in symptoms following surgery and was stable at the time of discharge.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology clinic in [insert time frame] for further evaluation and management.
+
+**Discharge Medications:**
+- [List any medications prescribed]
+
+**Instructions:**
+- [Provide any specific discharge instructions]
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Contact Information]

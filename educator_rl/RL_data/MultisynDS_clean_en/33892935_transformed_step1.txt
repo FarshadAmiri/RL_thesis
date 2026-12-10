@@ -1,0 +1,61 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 66 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Orthotropic heart transplant (2013)
+- Dystonic muscular dystrophy type 2
+- Recent diagnosis of prostate cancer
+- Hypertension
+- Chronic kidney disease stage 3
+
+**Presenting Complaints:**
+The patient presented with shortness of breath and fatigue. He was found to have biventricular systolic dysfunction and tested positive for COVID-19, although he did not exhibit respiratory symptoms aside from dyspnea on exertion.
+
+**Vital Signs at Admission:**
+- Blood Pressure: 128/94 mm Hg
+- Heart Rate: 108 beats per minute
+- Respiratory Rate: 24 breaths per minute
+- Temperature: 37°C
+- Oxygen Saturation: 97%
+
+**Clinical Findings:**
+The patient reported nausea and had missed his immunosuppressive medications for two days prior to admission. Laboratory results indicated:
+- Troponin-I: 0.04 ng/mL (slightly elevated, downtrended to 0.03 ng/mL)
+- Brain Natriuretic Peptide: 47 pg/mL (within normal limits)
+
+An electrocardiogram revealed diffuse T wave inversions, including new inversions in leads II, III, and V4-V6. An echocardiogram showed a left ventricular ejection fraction of 37% and a dilated right ventricle with moderately reduced systolic function, both changes from a normal echocardiogram performed 5 months prior.
+
+**Investigations:**
+- Endomyocardial biopsy was performed due to new biventricular failure attributed to non-compliance with immunosuppressive therapy. The biopsy results indicated no acute cellular rejection (Grade 0R) or antibody-mediated rejection, with findings of subendocardial fibrosis and a Quilty lesion.
+
+**Treatment:**
+The patient was treated with high-dose intravenous methylprednisolone (1 g/day for 3 days) for presumed rejection until biopsy results were available. A follow-up echocardiogram after 3 days showed improvement in left ventricular ejection fraction to 66% and normal right ventricular function.
+
+**Discussion:**
+The patient’s presentation was atypical for COVID-19, lacking common symptoms such as fever or anosmia. The differential diagnosis included non-rejection mechanisms such as myocarditis or stress cardiomyopathy, cardiac allograft vasculopathy, and potential allograft rejection. Given the negative biopsy results and the patient’s stable condition, it was concluded that he likely experienced transient stress injury to the allograft due to critical illness.
+
+**Plan at Discharge:**
+- Continue baseline immunosuppression with cyclosporine and azathioprine, maintaining therapeutic levels.
+- Monitor for any signs of cardiac dysfunction or complications.
+- Follow-up appointments to assess cardiac function and adjust medications as necessary.
+
+**Follow-Up:**
+The patient is advised to follow up with his cardiologist and primary care physician within one week of discharge.
+
+**Discharge Medications:**
+- Cyclosporine
+- Azathioprine
+- [Other medications as necessary]
+
+**Conclusion:**
+The patient is stable for discharge with improved cardiac function and no evidence of acute rejection. He has been educated on the importance of medication adherence and monitoring for symptoms.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

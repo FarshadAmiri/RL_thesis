@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 24 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Severe heart failure secondary to primary hemochromatosis.
+
+**History:**
+The patient is a 24-year-old male with no significant medical or family history, and no history of smoking or alcohol use. Notably, his parents are cousins.
+
+**Clinical Findings:**
+Upon admission, the patient presented with:
+- Blood Pressure: 110/81 mmHg
+- Pulse: Irregular at 169 beats per minute
+- Temperature: 35.9°C
+- Respiratory Rate: 20 breaths per minute
+- Body Mass Index: 26.9 kg/m²
+- Physical exam revealed bilateral pretibial edema.
+
+**Laboratory and Imaging Studies:**
+- High-sensitivity troponin T: 0.074 ng/mL
+- N-terminal pro-brain natriuretic peptide: 2,561 pg/mL
+- Mild liver dysfunction noted.
+- Chest X-ray: Cardiomegaly.
+- ECG: Tachycardic atrial fibrillation with negative T waves in leads I, aVL, and V3-6.
+- Echocardiography: Severe left ventricular hypokinesis (ejection fraction 24%), right ventricular systolic dysfunction, dilatation of all cardiac chambers, severe tricuspid regurgitation, and mild pulmonary regurgitation.
+
+**Interventions:**
+Despite initial treatment with diuretics and positive inotropic agents, the patient's condition deteriorated. An Impella CP left ventricular assist device was inserted, and heart failure medications were administered. Atrial fibrillation was managed with amiodarone, but the patient's status continued to decline.
+
+Cardiac catheterization revealed:
+- Normal coronary arteries.
+- Hemodynamic pressures indicating elevated pulmonary capillary wedge pressure and right atrial pressure.
+
+An endomyocardial biopsy indicated increased interstitial fibrosis and iron deposition. Cardiac MRI confirmed myocardial damage due to hemochromatosis. Laboratory tests showed elevated transferrin saturation (96%) and ferritin (4,767 ng/mL).
+
+**Diagnosis:**
+The patient was diagnosed with primary hemochromatosis and treated with iron-chelating agents (desferrioxamine and deferasirox). Additional evaluations revealed hypogonadotropic hypogonadism and low IGF-1 levels, but pituitary MRI was unremarkable.
+
+**Progress and Outcome:**
+Following treatment, the patient's condition gradually improved. The Impella device was removed after one month. Three months post-treatment, the patient exhibited normalized ECG with sinus rhythm, improved cardiac function (TAPSE 24 mm, RVFAC 30%, LVEF 68%), and normalized chamber dimensions. NT-proBNP levels decreased to 20 pg/mL.
+
+A repeat cardiac catheterization prior to discharge showed normal hemodynamic parameters. Genetic testing identified a pathogenic homozygous missense variant in the HJV gene, confirming a diagnosis of type 2A hereditary hemochromatosis.
+
+**Follow-Up:**
+At the three-month follow-up, the patient reported good overall health and normal cardiac function. However, hypogonadotropic hypogonadism persisted despite normalization of IGF-1 levels.
+
+**Discharge Medications:**
+- [List of medications prescribed upon discharge]
+
+**Follow-Up Appointments:**
+- [Schedule follow-up appointments]
+
+**Instructions:**
+- Monitor for any symptoms of heart failure.
+- Adhere to medication regimen.
+- Follow up with endocrinology for management of hypogonadotropic hypogonadism.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

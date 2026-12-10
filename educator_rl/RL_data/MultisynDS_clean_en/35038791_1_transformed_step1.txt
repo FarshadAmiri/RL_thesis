@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Patient ID:** [Insert ID]
+- **Name:** [Insert Name]
+- **Age:** 53 years
+- **Gender:** Male
+
+**Medical History:**
+- Myocardial infarction
+- Ventricular aneurysm resection
+- Reduced left ventricular ejection fraction (LVEF: 23%)
+- Prolonged QRS duration (156 ms)
+
+**Procedure Summary:**
+- The patient underwent cardiac resynchronization therapy with a cardioverter-defibrillator (CRTD) and left bundle branch area pacing (LBBAP).
+- Following optimization of the atrioventricular (AV) delay, there was a partial correction of the left bundle branch block (LBBB).
+- Symptoms of heart failure were significantly alleviated post-procedure.
+
+**Postoperative Follow-Up:**
+- Pacing parameters remained stable during the follow-up period.
+- The patient continued to be monitored for two years, after which he underwent heart transplantation.
+
+**Post-Operative Findings:**
+- During the necropsy of the diseased heart, the free wall of the right ventricle was examined, revealing the positioning of the pacing lead in relation to the ventricular septum.
+
+**Discharge Condition:**
+- The patient was discharged in stable condition with significant improvement in heart failure symptoms. Further follow-up and management will be coordinated as per transplant protocols. 
+
+**Recommendations:**
+- Regular follow-up appointments for monitoring heart function and pacing parameters.
+- Adherence to post-transplant care guidelines. 
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

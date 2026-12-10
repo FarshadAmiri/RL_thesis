@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 69 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnoea two days after receiving the 23-valent pneumococcal polysaccharide vaccine (PPSV23).
+
+**History of Present Illness:**
+The patient, previously healthy with a history of hyperlipidaemia, melasma, local reactions to influenza vaccination, and pollen allergy, developed painful erythema and oedema at the injection site along with fever the day after vaccination. Symptoms progressed to include dyspnoea on exertion.
+
+**Past Medical History:**
+- Hyperlipidaemia
+- Melasma
+- Local reactions to influenza vaccination
+- Pollen allergy
+
+**Medications on Admission:**
+- Rosuvastatin 2.5 mg/day
+- Tranexamic acid 500 mg/day
+
+**Physical Examination on Admission:**
+- Blood Pressure: 130/67 mmHg
+- Heart Rate: 82 bpm
+- Temperature: 39.7°C
+- Oxygen Saturation: 89% on ambient air
+- Notable findings: Swelling and warmth of the left upper arm, painful rash extending beyond the injection site.
+
+**Investigations:**
+- Chest radiography: Unremarkable
+- Portable echocardiography: Unremarkable
+- Initial laboratory tests: 
+  - Leucocytosis: 19,200/μL
+  - Moderate eosinophilia: 1632/μL
+  - Elevated C-reactive protein: 15.5 mg/dL
+  - Elevated procalcitonin: 3.1 ng/mL
+  - Decreased serum total protein: 5.9 g/dL
+  - Decreased albumin: 2.5 g/dL
+
+**Hospital Course:**
+On Day 2, the patient exhibited worsening dyspnoea, jugular vein distention, and leg oedema. Vital signs indicated hypotension and hypoxia. Chest radiography revealed mild cardiomegaly and pulmonary congestion. ECG showed ST-segment depression and T-wave inversion. Echocardiography indicated mild left ventricular wall motion abnormalities and moderate to severe secondary mitral regurgitation. Laboratory tests showed elevated liver enzymes, creatine kinase, N-terminal pro-brain natriuretic peptide, and cardiac troponin I, leading to a diagnosis of acute heart failure associated with acute mitral regurgitation.
+
+The patient was treated with oxygen, intravenous nitroglycerine, and loop diuretics. Despite initial concerns for myocardial ischaemia, coronary angiography was unremarkable. Endomyocardial biopsy showed no inflammatory infiltrates, but cardiac magnetic resonance imaging revealed late gadolinium enhancement consistent with myocarditis, specifically eosinophilic myocarditis.
+
+The patient was started on oral prednisolone and esomeprazole, leading to steady improvement in her condition. Follow-up ECG showed resolution of initial abnormalities. 
+
+**Discharge Medications:**
+- Prednisolone 10 mg/day
+- Esomeprazole 20 mg/day
+
+**Follow-Up:**
+The patient was discharged on Day 11 with instructions for follow-up. At a 3-month follow-up, significant recovery from left ventricular dysfunction and secondary mitral regurgitation was noted, with complete recovery of right ventricular function. Prednisolone was tapered and discontinued over 3 months, and the patient remains clinically stable at 1-year follow-up.
+
+**Final Diagnosis:**
+Eosinophilic myocarditis secondary to pneumococcal vaccination.
+
+**Recommendations:**
+- Continue monitoring for any recurrence of symptoms.
+- Regular follow-up with cardiology as needed.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

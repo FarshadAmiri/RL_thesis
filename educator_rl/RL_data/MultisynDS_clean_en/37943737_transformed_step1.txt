@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 21 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient has no significant childhood illnesses, family history of heart or neurodegenerative diseases, or pertinent social history, including unbalanced nutritional habits or substance abuse. There is no history of major head trauma.
+
+**Presenting Complaints:**
+The patient was admitted to the emergency care unit with dyspnea and leg edema, classified as New York Heart Association (NYHA) functional class IV.
+
+**Clinical Findings:**
+- Plasma B-type natriuretic peptide (BNP): 1433 pg/mL (normal <18.4 pg/mL)
+- Heart rate: 64 bpm (sinus rhythm)
+- Cardiothoracic ratio: 64%
+- Right heart catheterization indicated congestive heart failure (pulmonary capillary wedge pressure: 18 mmHg; cardiac index: 2.0 L/min/m²).
+
+**Investigations:**
+- Laboratory tests showed no evidence of infectious, autoimmune, metabolic, or endocrine disorders.
+- Transthoracic ultrasound cardiography: 
+  - Left ventricular end-diastolic volume index (LVEDVi): 92 mL/m²
+  - Left ventricular ejection fraction (LVEF): 36%
+- Coronary angiography: No coronary stenosis.
+- Endomyocardial biopsy: Consistent with idiopathic dilated cardiomyopathy.
+
+**Diagnosis:**
+Idiopathic dilated cardiomyopathy characterized by impaired contractility (LVEF <40%).
+
+**Treatment During Admission:**
+The patient received initial treatment with inotropes and diuretics, followed by cardioprotective medications including beta-blockers and angiotensin-converting enzyme inhibitors.
+
+**Discharge Condition:**
+Upon discharge after 1 month, the patient was classified as NYHA class III with a BNP level of 360 pg/mL. The post-discharge medication regimen included:
+- Carvedilol: 15 mg/day
+- Enalapril maleate: 2.5 mg/day
+- Spironolactone: 25 mg/day
+- Azosemide: 30 mg/day
+
+**Follow-Up:**
+One year post-discharge, the patient remained NYHA class III. She was re-hospitalized for evaluation for heart transplantation, with an LVEF of 32% and a peak oxygen uptake of 8.9 mL/min/kg. She was deemed a candidate for heart transplantation per International Society of Heart and Lung Transplantation Guidelines.
+
+**Neurological Assessment:**
+Cranial MRI revealed severe global brain atrophy without deep or subcortical white matter hyperintensities. CT and SPECT evaluations indicated reduced cerebral blood flow, particularly in the bilateral frontal, temporal, and parietal lobes, but no carotid artery plaques were noted.
+
+**Neuropsychological Evaluation:**
+Mini-Mental State Examination score: 19/30. WAIS-III scores indicated mild-to-moderate neuropsychological disability:
+- Verbal IQ: 55
+- Performance IQ: 49
+- Full IQ: 48
+- Verbal comprehension index: 59
+- Working memory index: 50
+- Perceptual organization index: 54
+- Processing speed index: 54
+
+Genetic analysis ruled out intellectual disability-causing diseases.
+
+**Long-Term Follow-Up:**
+Five years post-discharge, the patient's treatment was adjusted to carvedilol (10 mg/day). Follow-up ultrasound cardiography indicated progression of dilated cardiomyopathy (LVEDVi: 95 mL/m²; LVEF: 23%). There was significant progression of brain atrophy, and WAIS-III scores remained unchanged (VIQ: 57, PIQ: 54, FIQ: 50).
+
+**Recommendations:**
+Continued monitoring of cardiac function and cognitive status is advised, along with regular follow-up appointments to assess the need for potential heart transplantation and management of neuropsychological health.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

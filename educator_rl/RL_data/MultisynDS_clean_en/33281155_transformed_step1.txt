@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 80 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with chest pain and shock.
+
+**History of Present Illness:**
+The patient had a history of permanent pacemaker implantation 2 months prior due to intermittent atrioventricular block. Upon admission, she exhibited sustained chest pain, and her blood pressure and percutaneous oxygen saturation were unmeasurable. An electrocardiogram revealed ST elevation in leads aVL and aVR, along with ST depression in leads II, III, aVF, and V4-6, leading to a diagnosis of ST-segment elevation posterolateral myocardial infarction (MI) with cardiogenic shock.
+
+**Investigations:**
+- **Chest X-ray:** Severe lung congestion.
+- **Transthoracic Echocardiography (TTE):** 
+  - Left ventricular end diastolic diameter (LVDd): 42 mm
+  - Left ventricular end systolic diameter (LVDs): 31 mm
+  - Ejection fraction (EF): 49.8%
+  - Severe mitral regurgitation (MR) noted, with difficulty in assessing papillary muscle rupture.
+
+**Management:**
+- Tracheal intubation and initiation of vasopressor infusion were performed, but circulation dynamics did not improve.
+- Emergency coronary angiography (CAG) and transesophageal echocardiography (TEE) were conducted simultaneously.
+- Intra-aortic balloon pump (IABP) was inserted, stabilizing circulation dynamics.
+- CAG findings: 
+  - Triple-vessel stenosis
+  - Total occlusion of the distal right coronary artery (RCA) with collateral flow
+  - 90% stenosis of the mid-left anterior descending artery (LAD)
+  - 99% stenosis of the first diagonal branch
+  - 99% stenosis in the left circumflex artery (LCX)
+- TEE findings: No papillary muscle or tendon rupture; severe MR due to valve coaptation failure with a tenting height of 12 mm.
+
+**Intervention:**
+Stenting was performed in the LCX and LAD to improve coronary blood flow to the papillary muscle regions. Post-percutaneous coronary intervention (PCI), dobutamine hydrochloride, noradrenaline, and diuretics were administered.
+
+**Progress:**
+The patient's circulation dynamics stabilized, allowing for IABP withdrawal on day 2 and extubation on day 3. Maximum creatine kinase value was 3,853 IU/L, with creatine kinase-MB at 204 IU/L.
+
+**Follow-Up TTE (Day 4):**
+- Significant improvement in MR.
+- LVDd reduced from 42 mm to 31 mm.
+- LVDs reduced from 31 mm to 21 mm.
+- EF improved from 49.8% to 63.5%.
+- Mitral valve leaflet tenting height decreased from 15 mm to 9 mm.
+- Papillary muscle distance reduced from 22 mm to 19 mm.
+
+**Discharge Condition:**
+The patient was discharged on the eleventh day post-admission in stable condition. She remains alive and well two years post-discharge.
+
+**Follow-Up Recommendations:**
+- Regular follow-up with cardiology.
+- Monitoring for any recurrence of symptoms.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

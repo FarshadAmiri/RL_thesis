@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 37 years
+- Gravida: 7
+- Para: 4
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was referred from a maternity clinic to the emergency department due to progressive dyspnea at 40 weeks and 1 day of gestation.
+
+**Clinical History:**
+The patient presented with muscle aches and fatigue for one week, which she initially attributed to pregnancy. Three days prior to admission, she developed a dry cough, shortness of breath, and orthopnea. Upon arrival at the ED, her vital signs were as follows: blood pressure 162/118 mmHg, pulse rate 84 beats/min, and respiratory rate 26 breaths/min. Despite supplemental oxygen, her pulse oxygen saturation remained low at 91%.
+
+**Examination Findings:**
+- Systemic edema in feet and ankles
+- Tachypnea and breathlessness while lying flat
+- Coarse crackles on lung auscultation
+
+**Investigations:**
+- Biochemical tests: Unremarkable
+- Blood tests: Mildly elevated white cell count (9,400 /µL), C-reactive protein 0.746 mg/dL
+- ECG: Sinus tachycardia with nonspecific ST-T changes
+- Chest radiography: Cardiomegaly, bilateral interstitial infiltrates, and patchy opacities consistent with pulmonary edema
+
+**Intervention:**
+Due to the patient's deteriorating condition, an emergency cesarean delivery was performed. In the operating room, she was stabilized with general anesthesia and intubation. The male newborn weighed 4,048 g and was admitted to the neonatal ICU.
+
+**Postoperative Course:**
+The patient was transferred to the ICU and placed on a ventilator. Initial laboratory results indicated elevated cardiac enzymes and leukocytosis. A nasopharyngeal swab test confirmed influenza A infection. The patient was diagnosed with Peripartum Cardiomyopathy (PPCM) and treated with oseltamivir, inotropes, and diuretics.
+
+**Progress:**
+On postpartum day 4, the patient was weaned off the ventilator, and subsequent imaging showed reduced pulmonary edema. By postpartum day 5, inotropic therapy was discontinued due to improved hemodynamic parameters. The patient was transferred to the general ward on oral medications (enalapril, furosemide, spironolactone).
+
+**Discharge Condition:**
+The patient was discharged on postpartum day 7 with symptoms consistent with New York Heart Association Functional Classification Class II. She was advised to follow up with a cardiologist.
+
+**Follow-Up:**
+Two years post-discharge, repeat echocardiography indicated recovery of left ventricular ejection fraction to 52%.
+
+**Medications at Discharge:**
+- Enalapril 1.25 mg/day
+- Furosemide 20 mg/day
+- Spironolactone 25 mg/day
+
+**Recommendations:**
+- Follow-up appointments with a cardiologist
+- Monitor for any recurrence of symptoms
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,84 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 46 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Referring Physician:**
+- [Referring Physician Name]
+
+**Reason for Admission:**
+The patient was referred to our hospital due to worsening shortness of breath and fatigue, which had been progressively increasing since 2019. 
+
+**Medical History:**
+- Significant for hypertension.
+- No previous cardiac abnormalities or metabolic syndrome.
+- Surgical history includes appendectomy for appendicitis in 2008.
+- No family history of congenital heart disease.
+
+**Clinical Findings:**
+- Vital Signs: 
+  - Blood Pressure: 153/77 mmHg
+  - Heart Rate: 73 bpm
+  - Respiratory Rate: 16 x/min
+  - Temperature: 36.7°C
+- Physical Examination: 
+  - Notable for shortness of breath on minimal exertion and a pan-systolic murmur.
+
+**Laboratory Investigations:**
+- Hemoglobin: 15.3 g/dL
+- Hematocrit: 44.5%
+- White Cell Count: 10,380/dL
+- Platelets: 286,000/dL
+- aPTT: 31.5 seconds
+- INR: 1.01
+
+**Medications on Admission:**
+- Bisoprolol 10 mg once daily
+- Lisinopril 10 mg once daily
+- Hydrochlorothiazide 12.5 mg once daily
+- Amlodipine 5 mg once daily
+- Furosemide 40 mg once daily
+
+**Diagnostic Imaging:**
+- Chest X-ray: Cardiomegaly with a cardio-thoracic ratio >50% and increased pulmonary vascularity.
+- Electrocardiography: Sinus rhythm.
+- Transthoracic Echocardiography: 
+  - Ejection Fraction: 54%
+  - Aortic Root Diameter: 37 mm
+  - End-Diastolic Diameter: 54.8 mm
+  - End-Systolic Diameter: 41.3 mm
+  - Left Atrium Diameter: 50 mm
+  - TAPSE: 25 mm
+  - Findings consistent with a Gerbode defect and concentric LV hypertrophy with diastolic dysfunction grade I.
+
+**Surgical Procedure:**
+- Procedure: Surgical repair via median sternotomy with cardiopulmonary bypass, aortic cross-clamp, and cold blood cardioplegia.
+- Findings: A 10-mm septal defect in the AV membranous septum with significant left-to-right shunt. Mild tricuspid regurgitation was noted.
+- Repair: Gerbode defect closed with PTFE patch and tricuspid valve repaired using De Vega technique.
+
+**Postoperative Course:**
+- The patient was transferred to the ICU post-surgery with no complications such as stroke, dysrhythmia, or acute kidney injury.
+- ICU stay: 1 day, followed by transfer to the intermediate ward for further care.
+
+**Follow-Up:**
+- Follow-up transthoracic echocardiography performed 4 days post-surgery showed:
+  - No residual VSD flow
+  - Trace of residual tricuspid regurgitation
+  - Global wall motion normokinetics
+
+**Discharge Medications:**
+- [List any new or adjusted medications]
+
+**Follow-Up Appointment:**
+- [Schedule follow-up appointment details]
+
+**Instructions for Home Care:**
+- [Provide any specific instructions for the patient’s recovery at home]
+
+**Physician Signature:**
+- [Physician Name]
+- [Date]

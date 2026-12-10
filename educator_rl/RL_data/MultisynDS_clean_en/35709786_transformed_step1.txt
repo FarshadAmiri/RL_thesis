@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 17 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Severe abdominal pain for two days, accompanied by vomiting and general deterioration.
+
+**History of Present Illness:**
+The patient presented to the emergency department with acute abdominal pain that began suddenly two days prior to admission. He also reported nausea, non-bloody diarrhea, and a sore throat. The patient denied any upper or lower respiratory symptoms, urinary symptoms, or skin rash. He had a history of an oligosymptomatic COVID-19 infection four weeks prior but no other significant medical history.
+
+**Vital Signs on Admission:**
+- Temperature: 38.1 °C
+- Blood Pressure: 126/75 mmHg
+- Heart Rate: 78 bpm
+- Respiratory Rate: 15/min
+- Oxygen Saturation: 97% on room air
+
+**Physical Examination:**
+- Abdomen: Non-tender with painful palpation of the right iliac fossa.
+
+**Laboratory Findings:**
+- Elevated CRP: 110.0 mg/L
+- Lymphopenia
+- Elevated Ferritin
+- Elevated Procalcitonin
+- Mild Thrombocytopenia
+- D-dimer: 6822 ng/mL
+- Elevated Creatinine: 1.73 mg/dL
+- Elevated Total CK and LDH
+
+**Imaging Studies:**
+- Initial CT scan suggested acute appendicitis; however, further review indicated mesenteric adenitis with signs of abscess formation.
+
+**Hospital Course:**
+The patient was admitted to the pediatric department and started on intravenous fluids and antibiotics (amoxicillin/clavulanic acid 1g every 6 hours). Despite treatment, the patient developed persistent fever (up to 39.1 °C) and hemodynamic instability, leading to transfer to the intensive care unit (ICU) for closer monitoring. Antibiotic therapy was switched to ceftriaxone (2g every 24 hours). 
+
+Cardiac evaluation revealed ECG changes consistent with anterolateral repolarization abnormalities, elevated troponin (0.260 ng/dL), and NT-proBNP levels (4925 pg/mL). A transthoracic ultrasound confirmed acute heart failure with severely reduced left ventricular ejection fraction (LVEF) of 30%. Diastolic function was normal, and there was no pericardial effusion. Coronary angiography showed no significant stenosis or aneurysm. A myocardial biopsy indicated viral myocarditis, with elevated interstitial cellularity. PCR testing on the biopsy for SARS-CoV-2 was negative.
+
+MRI of the heart confirmed reduced LVEF (37%) and myocardial edema. The patient received supportive treatment, resulting in rapid clinical, biochemical, and hemodynamic improvement.
+
+**Discharge Condition:**
+The patient was discharged 7 days after admission in stable condition. Extensive autoimmune and viral testing returned negative results, and bacterial cultures were sterile. A COVID-19 PCR was negative, with serology showing IgG positive and IgM negative.
+
+**Follow-Up:**
+The patient is advised to follow up with his primary care physician and a cardiologist for ongoing monitoring and management of his cardiac condition.
+
+**Physician's Signature:**
+[Physician's Name]
+[Title]
+[Date]

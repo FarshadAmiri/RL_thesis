@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 74 years
+- **Date of Admission:** March 2020
+- **Date of Discharge:** [Date of Discharge]
+
+**Chief Complaint:**
+The patient presented with chest distress and shortness of breath.
+
+**Medical History:**
+- One year prior to admission, the patient was diagnosed with acute cerebral infarction.
+- Interventions included balloon dilation of the left subclavian artery and stent implantation of the right iliac artery.
+- Three months before this admission, the patient experienced similar symptoms and was hospitalized.
+
+**Investigations:**
+- Pulmonary artery CT angiography revealed pulmonary embolism in the left upper lobe and right lower lobe.
+- Echocardiography indicated normal cardiac structure and ejection fraction.
+- Notable findings included a difference in systolic blood pressure of >10 mm Hg between the upper limbs.
+- Laboratory tests showed significantly elevated erythrocyte sedimentation rate and interleukin-6 levels.
+
+**Diagnosis:**
+The patient met 4 of the 6 criteria from the 1990 American College of Rheumatology classification for Takayasu arteritis. However, due to economic constraints, he did not receive regular further examinations or tocilizumab injections.
+
+**Clinical Course:**
+During follow-up, the patient continued to experience recurrent shortness of breath and chest distress. A re-evaluation via echocardiography demonstrated:
+- Enlargement of the left atrium and left ventricle.
+- Decreased pulsation amplitude of the left ventricle posterior wall.
+- Reduced left ventricular ejection fraction (LVEF) of 37%.
+
+**Treatment:**
+The patient was started on medications for Takayasu arteritis and coronary heart disease, which he has been taking regularly. He reported significant improvement in his symptoms.
+
+**Discharge Medications:**
+- [List of medications prescribed]
+
+**Follow-Up:**
+The patient is advised to follow up with his primary care physician and a cardiologist for ongoing management of his conditions.
+
+**Conclusion:**
+The patient has shown improvement in his condition and is stable for discharge. He is encouraged to adhere to his medication regimen and attend follow-up appointments.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]

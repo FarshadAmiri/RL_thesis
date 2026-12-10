@@ -1,0 +1,75 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+
+**Chief Complaint:**  
+The patient presented with shortness of breath and diarrhea.
+
+**History of Present Illness:**  
+The patient has a significant past medical history including chronic systolic and diastolic heart failure, coronary artery disease, type 2 diabetes mellitus, chronic kidney disease, and atrial fibrillation. Upon admission, he exhibited shortness of breath and diarrhea. 
+
+**Diagnostic Findings:**
+- **Chest X-ray:** Bilateral infiltrates.
+- **NT-proBNP:** Elevated at 24591 pg/mL (normal <350 pg/mL).
+- **Troponin:** High at 0.15 ng/mL (normal range 0.3-0.10 ng/mL).
+- **ECG:** No ST-segment changes noted.
+- **CRP:** Elevated at 5.3 mg/dL (normal 0.1-0.4 mg/dL).
+- **ESR:** Elevated at 37 mg/dL (normal 0-15 mg/dL).
+- **Echocardiogram:** Left ventricular ejection fraction of 24%.
+
+**COVID-19 Testing:**  
+The patient tested positive for COVID-19.
+
+**Treatment Initiated:**  
+- **Antibiotics:** Ceftriaxone and azithromycin for pneumonia.
+- **Diuretics:** Intravenous diuretics for heart failure management.
+- **Atrial Fibrillation:** Experienced acute onset with spontaneous return to normal rhythm.
+
+**Thyroid Function Evaluation:**  
+Thyroid function tests revealed:
+- **TSH:** Low at 0.029 uIU/mL (normal 0.27-4.2 uIU/mL).
+- **Free T4:** Elevated at 2.1 ng/dL (normal 0.8-1.7 ng/dL).
+
+The patient did not report neck pain or have a prior diagnosis of hyperthyroidism. There was no history of biotin, levothyroxine, or amiodarone use. Symptoms included weight loss, fatigue, and diarrhea. Thyroid examination was normal without proptosis. 
+
+**Management of Thyroid Condition:**  
+- Initiated on methimazole 20 mg daily.
+- Thyroid autoantibody testing was performed.
+
+**Follow-Up Evaluation:**  
+After 4 weeks on methimazole, TFTs showed:
+- **Free T4:** Elevated at 2.36 ng/dL.
+- **TSH:** Undetectable.
+
+Thyroid antibodies were normal, and ultrasound revealed a mildly enlarged thyroid gland with bilateral 5-mm cysts and no increased vascularity. 
+
+**Diagnosis:**  
+Presumed subacute thyroiditis secondary to COVID-19.
+
+**Subsequent Treatment:**  
+- Started on prednisone; methimazole was tapered.
+- Within one week, free T4 decreased to 1.36 ng/dL, and TSH became detectable at 0.007 uIU/mL.
+- Both medications were gradually tapered over the following months.
+
+**Current Status at Discharge:**  
+The patient is currently off both methimazole and prednisone. Recent TFTs show:
+- **TSH:** 1.05 uIU/mL (normal 0.27-4.2 uIU/mL).
+- **Free T4:** 1.1 ng/dL (normal 0.8-1.7 ng/dL).
+
+The patient is clinically asymptomatic, and thyroid function tests will be monitored closely.
+
+**Follow-Up Instructions:**  
+- Continue monitoring thyroid function tests.
+- Follow up with primary care physician or endocrinologist as scheduled.
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

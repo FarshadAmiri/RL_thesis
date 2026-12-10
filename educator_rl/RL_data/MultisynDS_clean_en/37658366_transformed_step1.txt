@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 42 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Intravascular leiomyoma with associated pelvic mass and right atrial mass.
+
+**History of Present Illness:**
+The patient is a 42-year-old woman with a significant past medical history of uterine leiomyomas and previous fertility treatments, including ovarian stimulation and myomectomies. She presented with worsening symptoms over the past year, including heavy menstrual bleeding, frequent spotting, and anemia, prompting her to seek gynecological evaluation.
+
+**Clinical Findings:**
+Upon examination, the patient was noted to be otherwise healthy with normal vital signs. A palpable mass measuring 10 × 10 cm was found in the lower abdomen, accompanied by mild discomfort. Laboratory tests revealed a hemoglobin level of 11 mg/dl. Imaging studies, including a contrast-enhanced CT scan, showed a significantly enlarged uterus with multiple fibroids and a mass in the right internal iliac vein, extending into the right atrium.
+
+**Procedures and Interventions:**
+1. **Transesophageal Echocardiogram (TEE):** Confirmed a 3 × 1.5 cm mass in the right atrium, which moved freely without compromising cardiac structures.
+2. **Surgical Intervention:** The patient underwent a radical hysterectomy followed by a thoracic approach involving median sternotomy and cardiopulmonary bypass. The intravascular mass was successfully excised from the inferior vena cava and right atrium.
+
+**Pathology Results:**
+The excised masses were confirmed to be intravascular leiomyomas, characterized by uniform spindle-shaped smooth muscle fibers. Immunohistochemical staining was positive for muscle actin.
+
+**Postoperative Course:**
+The patient's recovery was uneventful. She was transferred from the intensive care unit (ICU) to the general ward on postoperative day three and tolerated a full diet. She was discharged with strict follow-up instructions and prescribed long-term nonsteroidal estrogen receptor antagonist therapy.
+
+**Follow-Up:**
+The patient is scheduled for regular follow-up visits to monitor for any signs of recurrence. As of two years post-surgery, she remains asymptomatic with no evidence of disease recurrence.
+
+**Discharge Instructions:**
+- Continue prescribed medications as directed.
+- Attend all follow-up appointments.
+- Report any unusual symptoms, such as bleeding or pain, immediately.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

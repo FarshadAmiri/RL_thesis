@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gravida: 3, Para: 2, Abortus: 1
+- Ethnicity: Ethiopian
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Latent first stage of labor with grade-2 meconium-stained amniotic fluid, cervical dilation of 3 cm, gestational age of 40 weeks + 1 day.
+
+**Clinical Course:**
+The patient was admitted to the labor and delivery ward with complaints of pushing-down pain and passage of liquor for 12 hours. Initial vital signs upon admission included blood pressure of 140/85 mmHg, pulse rate of 88–92 bpm, and respiratory rate of 20 breaths per minute. A workup for preeclampsia was initiated, revealing normal CBC, liver enzymes, and negative urine protein.
+
+During the second stage of labor, a cesarean section was performed due to fetal bradycardia, resulting in the delivery of a 3200 g male neonate with Apgar scores of 7/10 and 8/10 at 1 and 5 minutes, respectively. Postoperatively, the patient experienced postpartum hemorrhage due to uterine atony and incision extension, which was managed with medical intervention, compression sutures, and blood transfusion (two units).
+
+**Postoperative Complications:**
+Four hours postpartum, the patient developed shortness of breath with an oxygen saturation of 85%. She was diagnosed with pulmonary edema secondary to preeclampsia and treated with 80 mg of Lasix, leading to improvement and subsequent removal of supplemental oxygen.
+
+Five days later, she experienced sudden onset shortness of breath with severe hypoxia (oxygen saturation of 70%). A differential diagnosis of pulmonary thromboembolism was considered, and she was prepared for a chest CT scan. However, she progressed to respiratory failure despite high-flow oxygen therapy. An updated CBC showed a hematocrit of 26% and elevated WBC count of 14,400.
+
+The patient was admitted to the ICU, placed on mechanical ventilation, and treated with Lasix. Bedside ultrasound revealed bilateral pleural effusion, and echocardiography indicated severe mitral stenosis and mild pulmonary hypertension. A diagnosis of NYHA Class IV congestive heart failure secondary to severe mitral stenosis was established, leading to an increase in Lasix dosage.
+
+**Outcome:**
+The patient showed significant improvement and was extubated after 48 hours in the ICU. Upon transfer to the medical ward, she was fully conscious, communicating effectively, and had an oxygen saturation of 93% on atmospheric air. The standing dose of Lasix was continued.
+
+**Discharge Medications:**
+- Lasix: [Dosage and frequency]
+
+**Follow-Up:**
+The patient is advised to follow up with her healthcare provider for ongoing management of her cardiac condition and to monitor recovery.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

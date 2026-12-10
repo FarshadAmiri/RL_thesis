@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 71 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**History of Presenting Illness:**
+The patient is a 71-year-old female with a significant medical history including atrial fibrillation (AF) on anticoagulation, tachycardia-induced cardiomyopathy, and systolic heart failure (baseline ejection fraction of 45%). She presented to the emergency department with sudden onset dyspnea and palpitations. Upon admission, her vital signs were stable with blood pressure of 112/64 mmHg and heart rate of 150 bpm. Physical examination revealed jugular venous distension, irregular heart rhythm at 150 bpm, bilateral crackles at lung bases, and bilateral pitting edema.
+
+**Past Medical History:**
+- Atrial fibrillation (diagnosed in 2014)
+- Diabetes mellitus
+- Hypertension
+- Hyperlipidemia
+- Rheumatic fever (childhood)
+- Moderate mitral regurgitation without stenosis
+- Heart failure with reduced ejection fraction
+
+**Recent Interventions:**
+Two months prior to admission, the patient underwent cardioversion for AF, followed by catheter ablation for recurrent AF, which restored normal sinus rhythm. An echocardiogram showed normal left ventricular cavity size, mildly reduced systolic function (EF 45%), and moderate mitral regurgitation.
+
+**Differential Diagnosis:**
+- Acute decompensated heart failure
+- Acute mitral regurgitation
+- Recurrence of AF with rapid ventricular response (RVR) leading to tachycardia-induced cardiomyopathy
+
+**Diagnostic Assessment:**
+- EKG: Atrial fibrillation with RVR (150 bpm)
+- Chest X-ray: Moderate bilateral pulmonary congestion, possible cardiomegaly
+- Laboratory findings: Elevated liver enzymes, high-sensitivity troponin I, elevated BNP
+
+**Interventions and Management:**
+The patient received IV furosemide with minimal improvement. Attempts to control heart rate with IV metoprolol and amiodarone were unsuccessful. An urgent synchronized cardioversion was performed, successfully restoring normal sinus rhythm. However, the patient developed hypotension and subsequently cardiac arrest with pulseless electrical activity (PEA), from which she achieved return of spontaneous circulation (ROSC) after CPR.
+
+Cardiac catheterization revealed normal coronary vessels and signs of cardiogenic shock. Mechanical cardiac support was initiated with an intra-aortic balloon pump (IABP), later advanced to Impella 2.5 due to persistent low cardiac output. Despite transient improvement, the patient developed multiorgan failure and, after discussions with her family regarding goals of care, transitioned to comfort measures.
+
+**Outcome:**
+The patient ultimately passed away. An autopsy was offered but declined by the family.
+
+**Follow-Up:**
+No follow-up is planned as the patient has passed away. 
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

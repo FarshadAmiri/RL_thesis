@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 27 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with dyspnea, epigastric pain, diarrhea, chest stuffiness, headache, emesis, and diaphoresis.
+
+**History of Present Illness:**
+The patient, with no significant prior medical history, reported that all symptoms except dyspnea had persisted for one month, for which she received treatment with antispasmodics and proton-pump inhibitors at a local hospital. Mild dyspnea developed after daily activities over the past two weeks, escalating to paroxysmal nocturnal dyspnea. She has a history of cesarean delivery six years prior and denies any family history of pulmonary or cardiovascular diseases or malignancies.
+
+**Physical Examination:**
+- Blood Pressure: 88/65 mmHg
+- Respiratory Rate: 23 breaths/min
+- Pulse: 145 beats/min
+- Lung auscultation: Diffuse moist rales
+- Abdominal examination: Epigastric tenderness
+- Other systems: Unremarkable
+
+**Hospital Course:**
+Upon admission, the patient was treated with phloroglucinol, promethazine, and saline for gastrointestinal symptoms. She later exhibited orthopnea, profuse sweating, severe coughing with pink frothy sputum, and a drop in blood pressure (80/55 mmHg). Significant laboratory results included:
+- ABG: pH 7.46, PaO2 72.80 mmHg, BE -6.1 mmol/L
+- NT-ProBNP: 1720.0 pg/ml
+- WBC: 18.2×10^9/L
+- Neutrophil ratio: 87.4%
+- CK-MB: 20.1 ng/ml
+- Troponin I: 8.1 ng/ml
+- Myoglobin: 132.6 ng/ml
+
+ECG indicated sinus tachycardia and ischemic changes. Chest CT revealed bilateral pulmonary edema, and abdominal CT showed a left adrenal mass (4 × 5 cm). The patient was diagnosed with acute heart failure, pheochromocytoma, and catecholamine cardiomyopathy, and was admitted to the Coronary Care Unit (CCU) for non-invasive ventilation and treatment with torasemide, recombinant human brain natriuretic peptide, and digoxin.
+
+Following treatment, the patient's symptoms improved, and cardiac markers normalized. Plasma metanephrines and 24-hour urinary vanillylmandelic acid (VMA) were elevated. Transthoracic echocardiography showed left ventricular hypokinesis with an ejection fraction of 23%, which improved to 50% by day 7. Adrenal MRI confirmed a left adrenal tumor (5.6 × 4.6 cm) with hemorrhage, leading to a recommendation for left adrenalectomy.
+
+**Preoperative Preparation:**
+The patient was transferred to the endocrinology department for preoperative management, including blood pressure control with phenoxybenzamine and metoprolol. Enhanced adrenal CT showed a left adrenal mass with uneven density (4.8 × 4.1 cm). Genetic testing revealed no mutations associated with pheochromocytoma.
+
+**Surgical Intervention:**
+Three weeks post-referral, laparoscopic adrenalectomy was successfully performed using the da Vinci Surgical System. Pathological examination confirmed pheochromocytoma with hemorrhage and necrosis, with a PASS score of 2 points.
+
+**Discharge Condition:**
+The patient was discharged seven days post-surgery in good condition. Follow-up over five months showed normalized blood pressure and heart rate, with no recurrence of symptoms. Laboratory tests, including myocardial enzymes, plasma metanephrine, 24-hour urine VMA, calcitonin, and parathyroid hormone, were within normal limits. Follow-up imaging did not reveal new lesions.
+
+**Recommendations:**
+Regular follow-up visits are advised to monitor the patient's condition, despite the benign nature of the tumor and absence of genetic mutations.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

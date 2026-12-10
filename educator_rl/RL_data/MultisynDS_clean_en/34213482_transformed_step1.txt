@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 8 years
+- Gender: Male
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Duration of Stay:** 18 days  
+
+**Diagnosis:**
+1. Congestive heart failure
+2. Restrictive cardiomyopathy secondary to Gaucher disease
+
+**Presenting Complaints:**
+The patient presented with respiratory distress, bilateral pedal edema, and ascites. Symptoms of respiratory distress had been ongoing for 2.5 years, with worsening dyspnea over the last 4 months. The mother reported gradual swelling of the body, starting from the feet, during the same period.
+
+**Medical History:**
+- No previous febrile episodes.
+- No family history of cardiac illness.
+
+**Physical Examination:**
+- Pulse: 112 bpm, irregular, low volume
+- Blood Pressure: 96/60 mmHg
+- Jugular Venous Pressure: Raised with absent a wave and prominent v wave and y descent
+- Cardiovascular: Mild cardiomegaly, loud pulmonary component of S2 (P2), grade 3/6 pansystolic murmur at the left parasternal area
+- Abdominal Examination: Liver palpable 7 cm below the right costal margin, moderate splenomegaly (3 cm along the splenic axis)
+
+**Investigations:**
+- **Electrocardiography:** Atrial fibrillation
+- **Laboratory Results:**
+  - Hemoglobin: 12.6 gm%
+  - Total Leukocyte Count: 10,800/mm³ (75% neutrophils)
+  - Platelet Count: 95,000/mm³
+  - Serum electrolytes, blood glucose, liver and renal function tests: Within normal limits
+  - Antistreptolysin O titer and C-reactive protein: Normal
+- **Echocardiography:** 
+  - Findings: Biatrial enlargement, moderate mitral and tricuspid regurgitation, pulmonary regurgitation, moderate pulmonary arterial hypertension (mean pulmonary arterial pressure 41.9)
+  - Mitral inflow variation: <25%
+  - Hepatic venous Doppler: Inspiratory flow reversal during diastole
+
+**Treatment:**
+The patient was treated with:
+- Bed rest
+- Diuretics
+- Angiotensin-converting enzyme inhibitor (enalapril)
+- Metoprolol
+
+After 6 days of treatment, the patient showed improvement in respiratory distress and resolution of arrhythmia. However, hepatosplenomegaly and low platelet count persisted.
+
+**Further Investigation:**
+The patient underwent bone marrow aspiration (BMA) due to a presumptive diagnosis of an infiltrative disorder. BMA revealed numerous Gaucher cells with hypocellular marrow (myelopoiesis: erythropoiesis = 2.5:1). A quantitative enzyme assay confirmed deficient beta-glucosidase enzyme activity in serum (1.5 nmol/h/mg; normal activity >4), establishing the diagnosis of Gaucher disease.
+
+**Discharge Condition:**
+The patient was discharged in stable condition and has been referred to a higher center for possible cardiac transplantation.
+
+**Follow-Up:**
+- Referral to a specialized center for further management of Gaucher disease and cardiac evaluation.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

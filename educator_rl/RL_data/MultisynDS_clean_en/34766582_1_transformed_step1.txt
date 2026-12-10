@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 16 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Refractory ventricular tachycardia secondary to herbal medicine ingestion (Aconiti ciliare tuber extract).
+
+**Hospital Course:**
+The patient, a 16-year-old male with no significant past medical history, was admitted following an episode of refractory ventricular tachycardia after ingesting herbal medicine. Initial resuscitation efforts in the emergency room included 30 direct current shocks and 2 hours of chest compressions, leading to successful stabilization.
+
+On hospital day 1, venoarterial extra-corporeal membrane oxygenation (VA-ECMO) was initiated due to severely reduced cardiac function, evidenced by an ejection fraction (EF) of 10% on transthoracic echocardiogram. The procedure involved the placement of a 16.5F arterial cannula and a 21F venous cannula via ultrasound guidance.
+
+By hospital day 3, the patient's EF improved to 40%, allowing for the removal of VA-ECMO and weaning off sedation. On hospital day 4, the patient regained alertness but reported weakness and paresthesia in the right lower extremity, particularly below the knee. Physical examination revealed right leg edema and absent dorsalis pedis artery pulse, with no signs of soft tissue injury or hematoma at the ECMO catheter site.
+
+Motor strength assessment using the Medical Research Council scale indicated:
+- Hip flexor: 4/5
+- Knee extensor: 4/5
+- Ankle plantar flexor: 4/5
+- Ankle dorsiflexor: 1/5
+
+Arteriography confirmed total occlusion from the right external iliac artery to the common femoral artery due to thrombus formation. Despite two attempts at angioplasty, distal flow was not restored, necessitating surgical embolectomy.
+
+On hospital day 12, a nerve conduction study (NCS) was conducted, revealing:
+- Sensory NCS: No response in the right superficial peroneal and sural nerves; low amplitude in the right saphenous nerve.
+- Motor NCS: No response in the right common peroneal and femoral nerves; low amplitude in the right tibial nerve.
+- Electromyography (EMG): Abnormal spontaneous activities and reduced motor unit action potentials in the right vastus lateralis, tibialis anterior, peroneus longus, medial gastrocnemius, and semimembranosus, indicating right femoral and sciatic neuropathies with severe acute axonal degeneration.
+
+On hospital day 15, the patient was referred to rehabilitation, where an ankle-foot orthosis was fitted, and physical therapy commenced, including passive range of motion and isometric exercises.
+
+**Follow-Up:**
+After four months, a follow-up electrodiagnostic study demonstrated improved NCS amplitudes in the right superficial peroneal, sural, common peroneal, tibial, and femoral nerves. EMG findings indicated the resolution of abnormal spontaneous activities in several muscles, although large and polyphasic motor unit action potentials persisted in the right vastus lateralis. These findings were consistent with chronic femoral and sciatic neuropathies with signs of reinnervation, suggesting a favorable prognosis. The patient also exhibited improved muscle strength and no longer required the ankle-foot orthosis.
+
+**Conclusion:**
+The patient's neuropathies were attributed to vascular compromise in the common femoral artery, affecting the supply to the femoral and sciatic nerves. The patient is discharged in stable condition with recommendations for continued rehabilitation and follow-up care.
+
+**Discharge Instructions:**
+- Follow up with outpatient rehabilitation services.
+- Monitor for any new symptoms or changes in condition.
+- Maintain a healthy lifestyle and adhere to prescribed therapies.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

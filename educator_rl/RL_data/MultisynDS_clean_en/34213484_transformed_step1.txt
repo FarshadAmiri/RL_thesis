@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with severe central chest pain lasting 20–24 hours, accompanied by nausea, vomiting, cold extremities, and extreme fatigue.
+
+**History of Present Illness:**
+The patient has a history of dyslipidemia and was on rosuvastatin and fenofibrate. No prior endocrinological disorders were noted. Upon admission, he exhibited signs of dehydration, drowsiness, pallor, hypothermia, and diaphoresis.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 80/46 mmHg
+- Pulse Rate: 120 bpm
+- SpO2: 84% (room air)
+
+**Physical Examination:**
+- Mild central cyanosis
+- Extensive bibasilar fine crepitations
+
+**Diagnostic Workup:**
+- **Electrocardiogram:** Widespread horizontal ST depression, ST elevation in aVR.
+- **Cardiac Troponin T:** Strongly positive.
+- **CPK-MB:** 36 ng/mL (normal <6.22).
+- **Echocardiography:** Hypokinesia in multiple walls, EF 26%.
+- **Laboratory Results:** Mild neutrophilic leukocytosis, elevated LDL and triglycerides, normal electrolytes, renal and hepatic functions.
+
+**Hospital Course:**
+Due to the lack of PCI facilities, the patient was treated with oxygen, IV fluids, morphine, low-molecular-weight heparin, aspirin, clopidogrel, and rosuvastatin. He was not thrombolysed due to being outside the window period. 
+
+After 10 hours, the patient experienced exacerbation of chest pain, disorientation, and hypotension, leading to a seizure episode. Metabolic panel indicated hyponatremia, hyperkalemia, hypoglycemia, and metabolic acidosis. Cortisol levels were low, leading to a diagnosis of acute adrenal insufficiency. Replacement therapy with glucocorticoids and levothyroxine was initiated.
+
+A brain MRI confirmed partial empty sella syndrome and panhypopituitarism. Blood pressure stabilized, and mental status improved over the next few days. Coronary angiography revealed significant stenosis in the LAD, and a drug-eluting stent was successfully placed.
+
+**Discharge Medications:**
+- Aspirin 75 mg/day
+- Clopidogrel 75 mg/day
+- Rosuvastatin 40 mg/day
+- Carvedilol 6.25 mg/day
+- Ramipril 5 mg/day
+- Controlled release nitroglycerin 5.2 mg/day
+- Hydrocortisone 20 mg/day (divided doses)
+- Levothyroxine 200 mcg/day
+- Calcium 1 g/day
+- Vitamin D3 2 KIU/day
+
+**Follow-Up:**
+The patient was discharged on the 21st day of hospitalization. At the 3-month follow-up, he reported no recurrence of angina, with normal echocardiography and thyroid panel. Repeat brain MRI showed further shrinkage of anterior pituitary tissue.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Regular follow-up with cardiology and endocrinology.
+- Monitor for any new symptoms or changes in health status.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

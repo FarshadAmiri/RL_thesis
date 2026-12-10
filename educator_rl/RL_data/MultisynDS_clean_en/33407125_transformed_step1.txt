@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 62 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Procedure Summary:**
+The patient underwent a diagnostic left heart catheterization in 2012, which was complicated by a left main coronary artery dissection. This complication necessitated an emergent coronary artery bypass graft (CABG) involving the left anterior descending coronary artery and the obtuse marginal artery. Despite the CABG, the patient’s heart failure symptoms worsened, and her ejection fraction did not improve, leading to her transfer to our advanced heart failure clinic.
+
+Over the course of two years, the patient underwent multiple right heart catheterizations (RHCs), with Fick method calculations consistently indicating a normal cardiac index. However, her symptoms continued to deteriorate. Following a presentation to the medical review board, she was approved for an orthotopic heart transplant (OHT).
+
+**Transplant Procedure:**
+The transplant surgery was uneventful, but an abnormal amount of blood was noted draining from the pulmonary veins during the operation. The initial 24-hour postoperative course was characterized by a high cardiac index, right ventricular (RV) cardiac output, low systemic vascular resistance, and elevated pulmonary pressure. A suspected shunt was investigated; however, an iatrogenic shunt was ruled out via bubble echocardiography. Computed tomography (CT) scans subsequently revealed an abnormal left superior pulmonary vein draining into the innominate vein, confirming the presence of an extracardiac shunt in the form of partial anomalous pulmonary venous return (PAPVR).
+
+**Operative Repair:**
+A multidisciplinary team decided to proceed with operative repair. The chest was reopened, and the left superior pulmonary vein (LSPV) was identified and carefully dissected from the pulmonary hilum toward the innominate vein. A tributary branch was ligated, and the vein was transected at the innominate level. An end-to-side anastomosis was performed between the LSPV and the donor heart's left atrial appendage while on cardiopulmonary bypass with a beating heart. The heart-lung machine was utilized to maintain hemodynamic stability during the procedure. Following successful anastomosis and hemostasis, the patient was weaned off cardiopulmonary bypass without the need for inotropic support. Cannulas were removed after the administration of protamine, and the chest was closed in a standard manner.
+
+**Postoperative Course:**
+The patient was monitored in the intensive care unit and demonstrated stable recovery. She was discharged home on Day 15 post-transplant.
+
+**Follow-Up:**
+The patient is advised to follow up with the transplant team for ongoing management and monitoring of her heart function and overall health.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Instructions:**
+- [Post-discharge instructions]
+
+**Physician Signature:**
+[Physician Name]
+[Title]
+[Date]

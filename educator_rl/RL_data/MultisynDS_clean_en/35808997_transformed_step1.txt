@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Female
+- Medical History: Total thyroidectomy due to obstructive goitre, ongoing thyroxine substitution (100 μg O.D.)
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Takayasu Arteritis (TA) with acute heart failure (HF) and uncontrolled hypertension
+
+**Initial Presentation:**
+The patient presented with bilateral dorsal pain above the level of the kidneys, which was severe and unresponsive to over-the-counter analgesics. After one week, the pain worsened, accompanied by sharp epigastric pain and persistent nausea, leading to her admission to the emergency unit. Physical examination revealed significant tenderness in the right subcostal and epigastric regions, particularly over the gallbladder, with no abdominal guarding. Abdominal ultrasound indicated increased fluid in the posterior cul-de-sac, and subsequent gynecological evaluation was unremarkable. Initial laboratory tests showed slightly reduced glomerular filtration rate (GFR) and elevated C-reactive protein (CRP). The patient was discharged with follow-up blood tests scheduled for one week later, which revealed elevated lactate dehydrogenase.
+
+**Deterioration and Hospitalization:**
+Ten days post-discharge, the patient returned with severe generalized weakness, headache, shortness of breath, and dry cough, but no fever. Physical examination indicated tachypnea, bilateral lung crepitations, diffuse abdominal sensitivity, and bilateral lower extremity edema. Chest X-ray confirmed pneumonia and hydrothorax. Despite ruling out SARS-CoV-2 infection via RT-PCR, the patient was admitted to a regional COVID-19 facility. A gastroscopy confirmed gastroesophageal reflux. Transthoracic echocardiography (TTE) revealed severely reduced left ventricular ejection fraction (LVEF), leading to the diagnosis of acute heart failure. The patient was treated with intravenous diuretics and inotropic agents.
+
+**Intensive Care Unit Admission:**
+Upon transfer to the cardiology ICU, TTE showed an LVEF of 18% with diffuse hypokinesis. Coronary angiography excluded epicardial coronary artery disease. A significant blood pressure discrepancy between the upper and lower limbs was noted, prompting the initiation of antihypertensive therapy alongside heart failure management. 
+
+**Final Diagnosis:**
+Abdominal-chest CT angiography confirmed bilateral subclavian artery occlusion and right renal artery occlusion. The diagnosis of Takayasu Arteritis was established based on clinical criteria. The patient's uncontrolled hypertension was attributed to vascular inflammation from TA, leading to acute heart failure.
+
+**Treatment and Response:**
+The patient was started on a regimen of methylprednisolone and azathioprine, alongside antihypertensive and heart failure medications. After two weeks, TTE showed improvement with an LVEF of 40%. A cardiac MRI at four weeks post-admission revealed no significant structural abnormalities, and the LVEF returned to normal.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and cardiology for ongoing management of her condition. Regular monitoring of blood pressure and cardiac function is recommended.
+
+**Medications at Discharge:**
+- Perindopril 5 mg BID
+- Indapamide 1.25 mg daily
+- Amlodipine 5 mg BID
+- Bisoprolol 2.5 mg BID
+- Spironolactone 25 mg BID
+- Methylprednisolone and Azathioprine as per immunologist's recommendation
+
+**Recommendations:**
+- Regular follow-up appointments
+- Monitoring for signs of heart failure or hypertension
+- Adherence to medication regimen
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

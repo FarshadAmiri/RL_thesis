@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 16 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- T-lymphoblastic lymphoma
+
+**History of Present Illness:**
+The patient was admitted due to severe fatigue persisting for several weeks. Imaging studies, including CT, revealed a large anterior mediastinal tumor, hepatosplenomegaly, and multiple lymphadenopathy.
+
+**Treatment Course:**
+Initially treated with multiple cytotoxic agents, the patient was transferred to our facility for further management due to refractory disease. Upon admission, the patient exhibited an Eastern Cooperative Oncology Group performance status of 1, with stable vital signs and mild hepatosplenomegaly noted on examination. Cardiac evaluations, including ECG and TTE, indicated normal sinus rhythm and a left ventricular ejection fraction (LVEF) of 59.8%.
+
+Following the GRAALL-2003 protocol, the patient underwent intensive chemoradiotherapy. L-asparaginase was discontinued due to hepatotoxicity, and etoposide was initiated. Despite tolerating treatment well, the patient did not achieve complete remission, leading to the decision for allogeneic hematopoietic cell transplantation (allo-HCT) using mismatched cord blood.
+
+**Transplantation and Post-Transplant Complications:**
+The patient underwent myeloablative conditioning followed by the infusion of CD34-positive cells. Post-transplant, the patient developed febrile episodes and septic shock due to Gram-positive cocci, necessitating ICU admission and circulatory support.
+
+Subsequent cardiac complications included a significant drop in LVEF to 10.3% and acute heart failure. Despite intensive care measures, including dobutamine and milrinone, the patient's cardiac function remained critically low. After multidisciplinary discussions, ivabradine was initiated, leading to gradual improvement in heart rate and BNP levels.
+
+**Recovery and Follow-Up:**
+The patient was successfully weaned off dobutamine and milrinone, discharged from the ICU, and extubated after 85 days. Engraftment was confirmed at various intervals, and acute graft-versus-host disease was managed effectively.
+
+**Outcome:**
+Despite improvements in cardiac function and overall condition, the patient ultimately succumbed to relapsed lymphoma 168 days post-transplantation.
+
+**Recommendations:**
+- Continued monitoring for potential late effects of treatment.
+- Palliative care considerations for symptom management.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]
