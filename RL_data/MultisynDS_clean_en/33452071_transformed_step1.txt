@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Medical History:**
+- Systemic Lupus Erythematosus (SLE)
+- History of relapsing pleuritis and pericarditis
+
+**Presenting Complaints:**
+The patient presented with progressive exertional dyspnoea classified as New York Heart Association functional class II/IV, occurring during mild sports or sudden exertion, accompanied by palpitations but no thoracic symptoms. These symptoms had been progressively worsening over the past year, with no associated cough or sputum production.
+
+**Physical Examination:**
+- Weight: 49 kg
+- Height: 168 cm
+- BMI: 17.4 kg/m²
+- Blood Pressure: 97/57 mm Hg
+- Pulse Rate: 62 bpm
+- Examination findings: Euvolaemia, normal heart and lung auscultation.
+
+**Investigations:**
+- ECG: Normal
+- Laboratory Tests: Normal blood cell count, CK, troponin; NT-proBNP slightly elevated at 248 ng/L.
+- SLE Serology: Low complement C3 (0.65 g/L) and C4 (0.04 g/L); elevated anti-dsDNA (118 IU/mL).
+- Transthoracic Echocardiogram: Preserved LV and RV systolic function, diastolic dysfunction (grade III).
+- Cardiac CT Angiography: Calcium score of 0, no coronary plaques.
+- Cardiac MRI: Physiological pericardial effusion, no signs of constrictive pericarditis or myocarditis.
+- Holter Monitoring: No significant arrhythmias.
+- Exercise Testing: Peak VO2 at 70% of predicted, significant LV diastolic dysfunction confirmed by exercise echocardiography and right heart catheterization showing elevated pulmonary capillary wedge pressure (PCWP) during exercise.
+
+**Diagnosis:**
+Confirmed early-stage Heart Failure with preserved Ejection Fraction (HFpEF) likely secondary to systemic inflammation related to SLE.
+
+**Treatment:**
+Initiated treatment with belimumab 200 mg/week subcutaneously after confirming the diagnosis of HFpEF and ruling out other causes. The decision was made to address systemic inflammation contributing to the patient's condition.
+
+**Outcome and Follow-Up:**
+After 4 months of belimumab treatment, the patient reported significant improvement in physical condition, with normalization of exercise parameters and serological markers (C3/C4 improved, anti-dsDNA decreased to 70 IU/mL, NT-proBNP reduced to 167 ng/L). The patient remains in good health, with no complaints of exertional dyspnoea or physical limitations. Mild injection site reactions and a flare of arthritis were noted initially but resolved. Belimumab treatment was temporarily paused due to ophthalmic herpes zoster but was resumed after 4 weeks without adverse effects.
+
+**Follow-Up Plan:**
+Continue monitoring SLE activity and cardiac function with regular follow-ups. Adjust treatment as necessary based on clinical response and serological markers.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

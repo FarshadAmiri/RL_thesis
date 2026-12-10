@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 72 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Post-ischemic dilated cardiomyopathy
+- Exit-site infection of the LVAD cable
+- Comorbidities: Type 2 diabetes, chronic kidney disease (CKD), atrial fibrillation, dyslipidemia, history of endocarditis, and two cerebral ischemic strokes
+- Positive for SARS-CoV-2
+
+**History of Present Illness:**
+The patient was admitted for treatment of an exit-site infection related to the Jarvik 2000 LVAD, which he has been supported by since 2016. He reported a fever episode ten days prior to admission, managed at home with paracetamol. During hospitalization, a roommate developed acute respiratory syndrome, tested positive for COVID-19, and unfortunately passed away two days later. Subsequently, the patient was tested and found positive for SARS-CoV-2.
+
+**Hospital Course:**
+The exit-site infection was effectively treated with levofloxacin, and no additional complications related to the LVAD were identified. The patient did not exhibit any pulmonary symptoms, nor were there any signs of pneumonia on chest X-ray or computed tomography scan.
+
+**Current Status:**
+The patient remains hospitalized under monitoring but is stable with no ongoing issues.
+
+**Discharge Plan:**
+- Continue monitoring for any potential complications.
+- Follow-up with cardiology and infectious disease specialists as needed.
+- Educate the patient on signs of infection and when to seek medical attention.
+
+**Recommendations:**
+- Maintain adherence to prescribed medications.
+- Monitor blood glucose levels due to diabetes.
+- Follow up for COVID-19 management as per guidelines.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

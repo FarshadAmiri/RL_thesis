@@ -1,0 +1,77 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 64 years
+- Gender: Female
+- Medical History: Hypertension, Hyperlipidemia
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Chief Complaint: Persistent chest pressure for 2 days
+- Relevant History: Denied dyspnea, cough, fever, chills, diarrhea, recent travel, or sick contacts. No known exposure to SARS-CoV-2.
+
+**Vital Signs on Admission:**
+- Temperature: 37.1°C
+- Blood Pressure: 130/80 mm Hg
+- Heart Rate: 98 bpm
+- Oxygen Saturation: 100% on 2 L of oxygen
+
+**Initial Investigations:**
+- ECG: Sinus tachycardia at 102 bpm, low voltage QRS complexes in limb leads, ST segment elevations in leads I, II, aVL, V2–V6, PR elevation, and ST depressions in aVR.
+- Troponin I: 7.9 ng/mL
+
+**Procedures:**
+- Cardiac catheterization revealed nonobstructive coronary artery disease. During the procedure, blood pressure dropped to 72/43 mm Hg.
+- Right heart catheterization findings:
+  - Right atrial pressure: 10 mm Hg
+  - Pulmonary artery pressure: 30/20 mm Hg
+  - Pulmonary capillary wedge pressure: 21 mm Hg
+  - Fick cardiac index: 1.0 L·min-1·m-2 (diagnosis of cardiogenic shock confirmed)
+
+**Interventions:**
+- Intraaortic balloon pump (IABP) was inserted.
+- Dobutamine infusion initiated, resulting in rapid normalization of blood pressure.
+
+**Imaging Studies:**
+- Chest Radiography: Normal heart size, clear lungs.
+- Transthoracic Echocardiography (TTE): 
+  - Left ventricular end-diastolic dimension: 2.9 cm
+  - Severe concentric left ventricular hypertrophy
+  - Left ventricular ejection fraction (LVEF): 30%
+  - Dilated, severely hypokinetic right ventricle
+  - Small circumferential pericardial effusion noted.
+
+**Laboratory Results:**
+- Arterial Lactate: 5
+- Ferritin: 967 μg/L
+- C-reactive protein: 54 ng/mL
+- D-dimer: 166 ng/mL (normal)
+- Serum electrophoresis: Small increase in M protein
+- Kappa to lambda free light chains ratio: 2.15
+
+**Diagnosis:**
+- Differential diagnosis included myopericarditis and cardiac amyloidosis.
+- SARS-CoV-2 testing: Positive.
+
+**Treatment:**
+- Initiated on oral hydroxychloroquine: 600 mg every 12 hours for 1 day, followed by 400 mg daily for 4 additional days.
+- On IABP and dobutamine infusion, cardiac index and lactate normalized, with stable end-organ function.
+- Troponin-I peaked at 18.6 ng/mL, subsequently trending down to 0.4 ng/mL.
+- IABP weaned after 7 days; patient remained hemodynamically stable off IABP and inotropes.
+
+**Follow-Up:**
+- Repeat echocardiography on hospital day 10 showed improvement in LVEF to 50% and reduced wall thickness.
+
+**Discharge Condition:**
+- The patient is stable for discharge with instructions for follow-up care.
+
+**Discharge Medications:**
+- [List of medications]
+
+**Follow-Up Appointment:**
+- [Date and time of follow-up appointment]
+
+**Physician Signature:**
+- [Physician Name]
+- [Date]

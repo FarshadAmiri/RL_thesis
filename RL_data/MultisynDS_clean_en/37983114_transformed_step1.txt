@@ -1,0 +1,32 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Age:** 80 years
+- **Gender:** Male
+
+**Referring Diagnosis:**
+- Heart failure
+- Severe degenerative mitral regurgitation (MR)
+
+**Clinical Findings:**
+The patient was referred to our center for evaluation and management of heart failure secondary to severe degenerative mitral regurgitation. Transesophageal echocardiography indicated severe MR attributed to anterior leaflet prolapse, primarily affecting the central portion (A2) in the context of fibroelastic deficiency.
+
+**Procedure:**
+After thorough evaluation by the Heart Team, percutaneous edge-to-edge repair was deemed appropriate due to the patient's high surgical risk. The procedure was performed using a wide MitraClip G4 XTW (Abbott Vascular). Initial placement resulted in a successful grasp and a reduction of MR to mild levels.
+
+**Complications:**
+However, shortly before the clip release, echocardiography revealed the emergence of a massive regurgitant jet caused by a perforation/laceration of the posterior leaflet, located just posterior to the clip. This complication led to the development of hemodynamic instability, necessitating urgent intervention.
+
+**Intervention:**
+The MitraClip was reopened, and a new grasp was performed that included the laceration within the grasping zone. This maneuver resulted in mild-to-moderate residual MR, which was considered acceptable given the prior laceration.
+
+**Conclusion:**
+The patient was stabilized with mild-to-moderate residual MR post-procedure. He will require follow-up for ongoing management of his heart failure and monitoring of mitral valve function. 
+
+**Recommendations:**
+- Schedule follow-up echocardiogram to assess mitral valve function.
+- Monitor for signs of heart failure exacerbation.
+- Consider cardiology follow-up for ongoing management.
+
+**Discharge Status:**
+The patient is stable for discharge with appropriate follow-up arrangements in place.

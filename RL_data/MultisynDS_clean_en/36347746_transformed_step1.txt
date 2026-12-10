@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted with complaints of multi-joint swelling, pain, and morning stiffness.
+
+**History of Present Illness:**
+The patient presented with multi-joint swelling and tenderness. There were no significant findings on physical examination aside from the joint symptoms. 
+
+**Past Medical History:**
+- No history of arrhythmia
+- No history of heart disease
+- No known drug allergies
+
+**Examinations and Investigations:**
+- **Laboratory Results:**
+  - Rheumatoid Factor: 82.3 IU/ml
+  - Anti-Cyclic Citrullinated Peptide Antibody: 162.36 RU/ml
+  - Erythrocyte Sedimentation Rate: 28 mm/h
+- **Imaging:**
+  - Echocardiography: Normal findings, slight left atrial enlargement, ejection fraction 64%
+  - Chest CT: Normal, later showed bilateral pulmonary inflammatory exudation and pleural effusion
+- **Electrocardiogram (ECG):** Normal (heart rate 75 beats/min)
+
+**Treatment During Hospitalization:**
+The patient was started on:
+- Hydroxychloroquine (HCQ) 0.2 g twice daily
+- Etoricoxib 60 mg once daily
+
+**Clinical Course:**
+On the morning of the 9th day, the patient experienced sudden chest tightness and dyspnea. Physical examination revealed moderate peripheral edema. ECG indicated significant sinus bradycardia (heart rate 48 beats/min) and Brain Natriuretic Peptide (BNP) was elevated at 1610.0 pg/ml. Other cardiac markers (electrolytes, troponin, myoglobin, myocardial zymogram) were normal. 
+
+Due to the suspicion of HCQ causing these adverse effects, the medication was discontinued. The patient was treated with:
+- Oxygen therapy
+- Diuretics
+- Thoracic drainage
+
+**Outcome:**
+The patient showed significant improvement within a week, with heart rate returning to 63 beats/min, BNP levels normalizing, and a marked reduction in pleural effusion. 
+
+**Follow-Up:**
+At the 7-month follow-up, the patient reported no recurrence of symptoms.
+
+**Discharge Medications:**
+- [List any medications prescribed at discharge, if applicable]
+
+**Follow-Up Appointment:**
+- [Schedule follow-up appointment details]
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

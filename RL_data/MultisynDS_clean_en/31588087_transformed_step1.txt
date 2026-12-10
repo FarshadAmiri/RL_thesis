@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 71 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Refractory heart failure, suspected cardiac amyloidosis
+
+**History:**
+The patient was transferred from another hospital where he was hospitalized for heart failure. He has a history of multiple admissions for heart failure and was suspected to have cardiac amyloidosis, although a definitive diagnosis was not established prior to transfer.
+
+**Clinical Findings at Admission:**
+- **NYHA Functional Class:** IV (dyspnea present)
+- **Blood Pressure:** 106/70 mmHg
+- **Heart Sounds:** Third heart sound audible at the apex
+- **Jugular Veins:** Congested
+- **Peripheral Edema:** None observed
+- **Chest X-ray:** High cardiothoracic ratio of 61% with bilateral pleural effusion
+- **Electrocardiogram:** Heart rate 65/min, atrial fibrillation, intraventricular conduction delay, left-axis deviation
+- **Echocardiography:** 
+  - Diffuse left ventricular hypertrophy (wall thickness 12 mm)
+  - Mild hypokinetic left ventricular wall motion (ejection fraction 43%)
+  - Increased right ventricular wall thickness (7 mm) with reduced RV systolic function
+  - Biatrial dilatation
+  - Speckle-tracking echocardiography showed an ‘apical sparing’ pattern of longitudinal strain
+- **Laboratory Tests:**
+  - BNP: 1,186 pg/mL (elevated)
+  - High-sensitivity cardiac troponin T: 0.057 ng/mL (elevated)
+- **Scintigraphy:** 99mTc-PYP showed grade 3 cardiac uptake on SPECT/CT fusion imaging
+- **Bence-Jones Protein:** Not detectable
+- **Free Light Chain Ratio:** κ/λ ratio normal
+
+**Procedures:**
+- Endomyocardial biopsy and genetic analysis confirmed diagnosis of ATTRwt.
+
+**Management:**
+- Initial management included oxygen therapy and diuretics (intravenous furosemide).
+- Despite treatment, the patient experienced persistent dyspnea and general fatigue, with elevated bilirubin levels.
+- Right-heart catheterization revealed high pulmonary artery wedge pressure, pulmonary hypertension, and low cardiac index (1.37 L/min/m²) with a right atrial mean pressure of 8 mmHg.
+- Dobutamine infusion was initiated at 2 μg/kg/min to address low cardiac output, resulting in significant symptom improvement and stabilization of creatinine and bilirubin levels.
+- After six days, pimobendan was introduced to taper off dobutamine.
+- The patient experienced a temporary deterioration of heart failure due to influenza but remained stable overall.
+
+**Discharge Condition:**
+After one month of medical therapy and cardiac rehabilitation, dobutamine infusion was successfully terminated. Follow-up right-heart catheterization indicated a dramatic improvement in hemodynamic status. The patient has remained stable without deterioration of heart failure or arrhythmias for six months post-discharge.
+
+**Follow-Up:**
+- The patient is advised to continue regular follow-up appointments for ongoing management of heart failure and monitoring of cardiac function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

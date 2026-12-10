@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 14 years
+- Gender: Female
+- Weight: 49 kg
+- Height: 151 cm
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Diagnosis: Viral myocarditis, acute heart failure, pneumonia
+
+**Clinical Summary:**
+The patient presented to the local hospital with symptoms of vomiting, abdominal pain, and diarrhea. Upon transfer to our department, her clinical condition had progressed to include shortness of breath, chest tightness, fatigue, decreased activity, and production of white, foamy sputum.
+
+**Physical Examination:**
+- Blood Pressure: 127/71 mm·Hg
+- Heart Rate: 125 bpm
+- Respiratory Rate: 30 breaths per minute
+- Transcutaneous Oxygen Saturation (SpO2): 96%
+- Cardiac Examination: Normal S1 and S2; holosystolic murmur (grade 3/6) at the second left intercostal space.
+
+**Diagnostic Studies:**
+- **Electrocardiogram:** Sinus tachycardia and T wave changes.
+- **Chest X-ray:** Enlarged cardiac silhouette.
+- **Transthoracic Echocardiogram:** 
+  - Enlargement of aortic sinus with turbulent color flow from the noncoronary sinus into the right atrium (RA) above the tricuspid valve.
+  - Cardiac chamber enlargement, mild aortic valve regurgitation (AR), moderate tricuspid regurgitation (TR), moderate pulmonary hypertension (PASP ≈ 53 mm·Hg), hydropericardium.
+  - Left ventricular ejection fraction (LVEF): 71%, Left ventricular fractional shortening (LVFS): 41%.
+
+**Interventional Procedure:**
+Cardiac catheterization and aortic artery angiography confirmed aortic valve prolapse involving the right coronary and noncoronary valves, a ruptured noncoronary sinus of Valsalva (SVA) into the RA, and an evident shunt. The patient underwent a percutaneous closure intervention under general anesthesia with CAG guidance. 
+
+- Ascending aorta pressure: 97 mm·Hg
+- Main pulmonary artery pressure: 34 mm·Hg
+- Ruptured noncoronary SVA diameter at rupture site: 7.8 mm
+- Closure Device: 12 mm Amplatzer duct occluder was successfully deployed, with no residual shunt observed post-procedure.
+
+**Postoperative Findings:**
+Postoperative echocardiography indicated the presence of the closure device with no shunt from the aorta to the cardiac chamber. LVEF was noted to be 58%, and LVFS was 31%. The reduction in left ventricular function post-procedure may be attributed to hyperdynamic status prior to the intervention.
+
+**Discharge Condition:**
+The patient demonstrated an uneventful recovery and was discharged on postoperative Day 12.
+
+**Follow-Up:**
+The patient is advised to follow up in the outpatient clinic for further evaluation and management.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 43 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Severe heart failure due to de novo dilated cardiomyopathy.
+
+**Clinical History:**
+The patient was diagnosed with severe heart failure 5 months prior to heart transplantation (HTx), characterized by a severely depressed left ventricular ejection fraction (LVEF) of 9% as assessed by cardiac MRI. The patient exhibited severe functional mitral regurgitation and did not respond adequately to medical therapy. Consequently, he was rapidly listed for HTx.
+
+**Interventions:**
+- **Left Ventricular Assist Device (LVAD):** A Heartmate 3 LVAD was implanted 4 weeks after admission as a bridge to transplantation.
+- **HLA Antibody Screening:** Initially negative (<1000 MFI) before LVAD placement, with a slight positive result for one non-donor-specific epitope (anti-Cw15 1500 MFI) three weeks post-LVAD.
+- **Heart Transplantation:** Performed 16 weeks after LVAD placement, with no detectable anti-HLA antibodies at the time of transplant.
+
+**Immunosuppression Protocol:**
+- **Induction:** Basiliximab (20 mg on days 0 and 4) and intravenous methylprednisolone (500 mg on day 0 to 125 mg on day 4).
+- **Maintenance:** Ciclosporin, mycophenolate, and oral prednisolone.
+
+**Post-Transplant Course:**
+At the 1-year follow-up, the patient was stable (NYHA Class II) with an LVEF of 61% on echocardiography, no circulating donor-specific antibodies (DSA), and no signs of rejection (0R/pAMR0) on endomyocardial biopsy (EMB). However, 32 days later, during a prednisolone taper, the patient experienced worsening dyspnea and was readmitted with severe allograft dysfunction (LVEF 17%) and suspected acute rejection.
+
+**Acute Rejection Management:**
+- Initial treatment included 500 mg methylprednisolone and thymoglobulin (1 mg/kg).
+- The patient deteriorated rapidly, requiring high-dose inotropic support due to cardiogenic shock.
+- EMB confirmed pAMR2 rejection with multiple de novo circulating anti-HLA class I and II DSA.
+
+**Therapeutic Interventions:**
+- Eculizumab (900 mg on days 1 and 8) was administered, achieving complete complement inhibition.
+- Continued treatment with methylprednisolone, thymoglobulin, IVIG (2 g/kg), and rituximab (375 mg/m²).
+- Hemodynamic improvement was observed, with LVEF progressively increasing to normal levels by day 85.
+
+**Prophylactic Measures:**
+The patient received prophylactic phenoxymethylpenicillin to prevent Neisseria meningitidis infection, along with valganciclovir and trimethoprim-sulfamethoxazole for Cytomegalovirus and Toxoplasma gondii reactivation during the first 3 months post-transplant.
+
+**Outcome:**
+The patient showed no significant infectious or oncologic complications following rejection therapy and was discharged in stable condition.
+
+**Follow-Up:**
+The patient is advised to continue regular follow-up appointments for monitoring of cardiac function and immunosuppression management.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

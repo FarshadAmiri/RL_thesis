@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 1 year and 11 months
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Coughing for 1 week
+
+**Medical History:**
+- Notable past medical history includes growth retardation and decreased activity. The patient experienced mild epistaxis 2-3 times previously, with a family history of similar occurrences in maternal relatives.
+
+**Physical Examination on Admission:**
+- Weight: 10.5 kg (Reference range: 8.8 kg – 12.7 kg)
+- Height: 76.0 cm (Reference range: 77 cm – 88 cm)
+- Body Mass Index (BMI): 18.18 kg/m² (Reference range: 13.8 – 19.0 kg/m²)
+- Temperature: 36.5°C
+- Pulse: 110 beats/min
+- Blood Pressure: 87/49 mmHg
+- Oxygen Saturation (SpO2): 96%
+- General: Clear mind, good response, ruddy lips
+- Respiratory: Mild inspiratory three concave sign, pharyngeal congestion, I degree tonsil enlargement, bilateral rough lung sounds with a small amount of rales
+- Cardiac: II/VI systolic murmur at left sternal margin (4-5 intercostals)
+- Abdominal: Soft abdomen, liver 3 cm below costal margin, spleen not palpable
+- Extremities: Warm, no clubbing of fingers or toes
+
+**Auxiliary Examinations:**
+- Blood Routine: 
+  - Total leukocyte count: 7.05 × 10⁹/L
+  - Neutrophil percentage: 29.3%
+  - Lymphocyte percentage: 59.4%
+  - Hemoglobin: 93 g/L
+  - Platelet count: 152 × 10⁹/L
+  - hs-CRP: < 1.0 mg/L
+- NT-proBNP: 2664.7 pg/ml (Reference range: 0-300 pg/ml)
+- Urine, feces, biochemical examinations, hematuria screening, thyroid function, and autoantibodies: No abnormalities
+- Electrocardiogram: Enlarged right atrium and ventricle, ST-T changes
+- Cardiac Ultrasound: Significant right ventricular enlargement, smaller left ventricle, non-compaction with a ratio of 5.89:1, moderate-severe tricuspid regurgitation
+- Computed Tomography Angiography (CTA): Right atrium and ventricle enlargement, smaller left ventricle, right ventricular non-compaction, widened pulmonary artery, small pericardial effusion, extensive patchy lung shadows
+
+**Diagnosis:**
+1. Isolated Right Ventricular Non-Compaction (iRVNC)
+2. Pulmonary Hypertension
+3. Pneumonia
+
+**Treatment and Progress:**
+- Treatment initiated with piperacillin sulbactam, furosemide, spironolactone, digoxin, metoprolol, and aspirin.
+- After 10 days, pneumonia resolved and cardiac function improved.
+- Genetic testing revealed ACVRL1 gene mutation (c.1450C>T:p.R484W), inherited from the mother, confirmed by first-generation sequencing. Maternal cardiac ultrasound showed left ventricular apex non-compaction.
+
+**Follow-Up:**
+- The patient was re-admitted two months and five months post-discharge for pneumonia, worsening pulmonary hypertension, and heart failure.
+- The patient ultimately succumbed to heart failure six months after the initial discharge. Parents declined autopsy.
+
+**Recommendations:**
+- Continued monitoring for pulmonary hypertension and cardiac function.
+- Genetic counseling for family regarding ACVRL1 mutation implications.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

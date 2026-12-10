@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 86 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Acute Decompensated Heart Failure (ADHF) with preserved ejection fraction due to obstructive Hypertrophic Cardiomyopathy (HCM) and severe Aortic Stenosis (AS).
+
+**History of Present Illness:**
+The patient was transferred to our facility with complaints of persistent dyspnea, classified as New York Heart Association (NYHA) class IV. She has a history of chronic heart failure (HF) managed with multiple medications, including torasemide, spironolactone, metoprolol, losartan, and disopyramide.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 98/74 mmHg
+- Heart Rate: 54 beats/min
+
+**Diagnostic Studies:**
+- **Echocardiography:** 
+  - Left Ventricular (LV) Ejection Fraction: 68%
+  - LV Hypertrophy: Maximum wall thickness of 20 mm
+  - Peak LV Outflow Tract (LVOT) Gradient: 144 mmHg at rest
+  - Moderate to severe mitral regurgitation
+  - Severe Aortic Stenosis: Peak aortic valve velocity of 5.7 m/s; mean gradient of 48 mmHg
+- **Chest Radiograph:** Moderate pulmonary congestion and bilateral pleural effusions.
+- **Laboratory Tests:**
+  - Blood Urea Nitrogen: 33.2 mg/dl
+  - Serum Creatinine: 0.60 mg/dl
+  - Serum Sodium: 142 mEq/l
+  - Serum Potassium: 4.2 mEq/l
+  - B-type Natriuretic Peptide (BNP): 5857 pg/ml
+- **Oxygen Saturation:** Below 90% on room air.
+
+**Treatment Course:**
+Due to the patient's advanced age and insufficient motivation, she was not considered a candidate for surgical interventions. The treatment plan included:
+- Intravenous furosemide (40 mg/day) initiated on day 1.
+- Low-dose tolvaptan (7.5 mg/day) added on day 4 to maintain serum sodium levels.
+
+Over the first four days, urine output was maintained at 1000 to 1200 ml/day, but there was minimal improvement in orthopnea and oxygen saturation. Dose adjustments were made:
+- Increased tolvaptan to 15.0 mg/day.
+- Increased furosemide bolus infusion to 80 mg/day.
+
+Despite these adjustments, there was no significant improvement by hospital day 19, and urine output began to decline. However, after increasing spironolactone from 50 to 100 mg/day, urine output exceeded 1500 ml/day, and dyspnea improved from NYHA class IV to class III. 
+
+**Follow-Up Imaging:**
+Chest radiographs on hospital day 25 showed minimal pulmonary congestion and residual pleural effusion.
+
+**Discharge Medications:**
+The patient was discharged on the same medication regimen, which included:
+- Torasemide
+- Spironolactone
+- Metoprolol
+- Losartan
+- Disopyramide
+- Tolvaptan
+
+**Follow-Up:**
+The patient has been followed up at our outpatient department for 18 months post-discharge, with stable serum electrolytes and no readmissions for heart failure exacerbation.
+
+**Conclusion:**
+The patient demonstrated significant clinical improvement during hospitalization and has maintained stability in her condition post-discharge.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

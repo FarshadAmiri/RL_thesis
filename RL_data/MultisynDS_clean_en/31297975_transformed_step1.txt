@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was transferred to our institute for the management of refractory heart failure following percutaneous coronary intervention for acute myocardial infarction.
+
+**Clinical Findings:**
+- **Echocardiography:** Severe aortic regurgitation, dilatation of the sinus of Valsalva, left ventricular ejection fraction (LVEF) of 32%, and severe hypokinesis of the anteroseptal and apical walls.
+- **CT Angiography:** Aortic root dilatation, dilated and stenotic changes in both common carotid arteries and their branches, with delayed enhancement of the thickened vascular wall, consistent with active Takayasu arteritis (TA).
+- **Laboratory Results:** Elevated C-reactive protein (CRP) at 11.2 mg/dL and NT-proBNP level at 14,662 pg/mL upon admission.
+
+**Interventions:**
+Due to worsening heart failure despite intensive medical therapy, the patient underwent a Bentall procedure on Day 3 of admission. Histological analysis of resected aortic tissues revealed massive lymphocytic and giant cell infiltration, indicative of TA.
+
+**Postoperative Course:**
+- **One Week Post-Surgery:** 
+  - Body Mass Index (BMI): 14.8 kg/m²
+  - Appendicular Skeletal Muscle Mass Index (ASMI): 3.43 kg/m², indicating sarcopenia.
+  - Echocardiography showed LVEF of 17.9% and left ventricular end-diastolic volume (LVEDV) of 207 mL under continuous milrinone infusion.
+  - 18F-FDG PET showed strong uptake at the left main coronary artery.
+  - Elevated CRP (10.1 mg/dL) and high serum pentraxin-3 (PTX3) level (7.2 ng/mL).
+
+**Treatment Plan:**
+- Initiated treatment with 30 mg of prednisolone daily alongside standard heart failure therapy.
+- CRP levels gradually decreased over 2 weeks but rose again 18 days after starting prednisolone.
+- Following a short course of methotrexate, tocilizumab (TCZ) was added to the regimen. The administration frequency of TCZ was adjusted from every 14 days to every 7 days due to CRP re-elevation.
+
+**Follow-Up and Outcomes:**
+- Four weeks post-treatment, CRP and PTX3 levels normalized, and 18F-FDG uptake at the left main coronary artery was undetected.
+- Follow-up examinations indicated reverse left ventricular remodeling (LVEF: 35.1%, LVEDV: 110 mL), a reduction in NT-proBNP levels, and an increase in ASMI (4.09 kg/m²).
+- Prednisolone was reduced to 25 mg/day due to favorable responses to TCZ.
+- The patient was transferred to an affiliated hospital for rehabilitation.
+
+**Long-Term Follow-Up:**
+Six months post-discharge, further improvement in left ventricular function was noted (LVEF: 45.0%, LVEDV: 101 mL).
+
+**Recommendations:**
+Continued monitoring of cardiac function and inflammatory markers, along with rehabilitation to support recovery and improve overall health status.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

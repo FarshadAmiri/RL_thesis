@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 6 months
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Details:**
+The patient was admitted to the emergency department with severe respiratory distress and fever. He has a history of short bowel syndrome due to multiple intestinal resections during the neonatal period. He was receiving domiciliary parenteral nutrition through a central tunneled line and was on low-molecular-weight heparin for antithrombotic prophylaxis due to previous thrombotic events.
+
+**Clinical Presentation:**
+Upon presentation, the patient exhibited irritability, tachypnea (80 bpm), cyanosis (SpO2 81%), tachycardia (170 bpm), hypotension (59/32 mmHg), poor perfusion, weak peripheral pulses, and hepatomegaly (3 cm). He had a 2-week history of nasal congestion and cough. Two nasopharyngeal swabs for SARS-CoV-2 testing were negative.
+
+**Laboratory and Imaging Findings:**
+- **Laboratory Results:**
+  - Hemoglobin: 7 g/dL
+  - Hematocrit: 24%
+  - Leukocytes: 30.2 × 10^3/µL
+  - Platelets: 98 × 10^3/µL
+  - Ferritin: 7634 ng/mL
+  - C-reactive protein: 86 mg/L
+  - Procalcitonin: 3.46 ng/L
+  - D-Dimer: 4200 ng/mL
+  - Prothrombin activity: 63%
+  - Fibrinogen: 179 mg/dL
+  - Troponin I: 90 ng/L
+  - NT-proBNP: 26,000 pg/mL
+  - Interleukin-6: 198 pg/mL
+  - Arterial blood gas: pH 7.10, pCO2 62 cmH2O, HCO3 17 mmol/L
+
+- **Imaging Studies:**
+  - Lung ultrasound showed irregular pleural line and bilateral patchy consolidations.
+  - Abdominal ultrasound was unremarkable.
+  - ECG revealed sinus tachycardia, right axis deviation, and right ventricular hypertrophy.
+  - Echocardiography indicated severely dilated right chambers and severe right ventricular dysfunction.
+  - Thoracic angioCT-scan ruled out pulmonary thromboembolism but showed ground-glass opacities.
+
+**Treatment Course:**
+The patient was transferred to the pediatric ICU, where mechanical ventilation was initiated. Inotropic support with milrinone and norepinephrine was started, along with broad-spectrum antibiotics. Due to high suspicion of SARS-CoV-2 infection, treatment with tocilizumab, azithromycin, hydroxychloroquine, and methylprednisolone was initiated. Significant clinical improvement was observed within hours, leading to a reduction in respiratory and hemodynamic support.
+
+Follow-up echocardiography showed normal biventricular function and pulmonary artery pressures. The patient remained afebrile, and cardiac and inflammatory biomarkers normalized. Inotropic support and tocilizumab were discontinued after a total of three doses.
+
+**Discharge Condition:**
+The patient was extubated on day 4 and transferred to the pediatric ward on day 7. SARS-CoV-2 was confirmed by the detection of anti-SARS-CoV-2 IgG on day 21 of illness. The final diagnosis was cardiogenic shock secondary to severe pulmonary hypertension and new onset right ventricular failure associated with COVID-19.
+
+**Follow-Up:**
+The patient is advised to follow up with a pediatric cardiologist and a gastroenterologist for ongoing management of his underlying conditions.
+
+**Medications at Discharge:**
+- [List any medications prescribed at discharge]
+
+**Instructions:**
+- [Provide any specific discharge instructions for the caregivers]
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

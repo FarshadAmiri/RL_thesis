@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted with dyspnoea, chest pain, and fever (38°C) that developed a few days prior to admission.
+
+**Clinical Findings:**
+- **Vital Signs:** Heart rate of 105 beats per minute.
+- **Laboratory Results:**
+  - Elevated white blood cell count: 17,000 10^3/μL
+  - Increased Troponin T: Max = 0.365 μg/L (Normal Value < 0.014)
+  
+**Imaging Studies:**
+- **Electrocardiography:** Sinus rhythm with ST elevation in leads V2–V5.
+- **Echocardiography:** Normal left ventricular (LV) dimensions with:
+  - Akinesia of the apex and middle antero-lateral LV wall.
+  - Hypokinesia of remaining LV segments (LVEF = 40%).
+  - Mild pericardial effusion.
+- **Coronary Angiography:** Normal findings.
+- **Cardiac Magnetic Resonance Imaging:** 
+  - Moderate LV hypokinesia with a micro-aneurysm in the basal inferior wall.
+  - Late gadolinium enhancement showed multiple patchy nodular foci of fibrosis.
+  - Diffuse oedematous imbibition of LV myocardium indicated by hyper-intensity on edema-weighted sequences (T2-weighted short-tau inversion recovery) with increased T2 mapping value (59 ± 11 ms; Normal Value < 50 ms).
+
+**Procedures:**
+- **Ventricular Angiography and LV Endomyocardial Biopsy:** 
+  - Normal coronary network.
+  - Multiple LV micro-aneurysms noted in posterior, inferior, and apical walls.
+  
+**Histopathology:**
+- Endomyocardial biopsy revealed focal myocarditis with necrotizing vasculitis of intramural vessels.
+- Real-time polymerase chain reaction analysis indicated a high genomic load for Epstein-Barr Virus (EBV) at 7.3 × 10^4 copies/mL, significantly higher than the circulating virus load (1.9 × 10^3 copies/mL).
+- Immunohistochemistry for EBV latent membrane protein 1 showed strong positivity in cardiomyocytes and inflamed vessels.
+
+**Treatment:**
+The patient received supportive therapy, including:
+- Angiotensin-converting enzyme inhibitors
+- Diuretics
+
+**Follow-Up:**
+At the one-month follow-up, the patient demonstrated improvement in LV dimensions and function.
+
+**Discharge Condition:**
+The patient is stable and has been discharged with instructions for follow-up care and monitoring.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Schedule follow-up appointments for ongoing assessment of cardiac function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Physician Title]  
+[Date]

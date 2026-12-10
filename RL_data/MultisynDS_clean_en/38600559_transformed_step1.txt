@@ -1,0 +1,82 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 54 years
+- Gender: Female
+- Nationality: Sri Lankan
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician Name]
+- Diagnosis: Dilated cardiomyopathy with heart failure with reduced ejection fraction (HFrEF)
+
+**Medical History:**
+- Long-standing type 2 diabetes mellitus
+- Bronchial asthma
+- Hypothyroidism
+
+**Medications on Admission:**
+- Metformin
+- Thyroxin
+- Inhaled corticosteroids
+
+**Presenting Complaints:**
+The patient was admitted with a sudden worsening of shortness of breath over three days. She reported no history of worsening angina, fever, cough, or wheezing.
+
+**Clinical Findings:**
+- Dyspnea with orthopnea
+- Bilateral ankle edema up to mid calves
+- Pulse rate: 100 bpm
+- Blood pressure: 100/70 mmHg
+- Cardiac apex located at the 6th intercostal space lateral to the mid-clavicular line
+- Bilateral lung crepitations extending to the upper zones without bronchoconstriction or consolidation
+
+**Laboratory and Diagnostic Results:**
+- Hemoglobin: 13.6 g/dL (normal)
+- Serum creatinine: 1.2 mg/dL (normal)
+- Serum albumin: 4.2 g/dL (normal)
+- Thyroid-stimulating hormone (TSH): 3.5 mIU/L (normal)
+- ECG: Sinus tachycardia, no ischemic changes
+- Troponin I: Negative on two tests
+- Brain natriuretic peptide (BNP): 1200 pg/mL (elevated)
+- Echocardiogram: Severely impaired left ventricular systolic function (ejection fraction 30%), dilated heart chambers, functional grade II mitral and tricuspid regurgitation
+
+**Diagnosis:**
+Clinical diagnosis of dilated cardiomyopathy with HFrEF.
+
+**Treatment During Hospitalization:**
+- Oxygen support via CPAP
+- Intravenous frusemide (bolus followed by infusion)
+- Initiation of aspirin, atorvastatin, enalapril, and spironolactone
+
+**Further Evaluation:**
+- No family history of cardiac illness
+- No history of alcohol or illicit drug use
+- Coronary angiogram revealed only minor coronary artery disease
+- Detected low serum ionized calcium (2.0 mg/dL) and low intact parathyroid hormone (PTH) (2 pg/mL)
+- Low serum 17 OH cholecalciferol (10 ng/mL)
+- Non-contrast CT of the brain showed basal ganglia calcifications, indicating primary hypoparathyroidism
+
+**Treatment Plan:**
+- High-dose calcium and vitamin D therapy in collaboration with the endocrinology team
+- Weekly monitoring of calcium and vitamin D levels initially, transitioning to biweekly and monthly assessments
+- Continued management of HFrEF with enalapril, bisoprolol, and spironolactone
+- Patient unable to afford SGLT2 inhibitor therapy
+
+**Follow-Up and Prognosis:**
+- Symptoms and echocardiogram improvement assessed at 2-week intervals, then monthly
+- Significant clinical improvement noted; cardiac function normalized with an ejection fraction of 55% after 3 months
+- Ongoing calcium supplementation with monthly monitoring of calcium levels
+- Annual assessment of cardiac function or sooner if symptoms arise
+
+**Discharge Instructions:**
+- Continue prescribed medications
+- Regular follow-up appointments for monitoring calcium levels and cardiac function
+- Report any new symptoms such as shortness of breath, chest pain, or palpitations immediately
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

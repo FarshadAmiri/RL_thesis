@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 56 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis on Admission:** Worsening dyspnea secondary to urinothorax and renal abscess.
+
+**Medical History:**
+- Idiopathic dilated cardiomyopathy
+- Xanthogranulomatous pyelonephritis (left nephrostomy performed 8 months prior)
+
+**Clinical Presentation:**
+The patient presented with worsening dyspnea over a four-day period. Upon admission, she exhibited hypotension, prompting the initiation of a sepsis protocol.
+
+**Investigations:**
+- **Chest X-ray:** Revealed left pleural effusion and cardiomegaly.
+- **Chest HRCT:** Demonstrated an atrophic left kidney with multiple hypoattenuating areas containing gas bubbles (collections) associated with calculi in the renal pelvis. Notably, one collection was in close proximity to the perirenal space adjacent to the diaphragmatic pillar.
+- **Thoracentesis:** A diagnostic procedure yielded a yellow exudate with low pH and glucose levels, elevated lactate dehydrogenase, and creatinine levels.
+
+**Diagnosis:**
+- Urinothorax
+- Renal abscess
+
+**Treatment:**
+The patient was started on appropriate antibiotic therapy. Due to the severity of her condition, she underwent a total nephrectomy.
+
+**Discharge Condition:**
+The patient was stabilized and discharged in a satisfactory condition, with instructions for follow-up care and monitoring.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and a nephrologist for ongoing management of her renal health and cardiomyopathy.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

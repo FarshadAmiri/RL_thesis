@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 62 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with palpitations and bilateral lower leg edema.
+
+**History of Present Illness:**
+The patient reported experiencing palpitations on exertion for the past year. A medical check-up revealed cardiomegaly and premature ventricular contractions, leading to a diagnosis of hypothyroidism for which she was started on levothyroxine (50 mg/day).
+
+**Family History:**
+Unremarkable.
+
+**Initial Examination:**
+- **Blood Pressure:** 122/72 mm Hg
+- **Heart Rate:** 78 beats/min, regular
+- **Lung Examination:** No abnormal sounds; no III or IV heart sounds
+- **Lower Extremities:** Bilateral pitting edema
+
+**Investigations:**
+- **Chest Radiograph:** Cardiomegaly (CTR 61.5%)
+- **ECG:** Sinus rhythm, HR 63 beats/min, first-degree AV block, low voltage on limb leads, pseudo-MI pattern
+- **Transthoracic Echocardiography (TTE):** 
+  - Left ventricular hypertrophy (IVS thickness: 14 mm; LVPW thickness: 14 mm)
+  - Left ventricular systolic (LVEF: 39%) and diastolic dysfunction
+  - Left atrial dilatation (LAD: 49 mm)
+- **Scintigraphy (99mTc-MIBI and 123I-BMIPP):** Slight decrease in left ventricular wall motion, no ischemia
+- **Holter Monitoring:** 118,987 total beats/day, 5,951 ventricular arrhythmias/day, including 18 episodes of non-sustained ventricular tachycardia
+- **Signal-Averaged ECG (SAECG):** No late potentials; fragmented high-frequency component, diminished total high-frequency component
+- **Laboratory Tests:** 
+  - Total protein: 8.5 g/dL
+  - IgG: 2,952 mg/dL (high)
+  - IgA: 43 mg/dL (low)
+  - IgM: 32 mg/dL (low)
+  - BNP: 324 pg/mL (elevated)
+  - Troponin T: 0.11 ng/mL
+- **Bone Marrow Analysis:** Normocellular with 23% plasma cells, predominantly IgGλ-type M-protein
+- **Endomyocardial Biopsy:** Confirmed amyloid deposits, prominent fibrosis, consistent with AL cardiac amyloidosis.
+
+**Treatment:**
+- Initiated on melphalan-prednisolone for AL amyloidosis.
+- Non-sustained ventricular tachycardia treated with sotalol.
+- Diuretics (furosemide and spironolactone) administered for heart failure.
+
+**Follow-Up and Progress:**
+- At 2 years and 4 months: Atrial tachycardia with 2:1 to 4:1 conduction; heart rate stable, no worsening heart failure.
+- At 4 years and 8 months: Incomplete right bundle branch block (RBBB) noted; persistent atrial tachycardia.
+- At 6 years and 8 months: Persistent 2:1 atrial tachycardia, worsened intraventricular conduction; negative P wave in II, III, and aVf leads.
+- At 7 years post-diagnosis: Hospitalized for pneumonia and heart failure; ECG showed wide QRS atrial tachycardia. Despite treatment, the patient's condition deteriorated, leading to atrial standstill and cardiac arrest. 
+
+**Outcome:**
+The patient succumbed to her condition. The family declined an autopsy.
+
+**Recommendations:**
+- Continued monitoring and management of cardiac conditions in similar cases.
+- Consideration of advanced therapeutic options for patients with AL cardiac amyloidosis.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

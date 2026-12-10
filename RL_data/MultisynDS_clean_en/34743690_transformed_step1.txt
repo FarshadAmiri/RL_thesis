@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 33 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with flu-like symptoms and febrile temperatures reaching up to 39 °C.
+
+**Medical History:**
+- Pre-existing bronchial asthma
+- No significant past medical history
+
+**Hospital Course:**
+The patient was admitted to the emergency department with flu-like symptoms. A nasal swab confirmed type-A influenza, while tests for SARS-CoV-2 were negative. Oseltamivir treatment was initiated promptly. However, the patient's respiratory condition deteriorated, necessitating admission to the intensive care unit (ICU) due to worsening respiratory insufficiency.
+
+Despite non-invasive ventilation, the patient's condition worsened, leading to endotracheal intubation. A CT scan of the lungs revealed swollen bronchioles but no signs of acute respiratory distress syndrome (ARDS). Reversible causes such as tension pneumothorax, cardiac tamponade, and pulmonary embolism were ruled out. A CT scan of the brain showed mild cerebral edema, prompting further investigation due to transient anisocoria.
+
+Given the patient's reduced pulmonary compliance and persistent hypercapnia, veno-venous ECMO (vv-ECMO) was initiated for presumed refractory status asthmaticus. Following ECMO implantation, the patient experienced episodes of atrial fibrillation, which required electrical cardioversion and amiodarone treatment. Transoesophageal echocardiography indicated hyperdynamic ventricular contractility with preserved left ventricular ejection fraction (LVEF), consistent with a sepsis-like state.
+
+Despite a decline in hypercapnia during ECMO therapy, anisocoria and hypotension persisted, leading to additional imaging that ruled out complications. The patient was transferred to our university hospital for advanced care, receiving empiric treatment for suspected septic shock and community-acquired pneumonia.
+
+Further imaging revealed an extended dissection of the right vertebral artery, and somatosensory evoked potentials indicated significant brainstem damage. Transthoracic echocardiography showed severe global hypokinesia and LVEF of 19%, indicating severe cardiogenic shock. After excluding coronary artery stenoses, an Impella CP was implanted to support left ventricular function.
+
+The patient required escalating doses of norepinephrine and epinephrine, leading to the expansion of support to veno-venous-arterial ECMO (vva-ECMELLA). Post-ECMELLA echocardiography confirmed severe LVEF depression and pericardial effusion without signs of tamponade. The patient's hemodynamic status improved under ECMELLA, allowing for a reduction in catecholamine infusions.
+
+Complications included severe bleeding from puncture sites, necessitating vascular surgical intervention, which improved the bleeding situation. Throughout her stay, the patient received significant blood product transfusions.
+
+Despite a severe orbital compartment syndrome resulting from anticoagulation-related retrobulbar hematoma, the patient underwent lateral canthotomy and orbital decompression, although right-sided amaurosis persisted.
+
+Over the course of treatment, the patient's cardiac function gradually improved, with LVEF reaching approximately 40% two days post-ECMELLA initiation. The arterial cannula was removed after successful weaning from ECMO, followed by the removal of the Impella CP. A tracheotomy facilitated respiratory weaning, and the patient was successfully decannulated nine days later.
+
+**Discharge Condition:**
+The patient was discharged in a neurologically intact state, with echocardiography showing restored left ventricular function. NT-proBNP levels decreased significantly from a peak of 4791 pg/ml to 601 pg/ml prior to discharge.
+
+**Follow-Up:**
+The patient is to continue rehabilitation and follow-up care as needed.
+
+**Gratitude:**
+The patient expressed profound gratitude for the care received and the opportunity to reunite with her young children and husband.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

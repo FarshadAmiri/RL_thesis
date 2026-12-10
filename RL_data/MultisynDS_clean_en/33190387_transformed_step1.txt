@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 18 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Suspected fulminant myocarditis with acute respiratory failure.
+
+**Clinical Summary:**
+The patient, a previously healthy 18-year-old woman, was admitted to the emergency department with complaints of nausea and vomiting that began the day prior to admission. Upon arrival, she exhibited signs of impending shock, including a body temperature of 32°C, blood pressure of 85/50 mmHg, cold extremities, and confusion. 
+
+**Investigations:**
+- **Electrocardiogram:** Sinus tachycardia at 140 bpm, subtle diffuse ST segment elevation, and PR segment depression.
+- **Arterial Blood Gas Analysis:** Severe metabolic acidosis with serum lactate levels at 11 mmol/L.
+- **Laboratory Tests:** Marked leukocytosis, neutrophilia, elevated C-reactive protein (29 mg/L), and elevated cardiac markers (CK 1400 U/L, CK-MB 92 U/L, high-sensitivity troponin T 1650 pg/mL).
+- **Renal Function:** Serum creatinine elevated at 1.9 mg/dL and mild hyperkalemia indicating acute kidney injury.
+- **Transthoracic Echocardiogram (TTE):** Left ventricular wall thickening, speckled myocardial appearance, mild inferior pericardial effusion, and severe bi-ventricular dysfunction (LVEF 10%).
+- **Chest X-ray:** Unremarkable.
+- **Coronary Angiogram:** Normal coronary arteries; ventriculography confirmed poor LV contractility.
+- **Endovascular Myocardial Biopsies:** Low density of inflammatory cells without myocyte degeneration or necrosis.
+- **SARS-CoV-2 Testing:** Positive nucleic acid in nasopharyngeal swab; transmission electron microscopy showed suspected coronavirus particles in myocardial tissue.
+
+**Treatment:**
+The patient was treated empirically with hydroxychloroquine, high doses of methylprednisolone, intravenous immunoglobulin, and antibiotics. Due to the progression of her condition, she required mechanical ventilation and was placed on venoarterial ECMO (VA-ECMO) shortly after admission. An intra-aortic balloon pump (IABP) was also inserted. 
+
+During her ICU stay, she experienced complications including pulmonary edema, acute respiratory distress syndrome, significant pleural effusion requiring drainage, severe coagulopathy, and severe rhabdomyolysis. 
+
+After 12 days of mechanical circulatory support, TTE showed gradual improvement in cardiac contractility. The patient was weaned from ECMO and IABP by Day 17. 
+
+**Follow-Up:**
+Prior to discharge, a cardiac magnetic resonance imaging revealed a non-dilated left ventricle with moderate global hypokinesia and an LVEF close to 40%. Although the patient maintained stable oxygen saturation (95-97% on room air), chest CT showed persistent bilateral infiltrates. 
+
+**Discharge Medications:**
+- Evidence-based heart failure medical therapy initiated.
+
+**Follow-Up Appointment:**
+The patient is advised to follow up in the cardiology clinic in [insert time frame] for ongoing management and monitoring of cardiac function.
+
+**Conclusion:**
+The patient demonstrated significant improvement during her ICU stay and is stable for discharge. She will continue to require close monitoring and follow-up care.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 54 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Medical History:**
+- End-stage renal disease of unknown etiology, renal transplantation 20 years ago
+- Complications: Transplant glomerulopathy, chronic kidney disease stage III
+- Baseline serum creatinine: 1.9 mg/dL
+- Insulin-dependent diabetes mellitus
+- Hypertension (on losartan 50 mg twice daily)
+
+**Presenting Complaint:**
+The patient presented with insidious onset of symptoms including fever (max 40°C), chills, malaise, nausea, vomiting, diarrhea, dry cough, and dyspnea. 
+
+**Clinical Course:**
+- Initial evaluation at a walk-in clinic: Influenza testing and chest X-ray negative.
+- Presented to the emergency department after 3 days of persistent symptoms and fever.
+- On admission: 
+  - Temperature: 38.9°C
+  - Heart rate and blood pressure: Normal
+  - Oxygen saturation: 93% on ambient air
+  - Exam findings: Mild tachypnea, increased work of breathing, clear lung auscultation.
+- Laboratory studies indicated acute-on-chronic kidney injury with normal white blood cell count. 
+- Chest X-ray showed subtle consolidation in the left mid-lung.
+- Nasopharyngeal swab RT-PCR confirmed SARS-CoV-2 RNA; other respiratory virus tests were negative. Blood and urine cultures were negative.
+
+**Management:**
+- Mycophenolate mofetil was held to improve immune function; tacrolimus dose was reduced due to renal function decline (tacrolimus level: 2.8 ng/mL).
+- Prednisone 10 mg daily was added on hospital day 8.
+- Losartan was held due to acute kidney injury attributed to volume depletion.
+- Empiric treatment with ceftriaxone and azithromycin for community-acquired pneumonia was initiated.
+- Symptoms peaked on hospital day 5; oxygen saturation dropped to 88% on 2 L/min nasal cannula, requiring up to 4 L/min.
+- Repeat chest X-ray showed bilateral patchy consolidations.
+- Initiated chloroquine 500 mg twice daily, later switched to hydroxychloroquine (400 mg twice on day 1, then 200 mg twice daily for 4 days) based on emerging efficacy data.
+- By hospital day 12, the patient achieved normal oxygenation on ambient air.
+
+**Discharge Instructions:**
+- Discharged home on hospital day 13.
+- Instructed to self-quarantine until 72 hours after resolution of all symptoms and clearance by the transplant physician.
+- Continued medications: Tacrolimus and prednisone.
+- Mycophenolate mofetil and losartan were not restarted at discharge.
+- Repeat qualitative nasopharyngeal RT-PCR for SARS-CoV-2 was positive on discharge day (16 days post-symptom onset) but negative on days 22 and 39.
+
+**Follow-Up:**
+- Follow-up appointment with transplant physician as per standard protocol.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

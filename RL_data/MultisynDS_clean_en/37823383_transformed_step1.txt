@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Male
+
+**Diagnosis:**
+- Non-ischaemic dilated cardiomyopathy
+
+**Procedure:**
+- HeartMate 3 LVAD implant as a bridge-to-transplant candidacy
+
+**Clinical History:**
+The patient was evaluated for heart transplantation due to a high transpulmonary pressure gradient. Three and a half years post-LVAD implantation, he was found to have a renal mass following the excision of a superficial spreading malignant melanoma, leading to suspension from the transplant list. During the investigation of the renal mass, he experienced persistent LVAD low-flow alarms and episodes of loss of consciousness. A CT scan revealed partial occlusion of the LVAD outflow graft, likely due to external compression from bio-debris.
+
+**Surgical Intervention:**
+A multidisciplinary team consensus led to the decision for surgical decompression of the LVAD outflow graft. The procedure involved:
+
+1. **Incision:** 
+   - An oblique incision was made in the subxiphoid area, extending towards the left costal margin. Dissection was performed to expose the outflow tract.
+
+2. **Removal of Bio-Debris:** 
+   - The bend relief was located, and dissection was continued to expose the outflow tract. Plastic rings on the bend relief were divided and removed. Bio-debris was scooped out, and a waste sucker was utilized to clear debris both proximal and distal to the incision. LVAD flow gradually increased to expected levels during this process.
+
+3. **Closure:** 
+   - Hemostasis was achieved, and the rectus abdominis, subcutaneous tissue, and skin were closed in layers. A Redivac drain was inserted. The patient's anticoagulation regimen was not reversed preoperatively due to the low-flow state of the LVAD.
+
+**Postoperative Outcome:**
+The patient had a smooth recovery and was discharged home after one week. A postoperative CT scan indicated near-complete restoration of the LVAD outflow graft diameter, with a small residual intra-graft fibrin clot that was managed conservatively as it did not compromise hemodynamics.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology team for ongoing management of his LVAD and monitoring for any potential complications. 
+
+**Discharge Date:** [Insert Date]  
+**Physician:** [Physician Name]  
+**Signature:** ____________________  
+**Date:** ____________________

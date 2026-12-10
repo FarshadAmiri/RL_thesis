@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** Mrs. O.K.O.
+- **Age:** 34 years
+- **Gender:** Female
+- **Ethnicity:** Nigerian
+- **Occupation:** Typist
+- **Residence:** Awka
+- **Religion:** Pentecostal Christian
+- **Education:** Completed Senior Secondary Certificate Examination
+- **Obstetric History:** Para 3, 1 living child, history of 2 previous pregnancies complicated by preeclampsia.
+
+**Chief Complaints:**
+Mrs. O.K.O. presented with:
+- Progressive shortness of breath on exertion for 3 months
+- Bilateral leg swelling for 10 weeks
+- Orthopnea for 1 month
+These symptoms significantly affected her daily activities, including breastfeeding and ambulating short distances.
+
+**Medical History:**
+- **Hypertension:** Diagnosed 3 years ago during pregnancy; adheres to Amlodipine 10 mg daily.
+- **Preeclampsia:** History in 2 previous pregnancies; last delivery was 4 months prior.
+- **Diabetes:** Not known.
+- **Allergies:** No known drug allergies.
+
+**Family History:**
+- Third of 7 siblings in a monogamous family.
+- Father and elder sister died from unknown illnesses.
+- No family history of diabetes, hypertension, sickle cell disease, asthma, or epilepsy.
+
+**Psychosocial History:**
+- Married with 1 living child (daughter).
+- Sedentary lifestyle; no tobacco or alcohol use.
+- Stopped breastfeeding due to worsening symptoms.
+
+**Relevant Past Interventions:**
+- Managed for preeclampsia in previous pregnancies, leading to intrauterine fetal demise at 34 weeks and fetal distress at 36 weeks, necessitating an emergency cesarean section.
+
+**Current Presentation:**
+Symptoms included progressive shortness of breath, bilateral leg swelling, orthopnea, paroxysmal nocturnal dyspnea, and a dry cough evolving into thick, frothy sputum. Associated symptoms included early satiety, easy fatigability, and nocturia. Symptoms worsened despite herbal medication use, prompting her to seek expert care.
+
+**Diagnostic Assessment:**
+- **Physical Examination:** Cardiovascular and respiratory assessments indicated signs of heart failure.
+- **Laboratory Testing:** Anemia (PCV: 27%), mild elevation in creatinine (1.1 mg/dL), and proteinuria.
+- **Imaging:** Chest X-ray showed cardiomegaly and bilateral pleural effusion; echocardiography indicated reduced left ventricular ejection fraction (35%).
+- **Diagnosis:** Decompensated heart failure likely secondary to peripartum cardiomyopathy (PPCM).
+
+**Therapeutic Intervention:**
+1. **Pharmacologic:**
+   - Diuretics: IV furosemide transitioned to oral torsemide.
+   - ARNI: Sacubitril/valsartan initiated.
+   - Digoxin added for myocardial contractility.
+   - Anticoagulation and statin therapy initiated.
+
+2. **Preventive and Self-care:**
+   - Dietary modifications and daily weight monitoring for fluid retention.
+
+**Outcomes:**
+- Significant improvement in symptoms, with transition from NYHA class III to class II.
+- Clinician-assessed outcomes showed reduced cough, leg swelling, and improved vital signs.
+- Patient-reported outcomes indicated marked improvement in breathlessness and overall satisfaction with treatment.
+
+**Follow-up and Recommendations:**
+- Regular follow-up is essential to monitor long-term efficacy and compliance with the prescribed regimen.
+- Continue medication as prescribed and adhere to dietary recommendations.
+
+**Discharge Condition:**
+Mrs. O.K.O. is stable and has shown marked improvement in her symptoms. She is discharged with a comprehensive medication regimen and follow-up appointments scheduled.
+
+**Date of Discharge:** [Insert Date]  
+**Attending Physician:** [Insert Physician's Name]  
+**Signature:** [Insert Signature]

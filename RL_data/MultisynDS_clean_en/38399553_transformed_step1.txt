@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 55 years
+- **Gender:** [Gender]
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Diagnosis:**
+1. Inoperable congenital heart disease (aortopulmonary window) with Eisenmenger syndrome
+2. Pulmonary hypertension (PH)
+3. Myocardial infarction (MI) without ST elevation
+4. Congestive heart failure (NYHA class III)
+5. Grade 2 arterial hypertension
+6. Hyperuricemia
+7. History of brain abscess with persistent left limb weakness and pulmonary embolism (PE)
+
+**Clinical History:**
+The patient has been under the care of the pulmonary hypertension center since 2015, receiving treatment with PDE-5 inhibitors. The patient was diagnosed with a congenital heart defect at age 10, with surgical intervention contraindicated due to severe pulmonary arterial hypertension (PAH) and associated hemodynamic parameters.
+
+In 2015, the patient underwent surgery for a brain abscess and subsequently developed left limb weakness and difficulty walking. A diagnosis of venous thrombosis with PE was made, leading to anticoagulant therapy.
+
+**Recent Clinical Course:**
+During a recent visit to the PH center, the patient reported increased dyspnea with minimal exertion, worsening over the past two weeks. Physical examination revealed a heart rate of 70 bpm, blood pressure of 146/79 mmHg, cyanosis, and decreased oxygen saturation (SpO2 88%). Investigations included ECG, laboratory tests, chest X-ray, and echocardiography, which indicated signs of right ventricular (RV) overload and severe PH.
+
+The patient was hospitalized for further evaluation, where a chest computed tomography angiography (CTA) was performed, ruling out acute PE but indicating chronic PE. Coronary artery angiography revealed significant coronary artery disease (CAD) with multiple stenoses, leading to a successful percutaneous coronary intervention (PCI) with drug-eluting stents.
+
+**Final Diagnosis:**
+1. Myocardial infarction without ST elevation
+2. Chronic pulmonary embolism
+3. Severe pulmonary hypertension
+4. Congestive heart failure
+5. Arterial hypertension
+6. Hyperuricemia
+
+**Treatment Plan:**
+- **Antithrombotic Therapy:** Triple therapy for one week (aspirin, clopidogrel, warfarin), followed by dual therapy for one year (clopidogrel and warfarin).
+- **Anticoagulation:** Continued outpatient anticoagulant monotherapy.
+- **Pulmonary Hypertension Management:** Ongoing treatment with PDE-5 inhibitors.
+- **Heart Failure Management:** Beta-blocker, ACE inhibitor, aldosterone receptor antagonist.
+- **Hyperuricemia Management:** Allopurinol.
+- **Hypercholesterolemia Management:** Statins.
+- **Oxygen Therapy:** Administered during initial hospitalization for hypoxia.
+- **Cardiac Rehabilitation:** Referral for post-acute MI care upon stabilization.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology and pulmonary hypertension clinics for ongoing management of their conditions.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

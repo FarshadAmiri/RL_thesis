@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 29 years
+- Gravida: Primigravida
+- Gestational Age: 15 weeks
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Referring Unit: Maternity Unit
+
+**Chief Complaints:**
+- Nausea and vomiting
+- Palpitations
+- Shortness of breath
+- Severe headache with photophobia
+
+**History of Present Illness:**
+The patient presented with worsening shortness of breath over the past few weeks, with intermittent episodes of orthopnea for the last week. Initial assessment revealed elevated blood pressure (180/103 mm Hg) and dehydration. Urinalysis showed negative protein but positive ketones. She had been treated with intravenous fluids in the maternity unit for presumed hyperemesis gravidarum, which exacerbated her shortness of breath.
+
+**Past Medical History:**
+- Normal blood pressure (120/80 mm Hg) recorded at the first antenatal visit.
+- No significant past medical history or regular medications.
+- No family history of cardiovascular diseases or hypertension.
+
+**Previous Evaluations:**
+At 14 weeks of gestation, she presented to a local hospital with nausea and shortness of breath, where her blood pressure was noted at 150/90 mm Hg. A diagnosis of pulmonary embolism was considered, and she was discharged with follow-up arranged and potassium supplements prescribed.
+
+**Physical Examination:**
+- General: Patient appeared unwell, with dry oral mucosa.
+- Vital Signs: 
+  - Temperature: Normal
+  - Respiratory Rate: 24 bpm
+  - Blood Pressure: 220/113 mm Hg (equal in both arms)
+- Peripheral edema up to the knees.
+- Jugular venous pressure: 6 cm above sternal angle.
+- Lung auscultation: Bilateral crackles and a flow systolic murmur.
+- Ophthalmoscopic examination: Bilateral papilledema.
+- Body Mass Index: Overweight; no signs of Cushing's disease or acromegaly.
+
+**Investigations:**
+- Renal blood profile: Metabolic alkalosis and profound hypokalemia (1.7 to 2.3 mmol/L).
+- N-terminal pro–B-type natriuretic peptide: Elevated at 1493 pg/mL, indicative of heart failure.
+- Complete blood count, clotting tests, kidney function tests, liver function tests, thyroid function tests, plasma glucose, urine dipstick, and urine protein to creatinine ratio: All normal.
+
+**Diagnosis:**
+- Heart failure secondary to hypertensive crisis and hypokalemia.
+
+**Treatment Provided:**
+- Intravenous fluids were administered, and potassium levels were monitored.
+- Management of hypertension and heart failure symptoms.
+
+**Discharge Plan:**
+- The patient is advised to follow up with the cardiology team for further evaluation and management.
+- Monitoring of blood pressure and potassium levels is essential.
+- Education on recognizing symptoms of worsening heart failure and when to seek immediate medical attention.
+
+**Follow-Up:**
+- Scheduled appointments with the cardiology team and obstetric care provider.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

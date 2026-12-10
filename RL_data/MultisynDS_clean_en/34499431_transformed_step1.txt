@@ -1,0 +1,34 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 66 years
+- **Gender:** Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Dilated cardiomyopathy, symptomatic sick sinus syndrome, acute heart failure (HF)
+
+**Clinical History:**
+The patient was admitted with a history of recurrent hospitalizations (three times within six months) due to acute heart failure. He has a known history of complete left bundle branch block and mid-range left ventricular ejection fraction (EF) at rest. Two years prior, he was diagnosed with symptomatic sick sinus syndrome and underwent implantation of a dual-chamber pacemaker.
+
+**Examination Findings:**
+- **Electrocardiogram:** Atrial pacing rhythm at 60 bpm with complete left bundle branch block (QRS duration: 185 ms).
+- **Echocardiogram:** Moderate left ventricular systolic dysfunction with an EF of 42%, trivial to mild mitral regurgitation (MR), and structurally normal valves. Notable left ventricular dyssynchrony was observed.
+- **Exercise Stress Echocardiogram:** Demonstrated a decrease in EF to 33% with exercise, an increase in systolic blood pressure (from 110 to 190 mmHg), and worsening of MR from mild to severe. QRS width increased from 185 ms to 195 ms.
+
+**Intervention:**
+Given the patient's debilitating symptoms, a biventricular pacemaker was offered. Post-implantation, the paced electrocardiogram showed a QRS duration of 155 ms. Follow-up evaluations indicated that biventricular pacing significantly improved left ventricular dyssynchrony at rest and did not exacerbate dyssynchrony during stress echocardiography. Additionally, biventricular pacing reduced phenylephrine-induced MR and elevations in left ventricular end-diastolic pressure (LVEDP), pulmonary capillary wedge pressure (PCWP), and pulmonary arterial V-wave augmentation.
+
+**Follow-Up and Outcome:**
+During a two-year follow-up period, the patient reported a dramatic improvement in exercise capacity, achieving New York Heart Association (NYHA) Class I symptoms. Resting EF improved to 55%. The patient has not experienced any recurrent hospitalizations due to heart failure.
+
+**Plan:**
+- Continue monitoring cardiac function and symptoms.
+- Optimize medical therapy as needed.
+- Schedule regular follow-up appointments to assess pacemaker function and overall cardiac status.
+
+**Signature:**  
+[Physician's Name]  
+[Title]  
+[Date]

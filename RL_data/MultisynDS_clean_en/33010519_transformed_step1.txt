@@ -1,0 +1,31 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 55 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Clinical Presentation:**
+The patient was admitted with chest pain and diagnosed with a non-ST elevation myocardial infarction. His medical history included previous coronary bypass graft surgery (with known occluded grafts), hypertension, and diabetes mellitus. During hospitalization, he developed cardiogenic shock necessitating intra-aortic balloon pump placement. Due to refractory cardiogenic shock, mechanical circulatory support (MCS) was escalated to peripheral veno-arterial extracorporeal membrane oxygenation and Impella CP® support. 
+
+Subsequently, he experienced severe hemolysis and continued need for temporary MCS, leading to the placement of a central extracorporeal left ventricular assist device (LVAD) [CentriMag®]. His clinical course was complicated by acute kidney injury requiring renal replacement therapy, liver failure, stroke, ventricular arrhythmias, and prolonged intubation resulting in vocal cord paralysis and debilitation. By hospital day 20, the patient showed neurologic recovery, normalization of liver function tests, and improvement in renal function, with plans to transition him to a durable LVAD.
+
+**Assessment and Diagnosis:**
+On hospital day 21, real-time polymerase chain reaction testing for SARS-CoV-2 returned positive. Given his comorbidities, he was classified as high-risk for serious complications from COVID-19.
+
+**Treatment and Prognosis:**
+Following the positive COVID-19 test, the patient was placed in a negative-pressure room for quarantine. On hospital day 24, he developed cough, tachypnea, and hypoxemia, with oxygen saturation dropping to 90% on room air, requiring 3 liters/minute of supplemental oxygen. A repeat chest x-ray indicated new diffuse bilateral opacities. He was started on hydroxychloroquine (baseline QTc 455 msec). 
+
+Within two hours, the patient experienced severe hypoxemia with oxygen saturations falling to 70%, followed by hypotension and low flows through the Centrimag®. The mean arterial pressure decreased to 50 mmHg, leading to a drop in Centrimag® flows and subsequent asystole. Due to his current transplant ineligibility and the lack of options for durable LVAD support, advanced cardiac life support was not initiated, as his prognosis on continued temporary support was extremely poor. The patient ultimately expired.
+
+**Disposition:**
+The patient was not discharged but rather expired during hospitalization. 
+
+**Follow-Up:**
+N/A
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

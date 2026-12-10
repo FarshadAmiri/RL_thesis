@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 64 years
+- Gender: Female
+
+**Past Medical History:**
+The patient has a history of:
+- Apical hypertrophic cardiomyopathy
+- Heart failure with preserved ejection fraction (HFpEF)
+- New York Heart Association (NYHA) Class III heart failure symptoms
+- Atrial fibrillation, status post-pulmonary vein isolation and linear ablation across the posterior wall
+
+**Medications at Discharge:**
+- Apixaban 5 mg daily
+- Atorvastatin 40 mg daily
+- Empagliflozin 10 mg daily
+- Furosemide 10 mg daily (reduced from 20 mg)
+- Lisinopril 10 mg daily
+- Metoprolol succinate 25 mg daily
+- Spironolactone 25 mg every other day
+
+**Clinical Presentation:**
+The patient presented with exertional dyspnea classified as NYHA Class III, along with frequent emergency room visits for intravenous diuretics, heart failure-related hospitalizations, and episodes of hypotension and orthostasis/pre-syncope. A review of her recent event monitor indicated no significant conduction abnormalities, a low burden of atrial fibrillation, and no ventricular tachyarrhythmias. It was concluded that her symptoms were likely due to hemodynamic instability rather than arrhythmias.
+
+**Procedures and Findings:**
+- A CardioMEMS device was implanted for continuous monitoring.
+- Right heart catheterization revealed:
+  - Right atrial mean pressure: 5 mmHg
+  - Right ventricular pressure: 32/3 mmHg
+  - Pulmonary artery pressure: 32/13 mmHg (mean 21 mmHg)
+  - Pulmonary capillary wedge pressure: 11 mmHg
+  - Cardiac index: 2.1 L/min
+- Blood pressure recorded at 108/63 mmHg with a heart rate of 67 bpm.
+- Follow-up with CardioMEMS indicated pulmonary artery diastolic pressure (PAD) of 20 mmHg, with the patient being euvolemic during examination.
+
+**Management and Outcome:**
+Due to the patient's low total body volume (TBV), a decision was made to de-escalate diuretics. The diuretic regimen was gradually reduced over several weeks, resulting in stable to decreasing trends in PAD. The furosemide dose was ultimately decreased to 10 mg daily, and subsequently discontinued as the patient reported feeling better, with no further hospitalizations or emergency room visits. The down-titration of diuretics did not necessitate an increase in any other medications.
+
+**Follow-Up:**
+The patient is advised to continue regular follow-up appointments to monitor her heart failure status and medication regimen. 
+
+**Discharge Condition:**
+Stable, with improved symptoms and no acute issues at the time of discharge. 
+
+**Next Appointment:**
+[Insert date and time of the next follow-up appointment] 
+
+**Physician's Signature:**
+[Physician's Name and Title]  
+[Date]

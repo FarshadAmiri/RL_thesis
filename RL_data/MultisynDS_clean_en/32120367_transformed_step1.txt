@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 45 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Decompensated heart failure.
+
+**History of Present Illness:**
+The patient is a 45-year-old female with a history of mechanical mitral valve (MV) replacement performed 10 years prior. She was admitted due to worsening heart failure symptoms.
+
+**Clinical Findings:**
+Upon admission, transthoracic echocardiography (TTE) was conducted, revealing:
+- Normal left ventricular (LV) diameters and ejection fraction.
+- Dilated left atrium and right atrium (RA).
+- Dilated right ventricle.
+- Moderate tricuspid valve (TV) regurgitation.
+- Elevated pulmonary artery systolic pressure of 65 mmHg.
+- Normal MV function.
+
+Notably, TTE identified a defect between the LV and RA, leading to significant left-to-right shunting, consistent with a Gerbode defect (GD). The defect was located above the septal leaflet of the TV and below the anterior leaflet of the MV.
+
+**Diagnostic Procedures:**
+Left ventriculography was performed, confirming the presence of a shunt flow from the LV to the RA, with an oximetry shunt ratio of 2. The defect dimensions were measured as follows:
+- Length: 7 mm
+- Width: 6.9 mm
+- Distance from LV opening: 10 mm
+
+**Intervention:**
+Given the high risk of reoperation and the favorable anatomical location of the defect, a percutaneous closure was successfully performed using the Amplatzer Duct Occluder-I. 
+
+**Post-Procedure Findings:**
+Post-procedure assessment indicated no residual shunt flow between the LV and RA. MV functions remained within normal limits.
+
+**Discharge Condition:**
+The patient was stable at the time of discharge, with no complications noted post-procedure.
+
+**Follow-Up:**
+The patient is advised to follow up with her cardiologist for ongoing management and monitoring of her cardiac status.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

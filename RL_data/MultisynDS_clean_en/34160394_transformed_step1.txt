@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**  
+- **Name:** [Patient Name]  
+- **Age:** 77 years  
+- **Gender:** Male  
+- **Date of Admission:** [Admission Date]  
+- **Date of Discharge:** [Discharge Date]  
+
+**Diagnosis:**  
+- Paroxysmal Atrial Fibrillation (AF)  
+- Dilated Cardiomyopathy  
+- Severe Medically Refractory Heart Failure  
+
+**Procedure:**  
+- Left Ventricular Assist Device (LVAD) Implantation  
+- Radiofrequency Catheter Ablation (RFCA)  
+
+**Clinical Summary:**  
+The patient, a 77-year-old male with a history of paroxysmal AF and dilated cardiomyopathy, underwent LVAD implantation due to severe heart failure. Postoperatively, the patient maintained sinus rhythm as evidenced by ECG.
+
+Two years following the LVAD insertion, the patient experienced multiple episodes of AF with rapid ventricular response, leading to decreased LVAD flow and symptoms indicative of right heart failure, including dyspnea, generalized edema, and fatigue. An echocardiogram revealed a left ventricular systolic function of 25%, increased tricuspid valve regurgitation, and an enlarged right ventricular cavity. The right ventricular systolic pressure (RVSP) increased significantly from 34 to 65.4 mmHg. 
+
+Despite treatment with antiarrhythmic medications, including amiodarone and digoxin, sinus conversion was not achieved. Sinus rhythm was restored temporarily through DC cardioversion; however, persistent AF continued to exacerbate right heart failure symptoms. Follow-up echocardiograms indicated a further decline in ejection fraction and an increase in RVSP. 
+
+To achieve sustained sinus rhythm, RFCA was performed, resulting in immediate postoperative ECGs showing successful sinus conversion and clinical improvement. 
+
+**Postoperative Course:**  
+Two days post-RFCA, the patient developed fever and dyspnea. A chest X-ray revealed pulmonary edema with concurrent pneumonia. The patient was treated with antibiotics, inotropic medications, and optimization of LVAD pump speed, leading to relief of clinical symptoms.
+
+**Discharge Condition:**  
+The patient was discharged with improved clinical status, as evidenced by a normal chest X-ray and normal sinus rhythm on ECG.
+
+**Follow-Up:**  
+At the eight-month follow-up, ECGs consistently demonstrated normal sinus rhythm, and serum BNP levels decreased from 9665 to 417 pg/mL. The patient has remained asymptomatic with no signs of low cardiac output.
+
+**Recommendations:**  
+- Continue regular follow-up appointments  
+- Monitor for any recurrence of symptoms  
+- Adhere to prescribed medications  
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

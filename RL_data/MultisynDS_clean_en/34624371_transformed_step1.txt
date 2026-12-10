@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 6 years
+- **Gender:** [Gender]
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Chief Complaint:** Right-sided neck mass
+
+**Clinical Summary:**
+The patient was admitted with a right-sided neck mass, confirmed by computed tomography (CT) to be located in the intermuscular space of the right neck. There was no significant medical history reported. Due to the uncertain nature of the mass, surgical resection under general anesthesia was planned.
+
+**Surgical Procedure:**
+The patient was monitored and venous access was established in the operating room. General anesthesia was induced using sufentanil, propofol, and cisatracurium. Initial vital signs were stable; however, during mass manipulation, the patient experienced significant hypertension (BP 220/110 mmHg) and tachycardia (HR 140 beats/min). The anesthesiologist intervened, administering additional propofol and inhalation sevoflurane, which stabilized blood pressure (BP 140/72 mmHg) but had minimal effect on heart rate (HR 135 beats/min).
+
+Given the suspicion of pheochromocytoma, phentolamine and esmolol were administered, along with invasive monitoring of blood pressure and central venous pressure (CVP). Following the initiation of a standard anesthesia protocol for pheochromocytoma, the patient's blood pressure was controlled (BP 130/75 mmHg) and heart rate decreased (HR 120 beats/min), allowing the surgery to continue.
+
+**Postoperative Complications:**
+Approximately 10 minutes later, the patient exhibited signs of acute left heart failure, with SpO2 dropping to 79% and blood pressure falling to 77/43 mmHg. The intravenous infusion of phentolamine was suspended, and dexamethasone and norepinephrine were administered. Auscultation revealed moist rales, and X-ray fluoroscopy indicated pulmonary edema with Kerley B lines. Immediate treatment included furosemide, cedilanid, morphine, and continuous intravenous dopamine to stabilize blood pressure. The patient was positioned with dorsal elevation and positive end-expiratory pressure was increased.
+
+**Recovery:**
+Within 30 minutes, vital signs stabilized (BP 95/62 mmHg; SpO2 95%; HR 120 beats/min), and surgery was completed with a total operative time of 230 minutes. Despite a significant volume of Ringer’s solution administered (1250 mL), urinary output was limited to 130 mL, with an additional 120 mL of fluid suctioned via the endotracheal tube. Postoperatively, the patient was transferred to the pediatric surgical intensive care unit for monitoring.
+
+The following day, extubation was performed, and the patient remained stable without signs of heart failure. One week later, echocardiography and cardiac function tests, along with brain natriuretic peptide levels, returned to normal. The patient was subsequently discharged back to the ward.
+
+**Pathology Report:**
+Postoperative examination of the neck mass confirmed a diagnosis of neuroblastoma. Repeat abdominal CT showed no abnormalities in the adrenal glands.
+
+**Follow-Up:**
+The patient is advised to follow up with the pediatric oncology team for ongoing management and monitoring.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

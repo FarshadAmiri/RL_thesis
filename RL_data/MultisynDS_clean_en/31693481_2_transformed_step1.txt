@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 25 years
+- Gender: Female
+- Gravida: 1 (Primigravida)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Dilated Cardiomyopathy (DCM) with severe left and right ventricular dilatation, left ventricular ejection fraction of 10%-15%, and progressive dyspnoea at 26 weeks of pregnancy.
+
+**Medical History:**
+- Childhood asthma
+- Generalized anxiety disorder
+
+**Clinical Course:**
+The patient was admitted to the cardiology ward due to progressive dyspnoea. Initial investigations, including ECG and echocardiography, revealed significant cardiac abnormalities consistent with DCM. An emergency caesarean section was performed the following day, after which the patient was transferred to the ICU for further management.
+
+In the ICU, she received treatment for heart failure, including inotropes and low-molecular-weight heparins due to the presence of a thrombus in the right ventricular outflow tract. The patient developed refractory cardiogenic shock, necessitating the initiation of ECMO support, followed by the implantation of a left ventricular assist device.
+
+Neurological assessment revealed severe confusion and drowsiness, prompting a CT scan of the brain, which indicated generalized brain atrophy, raising suspicion for a metabolic disorder. A myocardial biopsy suggested a myopathic process, potentially indicative of mitochondrial storage disease due to excessive glycogen accumulation. Differential diagnoses including Morbus Pompe and Fabry disease were ruled out, and viral, autoimmune, and paraneoplastic tests returned negative.
+
+A quadriceps femoris muscle biopsy demonstrated myopathy without specific characteristics. Comprehensive blood and urine tests, along with genetic testing, were conducted. Notably, plasma carnitine levels were significantly elevated, leading to a suspected diagnosis of succinyl-CoA ligase deficiency; however, this could not be confirmed due to inconclusive results from further testing. No mutations in DCM-related genes were identified, and the working diagnosis remained Peripartum Cardiomyopathy (PPCM).
+
+The patient's son, born prematurely, was diagnosed with congenital hypertrophic cardiomyopathy.
+
+**Follow-Up and Outcome:**
+One year post-discharge, the patient underwent cardiac transplantation and is currently reported to be doing relatively well.
+
+**Recommendations:**
+- Continued follow-up with cardiology and metabolic specialists.
+- Monitoring for any potential complications related to cardiac transplantation.
+- Genetic counseling for the patient and family regarding the implications of the suspected metabolic disorder.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

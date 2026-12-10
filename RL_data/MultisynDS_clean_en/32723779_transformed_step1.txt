@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 70 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Cardiology, Pulmonology, Oncology
+
+**Chief Complaint:**
+The patient presented with 3 days of shortness of breath, cough, and chest pain.
+
+**History of Present Illness:**
+The patient has a history of asthma, bipolar disorder, and breast cancer diagnosed approximately 1 year ago. She underwent a lumpectomy with pathology revealing grade 2 HER+/ER+ ductal carcinoma and was receiving adjuvant chemotherapy with trastuzumab, with routine echocardiograms showing normal cardiac function. She had completed therapy with paclitaxel and had no prior history of cardiovascular disease. A recent coronary CT scan indicated a coronary artery calcium (CAC) score of 0.
+
+**Emergency Department Course:**
+Upon presentation, the patient tested positive for influenza A and H1N1, with chest X-ray revealing bilateral consolidations suggestive of a secondary bacterial infection. An ECG showed sinus tachycardia and left bundle branch block (LBBB) morphology. The patient was started on intravenous antibiotics but developed respiratory failure, requiring intubation and transfer to the medical intensive care unit. Telemetry monitoring revealed a change from LBBB to frequent premature ventricular complexes and subsequent torsades de pointes, which was managed with magnesium, cardioversion, and initiation of amiodarone and lidocaine infusions. Post-arrest ECG showed sinus bradycardia and a prolonged QTc interval of 685 ms, attributed to medication effects, leading to the discontinuation of aripiprazole, ondansetron, and azithromycin.
+
+**Clinical Course:**
+The patient was extubated, and serial ECGs demonstrated normal sinus rhythm with a shortening QTc interval. However, she later experienced acute shortness of breath and chest pain with flash pulmonary edema, requiring intravenous diuretics and non-invasive positive pressure ventilation. A new ECG indicated recurrence of LBBB and elevated troponin levels (0.96 ng/mL). A bedside echocardiogram revealed a reduced left ventricular ejection fraction (LVEF) of 40%. The patient was started on nitroglycerin and heparin infusions.
+
+**Investigations:**
+Despite concerns for acute coronary syndrome due to new LBBB, cardiac catheterization was deferred due to pleuritic chest pain consistent with pulmonary disease. The elevated troponin was interpreted as a type II myocardial infarction. Continuous telemetry showed intermittent LBBB and ventricular ectopy. A formal echocardiogram indicated an LVEF of 45% with mild global hypokinesis. Cardiac MRI ruled out myopericarditis, and left heart catheterization confirmed no significant coronary disease.
+
+**Differential Diagnosis:**
+The differential for new-onset heart failure and intermittent LBBB included viral myocarditis, ischemic cardiomyopathy, tachycardia-mediated cardiomyopathy, and chemotherapy-induced cardiotoxicity. Ultimately, trastuzumab-induced cardiotoxicity was diagnosed after excluding other possibilities.
+
+**Treatment:**
+The treatment plan focused on symptom management and avoidance of QTc-prolonging medications. The patient was started on lisinopril, torsemide, and propranolol, with trastuzumab therapy suspended. A wearable defibrillator was provided due to ongoing electrical abnormalities.
+
+**Outcome and Follow-Up:**
+The patient was discharged alive and scheduled for close follow-up in a multispecialty cardio-oncology clinic. A repeat echocardiogram 4 weeks post-discharge showed recovery of LVEF, and an ECG demonstrated normal sinus rhythm without LBBB morphology and a normal QTc interval.
+
+**Follow-Up Appointments:**
+- Cardiology: [Date]
+- Oncology: [Date]
+- Primary Care: [Date]
+
+**Instructions for Home Care:**
+- Monitor for any signs of worsening heart failure (e.g., increased shortness of breath, swelling).
+- Adhere to medication regimen as prescribed.
+- Follow up with all scheduled appointments.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

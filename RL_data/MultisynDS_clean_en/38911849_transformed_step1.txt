@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Acute decompensated heart failure, Idiopathic Hypereosinophilia (HES)
+
+**History of Present Illness:**
+The patient was referred for advanced therapies due to a history of heart failure with mid-range ejection fraction (41%) secondary to eosinophilic myocarditis (EM), cerebrovascular accident, residual right-sided lower extremity weakness, asthma, recurrent bronchitis, ventricular tachycardia, right ventricular thrombus, and peripheral eosinophilia. She presented with fatigue, dyspnea on minimal exertion, confusion, poor appetite, orthopnea, and paroxysmal nocturnal dyspnea, consistent with NYHA class 3b functional status.
+
+**Clinical Findings:**
+- Vital Signs: Temperature 35.8°C, Blood Pressure 94/67 mmHg, Heart Rate 61 bpm, SpO2 94% on room air.
+- Physical Examination: Notable for distended abdomen with hepatomegaly and cool extremities.
+
+**Laboratory and Imaging Studies:**
+- Peripheral eosinophil count: 1.77 (NR 0.01 - 0.08 cells/uL), total eosinophils 15.4% (NR 1.0-3.0%).
+- NT-Pro BNP: 1723 pg/mL (NR <144 pg/mL).
+- EKG: Sinus rhythm with 1st-degree A-V block, right atrial enlargement, nonspecific T wave abnormality.
+- TTE: Ejection fraction 41%, severe tricuspid valve regurgitation, biventricular apical thrombi.
+- Cardiac MRI: Findings consistent with eosinophilic myocarditis.
+- Bone marrow biopsy: Hypocellular marrow with hypereosinophilia, no evidence of dysplasia or malignancy.
+
+**Treatment During Admission:**
+- Initiated on dobutamine and Bumex IV due to cardiogenic shock.
+- Administered Solu-Medrol for HES and heparin infusion for ventricular thrombi.
+- Transitioned to oral therapies as condition improved.
+
+**Discharge Medications:**
+- Oral prednisone taper
+- Bumetanide (Bumex) 2 mg daily
+- Apixaban (Eliquis) 5 mg twice daily
+- Mepolizumab (Nucala) 300 mg subcutaneously every four weeks
+
+**Post-Transplant Details:**
+- The patient was readmitted for refractory heart failure and listed for heart transplantation.
+- Transplant performed with an ischemic time of 3 hours and 34 minutes.
+- Postoperative care included immunosuppressive regimen: Prednisone taper, Mycophenolate Mofetil (CellCept) 1000 mg twice daily, and Tacrolimus (Prograf) 5 mg twice daily.
+
+**Follow-Up:**
+- At 12-week follow-up, the patient remains stable with no evidence of rejection on endomyocardial biopsy and an LVEF of 60%. Hematology continues to monitor for bone marrow eosinophilia.
+
+**Plan:**
+- Continue outpatient follow-up with cardiology and hematology.
+- Monitor for signs of rejection and adjust immunosuppressive therapy as needed.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

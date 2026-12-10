@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 18 years
+- Gender: Male
+- Ethnicity: Hispanic
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with complaints of substernal chest pain, orthopnoea, dry cough, and subjective fevers lasting 3–4 days.
+
+**History of Present Illness:**
+An 18-year-old Hispanic male with no significant past medical history presented with substernal, non-radiating chest pain, orthopnoea, dry non-productive cough, and subjective fevers. Family history is notable for paternal grandfather with non-ischaemic cardiomyopathy. The patient lives with both parents, denies substance use, and works at an auto-part shop, planning to start college soon.
+
+**Investigations:**
+- Elevated serum troponin I levels.
+- ECG showed diffuse ST-segment elevation.
+- Chest X-ray revealed enlarged cardiac silhouette and mild pulmonary oedema.
+- Transthoracic echocardiogram (TTE) indicated left ventricular ejection fraction (LVEF) of 40%, severe left ventricular concentric hypertrophy, and mild posterior pericardial effusion.
+- Elevated titres for Coxsackie virus A and B were noted.
+
+**Clinical Course:**
+The patient was admitted for further management. Initial treatment with ibuprofen and colchicine led to symptom improvement. Cardiac catheterization showed no coronary artery disease. However, on day four of admission, the patient developed diaphoretic, tachycardic, and hypotensive symptoms, leading to an emergent TTE that revealed large pericardial effusion with impending cardiac tamponade. Pericardiocentesis was performed, during which the patient experienced pulseless electrical activity (PEA) cardiac arrest and required advanced cardiovascular support, including intubation and venous-arterial extracorporeal membrane oxygenation (VA ECMO).
+
+The patient was transferred to our facility for endomyocardial biopsy (EMB) due to concerns of fulminant myocarditis. Pathology showed no inflammatory or infiltrative processes. Coxsackie virus antibodies were positive, and an elevated Epstein-Barr virus (EBV) DNA quantitative PCR was noted. A subsequent TTE showed severely decreased LVEF of 10%–15%.
+
+The patient was treated with intravenous immunoglobulin (IVIG) for Coxsackie myocarditis and broad-spectrum antibiotics due to worsening leucocytosis. Colchicine was discontinued due to elevated creatine kinase levels. Despite initial improvements, the patient developed further complications, including episodes of flushing, fever, and dyspnoea, leading to the cessation of IVIG.
+
+A multidisciplinary team evaluated the patient for heart transplantation, and an incisional biopsy of a right arm mass revealed aggressive EBV (+) NK/T-cell lymphoma. The patient was started on a modified SMILE chemotherapy regimen, which was later adjusted due to cardiac function concerns. The patient received a total of six cycles of chemotherapy, with significant improvement in cardiac function and LVEF of 55% on the most recent TTE.
+
+**Outcome:**
+The patient has completed five out of six chemotherapy sessions and has shown substantial recovery in cardiac function. He is currently stable and continues to be monitored by both the heart failure/cardiology and oncology teams.
+
+**Follow-Up:**
+The patient will continue follow-up appointments with the heart failure/cardiology and oncology teams to monitor cardiac function and response to chemotherapy. Further discussions regarding radiation therapy and potential stem cell transplant will occur after the completion of the chemotherapy regimen.
+
+**Recommendations:**
+- Continue guideline-directed medical therapy for heart failure.
+- Regular follow-up with cardiology and oncology.
+- Monitor for any signs of lymphoma recurrence or cardiac complications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

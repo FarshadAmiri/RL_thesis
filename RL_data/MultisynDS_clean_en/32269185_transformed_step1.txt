@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 40 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Heart Failure (HF)
+- Life-threatening Arrhythmia
+
+**Clinical Findings:**
+The patient was admitted to Tokyo Women’s Medical University Hospital with a diagnosis of heart failure and life-threatening arrhythmia. Cardiovascular magnetic resonance (CMR) imaging revealed biventricular dilatation. Late gadolinium enhancement (LGE) imaging indicated diffuse pericardial LGE superior to the left ventricular (LV) wall. Electrocardiogram-gated computed tomography (CT) images showed the presence of fatty tissue in the right ventricular (RV) wall.
+
+**Diagnosis:**
+The patient was diagnosed with Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC) based on established diagnostic criteria.
+
+**Treatment and Management:**
+Despite receiving outpatient care and the placement of an implantable cardioverter defibrillator, the patient succumbed to heart failure six years post-diagnosis.
+
+**Postmortem Findings:**
+A postmortem evaluation revealed:
+- Epicardial fatty tissue
+- Biventricular enlargement
+- Histopathological examination showed:
+  - Transmural myocardial loss and fibro-fatty replacement in the RV wall
+  - Diffuse interstitial fibrosis within the LV wall
+  - Minor fatty infiltration on the pericardial side of the LV
+
+Archived CMR and CT imaging data indicated that the RV lesion, characterized by low CT density or positive LGE-CMR, was identified as fatty tissue, while the positive LGE-CMR LV lesion was associated with interstitial fibrosis. Although ARVC was suspected based on pathological findings, dilated cardiomyopathy could not be definitively excluded.
+
+**Conclusion:**
+This case underscores the importance of CT-based imaging and the necessity for accurate diagnosis through the integration of radiologic and pathological findings in cases of ARVC.
+
+**Recommendations:**
+Continued research and clinical awareness are essential for improving diagnostic accuracy and management strategies for patients with ARVC and related cardiomyopathies.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+Electrophysiologic evaluation of a temporary pacemaker wire detected in the aorta.
+
+**Medical History:**
+- Coronary artery disease
+- 2-vessel coronary artery bypass grafting (CABG) 16 years ago
+- Congestive heart failure (LVEF 0.35–0.40)
+- Hyperlipidemia
+- Hypertension
+- Frequent premature ventricular contractions
+- Single-chamber implantable cardioverter-defibrillator placement
+
+**Clinical Findings:**
+The patient presented with shortness of breath, chest pain, and hemoptysis. Chest computed tomography (CT) scans revealed:
+- Mild infiltrative disease in the right upper lung lobe
+- A temporary pacemaker wire in the aortic arch, with the proximal end terminating in the right ventricular wall and the distal end floating in the descending aorta.
+
+Transesophageal echocardiograms (TEE) confirmed the presence of the wire in the lumen of the descending aorta.
+
+**History of Present Illness:**
+The patient’s epicardial pacemaker wires were clipped at skin level during the CABG procedure and left in situ. Since that time, he has not experienced any stroke symptoms and had not undergone TEE or dedicated aortic scanning until the current evaluation.
+
+**Assessment:**
+The imaging findings were deemed incidental. After consulting with cardiac surgery colleagues regarding the risks associated with percutaneous lead extraction, it was determined that the epicardial lead had likely migrated into the aorta.
+
+**Plan:**
+- Initiate dual antiplatelet therapy.
+- Schedule periodic outpatient follow-up to monitor the patient's condition.
+
+**Discharge Instructions:**
+The patient is advised to adhere to the prescribed medication regimen and attend follow-up appointments as scheduled. He should report any new symptoms, including chest pain, shortness of breath, or neurological changes.
+
+**Follow-Up:**
+Outpatient follow-up appointment to be arranged in [specify time frame].
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

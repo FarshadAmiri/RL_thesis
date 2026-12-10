@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 32 years
+- Admission Date: June 5, 2020
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Termination of pregnancy at 13 weeks gestation
+
+**Medical History:**
+- In 2007, the patient underwent mitral valve (MHV) replacement due to severe rheumatic mitral stenosis. Post-surgery, she was maintained on oral warfarin therapy until pregnancy was confirmed, at which point she transitioned to low molecular weight heparin (LMWH) with Enoxaparin, 5000 units twice daily.
+
+**Clinical Course:**
+- One month after the initiation of LMWH, the patient experienced chest congestion and palpitations, prompting a consultation with a cardiovascular surgeon. Transthoracic echocardiography (TTE) confirmed the diagnosis of a stuck mitral valve.
+- On April 22, 2020, the patient underwent mitral valve replacement and thrombectomy with cardiopulmonary bypass (CPB) under general anesthesia. She had a satisfactory postoperative recovery.
+
+**Obstetric Care:**
+- Following her recovery, the patient was admitted to the obstetric ward for the planned termination of pregnancy. A medical abortion was performed using mifepristone and misoprostol, which proceeded without complications.
+
+**Post-Procedure Management:**
+- After the procedure, warfarin therapy was reinstated to achieve the target international normalized ratio (INR) of 2.0 to 3.0, consistent with her pre-natal levels. Enoxaparin was continued to bridge the anticoagulation therapy until the INR was stabilized.
+
+**Discharge Medications:**
+- Warfarin: [Dosage and instructions]
+- Enoxaparin: [Dosage and instructions]
+
+**Follow-Up:**
+- The patient is advised to follow up with her primary care physician and cardiologist for ongoing management of her anticoagulation therapy and cardiac health.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 19 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Intermittent heart palpitations.
+
+**History of Present Illness:**
+The patient, previously in good health, was admitted for evaluation of intermittent heart palpitations. There was no significant family history of cardiomyopathy, arrhythmia, or sudden cardiac death. Notably, the patient's sister had a history of cirrhosis at age 12, with an unknown etiology.
+
+**Physical Examination:**
+Upon examination, the patient was hemodynamically stable. 
+
+**Diagnostic Studies:**
+- **Electrocardiogram (ECG):** Revealed Wolff–Parkinson–White (WPW) syndrome with paroxysmal wide QRS tachycardia.
+- **Echocardiogram:** Showed left ventricular wall thickening, suspected hypertrophic non-obstructive cardiomyopathy, and myocardial amyloidosis (initial septal thickness of 17 mm, left ventricular wall thickness of 13 mm).
+- **Laboratory Tests:** 
+  - Myo-inositol: 667.5 ng/mL (normal < 107 ng/mL)
+  - Cardiac Troponin I (CTnI): 0.187 ng/mL (normal < 0.05 ng/mL)
+  - Creatine Kinase-MB: 5.40 ng/mL (normal < 4.3 ng/mL)
+  - Aspartate Aminotransferase: 262.5 U/L (normal 15–40 U/L)
+  - Alanine Aminotransferase: 136.1 U/L (normal 9.0–50 U/L)
+
+During radiofrequency ablation, the patient experienced recurrent atrioventricular block (AVB). After three procedures, WPW was resolved, but second-degree AVB persisted.
+
+**Subsequent Admissions:**
+Two years post-ablation, the patient was readmitted for palpitations and dizziness. Examination revealed diffuse apical beat, enlarged cardiac boundaries, and systolic murmurs. ECG indicated atrial flutter, WPW, and third-degree AVB. Echocardiogram findings included incomplete myocardial densification, enlarged left atrium and ventricle, reduced systolic function, and regurgitation of mitral and tricuspid valves. 
+
+Laboratory results showed deterioration with elevated serum myo-inositol, creatine kinase-MB, aspartate aminotransferase, alanine aminotransferase, and brain natriuretic peptide (824.0 pg/mL, normal < 100 pg/mL). Amyloid cardiomyopathy was excluded through laboratory tests and pathological examination of adipose tissue, revealing fibrous tissue hyperplasia and positive Congo red staining. The transthyretin (TTR) gene was negative.
+
+A cardiac resynchronization therapy pacemaker was implanted to alleviate symptoms. The patient returned 15 days later due to a skin infection at the pacemaker site and underwent replacement with a permanent pacemaker.
+
+**Final Admission:**
+One month later, the patient was readmitted with worsening heart failure, restlessness, and confusion. CT of the head showed no abnormalities. Despite symptomatic treatment, the patient succumbed to cardiac arrest.
+
+**Genetic Testing:**
+Posthumous genetic testing confirmed a hemizygous deletion mutation (p.Gly221Ilefs∗19) in the LAMP2 gene, establishing a diagnosis of Danon disease. A myocardial biopsy was not performed.
+
+**Disposition:**
+The patient was discharged to the care of his family following the final admission. 
+
+**Follow-Up:**
+Family advised to seek genetic counseling and support for Danon disease.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

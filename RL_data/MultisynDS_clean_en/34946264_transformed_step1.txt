@@ -1,0 +1,82 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 91 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Bilateral leg edema
+- Dyspnea on exertion (NYHA functional class III)
+- History of transcatheter aortic valve replacement (2 years ago)
+
+**Medical History:**
+- No history of malignancy
+- Current medications upon admission:
+  - Bisoprolol 0.625 mg/day
+  - Olmesartan 10 mg/day
+  - Tolvaptan 3.75 mg/day
+  - Azosemide 60 mg/day
+  - Rivaroxaban 10 mg/day
+
+**Clinical Findings on Admission:**
+- Height: 143 cm
+- Weight: 54 kg
+- Blood Pressure: 113/47 mmHg
+- Pulse Rate: 71 bpm
+- Chest X-ray: Mild cardiomegaly, dilatation of pulmonary artery, mild pleural effusion
+- ECG: Heart rate 99 bpm, atrial fibrillation, complete left bundle branch block
+- Laboratory Results:
+  - Hemoglobin: 8.5 g/dL
+  - Erythropoietin: 41.1 mIU/mL
+  - Ferritin: 303 ng/mL
+  - Transferrin saturation: 30.3%
+  - Reticulocyte: 0.3%
+  - Fecal occult blood test: Negative
+  - Serum lactate dehydrogenase: 143 IU/L
+  - Estimated glomerular filtration rate: 18 mL/min/1.73 m²
+  - Plasma B-type natriuretic peptide: 414 pg/mL
+
+**In-Hospital Course:**
+- Treatment initiated with intravenous furosemide and potassium canrenoate.
+- Tolvaptan dosage increased to 7.5 mg/day; azosemide decreased to 30 mg/day to prevent hypovolemia and preserve renal function.
+- Daprodustat 2 mg/day initiated for renal anemia management.
+
+**Discharge Condition:**
+- Weight: 48 kg
+- Hemoglobin: 8.8 g/dL
+- Estimated glomerular filtration rate: 15.6 mL/min/1.73 m²
+- Plasma B-type natriuretic peptide: 276 pg/mL
+- Transthoracic echocardiography findings:
+  - Left ventricular end-diastolic diameter: 42 mm
+  - Left ventricular ejection fraction: 72%
+  - E/e’ ratio: 14.0
+  - Left ventricular mass index: 107 g/m²
+  - Cardiac output: 2.30 L/min
+
+**Post-Discharge Plan:**
+- Daprodustat continued for six months without adverse events.
+- Systolic blood pressure maintained around 110 mmHg.
+- Medication adjustments:
+  - Daprodustat up-titrated to 4 mg/day at 70 days post-discharge.
+- Follow-up results at 6 months:
+  - Hemoglobin increased to 10.0 g/dL
+  - Plasma B-type natriuretic peptide decreased to 150 pg/mL
+  - Renal function stable
+  - Left ventricular mass index decreased to 88 g/m²
+  - Cardiac output increased to 2.66 L/min
+  - Ferritin: 216 ng/mL
+  - Degree of tricuspid regurgitation: Trace
+  - NYHA functional class improved to II
+
+**Follow-Up Recommendations:**
+- Continue current medications as prescribed.
+- Regular follow-up appointments to monitor renal function and hemoglobin levels.
+- Patient education on signs of worsening heart failure and when to seek medical attention.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

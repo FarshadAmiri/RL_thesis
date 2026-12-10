@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 19 years
+- Gender: Female
+- Ethnicity: White
+- Height: 1.65 m (5.4 ft)
+- Weight: 72.5 kg (159.8 lbs)
+- BMI: 26.6
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Procedure: Hip arthroscopy for labral tear
+
+**Medical History:**
+- Unremarkable medical history; no previous surgeries or anesthesia experiences.
+- Denied history of cardiomyopathy, congestive heart failure, or valvular disease.
+
+**Surgical Details:**
+- The procedure was performed at an ambulatory surgery center without complications.
+- The patient was extubated in the operating room without evidence of laryngospasm.
+
+**Postoperative Course:**
+- In recovery, the patient exhibited dyspnea, labored breathing, and productive cough with pink, frothy sputum; oxygen saturation was 85% on room air.
+- Initial treatment included 10 mg of furosemide and 100% oxygen via a nonrebreather mask.
+- Transferred to the emergency department for evaluation and treatment of pulmonary edema.
+
+**Emergency Department Findings:**
+- Blood pressure: 73/50 mm Hg
+- Heart rate: 110 beats/minute
+- Oxygen saturation improved to 97% en route to the hospital.
+- Chest radiograph showed bilateral hazy acinar opacification, consistent with acute interstitial alveolar edema.
+- ECG showed normal sinus rhythm at 91 beats/minute.
+- Arterial blood gas results: pH 7.48, pO2 144 mm Hg, pCO2 25 mm Hg, serum bicarbonate 19 mmol/L, base -3.
+- Diagnosis: Negative pressure pulmonary edema related to extubation.
+
+**Cardiology Evaluation:**
+- Elevated troponin T levels prompted cardiology consultation.
+- 2D transthoracic echocardiogram revealed dilated left ventricle with severely depressed systolic function (ejection fraction 25-30%) and trace mitral regurgitation.
+- Endomyocardial biopsy confirmed viral myocarditis.
+
+**Treatment:**
+- Administered dopamine and furosemide for hypotension and fluid overload.
+- Blood pressure improved to 100/55 mm Hg during treatment.
+- Bilevel positive airway pressure therapy provided for respiratory support.
+- Transferred to a tertiary care center and admitted to the ICU for 10 days for ongoing cardiovascular management.
+
+**Follow-Up and Rehabilitation:**
+- Continued follow-up with cardiology, including repeat echocardiograms, cardiac MRI, bloodwork, and Holter monitoring.
+- Ejection fraction normalized to 55-60% approximately 9 months post-event, allowing full clearance for competitive sports.
+- Developed a gradual return-to-play plan over 3 weeks, focusing on noncontact drills initially, progressing to full participation.
+
+**Current Status:**
+- The patient reported episodes of fatigue, shortness of breath, and dizziness during training, leading to hesitance in exertion.
+- Advised against participation in heavy practices or games without specific guidelines.
+- Ultimately returned to full participation nearly 2 years after the initial cardiac event.
+
+**Discharge Instructions:**
+- Continue follow-up with cardiology.
+- Monitor for any symptoms of fatigue or cardiovascular distress.
+- Gradually increase activity levels as tolerated, adhering to cardiologist recommendations.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

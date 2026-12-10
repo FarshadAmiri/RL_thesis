@@ -1,0 +1,28 @@
+**Discharge Summary**
+
+**Patient Information:**  
+- **Name:** [Patient Name]  
+- **Age:** 77 years  
+- **Gender:** Female  
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Acute decompensated heart failure due to paroxysmal atrial fibrillation (AF) with rapid ventricular response.
+
+**Clinical Summary:**  
+The patient was admitted for management of acute decompensated heart failure secondary to paroxysmal atrial fibrillation with rapid ventricular response. Given the history of a left atrial appendage (LAA) thrombus identified three years prior, a transesophageal echocardiography (TEE) was performed prior to proceeding with electrical cardioversion.
+
+**Findings:**  
+During the TEE, an echogenic, multilobulated, partially mobile mass was observed adjacent to the left atrium, resembling the previously reported thrombus. However, further evaluation revealed that the cavity surrounding this mass was not continuous with the left atrium. Upon slight rotation of the TEE probe, the true LAA lumen was identified, which was free of thrombus but collapsed by the echogenic mass.
+
+Additionally, a computed tomography (CT) scan demonstrated a thin tubular thrombus-free LAA lumen, surrounded by isodense fluid located in the left pulmonary artery recess of the transverse pericardial sinus, along with hypodense epicardial fat.
+
+**Plan:**  
+The patient will be discharged with appropriate follow-up for management of her atrial fibrillation and heart failure. Recommendations include monitoring for any signs of recurrence of thrombus and regular cardiac evaluations.
+
+**Follow-Up:**  
+The patient is advised to follow up with her cardiologist within one week of discharge for further assessment and management.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

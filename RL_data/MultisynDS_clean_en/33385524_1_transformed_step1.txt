@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 62 years
+- Gender: Male
+- Ethnicity: Caucasian
+
+**Medical History:**
+- Ischemic cardiomyopathy
+- Left ventricular ejection fraction: 30%
+- New York Heart Association functional class: I
+- Comorbidities: Hypertension, Hyperlipidemia
+
+**Procedure:**
+- Implantation of Boston Scientific RESONATE device for primary prevention.
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Symptom Onset: March 13
+- Symptoms: Fever, chills, myalgia, anorexia, severe fatigue.
+
+**Diagnostic Testing:**
+- SARS-CoV-2 test performed on March 16, results: Positive.
+
+**Clinical Findings:**
+- Notable changes in vital signs:
+  - Respiratory rate increased from 20 to 34 bpm.
+  - Rapid shallow breathing index (RBSI) increased from 12.5 to 35.5 br/min/Ω.
+  - Nighttime heart rate increased from 75 to 106 bpm.
+  - Temperature increased from 93.6°F to 98.2°F.
+  - Activity level decreased from 2.2 to 0.3 hours.
+
+- Cardiac assessment revealed:
+  - Increase in thoracic impedance from 46.7 to 54.0 Ω.
+  - S1 heart sound increased from 4.8 to 7.0 mG.
+  - S3 heart sound increased from 0.85 to 1.42 mG.
+
+**Clinical Course:**
+- No changes made to diuretic regimen.
+- Majority of viral symptoms resolved by 10 days post-infection.
+- Persistent easy fatigability and decreased exercise tolerance noted for over 8 weeks.
+- Major symptom resolution aligned with recovering sensor trends; however, respiratory rate, RSBI, and S1 remained elevated for several weeks post-infection.
+
+**Discharge Condition:**
+- Patient is stable with ongoing monitoring recommended for respiratory rate and cardiac function.
+
+**Follow-Up:**
+- Schedule follow-up appointment with cardiology and primary care physician.
+
+**Recommendations:**
+- Continue monitoring for any resurgence of symptoms.
+- Maintain current medication regimen and lifestyle modifications for comorbidities.
+
+**Physician Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Male
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+
+**Reason for Admission:**  
+The patient was admitted due to dyspnoea with oxygen saturation below 90%. 
+
+**Medical History:**  
+- Morbid obesity  
+- Sleep apnoea syndrome  
+- Chronic obstructive pulmonary disease (COPD)  
+- Diastolic dysfunction with preserved ejection fraction (managed with furosemide)  
+- Multiple myeloma diagnosed in 2014, treated with bortezomib-thalidomide-dexamethasone, followed by autologous stem cell transplantation after melphalan conditioning, and subsequent consolidation therapy.  
+- Relapsed with vertebral fracture; treated with lenalidomide-dexamethasone, achieving complete remission.  
+- Diagnosed with myelodysplastic syndrome (MDS) with 10% marrow blasts and normal karyotype during lenalidomide-dexamethasone treatment; initiated subcutaneous azacitidine (AZA) 75 mg/m² for 7 days/month.
+
+**Clinical Findings on Admission:**  
+- Physical examination revealed global cardiac insufficiency, diffuse pulmonary crackles, and bilateral leg oedema.  
+- Chest radiography confirmed cardiogenic acute pulmonary edema (APE).  
+- NT-proBNP levels were elevated.  
+- Echocardiogram showed normal left ventricular ejection fraction (LVEF 55%) with no abnormalities.
+
+**Treatment During Admission:**  
+- Initiated intravenous furosemide and oxygen therapy.  
+- Temporary discontinuation of AZA treatment.  
+- On the second day of the third cycle of AZA, the patient experienced similar respiratory symptoms, responsive to furosemide.  
+- A fourth cycle of AZA was administered at a reduced dose (50 mg/m²/day).  
+- The patient was readmitted on the second day of this cycle with acute respiratory distress and signs of global cardiac failure, which resolved with oxygen therapy, inhaled bronchodilators, broad-spectrum antibiotics, and intravenous furosemide.
+
+**Assessment and Plan:**  
+- Due to repeated cardio-respiratory events without identifiable triggers, AZA was suspected as a contributing factor.  
+- Cardiac medication adjustments compatible with AZA administration were not found.  
+- Palliative therapy was proposed.  
+
+**Outcome:**  
+The patient succumbed to progression of multiple myeloma and MDS three months post-discharge.
+
+**Follow-Up:**  
+- Palliative care services were involved for ongoing management.
+
+**Prepared by:** [Your Name]  
+**Date:** [Date of Summary Preparation]

@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 57 years
+- **Gender:** Female
+- **Diagnosis:** Idiopathic dilated cardiomyopathy
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Worsening functional class and recurrent hospitalizations for heart failure.
+
+**Clinical History:**
+The patient has a history of idiopathic dilated cardiomyopathy with an 8-year follow-up. She presented with New York Heart Association (NYHA) functional Class IV heart failure and Interagency Registry for Mechanically Assisted Circulatory Support (INTERMACS) Class V. She had been on guideline-directed medical therapy at maximally tolerated doses for at least 5 years, including:
+- Enalapril 10 mg b.i.d.
+- Metoprolol 50 mg b.i.d. (later switched to carvedilol)
+- Spironolactone 25 mg
+- Furosemide 40 mg b.i.d.
+- Digoxin 0.125 mg daily
+- Amiodarone was added due to ventricular arrhythmias.
+
+Comorbidities included active smoking and morbid obesity (BMI of 37 kg/m²). The patient experienced exertional fatigue and dyspnea, despite being mostly euvolemic and not requiring high doses of diuretics.
+
+**Investigations:**
+- **ECG:** Sinus rhythm at 70 bpm, QRS duration of 80 ms.
+- **Echocardiogram:** Left ventricular ejection fraction of 23%, dilated left ventricle (end-diastolic diameter 6.7 cm), and diffuse hypokinesis.
+- **Cardiopulmonary Exercise Testing (CPET):** Peak oxygen uptake (VO2 peak) of 12 mL/kg/min, VE/VCO2 slope of 42, and periodic breathing. LBBB developed during exercise.
+- **Exercise Stress Echocardiography:** Evidence of exertion-induced intraventricular and interventricular dyssynchrony.
+
+**Intervention:**
+Due to the patient's comorbidities and ineligibility for cardiac transplant, a Cardiac Resynchronization Therapy (CRT) device (Etrinsa 8 HF-T, Biotronik, Berlin, Germany) was implanted. Pre-implant cardiac MRI showed a small area of late gadolinium enhancement at the mesocardium basal septum, consistent with non-ischemic dilated cardiomyopathy.
+
+**Post-Procedure Course:**
+Following CRT implantation, the patient improved to NYHA functional Class II, with no recurrent heart failure hospitalizations. Medical therapy was adjusted to manage hypertension, including the introduction of hydralazine. Pacemaker interrogation revealed 94% atrial pacing and 100% biventricular pacing.
+
+**Follow-Up:**
+Repeat CPET at 6 and 12 months post-CRT demonstrated significant improvement in exercise capacity, with biventricular pacing at 100% during exercise and absence of periodic breathing. Reverse cardiac remodeling and improvement in ejection fraction were also noted.
+
+**Discharge Medications:**
+- Enalapril
+- Carvedilol
+- Spironolactone
+- Furosemide
+- Digoxin
+- Amiodarone
+- Hydralazine
+
+**Recommendations:**
+- Continue follow-up with cardiology.
+- Monitor for any signs of heart failure exacerbation.
+- Lifestyle modifications, including smoking cessation and weight management.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

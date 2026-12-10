@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 25 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Clinical History:**
+The patient has a complex 3-year history of cardiomyopathy secondary to viral myocarditis. She underwent orthotopic heart transplantation at our institution after being listed as high urgent (Eurotransplant “HU”) due to worsening heart failure symptoms and refractory cardiogenic shock. Prior to transplantation, she had an LVAD implanted in April 2017.
+
+**Pre-Transplant Status:**
+- INTERMACS profile: Level 2
+- Inotropic support: Dobutamine (3.2 µg/kg/min), Milrinone (0.5 µg/kg/min)
+- LVAD flow: 3.8–4.1 l/min
+- Pulmonary pressure: 18/13 mm Hg
+- PVR: 95 Dynes.s.cm-5
+- ABO compatibility: B-/B-
+- Cytomegalovirus status: CMV −/+
+- HLA antibody results: Positive for Class I with no cytotoxic preformed antibodies.
+
+**Donor Information:**
+The donor was a 51-year-old female with a history of chronic pancreatitis and brain death following methanol ingestion. Cardiac evaluation showed normal function, and coronary artery disease was ruled out.
+
+**Transplant Procedure:**
+The heart transplantation was performed without complications, with an allograft ischemic time of 287 minutes. The LVAD was explanted. The patient received induction therapy with anti-thymocyte globulin (ATG) and triple maintenance immunosuppression.
+
+**Postoperative Course:**
+- POD 1-48: Uncomplicated recovery; extubated after 48 hours.
+- POD 5: Decreased myocardial function noted; RV biopsy revealed acute pathologic antibody-mediated rejection (pAMR grade 1).
+- Treatment: Administered ATG, intravenous immunoglobulin, and steroid pulse therapy.
+- Complications: Emergent surgical decompression due to acute retroperitoneal bleeding on POD 6.
+- Continued monitoring showed improvement in cardiac function, but persistent rejection signs led to additional plasmapheresis and immunosuppressive adjustments.
+
+**Follow-Up and Recovery:**
+- CMR at 1 month post-transplant indicated concentric LV hypertrophy and impaired biventricular function.
+- Genetic studies revealed uncertain variants related to ARVC.
+- Ongoing treatment included plasmapheresis and increased immunosuppressive therapy, leading to remission by week 8.
+- RV biopsy at week 8 showed no rejection.
+
+**Discharge Condition:**
+The patient was discharged to a cardiovascular rehabilitation center 10 weeks post-transplant in stable condition. CMR prior to discharge indicated normal T1 values, and the patient was fitted with a wearable cardioverter defibrillator for rhythm monitoring.
+
+**Follow-Up Plan:**
+- Regular outpatient follow-up for clinical, biochemical, and echocardiographic assessments.
+- Continued monitoring for signs of rejection and cardiac function stability.
+
+**Current Status:**
+As of 32 months post-transplant, the patient remains stable with ongoing monitoring revealing slight elevation in extracellular volume, indicating diffuse myocardial fibrosis.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

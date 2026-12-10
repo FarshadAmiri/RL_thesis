@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 31 years
+- Gender: Male
+- Admission Date: May 19, 2021
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Infective endocarditis caused by Aggregatibacter segnis
+
+**History of Present Illness:**
+The patient was admitted to the Infectious Disease department with a 3-month history of intermittent high fever (up to 40 °C), chills, and occasional dyspnea. Initial evaluation at a local emergency department revealed leukocytosis (WBC: 23.0 × 10^9/L, neutrophils: 94%) and elevated C-reactive protein (CRP: 54 mg/L). He was treated with cephalosporin, which temporarily alleviated the fever; however, symptoms recurred 20 days later, prompting further investigation.
+
+**Physical Examination:**
+- Vital Signs: Pulse 108 bpm, Blood Pressure normal
+- Cardiac: Grade 3/6 systolic murmurs in aortic and mitral areas
+- Extremities: Pitting edema in lower extremities
+- No petechiae, Roth spots, neurologic deficits, or skin rashes noted.
+
+**Laboratory Findings:**
+- WBC: 14.5 × 10^9/L (neutrophils: 85.4%, lymphocytes: 10%)
+- Hemoglobin: 131 g/L
+- Platelet count: 409 × 10^9/L
+- CRP: 80.1 mg/L
+- Procalcitonin: 1.23 ng/mL
+- Troponin T: 0.748 ng/mL (elevated)
+- NT-BNP: 6230 pg/mL (elevated)
+- Urinalysis: Erythrocytes (1.3/µl), leukocytes (2.6/µl), occult blood (-)
+- Elevated rheumatoid factor (RF): RFIgA (131.7 U/ml), RFIgM (31.3 U/ml)
+
+**Imaging Studies:**
+- ECG: Sinus tachycardia with ST-T changes
+- Chest CT: Lung inflammation, pleural effusion, mediastinal lymphadenopathy
+- Abdominal CT: No significant abnormalities
+- Transthoracic echocardiography: Elongated chordae tendineae with multiple vegetations on the mitral valve, severe aortic regurgitation, left ventricular ejection fraction of 48%.
+
+**Microbiological Studies:**
+Blood cultures were positive for Aggregatibacter segnis. The strain was sensitive to multiple antibiotics. Metagenomic next-generation sequencing (mNGS) confirmed the presence of A. segnis.
+
+**Treatment:**
+The patient was started on ceftriaxone for antimicrobial therapy. Metoprolol was administered for tachycardia, and diuretics were used to manage cardiovascular congestion. Following stabilization, the patient underwent aortic valve replacement surgery, during which part of the vegetation was collected for culture and mNGS. The surgical specimen culture was negative, but mNGS was positive for A. segnis.
+
+**Postoperative Course:**
+The patient received ceftriaxone for an additional four weeks post-surgery. He was monitored closely and showed clinical improvement.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with restored laboratory results. He is advised to continue outpatient follow-up.
+
+**Follow-Up:**
+- Outpatient follow-up scheduled for [Follow-Up Date].
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

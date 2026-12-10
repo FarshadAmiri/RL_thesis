@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 76 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted due to worsening fatigue and dyspnoea over the past 5 days.
+
+**Clinical Findings:**
+- **Electrocardiogram (ECG):** Showed ST elevation in leads V1–V4 and D1, with Q waves in V3–V4, indicative of subacute anterior ST-elevation myocardial infarction (STEMI).
+- **Troponin T Level at Admission:** 255 ng/mL.
+- **Echocardiography Results:**
+  - Left Ventricular (LV) Ejection Fraction: 52%
+  - Apical and mid-anteroseptal akinesia; mid-anterior and basal anteroseptal hypokinesia.
+  - Right Ventricle (RV): Dilated and hypokinetic (indexed end-diastolic area 13.4 cm²/m², TAPSE 10 mm, FAC 26%).
+  - Estimated Systolic Pulmonary Artery Pressure: 45 mmHg.
+  - Mid-distal anterior Ventricular Septal Defect (VSD): 15 × 15 mm with significant left-to-right shunt flow.
+  - Inferior Vena Cava (IVC): 22 mm diameter with 5% inspiratory collapsibility.
+
+**ICU Admission:**
+Upon admission to the ICU, the patient’s hemodynamic and respiratory parameters were stable:
+- Blood Pressure: 142/107/90 mmHg
+- Heart Rate: 105 bpm (sinus rhythm)
+- Lactate: 1.4 mMol/L
+- SvCO2: 76%
+- SpO2: 97% on 2 L/min O2
+
+**Interventions:**
+- **ImpellaCP Device:** Implanted with a maintained flow rate of 2.5–2.8 L/min (P6–P8).
+- **Post-Implantation Changes:** 
+  - Reduction in RV and IVC sizes (indexed end-diastolic area 10.6 cm²/m², IVC diameter 17 mm, 20% collapsibility).
+  - Improvement in RV function (TAPSE 15 mm, FAC 32%).
+  - Decrease in Central Venous Pressure (CVP) from 13 to 8 mmHg.
+
+**Coronary Angiography:**
+Revealed an occluded left anterior descending artery, which was not treated due to the 5-day delay from symptom onset, absence of ongoing ischemia on ECG, and evident necrotic myocardium. Troponin T peaked on Day 1 at 327 mcg/L, consistent with the evolution of a non-reperfused subacute STEMI.
+
+**Duration of ImpellaCP:**
+The device was maintained for 8 days, during which hemodynamics remained stable without the need for inotropes or mechanical ventilation. NT-proBNP levels decreased from 12,275 pg/mL (pre-ImpellaCP) to 10,840 pg/mL (Day 1 post-ImpellaCP) and to 7,303 pg/mL (Day 5 post-ImpellaCP). Renal and hepatic functions were preserved, with no major neurological dysfunction observed.
+
+**Surgical Intervention:**
+Surgical repair with pericardial patch and ventriculoplasty was successfully performed on Day 8.
+
+**Discharge Details:**
+- Discharged from ICU on Post-Operative Day (POD) 3 and from the hospital on POD 10.
+- **Follow-Up:** At 6 months, the patient was free of further events, classified as New York Heart Association Class I, with normal hepatic and renal function tests, and a functional capacity exceeding 4 metabolic equivalents of task.
+
+**Recommendations:**
+- Continue regular follow-up appointments.
+- Monitor for any new symptoms or changes in health status.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

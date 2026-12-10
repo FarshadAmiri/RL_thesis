@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 40 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+- Diagnosed with HIV infection in 2012, initially presenting with cytomegalovirus infection.
+- History of opportunistic infections including perianal fistula and pneumonia leading to septic shock.
+- On Highly Active Antiretroviral Therapy (HAART) with darunavir/cobicistat and INN-etravirine, achieving undetectable HIV viral load and CD4+ count > 200 cells/µL for several years.
+
+**Reason for Admission:**
+- Worsening dyspnoea leading to hospitalization at a district hospital.
+
+**Clinical Findings:**
+- Severely decreased left ventricular function (EF: 20%, cardiac index: 1.37 L/min/m²).
+- Negative coronary angiography; suspected acute viral myocarditis.
+- Refractory cardiogenic shock despite inotropic support.
+
+**Interventions:**
+- Transferred to tertiary center for mechanical circulatory support (MCS).
+- Admitted to ICU with left ventricular EF: 14%, APACHE II score: 9, SOFA score: 8.
+- Urgent central venoarterial extracorporeal membrane oxygenation (VA-ECMO) implantation.
+- Myocardial biopsy confirmed subacute active lymphocytic myocarditis, independent of HIV infection.
+- Upgraded to paracorporeal biventricular assist device (BiVAD) after 7 days of VA-ECMO due to lack of cardiac recovery.
+
+**Complications:**
+- Multiple bleeding episodes from respiratory tract and BiVAD cannula exit points, attributed to thrombocytopenia.
+- Development of secondary thrombotic microangiopathy (TMA) confirmed by laboratory tests.
+- Managed with fresh frozen plasma transfusions, leading to recovery of TMA.
+
+**Surgical Interventions:**
+- Emergency right-side thoracotomy due to spontaneous progressive right side haemothorax on the 21st day of BiVAD support, revealing bleeding from the pericardial region.
+
+**Transplantation:**
+- Referred for Eurotransplant high urgent status; accepted on the 33rd day of BiVAD support.
+- Underwent heart transplantation (HTx) uneventfully two days later.
+- Histological examination confirmed active lymphocytic myocarditis with chronic changes.
+
+**Post-Transplant Course:**
+- Successfully completed mechanical ventilation weaning by the 9th post-transplant day.
+- Maintained on immunosuppressive regimen: tacrolimus, mycophenolate mofetil, and methylprednisolone.
+- Adjusted tacrolimus dosing due to high trough levels, switching from darunavir/cobicistat to emtricitabine/tenofovir alafenamide/bictegravir, resulting in improved drug metabolism.
+
+**Follow-Up:**
+- Endomyocardial biopsy on post-transplant Day 26 revealed moderate acute cellular rejection (ISHLT Grade 2R), treated with steroid therapy.
+- Excellent graft function confirmed by echocardiography during follow-up.
+
+**Discharge Condition:**
+- Patient discharged in medically stable condition 6 weeks post-HTx.
+- HIV infection remains well-controlled with undetectable viral load and CD4+ count of 270 cells/mm³.
+- No post-transplant opportunistic infections noted.
+
+**Follow-Up Recommendations:**
+- Regular follow-up appointments for monitoring graft function and immunosuppressive therapy.
+- Continued management of HIV infection and overall health.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Persistent cough and lower leg edema.
+
+**History of Present Illness:**
+The patient, with a known history of Ebstein's anomaly diagnosed at nine months of age, presented with worsening dyspnea and exercise intolerance classified as NYHA functional class III, along with a 5 kg weight gain over the past week. She had previously been stable but had not attended follow-up appointments for six years despite ongoing symptoms.
+
+**Past Medical History:**
+- Ebstein's anomaly
+- Heart failure requiring Caesarean section at 28 weeks' gestation at age 25
+- Long-term use of ACE inhibitors, mineralocorticoid receptor antagonists, and loop diuretics
+
+**Physical Examination:**
+- Blood Pressure: 191/125 mmHg
+- Heart Rate: 105 beats/min
+- Peripheral Oxygen Saturation: 98%
+- Notable findings: Facial flushing, jugular vein dilation, and significant leg edema. Cardiac auscultation revealed regular tachycardia with gallop rhythm and a systolic murmur.
+
+**Diagnostic Studies:**
+- ECG: Sinus tachycardia, pulmonary P waves, complete right bundle branch block
+- Chest X-ray: Marked cardiomegaly and bilateral pleural effusion
+- Echocardiography: Apical displacement of the septal tricuspid valve, severe tricuspid regurgitation, right atrial enlargement, and mild pericardial effusion
+- Laboratory: Elevated BNP (707 pg/mL), polycythemia (hemoglobin 17.9 g/dL), mild renal dysfunction (eGFR 39.5 mL/min/1.73 m²), and massive proteinuria (3.11 g/g·Cr)
+
+**Hospital Course:**
+The patient was admitted with heart failure secondary to Ebstein's anomaly. Treatment initiated included oral antihypertensives and diuretics. Despite persistent hypertension, adjustments were made to her medication regimen, resulting in improved renal function and resolution of proteinuria.
+
+On hospital day 5, the patient experienced a sudden disturbance of consciousness and convulsive seizures, which resolved spontaneously. Neurological evaluation revealed acute ischemic infarctions in the bilateral frontal lobes and left genu of the corpus callosum, attributed to moyamoya disease. 
+
+**Consultations:**
+A neurologist was consulted, and imaging studies confirmed significant vascular abnormalities. An antiplatelet agent and edaravone were initiated, and adjustments were made to her cardiac medications.
+
+**Plan:**
+The patient was discussed with the heart and brain team and transferred to the National Cerebral and Cardiovascular Center for combined revascularization surgery for moyamoya disease. Once stabilized, she will be evaluated for reconstructive surgery for Ebstein's anomaly.
+
+**Discharge Medications:**
+- Antiplatelet agent
+- Edaravone
+- Adjusted doses of ACE inhibitor and loop diuretic
+
+**Follow-Up:**
+The patient is to follow up with the neurosurgery team post-transfer and will require ongoing cardiology evaluation.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

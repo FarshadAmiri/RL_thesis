@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 76 years
+- Gender: Female
+- Weight: 71 kg
+
+**Diagnosis:**
+- Renal failure secondary to glomerulonephritis
+- Post-transplant lymphoproliferative disease
+- Severe heart failure with reduced ejection fraction
+
+**Hospital Course:**
+The patient was admitted for management of renal failure following a failed pre-emptive kidney transplantation due to vascular rejection. Post-transplant, she developed post-transplant lymphoproliferative disease, necessitating chemotherapy, and subsequently began automated peritoneal dialysis (PD). 
+
+During her hospitalization, the patient experienced severe hypotension, dizziness, and fluid overload. An echocardiogram revealed an ejection fraction (EF) of less than 20%, attributed to chronic renal disease and prior chemotherapy. A coronary angiogram indicated normal coronary vessels. Despite the placement of a biventricular pacemaker, the patient's EF remained below 20%, and she continued to experience episodes of loss of consciousness. 
+
+The patient's condition was complicated by symptomatic fluid overload and hypotension, which limited the use of angiotensin-converting enzyme (ACE) inhibitors and β-blockers. These issues contributed to her limited mobility, breathlessness, edema, and significantly impaired quality of life. 
+
+Throughout her treatment, the patient had eight hospital admissions related to cardiac failure. In an effort to manage her volume status, she was transitioned to hemodialysis (HD) three times per week, which proved ineffective. 
+
+**Home Dialysis Initiation:**
+With the support of her family and a care partner, the patient initiated home training using a vascular catheter and a low-flow home dialysis system (NxStage System One). She began with four 3-hour sessions per week, which were later increased to six sessions. The ultrafiltration rate (UFR) was maintained at a maximum of 600 mL/h or less than 7.5 mL/kg/h. Over the following weeks, the patient successfully removed 10 kg of excess weight. She reported no further episodes of loss of consciousness, stabilized blood pressure, and a reduction in breathlessness, leading to a significant improvement in her quality of life and mobility.
+
+**Current Status:**
+The patient continued with short, frequent home hemodialysis for the next 30 months, averaging five sessions per week. She remained stable, with no signs of fluid overload and very few episodes of symptomatic hypotension during dialysis. The target UFR during dialysis was maintained at 6 mL/kg/h. A repeat echocardiogram indicated an improvement in ejection fraction to 35%.
+
+**Discharge Plan:**
+The patient is being discharged in stable condition with a plan for continued home hemodialysis. Follow-up appointments will be scheduled to monitor her renal function and cardiac status. Education on managing her condition at home will be reinforced, and support from her family and care partner will continue.
+
+**Recommendations:**
+- Continue home hemodialysis as per the established regimen.
+- Monitor blood pressure and weight regularly.
+- Schedule follow-up echocardiogram and renal function tests.
+- Maintain communication with the healthcare team for any concerns.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

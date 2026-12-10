@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 68 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a fever lasting 12 consecutive days, with a maximum temperature of 39.5°C.
+
+**Medical History:**
+- Type 2 diabetes mellitus
+- Aortic valve stenosis, with prosthetic valve replacement 2 years prior
+
+**Review of Systems:**
+The patient denied chest pain, shortness of breath, weight loss, or joint pain. No recent contact with pigs or rabbits was reported, and there were no dental procedures or surgical interventions in the 6 months preceding admission.
+
+**Physical Examination:**
+- Temperature: 38°C
+- Heart Rate: 80/min
+- Respiratory Rate: 18/min
+- Blood Pressure: 120/70 mmHg
+- Oxygen Saturation: 92% on room air
+- Cardiac Exam: 3/6 pansystolic murmur at the lower left border of the sternum
+- Lung Sounds: Normal
+- Other examinations: Unremarkable
+
+**Laboratory Findings:**
+- Leukocytosis: WBC count of 13.9×10^9/L (92.7% neutrophils)
+- Hemoglobin: 129 g/L
+- Thrombocytopenia: Platelet count of 138×10^9/L
+- Hyperglycemia: Glucose concentration of 19.1 mmol/L
+- Procalcitonin: 0.613 ng/ml
+
+**Imaging Studies:**
+- Transthoracic and transesophageal echocardiography revealed a 12×8 mm vegetation on the right coronary cusp of the prosthetic aortic valve and rupture of the sinus of Valsalva into the right ventricle.
+
+**Treatment:**
+- Empirical antibiotic therapy initiated with linezolid 600 mg twice daily and levofloxacin 750 mg once daily.
+- Insulin 30/70, 30 UI daily for blood glucose control.
+- Blood cultures were drawn three times every 12 hours, with subsequent cultures positive for S. thoraltensis (probability, 99%).
+
+**Clinical Course:**
+- On day 7, the patient developed sudden left hemiparesis and left facial palsy, with a Glasgow Coma Scale score of 12. A CT scan revealed an acute ischemic stroke due to middle cerebral artery M1 occlusion, for which mechanical thrombectomy was performed successfully.
+- By day 15, the patient was afebrile, with a WBC count of 9.9×10^9/L and negative blood cultures.
+
+**Complications:**
+- On day 27, the patient presented with severe dyspnea, tachycardia, and hypotension. Endotracheal intubation was performed, and he received inotropic agents and diuretics.
+- The patient experienced a sudden cardiac arrest on day 30 and was pronounced dead.
+
+**Disposition:**
+The patient was unable to be discharged due to the unfortunate outcome of cardiac arrest. 
+
+**Recommendations:**
+- Further evaluation and monitoring for similar cases in the future.
+- Consideration of advanced care planning for patients with significant comorbidities.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

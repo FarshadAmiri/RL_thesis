@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 16 years
+- Gender: Male
+- Ethnicity: Chinese
+- Weight: 46 kg
+- Height: 164 cm
+- BMI: 17.1
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Department: Gastroenterology
+- Reason for Admission: Recurrent abdominal pain, diarrhea, and intermittent fever lasting 4 months.
+
+**Medical History:**
+- Surgical History: Anal fistula.
+- Family History: No significant history of infectious disease, cancer, cardiovascular disease, or autoimmune dysfunction.
+
+**Clinical Findings:**
+- Physical Examination: Pale conjunctiva and nail bed; spleen palpable 3 cm below the costal margin.
+- Laboratory Tests: Anemia, hypoferritinemia, hypoalbuminemia, positive serological results for Epstein‒Barr virus (IgG).
+- Imaging: Abdominal CT scan revealed thickening and edema of the ileocecocolic wall, luminal stenosis at the distal colon, and celiac lymphadenectasis.
+- Endoscopy: Colonoscopy showed inflammatory colitis with erosions, aphthae, and longitudinal ulcers. Ileocolic biopsy indicated significant lymphocytic, neutrophilic, and plasmacytic infiltration, crypt abscesses, and epithelial granulomas.
+
+**Diagnosis:**
+- Crohn’s Disease based on endoscopic and histological findings.
+
+**Treatment:**
+- Initial management included nutritional supplementation and anti-infective drugs, which relieved anemia and fever.
+- Infliximab was administered due to intolerance to corticosteroids and aminosalicylic acid. Cardiac assessment prior to biologics showed normal myocardiac biomarkers and chest X-ray findings.
+- After 7 cycles of biologics (4 doses of infliximab replaced by adalimumab) over 11 months, the patient experienced intermittent severe diarrhea and chose to discontinue biologics due to cost, leading to significant weight loss (from 46 kg to 33 kg; BMI from 17.1 to 11.1).
+
+**Readmission:**
+- Date of Readmission: [Readmission Date]
+- Reason: Severe diarrhea, bilateral lower limb edema, exertional and resting dyspnea, numbness, weakness in limbs, and intermittent low-grade fever for 3 months.
+
+**Investigations:**
+- Laboratory: Marked increase in NT pro-BNP (18,604 ng/ml), slight elevation of troponin T (0.058 µg/L).
+- Imaging: Chest X-ray and echocardiography confirmed cardiac dilatation and biventricular enlargement (LVd, 57 mm; RVd, 25 mm), with prominent systolic dysfunction (EF, 31%) and moderate mitral and tricuspid regurgitation.
+
+**Diagnosis:**
+- Acute Heart Failure.
+
+**In-Hospital Management:**
+- Vital Signs: Slight tachycardia (108 bpm), hypotension (90/48 mmHg).
+- Electrocardiogram: Augmentation of voltage in QRS waves.
+- Hemodynamic Assessment: High output and low resistance status.
+- Genetic Investigation: Patient and family consented; cardiac MRI not performed due to critical condition.
+- Treatment: Administered large doses of loop diuretics, recombinant human brain natriuretic peptide, norepinephrine, and levosimendan. Thiamine hydrochloride (300 mg/day) was given due to low plasma vitamin B1 concentration.
+
+**Outcome:**
+- Unfortunately, the patient succumbed after 4 days due to respiratory and circulatory failure, exacerbated by persistent high-grade fever and convulsions.
+
+**Post-Mortem Findings:**
+- Next-generation sequencing revealed a novel mutation: c.1259_1262 delACAG (p.D420Vfs*21) in exon 6 of the XIAP gene, predicted to be likely pathogenic. Sanger sequencing confirmed the mutation in the patient, mother, and younger sister, absent in the father.
+
+**Conclusion:**
+- The clinical course was complicated by severe Crohn’s disease and acute heart failure, ultimately leading to the patient's demise. Further genetic implications for the family are under consideration.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

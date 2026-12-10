@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 8 months
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Clinical Summary:**
+The patient is an 8-month-old female born at term as the first child to non-consanguineous healthy parents. She presented with neonatal jaundice requiring phototherapy at 4 days of age. A screening ultrasound on admission revealed cystic formations in both kidneys, leading to a diagnosis of Polycystic Kidney Disease (PKD), with normal renal function noted at that time. 
+
+At 8 months, the patient exhibited respiratory distress, characterized by wheezing, chest retractions, and chest protrusion, prompting a visit to her family doctor. She was prescribed bronchodilators; however, her condition deteriorated, leading to her admission to our facility.
+
+**Admission Findings:**
+- **Laboratory Results:** 
+  - Elevated white blood cell count: 16,920 /μL
+  - Mild acidosis: pH 7.316, PvCO2 34.3 mmHg, HCO3− 16.9 mmol/L, base excess −7.9 mmol/L
+  - Normal creatine kinase and C-reactive protein levels
+- **Imaging:** Chest radiographs indicated cardiomegaly without lung congestion or consolidation.
+
+**Treatment Initiated:**
+- Intravenous fluids
+- Systemic glucocorticoids
+- Bronchodilator inhalation
+
+**Clinical Deterioration:**
+The following morning, the patient’s condition worsened significantly, with oxygen saturation dropping to 70%. An echocardiogram revealed left ventricular dilatation, severe mitral valve regurgitation, and a reduced ejection fraction of 30%. Despite dopamine administration, cardiac function did not improve. The patient required artificial ventilation and cardiopulmonary resuscitation due to severe bradycardia but unfortunately succumbed to acute cardiac failure three hours later.
+
+**Postmortem Examination:**
+A needle biopsy of the left ventricular myocardium showed no significant lymphocytic infiltration but revealed cardiomyocyte disarray. Serum analysis indicated extremely elevated N-terminal pro-brain natriuretic peptide levels, while creatine kinase and troponin-T levels remained normal. No infectious agents were detected, and mitochondrial analysis ruled out respiratory chain complex deficiency.
+
+**Genetic Analysis:**
+Clinical exome sequencing was performed with consent from the parents, revealing compound heterozygous variants in JPH2 and a heterozygous nonsense mutation in PKD1, suggesting a genetic basis for the idiopathic dilated cardiomyopathy (DCM). The family history revealed that the patient's mother and maternal grandmother had PKD, while the maternal uncle had a cerebral aneurysm.
+
+**Family History:**
+- Maternal grandmother: Diagnosed with PKD
+- Maternal uncle: Cerebral aneurysm at age 30
+- Maternal grandmother: Subarachnoid hemorrhage at age 49
+- Paternal history: Bronchitis/asthma, no kidney disease
+
+**Conclusion:**
+The patient was diagnosed with idiopathic DCM, likely related to the identified genetic variants. The family history of PKD and other vascular conditions may suggest a hereditary component. The patient’s clinical course was complicated by acute cardiac failure leading to her untimely demise.
+
+**Recommendations:**
+- Genetic counseling for the family
+- Follow-up for family members with a history of PKD and cardiovascular issues
+
+**Prepared by:**
+[Your Name]  
+[Your Title]  
+[Date]

@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Cardiogenic shock secondary to ST-elevation myocardial infarction (STEMI) with recent COVID-19 pneumonia.
+
+**Clinical Summary:**
+The patient was admitted to the Clinic of Cardiology at University Hospital in a critical condition characterized by loss of consciousness and cardiogenic shock. He experienced sudden retrosternal chest pain, excessive sweating, and severe breathlessness while at the gym. Upon arrival at the Emergency Department, ventricular fibrillation and asystole were documented. Successful cardiopulmonary resuscitation (CPR) restored sinus rhythm, and the patient was subsequently placed on mechanical ventilation after spontaneous circulation returned one hour post-CPR.
+
+An electrocardiogram post-resuscitation indicated ST-segment elevation in leads I, aVL, and V2–V4. Urgent coronary angiography revealed significant stenosis and thrombosis in the left anterior descending artery (LAD), leading to the deployment of two everolimus-eluting stents. The patient was then transferred to the intensive cardiac care unit (ICCU).
+
+Echocardiography showed akinesis in the septoapical and apicolateral segments, with a left ventricular ejection fraction (EF) estimated at 25–30%. Admission blood tests indicated elevated cardiac troponin levels and signs of biological inflammatory syndrome. A nasopharyngeal swab for COVID-19 was negative, but the antibody test showed elevated SARS-CoV-2 immunoglobulin M, suggesting a recent infection. A chest CT scan revealed bilateral ground-glass opacities consistent with COVID-19 pneumonia.
+
+**Management:**
+The patient underwent successful angioplasty with stent placement, leading to significant clinical improvement. Initial treatment included oxygen supplementation, antiplatelet therapy (aspirin and clopidogrel), anticoagulation (heparin), high-dose atorvastatin, metoprolol, amiodarone, and inotropic support with dopamine, which was discontinued after four days due to improved hemodynamics.
+
+Given the positive immunoglobulin M test and CT findings, the patient was managed for recent COVID-19 pneumonia alongside myocardial infarction. Treatment included intravenous dexamethasone, umifenovir, zinc, and later moxifloxacin for pneumonia prophylaxis. Extubation occurred 24 hours post-treatment initiation.
+
+By Day 7, the patient's consciousness and mental state were fully restored. A follow-up CT on Day 8 showed pneumonia in the absorption phase. Prior to discharge, the left ventricular EF was noted at 25% with an apical aneurysm. The patient was discharged on the 12th day with complete neurological recovery and stable cardiovascular status.
+
+**Follow-Up:**
+Eight weeks post-discharge, cardiac magnetic resonance imaging indicated septoapical and anteroapical aneurysm with segmental dilation and an EF of 52%. A treadmill stress test conducted at this time demonstrated high tolerance to physical exertion without ischemic changes or symptoms.
+
+**Discharge Medications:**
+- Aspirin
+- Clopidogrel
+- Atorvastatin
+- Metoprolol
+- Dexamethasone
+- Umifenovir
+- Zinc
+- Moxifloxacin (as needed)
+
+**Instructions:**
+- Follow up with cardiology and primary care as scheduled.
+- Monitor for any new symptoms and report to healthcare provider immediately.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

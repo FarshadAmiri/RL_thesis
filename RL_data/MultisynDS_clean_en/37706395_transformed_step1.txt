@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 12 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Heart failure secondary to severe aortic regurgitation and left ventricular dysfunction due to a bicuspid aortic valve.
+
+**Clinical Summary:**
+The patient presented with symptoms indicative of heart failure. An echocardiogram revealed a bicuspid aortic valve, severe aortic regurgitation, and a dilated dysfunctional left ventricle. The left ventricular dimensions were measured at 70 mm in diastole and 46 mm in systole, with an ejection fraction of 39%.
+
+**Surgical Intervention:**
+The patient underwent aortic valve replacement with a 23 mm TTK Chitra Heart Valve (TTK Healthcare Ltd, Trivandrum). The cardiopulmonary bypass and aortic cross-clamp times were recorded at 313 minutes and 239 minutes, respectively. Post-operatively, the patient was transferred to the intensive care unit with milrinone and noradrenaline infusions, which were gradually weaned off over the next 48 hours.
+
+**Post-operative Course:**
+During the post-operative period, blood pressure remained stable; however, bradycardia was noted with a heart rate of 101/min on the monitor, while the radial pulse was 50/min, regular, and of normal volume. The rhythm was sinus with atrial premature complexes in bigeminy.
+
+Follow-up echocardiography indicated severe left ventricular dysfunction with an ejection fraction of 24%. The aortic prosthetic valve function was normal, with mild intra-valvar regurgitation. Doppler interrogation revealed total alternans, indicating ejection of blood from the left ventricle into the aorta only in every alternate cardiac cycle. Pancycle aortic incompetence was documented, although the intravalvar leak was mild. No paravalvar leak or pericardial effusion was observed.
+
+Inotropic support was increased with levosimendan and digoxin. The missing beats returned within 24 hours, demonstrating classical pulsus alternans. The rhythm remained consistent with atrial premature complexes in bigeminy, but with a reduced degree of prematurity at a heart rate of 89/min.
+
+**Medications:**
+The patient was started on enalapril, spironolactone, and metoprolol in a staged manner.
+
+**Follow-up:**
+At the 12-month follow-up, the patient is doing well, with an improved ejection fraction of 48%.
+
+**Recommendations:**
+- Continue prescribed medications as directed.
+- Regular follow-up appointments for monitoring cardiac function.
+- Educate the family on signs of heart failure and when to seek medical attention.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

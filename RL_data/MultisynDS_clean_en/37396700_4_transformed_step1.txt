@@ -1,0 +1,61 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 34 years
+- Gender: Female
+- Ethnicity: African
+- Parity: 3+0
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Difficulty in breathing, excessive productive cough with hemoptysis, bilateral lower limb swelling.
+
+**Clinical History:**
+The patient presented to the emergency department 15 days post elective Cesarean section with severe respiratory distress (NYHA class IV). She reported symptoms including orthopnea, paroxysmal nocturnal dyspnea, and palpitations. Her past medical history was unremarkable.
+
+**Vital Signs on Admission:**
+- Oxygen Requirement: 10 L/min via non-rebreather mask
+- Temperature: Afebrile
+- Blood Pressure: 150/99 mm Hg
+- Pulse Rate: 55 beats per minute
+- Respiratory Rate: 21 breaths per minute
+- Oxygen Saturation: 85% on room air, 98% on oxygen
+
+**Physical Examination:**
+- Bilateral lower limb pitting edema
+- Jugular venous distention
+- S3 gallop on cardiac examination
+- Respiratory examination revealed crepitations on the right side with reduced air entry.
+
+**Laboratory Investigations:**
+- Hematological levels: Normal except for elevated white blood cell count (16.24 x 10^9/L) and elevated C-reactive protein (83).
+- COVID-19 and sputum Gene X-pert tests for tuberculosis: Negative.
+- Doppler ultrasound of both limbs: Normal.
+- D-dimer levels: Within normal limits.
+
+**Imaging Studies:**
+- Chest X-ray: Unilateral pleural effusion on the right side.
+- Electrocardiogram: [Findings]
+- Echocardiogram: [Findings]
+- Computed Tomography Pulmonary Angiogram: [Findings]
+
+**Diagnosis:**
+New-onset Peripartum Cardiomyopathy (PPCM) in cardiac failure.
+
+**Treatment:**
+The patient was admitted to the ward and started on medications as summarized in Table 3.
+
+**Progress:**
+On day seven of admission, the patient showed significant improvement. She was weaned off oxygen, and her cardiac function improved, with an ejection fraction increasing to 58%.
+
+**Discharge Condition:**
+The patient was discharged in stable condition and remains well to date.
+
+**Follow-Up:**
+[Follow-up instructions and appointments]
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

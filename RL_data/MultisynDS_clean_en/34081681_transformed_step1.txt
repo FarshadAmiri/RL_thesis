@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with progressive dizziness after having eaten almost no food for 2 weeks.
+
+**Medical History:**
+- Type 2 diabetes mellitus
+- Familial hypercholesterolemia
+- Old myocardial infarction
+- Aortic valve replacement
+- Coronary artery bypass surgery
+- Cerebral infarction
+- Sigmoid colon cancer surgery
+- Alcoholic liver injury
+
+**Social History:**
+- Heavy alcohol consumption (350 ml of beer and 250 ml of shochu daily)
+- Poor dietary intake
+
+**Medications on Admission:**
+- SGLT2 inhibitor (empagliflozin 10 mg/day)
+
+**Clinical Findings on Admission:**
+- Blood glucose: 352 mg/dL
+- Blood hydroxybutyric acid: 2.8 mmol/L
+- Arterial blood gas analysis: pH 7.39, PaO2 83 mmHg, PaCO2 17 mmHg, base excess -14.1 mmol/L, lactate 19 mg/dL
+- Vital signs: BP 128/76 mmHg, HR 130 bpm, RR 34 breaths/min, SpO2 95%
+- ECG: Negative T waves in precordial leads II, III, aVF, V4 to V6
+- TTE: EF 71%, no wall motion abnormalities
+- Serum potassium: 3.3 mEq/L
+
+**Diagnosis:**
+- Diabetic ketoacidosis (DKA)
+
+**Clinical Course:**
+The patient was admitted to the cardiology department and treated for DKA with continuous intravenous insulin infusion, potassium supplementation, and fluid resuscitation. Nutritional management included parenteral nutrition due to inability to eat orally. 
+
+On the sixth hospital day, the patient experienced chest pain and developed ventricular fibrillation and polymorphic ventricular tachycardia, with a serum potassium level of 2.9 mEq/L. Coronary angiography revealed no ischemic heart disease, and the patient was stabilized with veno-arterial extracorporeal membrane oxygenation (VA-ECMO) and intra-aortic balloon pumping (IABP).
+
+During ICU admission, the patient received appropriate electrolyte management, including sodium phosphate and vitamin B1 supplementation. His cardiac function improved, with EF increasing from 20% to 49.5%. The patient was weaned off the ventilator and transferred to the general ward after 9 days in the ICU.
+
+**Discharge Condition:**
+The patient is stable, with normalized QTc interval and improved cardiac function. He is currently on a moderate diet and consumes alcohol in moderation.
+
+**Follow-Up:**
+The patient is advised to continue regular outpatient clinic visits for monitoring and management of his diabetes and cardiovascular health.
+
+**Recommendations:**
+- Continue a balanced diet with moderate alcohol consumption.
+- Regular follow-up with cardiology and endocrinology.
+- Monitor blood glucose levels and adjust diabetes medications as necessary.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

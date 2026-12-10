@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 62 years
+- **Gender:** Male
+
+**Diagnosis:**
+- Chronic systolic heart failure
+- Dilated ventricle (end-diastolic diameter: 6.7 cm)
+
+**Admission Details:**
+- The patient was transferred to our center due to acute decompensation requiring dual inotropic support. He presented with deconditioning and impaired nutrition.
+
+**Procedure:**
+- **Implantation of Impella 5.5:** The decision was made to implant the Impella 5.5 as a bridge to durable left ventricular assist device (LVAD) support. The patient received Impella support for a total of 16 days while on systemic heparin, maintaining a partial thromboplastin time goal of 60 to 70 seconds, with no evidence of hemolysis.
+
+**Surgical Intervention:**
+- The patient was taken to the operating room, placed in a supine position, and administered general anesthesia. A transesophageal echocardiogram (TEE) was performed to assess the Impella device position and check for thrombus presence.
+- A conventional median sternotomy was performed, followed by the administration of systemic heparin. Cannulas for cardiopulmonary bypass (CPB) were placed, and CPB was initiated with the Impella flow decreased to avoid ventricular ejection.
+- The aorta was cross-clamped, and cardioplegia was used to arrest the heart. A full-thickness apical left ventriculotomy was performed using a HeartMate 3 coring knife. An aortotomy was made for outflow graft anastomosis, and the Impella catheter was transected and removed.
+- The left ventricle (LV) was inspected and cleared of residual clots. The aortotomy was temporarily closed, and after confirming no thrombi in the LV cavity, the cross-clamp was released. The remainder of the procedure was conducted on a beating heart to minimize ischemic time and right ventricular dysfunction.
+- The sewing ring was secured to the apex of the LV, and the pump was attached. An anastomosis to the outflow graft was completed using a running Prolene suture.
+
+**Postoperative Course:**
+- The patient tolerated the procedure well and was monitored in the intensive care unit. He showed signs of recovery and improvement in cardiac function.
+
+**Discharge Instructions:**
+- The patient is to follow up with cardiology and surgical teams for ongoing management of heart failure and monitoring of the LVAD.
+
+**Follow-Up Appointment:**
+- [Date and Time of Follow-Up Appointment]
+
+**Physician's Signature:**
+- [Physician Name]
+- [Date]

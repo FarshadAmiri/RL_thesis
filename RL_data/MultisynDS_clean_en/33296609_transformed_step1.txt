@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 1 day
+- Gender: Male
+- Gestational Age: 35 weeks
+- Birth Weight: 2420 g
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Department:** Pediatric Neurosurgery
+
+**Reason for Admission:**
+The patient was admitted with a giant right frontal supraorbital scalp hemangioma, which led to pulmonary hypertension and heart failure.
+
+**Clinical Findings:**
+- Physical examination revealed a large lesion in the right frontal supraorbital area, measuring 23 cm in circumference, firm with abnormal discoloration at its apex, and surrounded by dilated engorged veins compressing the right eyelid.
+- Intubation was necessary due to inability to maintain oxygen saturation, episodes of apnea, bradycardia, and pericardial effusion.
+- Chest X-ray indicated moderate to severe cardiomegaly.
+- Echocardiogram demonstrated biventricular enlargement, volume overload, pulmonary hypertension, and pericardial effusion.
+- Brain MRI showed an extracranial, high-flow vascular mass in the right frontal region with erosion of the underlying bone and local dural thickening.
+
+**Interventions:**
+- Emergent angiography was performed due to the patient's deteriorating cardiac condition, revealing highly vascular lesions primarily supplied by the superficial temporal artery.
+- Successful arterial feeder embolization of the superficial temporal artery using Onyx (Medtronic, Minneapolis, MN, USA) was achieved, resulting in decreased vascularity of the lesion.
+
+**Post-Embolization Complications:**
+- The patient experienced pallor and weak pulses in the right lower limb post-embolization. 
+- Ultrasound Doppler indicated spasms in the right external iliac artery, right common femoral artery, and proximal right superficial femoral artery, with no evidence of thrombosis.
+- Consultations with vascular surgery, neurointervention, and hematology teams were initiated. Heparin was started at a therapeutic dose, leading to improved leg vascularity without permanent injury.
+
+**Progress:**
+- The circumference of the lesion decreased from 23 cm to 18 cm within 14 days post-embolization.
+- Cardiac function improved, allowing for surgical resection 14 days after embolization and discontinuation of heparin. Total resection of the lesion was performed with minimal blood loss.
+
+**Postoperative Course:**
+- The patient was extubated and maintained oxygen saturation in room air.
+- All diuretics and anti-heart failure medications were weaned off and discontinued prior to discharge.
+
+**Histopathological Diagnosis:**
+- The final diagnosis was a rapidly involuting congenital hemangioma (RICH).
+
+**Discharge Instructions:**
+- Follow-up appointments should be scheduled with the pediatric neurosurgery team.
+- Monitor for any signs of complications and maintain regular pediatric care.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

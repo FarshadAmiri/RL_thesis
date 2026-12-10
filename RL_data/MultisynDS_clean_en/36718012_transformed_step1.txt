@@ -1,0 +1,32 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Donor:** 50-year-old female
+- **Recipient:** 43-year-old female
+
+**Date of Admission:** [Insert Date]  
+**Date of Discharge:** [Insert Date]  
+**Hospital:** Shahid-Rajaee Hospital  
+
+**Clinical Summary:**
+
+**Heart Donor:**
+The donor was a 50-year-old woman who was referred from another hospital with a diagnosis of 3-vessel coronary artery disease, confirmed by angiography. She presented with typical cardiac chest pain and exertional dyspnea (functional class IV). The patient underwent coronary artery bypass grafting, receiving one graft from the internal mammary artery to the left anterior descending artery and two venous grafts to the right coronary and left circumflex arteries. Postoperatively, the patient did not regain consciousness, leading to a suspicion of brain death due to the “sandblast” phenomenon and microemboli. Brain death was confirmed via electroencephalogram showing electrical silence, along with positive atropine and apnea tests. Following family consent for organ donation, the patient was transferred to the Iran University of Medical Science Transplant Organ Provision Unit.
+
+**Heart Recipient:**
+The recipient was a 43-year-old woman classified as status 1A by the Organ Procurement and Transplantation Network due to acute decompensated heart failure. She had been on extracorporeal membrane oxygenation and an intra-aortic balloon pump, receiving high doses of epinephrine, norepinephrine, and dopamine. Upon hospitalization, her condition deteriorated, with a Glasgow coma score decrease from 15 to 11, reduced diuresis, and mean arterial pressure below 60 mm Hg. The organ allocation unit approved her for an emergency heart transplant.
+
+**Heart Transplant Procedure:**
+The donor operation was conducted as a multiorgan procurement. Heart retrieval commenced after other organ preparations. Following redo sternotomy, the superior vena cava was ligated, and the left atrium was vented. The ascending aorta was cross-clamped, and cold cardioplegia was administered. The coronary grafts were inspected for functionality, and the heart was extracted while preserving the venous and arterial grafts. The procured heart was stored in cardioplegia solution and transported to Shahid-Rajaee Hospital within 90 minutes.
+
+During the transplant, anastomosis of the aortic root was performed distal to the grafts, and the arterial graft was connected to the recipient’s internal mammary artery. The recipient's preoperative condition showed functional class IV dyspnea, which improved to functional class I post-transplant. Left ventricular ejection fraction improved from 10% to 45%. Postoperative assessments indicated stable results: pulmonary artery pressure at 25 mm Hg, sodium at 135 mM, potassium at 3.6 mM, creatinine at 1.1 mg/dL, white blood cell count at 9.0 × 10^9 cells/L, hemoglobin at 11 g/dL, and platelet count at 150,000 cells/µL.
+
+**Postoperative Course:**
+The recipient was mobilized out of bed 14 days post-operation and was discharged 8 weeks after the transplant. She remained stable and free from hemodynamic and cardiac deterioration for one year, until June 10, 2022.
+
+**Follow-Up:**
+The patient is advised to continue regular follow-up appointments for monitoring cardiac function and overall health.
+
+**Physician's Signature:**  
+[Insert Physician's Name]  
+[Insert Date]

@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 40 years
+- **Gender:** Female
+- **Occupation:** Nurse
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Duration of Stay:** 3 days
+
+**Chief Complaint:**
+The patient presented to the emergency department with a six-day history of evening fever (up to 38.1°C) and exertional retrosternal chest pain.
+
+**History of Present Illness:**
+The patient reported no additional symptoms such as dyspnea, abdominal pain, or changes in urinary or stool habits. She had a past medical history significant for an appendectomy at age 12, a caesarean section in 1993, and a thyroidectomy in November 2010 due to Graves’ disease. She had been on holiday in Hurghada, Egypt, approximately five months prior to presentation. Her long-term medications included levothyroxine, esomeprazole, and tizanidine. The day before admission, she was prescribed amoxicillin/clavulanic acid by her primary care physician.
+
+**Social History:**
+- Smoking: 15 cigarettes per day (15 pack years)
+- Alcohol: Occasional use
+- Allergies: House dust mites
+- Family History: Hypercholesterolemia and myocardial infarction
+
+**Physical Examination on Admission:**
+- **General Condition:** Good
+- **Vital Signs:** 
+  - Temperature: 36.9°C
+  - Blood Pressure: 150/90 mmHg
+  - Heart Rate: 130 bpm
+  - Oxygen Saturation: 97% on ambient air
+- **Cardiovascular Exam:** Unremarkable
+- **Respiratory Exam:** Unremarkable
+- **Abdominal Exam:** No tenderness or resistance
+- **Neurological Exam:** Unremarkable
+- **Skin:** Normal
+
+**Investigations:**
+- **ECG:** Sinus tachycardia (120 bpm), normal axis, slight T-wave inversion in leads V3-V6.
+- **Laboratory Results:**
+  - WBC: 13.2 G/l (4% eosinophils)
+  - Hemoglobin: 13.6 g/dl
+  - Platelets: 176 G/l
+  - Creatinine, BUN, and electrolytes: Normal
+  - Gamma GT: 54 U/l (slightly elevated)
+  - Alkaline Phosphatase: 122 U/l (slightly elevated)
+  - CRP: 6.11 mg/dl (elevated)
+  - hs-TnT: 67 pg/ml (elevated)
+  - D-Dimer: 2.06 mg/l (elevated)
+- **Imaging:**
+  - Chest X-ray: Unremarkable
+  - CT Angiography: No signs of pulmonary embolism
+  - Transthoracic Echocardiogram: Normal ventricular function, no wall motion abnormalities, no valve disease or pericardial effusion.
+
+**Diagnosis:**
+Suspected (peri-)myocarditis. The patient was admitted for observation and symptomatic treatment with aminosalicylic acid and ibuprofen.
+
+**Hospital Course:**
+On day two, the patient reported no complaints, and cardiac enzymes and CRP levels decreased. She was discharged on day three in stable condition. Further diagnostic procedures, including blood cultures and serologies for cardiotropic viruses, were negative except for elevated perinuclear anti-neutrophil cytoplasmic antibodies (p-ANCA) at 47 U/ml.
+
+**Follow-Up:**
+The patient was advised to follow up with her primary care physician and to monitor for any recurrence of symptoms.
+
+**Plan:**
+- Continue current medications: Levothyroxine, esomeprazole, tizanidine.
+- Monitor for any new symptoms.
+- Schedule follow-up appointments as needed.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

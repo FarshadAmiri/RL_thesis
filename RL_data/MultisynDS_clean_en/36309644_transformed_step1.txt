@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 34 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with acute onset of dyspnea three days prior to admission.
+
+**History of Present Illness:**
+The patient delivered vaginally at 39 weeks gestation eight days prior to admission. Her pregnancy was generally uncomplicated, except for significant perineal varicose veins on the right side, which led to an episiotomy on the left side to mitigate rupture risk. She has no significant past medical history, alcohol intake, smoking history, or regular medications.
+
+**Vital Signs on Admission:**
+- Temperature: 37.1 °C
+- Blood Pressure: 123/74 mmHg
+- Heart Rate: 121 bpm
+- Respiratory Rate: 30 breaths/min
+- Oxygen Saturation: 86% on room air
+
+**Physical Examination:**
+- Mild distress noted.
+- Erythema on the face and trunk.
+- Bilateral lower leg pitting edema.
+- Jugular vein distension.
+- Perineal varicose veins.
+- Redness and purulent discharge at the episiotomy site.
+
+**Laboratory Findings:**
+- Hemoglobin: 9.1 g/dL
+- White Blood Cell Count: 16,200/μL (87% neutrophils)
+- Liver Function Tests: Elevated AST (69 U/L), ALT (64 U/L)
+- CRP: 26.9 mg/dL
+- NT-proBNP: 3,233 pg/mL
+- Cultures from the perineum grew MSSA; other cultures were negative.
+
+**Imaging Studies:**
+- Chest X-ray: Pulmonary venous congestion and Kerley's B-lines.
+- CT Chest-Abdomen-Pelvis: Bilateral pleural effusion and pulmonary edema.
+- Echocardiography: Normal left ventricular size and function, but indicative of intermediate left ventricular diastolic dysfunction.
+
+**Hospital Course:**
+The patient was admitted to the intensive coronary care unit with suspected infection-induced acute heart failure, postpartum cardiomyopathy, or viral myocarditis. Empirical antibiotic therapy was initiated, including IV ceftriaxone, metronidazole, ampicillin, and clindamycin. Daily perineal wound care was performed. 
+
+On day four, worsening respiratory status led to right heart catheterization, revealing high flow heart failure. The patient was placed on high-flow nasal cannula and diuretics were adjusted. On day ten, she was diagnosed with Toxic Shock Syndrome (TSS) due to MSSA, prompting a change in antimicrobial therapy. 
+
+Throughout hospitalization, laboratory values improved, with CRP peaking at 42 mg/dL and subsequently decreasing. NT-proBNP also declined to 171.1 pg/mL at discharge. Echocardiographic findings showed improvement in diastolic dysfunction.
+
+**Discharge Condition:**
+The patient was clinically stable at the time of discharge on hospital day 15, with no recurrence of heart failure or infections noted during a 24-month follow-up.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and cardiologist as needed. 
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

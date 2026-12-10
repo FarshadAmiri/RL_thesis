@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 48 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** 3-vessel coronary disease, ischaemic cardiomyopathy, heparin-induced thrombocytopaenia (HIT), deep venous thrombosis (DVT), disseminated intravascular coagulation (DIC).
+
+**History of Present Illness:**
+The patient is a 48-year-old male with a significant medical history of 3-vessel coronary disease and ischaemic cardiomyopathy, who presented with shortness of breath. Initial plans for coronary artery bypass grafting were cancelled due to a critically low ejection fraction of 15%, absence of myocardial viability, and moderate to severe mitral regurgitation. 
+
+The patient was evaluated for advanced heart failure surgical therapies. Pretransplant testing revealed a platelet count of 296 K/μl. An intra-aortic balloon pump was placed for hemodynamic support, with periprocedural heparin administration. Subsequently, the platelet count decreased to 136 K/μl, raising suspicion for heparin-induced thrombocytopaenia (HIT), confirmed by ELISA testing showing an initial optical density of anti-platelet factor 4 (PF4) at 1.255 and a positive serotonin release assay at 87%. Anticoagulation was switched to argatroban.
+
+Ultrasound screening confirmed the presence of DVT. Due to clinical deterioration, urgent left ventricular assist device (LVAD) implantation was planned. The patient underwent five sessions of plasmapheresis every other day to reduce circulating PF4 antibodies prior to the LVAD implantation. The plasmapheresis sessions involved replacing total plasma volume with 5% albumin followed by saline over 2 hours. Anti-PF4 optical density levels decreased significantly after each session, reaching 0.153 following the fourth session.
+
+The patient underwent HeartMate 3 LVAD implantation while on cardiac bypass using a non-heparin-based coating. A continuous infusion of epoprostenol was initiated prior to heparin administration and adjusted intraoperatively. Postoperative anti-PF4 levels were noted to be 0.114. 
+
+Post-implantation, the patient developed DIC, with laboratory values indicating INR of 4.1, PT of 39.7, PTT of 107.4, and fibrinogen of 70, necessitating Factor 7 administration. There were no bleeding complications, and no blood transfusions were required. 
+
+Postoperatively, the patient was started on fondaparinux for prophylaxis and coumadin on postoperative Day 5. 
+
+**Current Status:**
+The patient is doing well nearly 2 years post-LVAD implantation and is being considered for heart transplantation.
+
+**Follow-Up:**
+The patient should continue regular follow-up appointments for monitoring of heart function and management of anticoagulation therapy.
+
+**Instructions:**
+- Adhere to the prescribed anticoagulation regimen.
+- Monitor for any signs of bleeding or thrombosis.
+- Schedule follow-up appointments as directed.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

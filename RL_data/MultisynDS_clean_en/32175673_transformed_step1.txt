@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 57 years
+- Gender: Male
+- Ethnicity: African American
+
+**Diagnosis:**
+- Multiple Myeloma (diagnosed in 2015)
+- AL Amyloidosis (confirmed by fat pad biopsy)
+- New York Heart Association Class III Heart Failure
+- Atrial Fibrillation
+- Stage 3 Chronic Kidney Disease
+
+**Clinical Presentation:**
+The patient presented with:
+- Elevated jugular venous pulse (12 cm H2O)
+- 2+ peripheral and scrotal edema
+- Macroglossia
+- Bilateral carpal tunnel syndrome
+
+**Treatment History:**
+- Initial treatment included Cyclophosphamide, Bortezomib (switched to Lenalidomide due to peripheral neuropathy), and Dexamethasone.
+- In 2016, intravenous chemotherapy was transitioned to an oral regimen to improve medication compliance, resulting in an improved light chain response.
+- In late 2018, treatment was modified to include the CD38 monoclonal antibody Daratumumab due to rising serum light chains, progressive cardiac symptoms, and recurrent admissions for decompensated heart failure.
+
+**Clinical Course:**
+Throughout the treatment, the patient exhibited fluctuations in:
+- N-terminal pro BNP
+- Troponin T
+- Serum creatinine levels
+- Serum M proteins and light chains
+
+These fluctuations were associated with the progression of AL amyloidosis. Electrocardiograms indicated evolving conduction disease.
+
+**Echocardiographic Findings:**
+- Transthoracic echocardiogram revealed:
+  - Normal left ventricular size
+  - Preserved ejection fraction
+  - Biatrial dilation with atrial thickening
+  - Biventricular hypertrophy (1.2–1.6 cm)
+  - Trivial pericardial effusion
+  - Abnormal myocardial global longitudinal strain (−13.9%) with relative sparing of the apex
+
+- Evidence of progressive valvular disease was noted, specifically:
+  - Tricuspid and mitral valve stenosis
+  - Transesophageal echocardiogram findings included:
+    - Diffuse thickening of tricuspid valve leaflets causing moderately severe tricuspid stenosis (mean gradient 4 mm Hg, peak gradient 8 mm Hg) and moderate tricuspid regurgitation.
+    - Thickening of mitral valve leaflets leading to moderately severe mitral stenosis (mean gradient 9 mm Hg, peak gradient 24 mm Hg, mitral valve area 1.5 cm²) with mild mitral regurgitation.
+    - Aortic and pulmonic valves showed prominent thickening without significant stenosis or regurgitation.
+
+**Plan at Discharge:**
+- Continue monitoring cardiac function and renal status.
+- Adhere to prescribed medication regimen to manage multiple myeloma and heart failure.
+- Schedule follow-up appointments for ongoing evaluation of cardiac status and treatment response.
+
+**Follow-Up:**
+- [Specify follow-up appointments and any additional referrals]
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

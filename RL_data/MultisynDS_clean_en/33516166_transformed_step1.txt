@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 58 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Diagnosis:** SARS-CoV-2 infection, acute respiratory failure, pulmonary embolism, multiorgan failure, hemophagocytic lymphohistiocytosis (HLH)
+
+**Clinical Summary:**
+The patient presented to the emergency department with an oxygen saturation of 85% and was subsequently admitted to the ICU due to progressive respiratory failure. Notable comorbidities included obesity (BMI 31 kg/m²) and arterial hypertension.
+
+**Investigations:**
+- **CT Scan:** Revealed atypical pneumonia with ground-glass opacities affecting approximately 25% of the lung.
+- **Laboratory Findings:** Elevated inflammatory parameters; no signs of renal or hepatic impairment initially. Increased D-dimer levels prompted prophylactic administration of unfractionated heparin.
+
+**Treatment:**
+- Initiated experimental treatments including hydroxychloroquine, lopinavir/ritonavir, and tocilizumab.
+- On day 3, the patient's condition improved, allowing for the cessation of hemodynamic support.
+- On day 4, sedatives were discontinued, and weaning from respiratory support began. However, during extubation preparation, the patient developed hemorrhagic airway secretions and instability.
+
+**Complications:**
+A follow-up CT on day 5 indicated bilateral paracentral pulmonary emboli, right ventricular dilatation, and worsening infiltrates. Despite intravenous thrombolysis, the patient's condition deteriorated, with further increases in ground-glass opacities and inflammatory markers, including a ferritin level exceeding 17,000 µg/l. Renal and hepatic function declined, necessitating renal replacement therapy on day 6 for acute kidney failure.
+
+**Diagnosis of HLH:**
+Ferritin levels rose to 151,400 µg/l, raising suspicion for HLH, supported by an H-Score of 192. The patient had previously received dexamethasone for suspected thrombotic thrombocytopenic purpura. No significant bacterial infection was identified.
+
+**Outcome:**
+On day 7, the patient experienced multiorgan failure despite maximum medical support. Ferritin levels peaked at 228,225 µg/l, and the patient developed generalized edema and capillary leak. Progressive hemodynamic instability led to a decision to limit therapy. The patient passed away 65 hours after the diagnosis of pulmonary embolism.
+
+**Autopsy Findings:**
+Autopsy confirmed respiratory failure and pulmonary embolism due to SARS-CoV-2 infection as the cause of death. Histological examination revealed increased hemophagocytosis in the bone marrow and spleen, with indications of possible reactivation of herpes simplex virus. Other viral infections were ruled out. The patient met six of the eight criteria for HLH-2004, confirming the diagnosis of HLH.
+
+**Recommendations:**
+- Continued monitoring for patients with severe COVID-19 for signs of HLH and other complications.
+- Consideration of early intervention strategies for pulmonary embolism and multiorgan failure in similar cases.
+
+**Prepared by:**
+[Your Name]  
+[Your Title]  
+[Date]

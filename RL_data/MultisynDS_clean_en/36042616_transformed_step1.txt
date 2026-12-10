@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 77 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with pressure-like, pleuritic, nonradiating substernal chest pain lasting for 1 hour, associated with shortness of breath and a 1-week history of fatigue.
+
+**Medical History:**
+- Heart failure with reduced ejection fraction (45%)
+- Coronary artery disease
+- Lung cancer in remission (partial right lung resection)
+- Chronic obstructive pulmonary disease
+
+**Clinical Findings on Admission:**
+- **Vital Signs:** Bradycardia (54 bpm), elevated blood pressure (150/80 mmHg), normal oxygen saturation on room air.
+- **Physical Exam:** Bibasilar lung crackles, bilateral pitting edema in lower extremities.
+- **Laboratory Results:**
+  - Troponin: 0.034 ng/mL (mildly elevated)
+  - Brain natriuretic peptide: 504 pg/mL (elevated)
+  - Creatinine: 1.05 mg/dL (normal)
+  - White blood cell count: 8.8 × 10^3 μL (normal)
+  - Hemoglobin: 13.8 g/dL (normal)
+
+**Diagnostic Imaging:**
+- **Chest X-ray:** Unremarkable.
+- **Electrocardiogram:** First-degree atrioventricular block and frequent premature ventricular contractions (PVCs).
+- **Echocardiogram:** Left ventricular ejection fraction (LVEF) of 35% (10% drop from prior), left ventricle dilation, and paradoxical septal motion.
+- **Coronary Angiogram:** Non-obstructive coronary artery disease.
+- **Cardiac Magnetic Resonance (CMR):** LVEF of 34%, late gadolinium enhancement at the basal midventricular septum, inferior wall, and posterior right ventricular insertion.
+
+**Treatment Course:**
+- PVC ablation was performed with intracardiac echocardiography and electroanatomic mapping, successfully abating one PVC morphology; however, different morphologies persisted along with runs of nonsustained ventricular tachycardia.
+- Empiric treatment for suspected cardiac sarcoidosis was initiated with oral steroids and amiodarone.
+- Guideline-directed medical therapy (GDMT) for heart failure was started, including metoprolol, torsemide, and sacubitril/valsartan.
+- A transjugular right ventricular endomyocardial biopsy was attempted but aborted due to unfavorable anatomy.
+
+**Progress:**
+After several days of treatment, there was improvement in PVCs and resolution of nonsustained ventricular tachycardia. The patient also reported improvement in shortness of breath.
+
+**Follow-Up Imaging:**
+Subsequent CMR fluorodeoxyglucose-positron emission tomography (FDG-PET) demonstrated bilateral hilar uptake and diffuse uptake in cardiac basal inferior, medial anteroseptal regions, and papillary muscle.
+
+**Discharge Plan:**
+- The patient is to continue oral steroids, amiodarone, and GDMT for heart failure.
+- Placement of an implantable cardioverter-defibrillator is planned as an outpatient procedure.
+
+**Instructions:**
+- Follow up with cardiology for ongoing management.
+- Monitor for any new or worsening symptoms.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

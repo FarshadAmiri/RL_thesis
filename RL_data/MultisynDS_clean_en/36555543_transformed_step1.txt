@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 17 years
+- Gender: Male
+- Admission Date: May 1989
+- Discharge Date: [Date of Death]
+- Diagnosis: Duchenne Muscular Dystrophy, Dilated Cardiomyopathy
+
+**History of Present Illness:**
+The patient, a 12-year-old boy at the time of admission, presented with distal muscle weakness. His family history revealed that both parents were first cousins, and he had one healthy older sister. He was born at full term via spontaneous delivery. Notable developmental milestones included a waddling gait observed at 2.5 years, initially attributed to flat feet by an orthopedist. At age six, he was admitted to Gaslini Hospital due to persistent walking difficulties. A muscle biopsy indicated a dystrophic process, confirming a diagnosis of Duchenne muscular dystrophy, although initial molecular analysis of the dystrophin gene was inconclusive.
+
+**Clinical Findings:**
+Upon examination, the patient exhibited:
+- Elongated facies
+- Ogival palate
+- Waddling gait
+- Difficulty climbing stairs
+- Positive Gowers maneuver
+- Calf pseudo-hypertrophy
+- Knee and Achilles tendon contractures
+
+Laboratory results confirmed significantly elevated creatine kinase (CK) levels (20.6x normal). Cardiac evaluation revealed ventricular ectopic beats and normal echocardiography, except for increased left ventricular diastolic dimensions. 
+
+**Progression:**
+Two years post-admission, the patient experienced a decline in cardiac function, marked by episodes of ventricular tachycardia, pulmonary hypertension, and deteriorating ejection fraction consistent with dilated cardiomyopathy. Despite treatment with digitalis, diuretics, ACE inhibitors, and anticoagulants, he suffered multiple acute heart failure episodes. Following discussions with his family, he was placed on the heart transplant waiting list but tragically passed away due to cardiac arrest at age 17.3.
+
+**Genetic Analysis:**
+Informed consent for genetic testing was obtained from the father. A custom gene panel (MotorPlex) was utilized to screen for 93 genes associated with primary myopathies. The analysis identified a homozygous truncating variant in the desmin gene (c.634C>T; p.Arg212*), classified as likely pathogenic. No other pathogenic variants correlating with the phenotype were found, and mutations in common muscular dystrophy genes were excluded.
+
+**Segregation Studies:**
+Sanger sequencing confirmed the presence of the desmin variant in the patient. The father and sister were tested, showing no signs of muscle or heart involvement. The mother could not be tested due to her prior passing.
+
+**Conclusion:**
+The patient was diagnosed with Duchenne muscular dystrophy leading to dilated cardiomyopathy, ultimately resulting in cardiac arrest. Genetic analysis revealed a likely pathogenic variant in the desmin gene, contributing to the clinical picture. 
+
+**Recommendations:**
+- Continued genetic counseling for family members.
+- Consideration for further research into desminopathies.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

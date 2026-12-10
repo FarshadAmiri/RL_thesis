@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Female
+- **Diagnosis:** Non-metastatic urothelial carcinoma, arterial hypertension
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Progressive fatigue, retrosternal chest pain, and palpitations after five cycles of pembrolizumab treatment.
+
+**Clinical Findings:**
+- **Physical Examination:** 
+  - Cardiac auscultation: Arrhythmic heart sounds
+  - Pulmonary auscultation: Bilateral crepitant rales
+- **Electrocardiogram (ECG):** Right bundle branch block and ventricular bigeminy
+- **Laboratory Results:**
+  - Troponin I: 22 μg/L (normal <0.4 μg/L)
+  - B-type natriuretic peptide: 1801 pg/ml (normal <100 pg/ml)
+
+**Imaging Studies:**
+- **Transthoracic Echocardiogram (TTE):** Severe biventricular dysfunction, LVEF 30%, akinesia of mid-apical segments
+- **Coronary Angiography:** No significant coronary artery disease
+- **Cardiac Magnetic Resonance Imaging (MRI):** 
+  - Dilated left ventricle with moderate systolic dysfunction (LVEF 36%)
+  - Mid-wall late enhancement in the ventricular septum
+  - No focal myocardial edema detected
+
+**Diagnosis:**
+- Acute heart failure secondary to suspected pembrolizumab-induced myocarditis, confirmed by endomyocardial biopsy showing lymphocytic infiltration.
+
+**Treatment During Hospitalization:**
+- Initiated guideline-recommended heart failure therapy.
+- Beta-blocker (bisoprolol 2.5 mg) started for ventricular dysrhythmia.
+- Amiodarone added for electrical instability but discontinued due to complete atrioventricular block.
+- Oral prednisolone (2 mg/kg) initiated for suspected cardiotoxicity, leading to rapid improvement of heart failure symptoms and decrease in troponin I levels.
+
+**Discharge Condition:**
+- Discharged on the 12th day in New York Heart Association class II with moderate ventricular dysfunction (LVEF 35%).
+- Medications at discharge:
+  - Ramipril 5 mg/day
+  - Bisoprolol 1.25 mg/day
+  - Furosemide 40 mg/day
+  - Spironolactone 25 mg/day
+  - Prednisolone 120 mg/day
+
+**Post-Discharge Follow-Up:**
+- The patient remained stable for over a month with no clinical worsening.
+- TTE on days 15 and 21 post-discharge showed mild improvement in LVEF (40%).
+- The patient did not resume immunotherapy.
+
+**Outcome:**
+- Thirty-five days post-discharge, the patient experienced sudden cardiac death at home. An autopsy was not performed due to family refusal.
+
+**Follow-Up Recommendations:**
+- Continued monitoring at the heart failure outpatient clinic.
+- Regular follow-up appointments to assess heart function and medication management.
+
+**Prepared by:** [Your Name, Title]  
+**Date:** [Preparation Date]

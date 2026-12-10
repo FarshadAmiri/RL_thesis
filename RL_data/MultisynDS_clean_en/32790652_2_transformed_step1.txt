@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 6 years
+- Gender: Female
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with syncope, fever, abdominal pain, and a maculopapular rash.
+
+**History of Present Illness:**
+The patient initially presented with syncope lasting 1 minute, fever for 3 days, abdominal pain, and a maculopapular rash on her wrists, palms, arms, and abdomen. Swelling of hands and feet had resolved prior to presentation. On examination, vital signs included a heart rate of 138 beats/min, respiratory rate of 22/min, blood pressure of 119/73 mmHg, and temperature of 39.5°C. A rapid strep screen was positive, and she was diagnosed with possible streptococcal pharyngitis versus acute viral syndrome, treated with amoxicillin, and discharged.
+
+Three days later, she returned with persistent fever, rash, abdominal pain, conjunctivitis, and shortness of breath. Vital signs showed a heart rate of 122 beats/min, respiratory rate of 40/min, blood pressure of 70/30 mmHg, and oral temperature of 36.8°C. Examination revealed conjunctival injection, tachypnea, intercostal retractions, and a maculopapular rash. Chest x-ray indicated decreased lung volume and prominent heart size. Laboratory results showed hyponatremia (sodium 118 mmol/L) and hypochloremia (chloride 84 mmol/L). RT-PCR confirmed SARS-CoV-2 infection.
+
+**Hospital Course:**
+During the first 7 hours in the pediatric intensive care unit, the patient experienced hypotension, treated with intravenous dopamine and epinephrine. Initial ECG showed low voltages and PR interval prolongation. Echocardiogram revealed mildly depressed left ventricular function. Treatment for suspected vasculitis commenced on day six with aspirin and IVIG, and clindamycin was added for possible streptococcal endotoxemia. 
+
+The patient required respiratory support with high-flow nasal cannula and developed intermittent atrioventricular dissociation with accelerated junctional tachycardia. An acute episode of hypoxia led to bradycardia and cardiac arrest, from which return of spontaneous circulation (ROSC) was achieved within 5 minutes. Following ROSC, a code dose of epinephrine was administered, and the patient was intubated without incident.
+
+Despite intubation, the patient remained on 100% oxygen and required ongoing epinephrine and dopamine infusions. Approximately 4 hours post-intubation, she developed nonsustained ventricular tachycardia, treated with amiodarone. A repeat echocardiogram indicated worsening left ventricular function, leading to veno-arterial ECMO cannulation due to hemodynamic instability. The patient required ECMO support for 5 days, after which she was successfully weaned off and began to recover.
+
+**Follow-Up:**
+Two weeks post-presentation, IgG antibodies for SARS-CoV-2 were positive. The patient is stable for discharge with follow-up appointments scheduled for ongoing monitoring.
+
+**Medications at Discharge:**
+- [List of medications]
+
+**Instructions:**
+- Follow up with [Pediatric Cardiologist/ Infectious Disease Specialist] in [time frame].
+- Monitor for any signs of respiratory distress or cardiac symptoms.
+- Continue prescribed medications as directed.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

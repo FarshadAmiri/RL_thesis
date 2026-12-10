@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Male
+- Admission Date: August 2018
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Chronic Heart Failure (CHF) with decompensation
+- Ischaemic Heart Disease (IHD)
+- Chronic Kidney Disease (Stage 3a)
+
+**Medical History:**
+- CHF diagnosed 12 years prior.
+- History of antero-lateral ST-segment elevation myocardial infarction (STEMI) in 2008, treated with percutaneous coronary intervention (PCI) of the left anterior descending coronary artery (LAD).
+- History of non-ST-segment elevation myocardial infarction (NSTEMI) in 2014, treated with percutaneous balloon angioplasty (POBA) of the right coronary artery (RCA).
+- Implantable cardioverter-defibrillator (ICD) placed in 2009, upgraded to cardiac resynchronisation therapy (CRT-D) in 2019.
+
+**Clinical Presentation:**
+- At initial admission, the patient exhibited severe dyspnoea, orthopnoea, and abdominal pain.
+- Echocardiography revealed significant left ventricular (LV) dysfunction with an estimated left ventricular ejection fraction (LVEF) of 15%.
+- Brain natriuretic peptide (BNP) level was 2,422 pg/ml.
+
+**Treatment and Response:**
+- Due to inadequate response to diuretics and dobutamine (7–15 mcg/kg/min), levosimendan was initiated.
+- After a 12.5 mg/24-hour infusion, LVEF improved to 25% and BNP decreased to 1,779 pg/ml.
+- The patient was discharged in a stable condition, classified as New York Heart Association (NYHA) class II.
+
+**Subsequent Admissions:**
+1. **May 2019:**
+   - Presentation: NYHA class III, LVEF 15%, NT-proBNP 5,844 pg/ml.
+   - Despite intensified diuretic and dobutamine treatment, NT-proBNP rose to 14,728 pg/ml.
+   - Levosimendan infusion (12.5 mg/24 hours) was administered.
+   - Post-infusion: GFR increased from 33 to 47 ml/min, LVEF improved to 20%, NT-proBNP decreased to 5,658 pg/ml.
+   - Discharged in stable condition, NYHA class improved to II.
+
+2. **June 2019:**
+   - Presentation: NYHA class IV, LVEF 10%, NT-proBNP 11,960 pg/ml.
+   - Poor response to diuretics and inotropic treatment.
+   - Levosimendan (12.5 mg/24-hour infusion) followed by milrinone (84 mg/24 hours for five days) was administered.
+   - Post-treatment: LVEF improved to 15%, NT-proBNP decreased to 5,213 pg/ml, and NYHA class improved to III.
+
+**Discharge Condition:**
+- The patient was discharged in a stable condition, with ongoing management for chronic heart failure and regular follow-up appointments scheduled.
+
+**Follow-Up:**
+- The patient is advised to maintain regular follow-ups for heart failure management and monitor renal function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

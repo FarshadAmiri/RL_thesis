@@ -1,0 +1,69 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 64 years
+- Gender: Male
+- Ethnicity: Caucasian
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Nausea, weakness, dehydration secondary to prolonged fasting; history of coronary artery disease.
+
+**History of Present Illness:**
+The patient was referred to the cardiology clinic for evaluation of angina and exertional dyspnea. He has a significant medical history including hypertension, hyperlipidemia, type 2 diabetes mellitus on insulin, obesity, obstructive sleep apnea, depression, and asthma. 
+
+**Physical Examination:**
+- Weight: 118 kg
+- BMI: 37 kg/m²
+- Blood Pressure: 165/80 mmHg
+- Other examination findings were unremarkable.
+
+**Laboratory Results:**
+- LDL: 107 mg/dL
+- Total Cholesterol: 164 mg/dL
+- Triglycerides: 145 mg/dL
+- HbA1c: 10.1%
+
+**Cardiac Evaluation:**
+- Regadenoson myocardial perfusion scan: No perfusion abnormalities, new onset cardiomyopathy, global hypokinesis, EF 40%, left ventricular enlargement.
+- Echocardiogram: EF 50% by Simpson’s biplane.
+- Cardiac catheterization: 70% stenosis in the left anterior descending artery, 80% stenosis in the obtuse marginal artery, and 70% lesions in the mid and distal circumflex artery.
+
+**Treatment Initiated:**
+The patient was started on metoprolol and chlorthalidone, in addition to his existing regimen of lisinopril, atorvastatin, and aspirin. Multivessel coronary artery bypass graft (CABG) surgery was recommended, which the patient declined in favor of lifestyle changes.
+
+**Treatment Course:**
+The patient participated in an eight-week cardiac wellness program and subsequently initiated a 50-day water-only fast at home against medical advice. He presented to the ER on day 37 due to excessive nausea and vomiting, requiring rehydration. After refusing food and oral medications, he was hospitalized on day 45 for nausea, weakness, and difficulty walking. 
+
+**Hospital Course:**
+- Weight on admission: 84 kg (34 kg decrease)
+- BMI: 27 kg/m²
+- Significant metabolic panel abnormalities: Sodium 129 mmol/L, Potassium 3.1 mmol/L.
+- IV fluids and electrolyte replacement were administered, with resolution of nausea and vomiting within a day. 
+
+The patient completed the 50-day fast and began re-feeding with a pureed vegan diet, monitored for arrhythmias. Oral potassium supplementation was required. 
+
+**Discharge Plan:**
+Upon discharge, the patient was advised to follow a high-protein whole food vegan diet and an exercise regimen to regain strength. He resumed intermittent fasting for up to 24 hours once a week, with 14 hours of daily overnight fasting.
+
+**Outcome & Follow-Up:**
+At follow-up visits at three, six, and twelve months, the patient reported significant improvement in cardiac and general health. He continues a vegan diet and has no complaints of angina or dyspnea. His medication regimen has been reduced to 67 units of Lantus and Novolog insulin and metoprolol tartrate 25 mg BID. 
+
+Recent laboratory results:
+- LDL: 53 mg/dL
+- HDL: 32 mg/dL
+- Total Cholesterol: 105 mg/dL
+- HbA1c: 8.2%
+
+Perfusion stress testing showed no significant ischemia, and EF improved to 50% with normalization of cardiac size and end diastolic volume to 120 mL.
+
+**Recommendations:**
+- Continue current diet and exercise regimen.
+- Regular follow-up with cardiology.
+- Monitor blood glucose and adjust insulin as needed.
+
+**Physician Signature:**  
+[Physician Name]  
+[Date]

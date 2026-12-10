@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 60 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Referring Physician:** [Referring Physician's Name]
+
+**Diagnosis:**
+- Chronic thromboembolic pulmonary hypertension (CTEPH) secondary to atriovenous fistula.
+
+**History of Present Illness:**
+The patient was referred for evaluation of suspected CTEPH due to progressive exertional dyspnea and peripheral edema. Symptoms began following lumbar disk surgery performed 9 months prior, with no significant recovery issues or prolonged immobilization noted.
+
+**Medical History:**
+- Systemic hypertension
+- Non-smoker
+- No recreational drug use
+
+**Physical Examination:**
+- Blood Pressure: 180/70 mmHg (uncontrolled)
+- Heart: 2/6 grade systolic murmur in tricuspid and mitral areas
+- Edema: Bilateral Grade 3+ pitting edema
+- No cyanosis or clubbing observed
+
+**Investigations:**
+- **Electrocardiogram:** Normal sinus rhythm, left axis deviation, 1° AV block.
+- **Echocardiography:** Slightly hyperkinetic left ventricular function, mildly dilated left atria, mild mitral regurgitation, mildly dilated right heart chambers with septal bounce. Estimated pulmonary arterial pressure: 86 mmHg with severe tricuspid regurgitation.
+- **Chest X-ray:** Cardiomegaly with clear lung fields.
+- **Laboratory Tests:** Unremarkable except for elevated BNP (734 pg/mL).
+- **Pulmonary Function Tests:** Mild restrictive pattern; normal lung diffusion capacity for carbon monoxide.
+- **Lung Perfusion/Ventilation Scan:** Mismatch subsegmental defect at left apicoposterior segment; no embolic defect on pulmonary CT angiography, which showed biatrial dilatation and cardiomegaly.
+- **Cardiac Catheterization:** Confirmed precapillary pulmonary hypertension (mean PAB: 25 mmHg; PCWP: 9 mmHg; PVR: 1.64 Woods unit; Qp: 9.76 L/min; Qs: 6.68 L/min; Qp/Qs: 1.46; cardiac index: 3.86 L/min/m²).
+- **Coronary Angiography:** Normal.
+- **Peripheral Angiography:** Significant shunting through AV fistula between left common iliac artery and vein.
+
+**Treatment:**
+The patient underwent percutaneous closure of the atriovenous fistula, which resulted in the resolution of symptoms and improvement in clinical findings.
+
+**Follow-Up:**
+At 7 months post-procedure, echocardiography showed mild tricuspid regurgitation with an estimated pulmonary artery systolic pressure of 36 mmHg. The patient reported no complaints and maintained NYHA Class I functional status with normal pulmonary artery pressures.
+
+**Plan:**
+- Continue regular follow-up to monitor pulmonary pressures and functional status.
+- Educate the patient on signs and symptoms of potential complications.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with full recovery of clinical findings.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

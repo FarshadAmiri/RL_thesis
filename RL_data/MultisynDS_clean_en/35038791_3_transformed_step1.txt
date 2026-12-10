@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 52 years
+- Gender: Female
+
+**Diagnosis:**
+- Dilated cardiomyopathy
+- Atrial fibrillation
+- Bradycardia
+
+**Medical History:**
+The patient was diagnosed with dilated cardiomyopathy and underwent implantation of a single-chamber pacemaker 10 years ago due to atrial fibrillation and bradycardia. The pacemaker was functioning with a ventricular pacing percentage of 100%.
+
+**Recent Interventions:**
+Due to the progression of heart failure, characterized by a reduced left ventricular ejection fraction (LVEF) of 31.3%, the patient’s pacemaker was upgraded to a Cardiac Resynchronization Therapy Defibrillator (CRTD) with Left Bundle Branch Area Pacing (LBBAP) implantation. Approximately one year post-upgrade, the patient received a heart transplant.
+
+**Intraoperative Findings:**
+During the dissection of the diseased heart, the location of the pacing lead in relation to the ventricular septum was assessed. The lead was positioned in the superior aspect of the septum, with a depth of 7 mm, which correlated with intraoperative Digital Subtraction Angiography (DSA) imaging and immediate postoperative cardiac ultrasound findings.
+
+**Histopathological Examination:**
+Histopathological analysis revealed significant myocardial fibrosis in the ventricular septum at the site of the pacing lead. In contrast, there was no notable tissue fibrosis observed in the septal myocardium located further away from the lead.
+
+**Conclusion:**
+The patient has been successfully discharged following heart transplantation, with careful monitoring of cardiac function and follow-up appointments recommended to assess recovery and management of her cardiac health. 
+
+**Follow-Up:**
+- Schedule follow-up appointments with cardiology and transplant team.
+- Monitor for signs of rejection and manage immunosuppressive therapy as per protocol.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

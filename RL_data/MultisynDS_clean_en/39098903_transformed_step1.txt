@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 35 years
+- Gender: Female
+- Ethnicity: Japanese
+- Weight: 42.7 kg (dry weight), 41.1 kg before pregnancy
+- Height: 147 cm
+
+**Admission Details:**
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Reason for Admission: Scheduled cesarean section due to complications arising from pregnancy and chronic renal failure.
+
+**Medical History:**
+- Chronic glomerulonephritis leading to renal failure.
+- Prior to pregnancy: Hemodialysis three times per week.
+- During pregnancy: Increased to five times per week, later adjusted to six times per week due to worsening symptoms.
+
+**Clinical Course:**
+- At 12 weeks of gestation, the patient reported dyspnea and developed a severe cough. 
+- Transthoracic echocardiography (TTE) revealed left ventricular ejection fraction (LVEF) of 40% and mild pulmonary hypertension.
+- Increased hemodialysis frequency to six times per week improved LVEF to nearly 50%.
+- At 22 weeks of gestation, the patient experienced worsening cough and dyspnea; chest X-ray indicated significant congestion, and TTE showed LVEF of 20%, mild to moderate mitral regurgitation, and left ventricular dilatation.
+- Admitted to the ICU for management; supplemental oxygen was provided, and extracorporeal ultrafiltration was performed.
+
+**Surgical Procedure:**
+- Cesarean section performed at 24 weeks of gestation after a multidisciplinary conference.
+- Anticoagulant switched from heparin to nafamostat mesylate prior to surgery.
+- Preoperative preparation included insertion of intravenous and arterial lines, and central venous access.
+- Anesthesia: Spinal and epidural anesthesia administered; sensory block confirmed at the Th4 level.
+- Delivery occurred 4 minutes after the procedure commenced without intraoperative complications.
+- Postoperative medications included acetaminophen and morphine via epidural catheter.
+
+**Postoperative Course:**
+- Operation time: 49 minutes; Anesthesia time: 88 minutes.
+- Total infusion: 1050 ml; Blood loss: 1029 ml.
+- Transferred to ICU for postoperative monitoring and hemodialysis.
+- Transferred to gynecology ward on postoperative day 5 and discharged on postoperative day 10.
+
+**Outcome:**
+- Cardiac function improved post-cesarean section.
+- Both mother and child are reported to be doing well at the time of discharge.
+
+**Follow-Up:**
+- Recommended follow-up with nephrology, obstetrics, and cardiology as needed.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

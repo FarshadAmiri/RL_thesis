@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with abdominal distention, generalized fatigue, and lower-extremity swelling.
+
+**History of Present Illness:**
+The patient reported a subacute history of abdominal distention, fatigue, and lower-extremity edema, along with recent constipation, discomfort with eating, and an unintentional weight loss of 20 pounds. He denied any fevers, chills, chest pain, orthopnea, shortness of breath, nausea, or vomiting.
+
+**Past Medical History:**
+- Hypertension
+- Hyperlipidemia
+- Iron-deficiency anemia
+- Well-controlled type 2 diabetes mellitus
+- Alcohol use disorder
+
+**Social History:**
+- Non-smoker
+- No family history of cancer
+
+**Physical Examination:**
+- Vital Signs: Afebrile, HR 85 bpm, BP 125/65 mm Hg, RR 22/min, SpO2 99% on room air
+- No JVD
+- Cardiac: Regular rate, no murmurs or rubs
+- Respiratory: Clear breath sounds
+- Abdomen: Distended with fluid wave, no organomegaly
+- Extremities: Bilateral lower-extremity pitting edema
+- No palpable lymphadenopathy
+- Skin: No jaundice, spider angiomatas, or telangiectasias
+- Neurological: Alert, oriented, no asterixis
+
+**Investigations:**
+- Initial lab results indicated mild anemia and elevated creatinine (1.4 mg/dL).
+- Imaging studies (CT abdomen/pelvis, echocardiogram, chest CT) revealed a multinodular mass in the right ventricle and pericardium, with associated ascites.
+- Biopsy of the right ventricular mass confirmed high-grade B-cell lymphoma (Burkitt lymphoma).
+
+**Hospital Course:**
+The patient experienced a complicated hospital course with worsening ascites, renal failure, and gastrointestinal bleeding. He required intubation for airway protection and continuous renal replacement therapy. Chemotherapy was initiated with vincristine, doxorubicin, dexamethasone, and rituximab, leading to significant clinical improvement. 
+
+Despite dose-reduced chemotherapy due to liver dysfunction, the patient developed pancytopenia requiring transfusions. After recovery of blood counts, he received additional chemotherapy and was discharged home.
+
+**Discharge Condition:**
+The patient was stable at the time of discharge, having completed several cycles of chemotherapy without complications. 
+
+**Follow-Up:**
+Further imaging was planned to reassess the cardiac mass, but the patient was readmitted with neutropenic fever and encephalopathy. He was diagnosed with E. coli bacteremia and meningitis, leading to a rapid decline in condition. After discussions with the family, the patient transitioned to hospice care and passed away several days later.
+
+**Duration of Hospital Stay:**
+172 days from initial presentation to death.
+
+**Recommendations:**
+- Follow-up with oncology for ongoing management of lymphoma.
+- Palliative care consultation for symptom management.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

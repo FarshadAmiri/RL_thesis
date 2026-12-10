@@ -1,0 +1,35 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 75 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Date]
+- **Date of Discharge:** [Date]
+- **Reason for Admission:** General weakness, abdominal pain, and red heart alarm in LVAD system controller.
+
+**Medical History:**
+- The patient has a history of severe ischemic cardiomyopathy and underwent implantation of a HearMate II LVAD and tricuspid valve annuloplasty in December 2013.
+
+**Clinical Course:**
+- On April 2014, the patient presented to the emergency room with symptoms of general weakness and abdominal pain, accompanied by a red heart alarm from the LVAD system controller. 
+- Imaging studies, including chest and abdominal X-rays, revealed a partial disconnection of the driveline from the pump.
+- During the surgical preparation for repair, the LVAD ceased functioning, necessitating an urgent pump replacement.
+- The surgical procedure was performed without any operative complications.
+
+**Post-Operative Care:**
+- The patient was extubated on post-operative day 3.
+- Unfortunately, on post-operative day 7, the patient experienced acute respiratory failure secondary to aspiration pneumonia and passed away in the early hours of the night.
+
+**Final Status:**
+- Prior to his death, the LVAD was functioning normally.
+
+**Recommendations:**
+- [Any follow-up recommendations or notes can be added here.]
+
+**Prepared by:**
+- [Physician's Name]
+- [Title]
+- [Date]

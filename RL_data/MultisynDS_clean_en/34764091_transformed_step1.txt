@@ -1,0 +1,82 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 50 years
+- Gender: Male
+- Medical Record Number: [MRN]
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+Progressive heart failure symptoms for 4 months.
+
+**History of Present Illness:**
+The patient presented to the emergency department with a 4-month history of NYHA class IV heart failure symptoms, including dyspnoea, orthopnoea, and paroxysmal nocturnal dyspnoea. He had a recent viral prodrome but was otherwise well prior to this presentation. 
+
+**Past Medical History:**
+- Hypertension
+- Gastro-oesophageal reflux disease
+- Gout
+- Hypothyroidism
+- Anxiety
+
+**Social History:**
+- Non-smoker
+- Non-alcohol consumer
+- No illicit drug use
+
+**Family History:**
+- Unspecified cardiac septal defect.
+
+**Physical Examination:**
+- Vital Signs: Afebrile, BP 119/79 mm Hg, HR 104 bpm, normal respiratory rate, on 3 L nasal cannula oxygen with normal oxygen saturation.
+- Cardiovascular: Normal S1, prominent S2, S3 gallop, elevated JVP to earlobes, and course crackles in the chest.
+- Abdomen: Soft, non-tender, no organomegaly.
+- Extremities: Pitting oedema in lower legs, bilateral quadriceps atrophy, calf hypertrophy, waddling gait.
+
+**Neurological Examination:**
+- Cranial nerves: Normal
+- Reflexes: 2+ and symmetric
+- Sensation: Grossly normal
+- Muscle strength: Mild weakness in hip flexors (4/5), hip abductors (4+/5), quadriceps (4+/5), hamstrings (4/5), full distal strength.
+
+**Investigations:**
+- ECG: Normal sinus rhythm, left atrial enlargement, left anterior fascicular block.
+- TTE: Severe LV dysfunction, EF 20%, moderate secondary MR, RVSP 74 mm Hg.
+- CT-CA: No significant coronary artery disease, no pulmonary emboli.
+- Cardiac MRI: LV dilation, EF 17%, features consistent with LVNC.
+- 123I-MIBG scintigraphy: Decreased cardiac activity suggestive of moderate to severe cardiac sympathetic denervation.
+
+**Muscle Weakness Evaluation:**
+- Normal CT and MRI of the brain.
+- EMG: Nonspecific proximal lower extremity predominant myopathy.
+- Quadriceps biopsy: Nonspecific dystrophic process, increased fibroadipose tissue, hypertrophic fibres, no inflammatory features.
+- Genetic testing: Hemizygous pathogenic variant in the DMD gene consistent with Becker muscular dystrophy (BMD).
+
+**Differential Diagnosis:**
+- Ischaemic vs. non-ischaemic cardiomyopathy.
+- Viral myocarditis considered but ruled out due to persistent LV dysfunction.
+- Multifactorial aetiology for weakness and ataxia, with EMG and biopsy findings supporting myopathy.
+
+**Treatment:**
+- Optimized on sacubitril/valsartan with good response.
+- High risk for SCD; elective primary prevention ICD planned.
+- Experienced out-of-hospital cardiac arrest; received dual chamber ICD for secondary prevention.
+- Antiarrhythmic therapy: Amiodarone switched to sotalol due to intolerance.
+- Recurrent syncopal VT episodes led to urgent referral and implantation of HeartMate 3 LVAD.
+
+**Follow-up and Outcome:**
+- Regular follow-ups with heart function clinics.
+- Patient reports gradual improvement in activities of daily living, occasional orthostatic light-headedness, and no syncopal events.
+- Current cardiac medications: Sotalol, warfarin, sertraline, aspirin, metoprolol, furosemide, spironolactone, sacubitril/valsartan.
+
+**Plan:**
+- Continue regular follow-ups with cardiology and neurology.
+- Monitor for any neurological and functional complications.
+- Prepare for potential cardiac transplantation in the future.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

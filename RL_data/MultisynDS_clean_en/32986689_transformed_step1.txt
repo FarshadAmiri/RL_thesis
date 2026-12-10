@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Female
+
+**Final Diagnosis:**
+- Dilated Cardiomyopathy (DCM)
+
+**Admission Details:**
+- Date of Admission: September 2008
+- Duration of Stay: [Duration of Stay]
+- Reason for Admission: Progressive dyspnea for 2 months
+
+**Clinical Findings:**
+- Symptoms: Dyspnea on exertion (NYHA Class II)
+- Physical Examination:
+  - Height: 150 cm
+  - Weight: 42 kg
+  - BMI: 18.7 kg/m²
+  - Blood Pressure: 120/66 mmHg
+  - Heart Rate: 73 beats/min
+  - Oxygen Saturation: 94% (room air)
+- Auscultation: Third heart sound (S3) and apical systolic murmur
+
+**Diagnostic Imaging and Tests:**
+- Chest Radiography: Cardiomegaly and bilateral pleural effusions
+- ECG: Sinus rhythm with left bundle branch block (LBBB), QRS duration 140 ms
+- Echocardiography: Severe left ventricular (LV) enlargement, impaired systolic function, LVEF 18%
+- Cardiac MRI: LV dilation, LVEF 16%, no abnormal gadolinium enhancement
+- Coronary Angiography: No significant coronary artery disease
+
+**Treatment Initiated:**
+- Diuretics: Furosemide 40 mg/day (IV then oral)
+- Angiotensin II Receptor Blocker: Candesartan 4 mg/day
+- Beta-Blocker: Carvedilol, increased to 10 mg/day
+
+**Clinical Course:**
+- The patient's heart failure improved, and she was discharged with a stable condition.
+- Readmission in October 2009 due to HF exacerbation; echocardiography showed LVEF 30%. Patient refused CRT.
+- Readmission in June 2011; LVEF decreased to 27%. Patient consented to CRT in July 2011, pacemaker implanted.
+- Post-CRT, LVEF improved to 46% by August 2011, and further improved to 65% by June 2012.
+- In October 2012, CRT was discontinued to preserve battery life; patient monitored closely.
+- Follow-up echocardiography in August 2014 showed LVEF 69%, and June 2016 showed LVEF 60%.
+- Generator exchange surgery performed in June 2016; stable condition noted in follow-up.
+
+**Discharge Medications:**
+- Furosemide: [Dosage]
+- Candesartan: [Dosage]
+- Carvedilol: [Dosage]
+
+**Follow-Up Plan:**
+- Regular follow-up appointments to monitor cardiac function.
+- Immediate resumption of CRT if signs of HF exacerbation occur.
+
+**Patient Education:**
+- Importance of medication adherence and monitoring for symptoms of heart failure.
+- Instructions on when to seek medical attention.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

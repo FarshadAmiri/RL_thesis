@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 45 years
+- **Gender:** Female
+- **Diagnosis:** Congenitally corrected transposition of the great arteries
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Reason for Admission:** Progressive dyspnea, congestion, and exercise intolerance over the past 6 months.
+
+**Clinical Findings:**
+- **Echocardiography Results:**
+  - Systemic Ventricular Ejection Fraction (SVEF): 27%
+  - Systemic Ventricular End-Diastolic Diameter (SVEDD): 6.2 cm
+  - Cardiac Index (CI): 1.8 L/min/m²
+  - TAPSE: 11 mm
+  - Severe mitral and tricuspid regurgitation
+  - Mild pulmonary hypertension
+- **BNP Level:** 1280 pg/ml
+- **Creatinine Level:** 80 μmol/L
+
+**Treatment Initiated:**
+- Valsartan/sacubitril (titrated to 100 mg twice daily)
+- Bisoprolol (2.5 mg)
+- Phosphocreatine (2 g per day)
+- Diuretics (torasemide + spironolactone)
+- Levosimendan (12.5 mg, administered once)
+
+**Progress During Hospitalization:**
+- After 1.5 weeks of treatment, the patient showed symptom regression and improvement in SVEF to 32%.
+- Prior to surgery, the patient received a second dose of levosimendan (12.5 mg).
+
+**Surgical Intervention:**
+- **Procedure:** Tricuspid and mitral valve replacement with mechanical and bioprostheses.
+- **Date of Surgery:** [Surgery Date]
+- **Postoperative Course:** The patient was extubated after 17 hours.
+
+**Medications at Discharge:**
+- Valsartan/sacubitril (to continue for 6 months)
+- Phosphocreatine
+- Diuretics
+- Warfarin
+
+**Discharge Details:**
+- **Date of Discharge:** [Discharge Date]
+- **Postoperative Recovery:**
+  - Day 11 post-operation, the patient was discharged.
+  - Follow-up assessment after 18 months showed:
+    - Good exercise tolerance
+    - SVEF: 43%
+    - Cardiac Index: 3.1 L/min/m²
+    - SVEDD: 5.7 cm
+    - BNP: 80 pg/ml
+
+**Follow-Up Recommendations:**
+- Continue prescribed medications and regular follow-up appointments to monitor cardiac function and overall health.
+
+**Prepared by:**
+[Your Name]  
+[Your Title]  
+[Date]

@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 83 years
+- Gender: Female
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Chronic heart failure exacerbation and complications from vertebral and rib fractures.
+
+**Medical History:**
+- Chronic heart failure (ejection fraction: approximately 30%)
+- No prior diagnosis of diabetes mellitus (HbA1c: 5.9% prior to empagliflozin)
+- Previous medication: Empagliflozin 10 mg daily initiated 8 months prior, switched to dapagliflozin 5 mg 6 months before admission.
+
+**Presenting Complaints:**
+- Significant pain from vertebral and rib fractures sustained from a fall two weeks prior to admission.
+- Difficulty walking and anorexia, with dietary intake reduced to 50-70% of usual.
+- Progression to nausea and vomiting, further reducing intake to 10-20% of usual.
+
+**Clinical Findings on Admission:**
+- Conscious with a body temperature of 37.4°C
+- Blood Pressure: 124/68 mmHg
+- Heart Rate: 91 bpm
+- Oxygen Saturation: 98% on room air
+- Blood tests indicated:
+  - Blood Glucose: 124 mg/dL
+  - pH: 7.3
+  - HCO3–: 14 mmol/L
+  - Base Excess: -10 mEq/L
+  - Anion Gap: 20 mEq/L
+  - β-Hydroxybutyrate: 5150 μmol/L
+
+**Diagnosis:**
+- Normoglycemic ketoacidosis.
+
+**Management:**
+- Discontinued SGLT2 inhibitor therapy.
+- Initiated isotonic saline and maintenance infusion of approximately 170 g glucose daily.
+- Despite not starting insulin, the patient showed improvement in pH (7.418), HCO3– (20.7 mmol/L), and anion gap (13.3 mEq/L) by the following day.
+- Carb 60 diet initiated with continued intravenous glucose infusions due to poor oral intake.
+- Urinary ketones resolved by the fourth day of hospitalization.
+- Glucose infusion discontinued on the 12th day once the patient could consume full meals.
+- Notable urinary glucose excretion (3+) persisted for 8 days post-dapagliflozin.
+
+**Rehabilitation:**
+- Initially unable to walk due to pain and disuse syndrome.
+- Underwent rehabilitation and achieved independent ambulation.
+
+**Discharge Condition:**
+- The patient was discharged on day 19 of hospitalization, able to walk independently.
+
+**Follow-Up:**
+- SGLT2 inhibitors were not restarted post-discharge.
+
+**Recommendations:**
+- Continue monitoring for any signs of heart failure exacerbation.
+- Follow up with primary care for ongoing management of chronic heart failure and nutritional support.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

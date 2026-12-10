@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 76 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient is a 76-year-old male with a history of chronic glomerulonephritis requiring hemodialysis for 13 years. He has a past medical history of a non-disabling stroke and bilateral common iliac artery stent placements. He was admitted with complaints of dyspnea on exertion.
+
+**Investigations:**
+Upon admission, the following investigations were conducted:
+- **Echocardiography:** Left ventricular ejection fraction (LVEF) of 25%, aortic valve maximum velocity of 3.7 m/s, and estimated aortic valve area of 0.50 cm².
+- **Cardiac Catheterization:** 90% stenosis in the mid left anterior descending artery, peak-to-peak pressure gradient of 46 mmHg, left ventricular end-diastolic pressure of 44 mmHg, and cardiac index of 2.55 L/min/m².
+- **Chest X-ray:** Cardiothoracic ratio of 61% with bilateral mild pulmonary congestion.
+- **Electrocardiogram:** Sinus rhythm with slight ST depression in V5,6.
+- **Computed Tomography:** Stents in bilateral common iliac arteries with minimal luminal diameters (1.2 mm right, 2.5 mm left).
+- **Biomarkers:** Plasma B-type natriuretic peptide (BNP) level of 8470 pg/mL.
+
+The patient was diagnosed with low-flow low-gradient aortic stenosis.
+
+**Treatment and Interventions:**
+On day 7 of hospitalization, the patient underwent balloon aortic valvuloplasty and percutaneous coronary intervention (PCI) to the left anterior descending artery. Post-intervention, the trans-aortic valve peak-to-peak pressure gradient improved from 30 mmHg to 20 mmHg, and maximum velocity in the aortic valve improved from 3.57 m/s to 3.24 m/s.
+
+Medications initiated included:
+- Valsartan 40 mg/day, later adjusted to 20 mg/day on non-hemodialysis days.
+- Ivabradine 5.0 mg/day, which reduced pulse rate from 90 bpm to 62 bpm.
+- Bisoprolol 0.3125 mg/day after stabilization of blood pressure.
+
+The patient's plasma BNP decreased to 4089 pg/mL, and he was transferred back to the referring institute for further medication optimization.
+
+**Scheduled Operation:**
+Three months later, the patient was readmitted for scheduled transcatheter aortic valve replacement (TAVR). Upon admission, his blood pressure was 146/68 mmHg, and pulse rate was 62 bpm, with an improved LVEF of 36%.
+
+TAVR was performed successfully via a trans-apical approach without any peri-procedural complications. Transesophageal echocardiography confirmed no peri-valvular leak.
+
+**Discharge Condition:**
+The patient was discharged on foot on postoperative day 11 in stable condition, with instructions for follow-up care and medication adherence.
+
+**Follow-Up:**
+The patient is advised to follow up with his primary care physician and cardiologist for ongoing management of his cardiac condition and hemodialysis.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 64 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with lower leg edema and dyspnea on exertion.
+
+**Clinical Findings:**
+- **Vital Signs:** Blood pressure 145/79 mmHg, pulse rate 93 beats per minute.
+- **Imaging Studies:**
+  - Chest radiography: Cardiac enlargement (CTR 69%), bilateral pleural effusion, nodule shadows in the right lung.
+  - CT scan: Incidentally revealed a right renal mass.
+
+**Diagnosis:**
+- Right kidney biopsy confirmed clear cell renal cell carcinoma.
+- Enhanced CT indicated a giant hypervascular mass from the inferior pole of the right kidney extending to the renal vein and inferior vena cava (IVC), with multiple lung metastases.
+- Clinical stage: T3b N0 M1 (TNM classification).
+
+**Treatment Course:**
+- Initiated neo-adjuvant chemotherapy; however, cardiac enlargement and lower leg edema worsened, leading to referral to cardiology.
+- Cardiac evaluation revealed:
+  - Systolic heart murmur.
+  - Transthoracic echocardiography: Mild hypokinesis, left ventricular ejection fraction 45%, 4-chamber dilatation, moderate mitral valve regurgitation, severe tricuspid valve regurgitation, estimated right ventricular pressure 40 mmHg.
+  - Diagnosis: Congestive heart failure of unknown cause.
+- Treatment included oral diuretics (tolvaptan 15 mg/day, furosemide 60 mg/day, spironolactone 25 mg/day) and intravenous diuretic (furosemide 20 mg/day).
+- Persistent symptoms led to right heart catheterization, revealing high cardiac output (8.68 L/min), elevated chamber pressures, and high oxygen saturation suggesting an arteriovenous shunt.
+- Coronary angiography showed normal coronary arteries; enhanced CT indicated an arteriovenous fistula.
+
+**Surgical Intervention:**
+- Radical nephrectomy performed via lower midline abdominal incision.
+- Intraoperative findings included central venous pressure of 12-16 mmHg pre-ligation, decreasing to 7-8 mmHg post-ligation of the renal artery. Multiple enlarged veins draining into the IVC were ligated and dissected.
+- Right renal vein excised along with the right kidney and extending IVC portion.
+- Histopathological examination confirmed clear cell renal cell carcinoma.
+
+**Postoperative Course:**
+- Uneventful recovery; significant improvement in cardiomegaly and lower leg edema.
+- Diuretic therapy gradually reduced and discontinued 13 days post-surgery.
+- Postoperative right heart catheterization showed normalization of cardiac output, pressures, and oxygen saturation in the IVC.
+
+**Follow-Up:**
+- At the 1-month follow-up, the patient was stable with a CTR of 46% on chest radiography and BNP level of 28 pg/mL without diuretics.
+- The patient was scheduled to receive postoperative adjuvant chemotherapy.
+
+**Recommendations:**
+- Continue regular follow-up appointments.
+- Monitor for any signs of recurrence or complications related to renal cell carcinoma and heart failure.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

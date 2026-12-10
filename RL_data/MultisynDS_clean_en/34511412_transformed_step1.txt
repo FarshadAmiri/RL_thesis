@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 69 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician Name]
+- Reason for Admission: Acute decompensated heart failure and flash pulmonary edema in the setting of hypertensive emergency.
+
+**Medical History:**
+- Coronary artery disease (three drug-eluting stents in the right coronary artery)
+- Heart failure with preserved ejection fraction
+- Moderate mitral regurgitation
+- Stage IV chronic kidney disease
+- Hypertension
+- Hyperlipidemia
+
+**Presenting Complaints:**
+The patient presented to the emergency department with sudden worsening dyspnea, orthopnea, paroxysmal nocturnal dyspnea, and bilateral lower extremity swelling despite extra doses of home diuretics.
+
+**Vital Signs on Arrival:**
+- Blood Pressure: 195/80 mm Hg
+- Heart Rate: 90 beats/min
+- Respiratory Rate: 26 breaths/min
+- Oxygen Saturation: 98% on bilevel positive airway pressure ventilation
+
+**Physical Examination:**
+- Accessory muscle use for respiration
+- Internal jugular venous distention
+- Coarse crackles in lung bases bilaterally
+- Pitting edema in both lower extremities up to anterior shins
+
+**Diagnostic Studies:**
+- ECG: Normal sinus rhythm, left ventricular hypertrophy
+- Laboratory Results: 
+  - Brain natriuretic peptide: 1280 pg/mL
+  - Troponin: 0.05 ng/mL
+  - Blood urea nitrogen: 10.71 mmol/L
+  - Creatinine: 171 μmol/L (near baseline)
+- Chest X-ray: Bilateral pleural effusions with interstitial edema
+
+**Hospital Course:**
+The patient was admitted to the coronary care unit for management of acute decompensated heart failure and flash pulmonary edema. She received intravenous bumetanide and was treated with a continuous infusion of intravenous nitroglycerin, which improved her blood pressure and pulmonary congestion. Despite achieving euvolemia, her renal function worsened, with creatinine levels reaching 227 μmol/L and an estimated glomerular filtration rate (eGFR) of 19 mL/min/1.73 m².
+
+A right heart catheterization revealed left and right heart failure. A transthoracic echocardiogram showed a left ventricular ejection fraction of approximately 55%, dilated left atrium, and mild-to-moderate mitral regurgitation. A duplex renal ultrasound indicated significant stenosis in the right renal artery. Renal angiography confirmed an 80% focal, calcific stenosis of the right ostium, which was successfully treated with an express SD renal stent.
+
+**Outcome and Follow-Up:**
+At the time of discharge, the patient was asymptomatic, with improved blood pressure control (systolic in the 140s mm Hg) and renal function (creatinine of 147 μmol/L and eGFR of 30 mL/min/1.73 m²). Over the following three months, she did not experience any further episodes of dyspnea or hospitalizations for flash pulmonary edema.
+
+**Discharge Medications:**
+- [List of medications prescribed at discharge]
+
+**Follow-Up Instructions:**
+- Follow-up appointment with [Specialist] on [Date]
+- Monitor blood pressure and renal function regularly
+- Adhere to prescribed medication regimen
+
+**Physician Signature:**
+[Physician Name, Title]  
+[Date]

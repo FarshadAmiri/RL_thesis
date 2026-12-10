@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Gender: Male
+- Age: 63 years
+
+**Final Diagnosis:**
+1. Amyloid light-chain amyloidosis
+2. Cardiac amyloidosis
+3. Cardiomyopathy
+4. Heart failure
+5. Primary AL amyloidosis
+
+**Symptoms on Admission:**
+- Aphasia
+- Dyspnea
+- Heart failure
+- Thrombosis
+- Tongue mass
+
+**Clinical Procedures Performed:**
+- Biopsy
+- Chemotherapy
+- Echocardiography
+
+**Clinical Summary:**
+The patient was admitted with newly diagnosed heart failure, characterized by elevated levels of natriuretic peptides and chronically high troponin values. During the course of treatment, the patient experienced transient aphasia, which resolved completely without any structural cerebral damage. An electrocardiogram (ECG) revealed low voltage in the limb leads and a pseudoinfarction pattern in the precordial leads. 
+
+Clinical findings, including periorbital hematoma, a thickened tongue, proteinuria below the nephrotic range, and decreased glomerular filtration rate, raised suspicion for amyloidosis. Echocardiographic evaluation revealed spontaneous echo contrast in the cardiac cavities, which may have contributed to a recent cardioembolic cerebral event, despite the patient maintaining sinus rhythm.
+
+Further hematological investigations, including serum and urine protein immunofixation and serum kappa/lambda free light chain (FLC) ratio, identified monoclonal protein–immunoglobulin G (IgG) and lambda light chains. A bone marrow biopsy confirmed the diagnosis of multiple myeloma, showing 20% CD138+ atypical plasma cells with Congo red-positive amyloid infiltrates.
+
+Chemotherapy was initiated; however, the patient succumbed to refractory heart failure two months post-admission.
+
+**Disposition:**
+The patient was discharged to hospice care for palliative management of heart failure and related complications. 
+
+**Follow-Up:**
+Family was advised on the importance of follow-up care and symptom management.

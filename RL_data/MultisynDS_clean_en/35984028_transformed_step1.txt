@@ -1,0 +1,34 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 62 years
+- Gender: Female
+- Medical History: Type-2 diabetes mellitus, hypertension
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Severe COVID-19 pneumonia, acute respiratory failure, Takotsubo syndrome
+
+**Clinical Summary:**
+The patient presented to the emergency department with a nine-day history of malaise, high-grade fever, cough, and progressive dyspnea, ultimately leading to acute respiratory failure requiring invasive mechanical ventilation. Testing confirmed a positive polymerase chain reaction for SARS-CoV-2. Chest radiography revealed bilateral ground-glass opacities and alveolar infiltrates. Laboratory findings indicated leukocytosis (13,000 cells/mm³), neutrophilia (11,900 cells/mm³), lymphopenia (510 cells/mm³), and elevated hs-C reactive protein (5 mg/dL), with renal and liver function remaining intact. The patient was initiated on IV dexamethasone and transferred to the intensive care unit.
+
+On the third day of hospitalization, the patient experienced a sudden hemodynamic collapse characterized by hypotension, tachycardia, and elevated blood lactate levels, necessitating vasopressor support. An electrocardiogram revealed ST-segment elevation in the precordial leads with diffuse T-wave inversion. Transthoracic echocardiography demonstrated severe left ventricular systolic dysfunction with regional wall motion abnormalities, specifically extensive mid and apical dyskinesia while basal segments remained mobile. Hs-Troponin I levels were significantly elevated at 8000 ng/L (reference value: 14 ng/L). Emergency coronary angiography ruled out acute ST-elevation myocardial infarction, showing normal flow in all coronary arteries.
+
+Further imaging via left ventriculography confirmed diffuse apical dyskinesia with basal segment hyperkinesia and apical ballooning, consistent with an apical variant of Takotsubo syndrome. 
+
+**Treatment and Progress:**
+The patient was started on levosimendan, resulting in improved hemodynamic parameters and clinical status, allowing for the withdrawal of vasopressors. Management of severe COVID-19 pneumonia continued with respiratory support. By day seven, echocardiography indicated normal wall motion across all territories and recovery of left ventricular function. The patient demonstrated a favorable clinical evolution, was successfully weaned from respiratory support, and showed complete recovery.
+
+**Discharge Condition:**
+The patient was discharged in stable condition after one month of hospitalization, with instructions for follow-up care and monitoring of her diabetes and hypertension.
+
+**Follow-Up:**
+- Follow-up appointment scheduled with primary care physician within one week of discharge.
+- Continue monitoring for any residual respiratory symptoms or cardiac issues.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

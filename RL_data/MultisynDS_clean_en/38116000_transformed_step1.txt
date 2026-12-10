@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Proband:** Female patient of Italian origin
+- **Date of Birth:** [Insert DOB]
+- **Date of Admission:** [Insert Admission Date]
+- **Date of Discharge:** [Insert Discharge Date]
+
+**Clinical Background:**
+The patient was conceived via homologous in-vitro fertilization and enrolled in protocol 18-I-0128 (NCT03610802) with informed consent, adhering to the Helsinki declaration. Family history was unremarkable. The pregnancy progressed normally until the seventh month when fetal growth restriction was noted. The patient was delivered via caesarean section at 36 weeks of gestation, with appropriate birth weight (2200 g, SDs = −0.82), length (45 cm, SDs = −0.66), and cranial circumference (32.7 cm, SDs = +0.27).
+
+**Clinical Findings:**
+Postnatally, the patient exhibited:
+- Aplasia cutis at the vertex and right temporo-parietal scalp
+- Linear achromic patches on the right thigh
+- Hemangiomas on both thighs
+- Mild dysmorphic features including a triangular-shaped face, mild frontal bossing, and slight limb length discrepancies
+
+Growth impairment was observed early, with height and weight below −2 SDs. Growth hormone replacement therapy commenced at age 5 but was halted due to a Wilms tumor (WT) diagnosis in the left kidney. Following nephrectomy, pathology confirmed stage III WT without nephrogenic rests. The patient underwent chemotherapy and completed treatment with adjuvant chemotherapy and abdominal radiotherapy, achieving complete remission.
+
+**Follow-Up and Complications:**
+- Cardiac evaluations post-chemotherapy indicated mild mitral and tricuspid regurgitation, with normal chamber sizes and pericardial morphology.
+- Progressive lymphopenia was noted from age 10, leading to the initiation of intravenous immunoglobulin (IVIG) therapy and infection prophylaxis at age 12 due to hypogammaglobulinemia.
+- An abdominal MRI at age 13 showed normal liver and spleen sizes. Despite regular IVIG infusions, IgG levels remained low, suggesting chronic IgG loss, supported by decreasing serum albumin levels.
+- Liver function tests indicated mild elevations in liver enzymes, prompting further evaluation, which revealed increased parenchymal stiffness but no significant abnormalities in cardiac function.
+
+**Genetic Findings:**
+Trio-based Whole Exome Sequencing identified a monoallelic variant c.2357dupA, p.Asp786GlufsTer7 in the TRIM37 gene, confirmed by Sanger sequencing. Chromosomal microarray analysis indicated a copy number loss on chromosome 17q22, inherited from the father, with no significant variants in genes related to inborn errors of immunity.
+
+**Immunological Assessment:**
+At age 12, immunoglobulin quantification revealed low IgG levels with normal IgA and IgM. Antibody responses to Streptococcus pneumoniae and Clostridium tetani were impaired despite a complete vaccination schedule. Flow cytometry indicated a marked reduction in naïve T cells and an altered CD4+/CD8+ ratio. T-cell proliferation assays showed impaired responses, although early T-cell development appeared normal.
+
+**Plan and Recommendations:**
+- Continue IVIG therapy and infection prophylaxis.
+- Regular follow-up for immunological assessments and growth monitoring.
+- Consider further evaluation for potential gastrointestinal issues due to persistent low albumin levels.
+- Genetic counseling for family regarding TRIM37 findings.
+
+**Conclusion:**
+The patient is stable at discharge with a comprehensive follow-up plan in place. Continued monitoring of immunological status and growth is essential.
+
+**Physician's Signature:**
+[Insert Physician Name]
+[Insert Title]
+[Insert Date]

@@ -1,0 +1,74 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 72 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+- Subtotal thyroidectomy
+- Hypertension
+- Dyslipidaemia
+- Osteoporosis
+
+**Chief Complaint:**
+The patient presented with severe myocarditis, acute heart failure, and cardiogenic shock following the first dose of the BNT162b2 mRNA COVID-19 vaccine.
+
+**Clinical Presentation:**
+The patient developed gradual onset of fever, dyspnoea, sore throat, generalized arthralgia, malaise, and poor appetite 15 days post-vaccination. She was admitted 7 days after symptom onset.
+
+**Physical Examination:**
+- Fever
+- Bilateral ankle oedema
+- Elevated jugular venous pressure
+
+**Investigations:**
+- **COVID-19 PCR:** Negative
+- **C-reactive protein:** 182.3 mg/L (normal <7.6)
+- **Cardiac troponin I:** 7789 ng/L (normal <40)
+- **N-terminal pro B-type natriuretic peptide:** 26,688 ng/L (normal <300)
+- **Liver function tests:** Deranged
+- **Chest X-ray:** Progressive bilateral pulmonary infiltrates
+- **Electrocardiography:** Fast atrial fibrillation
+- **Echocardiography:** Left ventricular ejection fraction of 20%
+- **CT Thorax/Abdomen:** No malignancy or lymphadenopathy
+
+**Diagnosis:**
+Acute heart failure with reduced ejection fraction.
+
+**Management:**
+- Empirical intravenous antibiotics initiated.
+- Transferred to cardiac care unit on day 26 post-vaccination due to severe heart failure.
+- Developed acute pulmonary oedema; treated with amiodarone, apixaban, and furosemide.
+- Cardiogenic shock on day 28; required intensive care, noradrenaline, and high-flow oxygen.
+- Cardioversion performed with restoration of sinus rhythm.
+
+**Further Investigations:**
+- Coronary angiogram and endomyocardial biopsy on day 34: No significant coronary artery disease; histology showed mononuclear infiltrate.
+- Persistent fever and arthralgia; developed erythematous maculopapular rash.
+- Blood tests indicated neutrophilic leucocytosis, hyperferritinaemia, and elevated inflammatory markers.
+- Cardiac MRI on day 44: Diffuse myocardial oedema consistent with myocarditis.
+- PET-CT: Reactive lymphadenopathy, no malignancy.
+
+**Final Diagnosis:**
+Adult-onset Still’s disease (AOSD) based on Yamaguchi and Fautrel criteria.
+
+**Treatment:**
+- Initiated on oral prednisolone 30 mg daily.
+- Valganciclovir prescribed for cytomegalovirus pp65 antigenaemia.
+
+**Progress:**
+- Treatment well-tolerated; fever subsided, leucocyte count and C-reactive protein normalized.
+- Serum ferritin, erythrocyte sedimentation rate, and liver enzymes remained elevated.
+- Three months post-discharge, the patient was clinically well with prednisolone tapered to 5 mg daily.
+- Echocardiographic reassessment showed full recovery with left ventricular ejection fraction of 60%.
+
+**Follow-Up:**
+- Regular follow-up appointments recommended to monitor cardiac function and manage AOSD.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

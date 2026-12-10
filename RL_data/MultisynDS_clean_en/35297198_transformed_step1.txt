@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 58 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Medical History:**
+- Ischaemic cardiomyopathy
+- Left ventricular ejection fraction (LVEF) of 30%
+- History of myocardial infarctions (18 and 20 years ago)
+- Hypertension diagnosed 11 years ago
+- Coronary artery bypass grafting (CABG) performed 6 years ago
+
+**Presenting Complaints:**
+The patient presented with worsening dyspnoea on exertion.
+
+**Examination Findings:**
+- **Heart Rate:** 80 bpm
+- **Blood Pressure:** 134/79 mmHg
+- **Cardiac Examination:** Mild audible diastolic murmur, no abnormal heart sounds, no jugular venous distention
+- **Lung Examination:** Clear lungs with good air movement bilaterally, no rales
+
+**Investigations:**
+- **12-lead ECG:** Sinus rhythm, normal QRS duration, poor R-wave progression
+- **Laboratory Tests:**
+  - Serum Creatinine: 1.38 mg/dL (normal <1.2 mg/dL)
+  - Hemoglobin: 153 g/L (normal 126–174 g/L)
+  - NT-proBNP: 1779 pg/mL (normal <125 pg/mL)
+- **Spirometry:** Mild restriction (FVC 3.25 L, FEV1 2.71 L, FVC ratio 83%)
+- **6-Minute Walk Test:** Start/end heart rate 80/99 bpm, start/end SpO2 97/91%, distance 302 m
+
+**Clinical Course:**
+The patient was diagnosed with heart failure with reduced LVEF (HFrEF) and NYHA Class III symptoms. Despite maximally tolerated guideline-directed medical therapy (GDMT), the patient remained symptomatic. He was invited to participate in a non-randomized pilot study for the implantation of a subdiaphragmatic stimulation (SDS) system.
+
+**Procedure:**
+The SDS system was implanted via minimally invasive abdominal access. The procedure included:
+- Creation of a small midline incision for trocar and laparoscope placement
+- Insufflation of the abdomen for visualization
+- Insertion of sensing/stimulating leads into the diaphragm
+- Creation of a subcutaneous pocket for the implantable pulse generator (IPG)
+- Testing of sensing thresholds and diaphragmatic capture threshold
+- Closure of all incisions and confirmation of lead placement via chest X-rays
+
+**Post-Operative Care:**
+The patient was monitored for device performance, which was confirmed prior to discharge on post-operative Day 2. The therapy was activated to deliver SDS therapy at an asymptomatic threshold.
+
+**Follow-Up:**
+The patient is scheduled for evaluations at 3, 6, and 12 months post-discharge to assess quality of life (QOL) using the SF-36, spirometry, exercise tolerance, and echocardiography. Notable improvements are expected in:
+- 6-Minute Walk Distance: from 302 m pre-implant to 392 m at 12 months
+- NT-proBNP levels: from 1779 pg/mL pre-implant to 736 pg/mL at 12 months
+- LVEF: from 28% pre-implant to 51% at 12 months
+- SF-36 QOL measures: significant improvements in physical and emotional roles
+
+**Medications at Discharge:**
+- Torsemide
+- Spironolactone
+- Carvedilol
+- Perindopril, Amlodipine, Indapamide (thiazide)
+- Aspirin
+- Atorvastatin
+
+**Instructions:**
+The patient is advised to follow up as scheduled and report any new symptoms or concerns immediately. 
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

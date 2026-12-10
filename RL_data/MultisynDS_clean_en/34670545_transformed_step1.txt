@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 82 years
+- Gender: Female
+- Ethnicity: Caucasian
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Pulmonology, Endocrinology, Cardiology
+
+**Reason for Admission:**
+The patient was admitted for management of pneumonia, hyperthyroidism, and atrial fibrillation with tachycardia.
+
+**History of Present Illness:**
+The patient was referred to a pulmonologist due to persistent cough and atelectasis noted on chest X-ray. A subsequent chest CT revealed atelectasis and ground-glass nodules in the right lung's upper lobe, along with a large multinodular goitre, which was asymptomatic at the time. 
+
+Ten days post-CT, the patient reported exertional dyspnoea but was still able to perform daily activities. However, one month later, she presented to the emergency department with significant fatigue, loss of appetite, dyspnoea, and palpitations, leading to an inability to climb stairs and requiring sleep in a chair.
+
+**Physical Examination:**
+- Heart Rate: 160 bpm (tachycardia)
+- Blood Pressure: 160/70 mmHg
+- Oxygen Saturation: 93%
+- No fever or thyroid-specific symptoms noted.
+
+**Laboratory Findings:**
+- Elevated inflammatory markers
+- Suppressed TSH and elevated T4 indicating hyperthyroidism
+- Estimated Glomerular Filtration Rate: 90 ml/min
+- Negative for thyroid disease history; TSH-receptor antibodies undetectable.
+
+**Hospital Course:**
+The patient was admitted to the geriatric ward, where she received antibiotic treatment for pneumonia. Medications were continued, except for alendronate, which was temporarily halted. An endocrinologist initiated treatment with thiamazole and metoprolol for hyperthyroidism and tachycardia.
+
+Despite treatment, the patient's CRP levels increased initially but later decreased. A cardiologist was consulted, and digoxin and apixaban were started for atrial fibrillation. The patient developed peripheral oedema, leading to the initiation of furosemide and an increase in metoprolol dosage. Non-pharmacological interventions, including fluid restriction, were also implemented.
+
+Chest X-rays indicated increasing pleural effusion and signs of cardiac decompensation. The patient's condition gradually deteriorated, culminating in unconsciousness due to deep hypoxemia. Resuscitation efforts were unsuccessful, and the patient passed away.
+
+**Autopsy Findings:**
+The autopsy revealed right lower lobe bronchopneumonia and a hypertrophic heart with recent subendocardial ischemia. The cause of death was determined to be demand ischemia, likely due to the combination of pneumonia and persistent tachycardia.
+
+**Disposition:**
+The patient was discharged to the care of her family following the completion of the autopsy and necessary arrangements.
+
+**Recommendations:**
+- Continued monitoring for thyroid function and cardiac health.
+- Follow-up with primary care and specialists as needed.
+
+**Prepared by:** [Your Name]  
+**Date:** [Date of Summary Preparation]

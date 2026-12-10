@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 79 years
+- Gender: Female
+
+**Admission Date:** January 2017  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Chronic Myelomonocytic Leukaemia, Hypertension, Acute Pulmonary Edema
+
+**Presentation:**
+The patient is a 79-year-old woman with a history of hypertension managed with a regimen of four antihypertensive medications (calcium channel blocker, β-blocker, ACE inhibitor, and thiazide diuretic). She was diagnosed with chronic myelomonocytic leukaemia in 2015, with marrow blasts exceeding 10%. Treatment with Azacitidine (AZA) at a dose of 75 mg/m²/day for 7 days each month commenced in January 2016, leading to complete haematological remission. However, after six cycles of AZA, she presented in August 2016 with grade III dyspnoea, which worsened despite the administration of furosemide.
+
+**Investigations:**
+Upon examination, the patient exhibited arterial pressure around 160/80 mmHg, bilateral leg edema, and pleural effusion. An echocardiogram revealed a normal left ventricular ejection fraction (LVEF) of 67%. No cardiac or pulmonary causes were identified for the dyspnoea, prompting an increase in furosemide dosage. A follow-up echocardiogram one month later indicated a reduced LVEF of 55%. The patient experienced two acute hypertensive episodes in the subsequent months. 
+
+In January 2017, she was hospitalized following an acute hypertensive crisis complicated by acute pulmonary edema (APE), with systolic blood pressure recorded at 200 mmHg despite adherence to treatment. The echocardiogram showed a stable LVEF of 60% but revealed grade I diastolic dysfunction and left atrial dilatation. Renal artery Doppler studies were normal, and no identifiable cause for the hypertensive APE was found.
+
+**Differential Diagnosis:**
+During the cardiac events, no infectious processes, dysrhythmias, or anemia were detected. Azacitidine was suspected as a potential contributor to the hypertensive episodes and cardiac failure, correlating with the timeline of drug administration.
+
+**Treatment and Evolution:**
+Antihypertensive therapy was intensified. In June 2017, the patient experienced a similar episode following AZA injections, presenting with systemic hypertension of 180/100 mmHg, cardiogenic APE, and diastolic dysfunction on echocardiography. Despite the absence of alternative therapies and the need to maintain efficacy against her haematological condition, AZA treatment continued alongside optimized cardiac management.
+
+**Outcome:**
+The patient ultimately succumbed to pneumonia after completing nine cycles of Azacitidine.
+
+**Follow-Up Recommendations:**
+- Continued monitoring of cardiac function and blood pressure.
+- Evaluation of alternative therapies for chronic myelomonocytic leukaemia.
+- Regular follow-up with a hematologist and cardiologist.
+
+**Prepared by:** [Your Name]  
+**Title:** [Your Title]  
+**Date:** [Current Date]

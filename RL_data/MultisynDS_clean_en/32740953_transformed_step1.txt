@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 33 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Presenting Complaint:**
+The patient presented with dyspnoea.
+
+**History of Present Illness:**
+The patient tested positive for COVID-19 two weeks prior to admission during a business trip in Asia. He experienced progressive deterioration in lung function, leading to intubation and mechanical ventilation in a prone position, adhering to guidelines for the management of Acute Respiratory Distress Syndrome (ARDS).
+
+**Investigations:**
+- Brain and thoracic CT scans were performed due to a persistent neurological deficit after sedation withdrawal, revealing a large left-sided ischemic stroke and extensive central pulmonary embolism.
+
+**Clinical Course:**
+The patient developed a sudden reduction in cardiac output. Emergency trans-esophageal echocardiography indicated right heart failure with thrombus formation in the right atrium and right ventricle; a patent foramen ovale was excluded. 
+
+He was urgently transferred to the operating theatre for pulmonary embolectomy and to establish salvage veno-arterial extracorporeal membrane oxygenation (VA-ECMO) for fulminant right heart failure. Multiple pulmonary thrombi were retrieved during surgery. 
+
+The following day, re-thoracotomy was performed to evacuate a mediastinal hematoma and upgrade from VA-ECMO to veno-arterial-venous ECMO due to ongoing respiratory failure. The patient also developed arterial embolism in the left hand, managed conservatively with adequate anticoagulation using unfractionated heparin, considering his complex hemodynamic instability. 
+
+On the second postoperative day, continuous veno-venous hemodialysis was initiated for acute kidney injury.
+
+**Recovery:**
+The arterial ECMO cannula was removed one week post-surgery after recovery of right heart function. Veno-venous ECMO (VV-ECMO) was maintained for an additional 10 days. Improvement in lung function and neurological status was noted during VV-ECMO and prone ventilator therapy. The patient was extubated and, three weeks post-surgery, was discharged to a rehabilitation unit with right-sided hemiparesis and leg weakness.
+
+**Laboratory Findings:**
+A comprehensive haematology screen did not reveal any underlying hypercoagulable disorder. The patient was anticoagulated with continuous intravenous heparin, targeting a partial thromboplastin time level of 50 to 70 seconds throughout ECMO therapy.
+
+**Discharge Instructions:**
+The patient is advised to continue rehabilitation and follow-up care as needed. 
+
+**Follow-Up:**
+- Schedule follow-up appointments with rehabilitation services and primary care physician.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

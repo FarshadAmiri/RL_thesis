@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 67 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Attending Physician: [Physician Name]
+
+**Chief Complaint:**
+The patient presented with fatigue upon exertion, dyspnea, and lower-extremity edema, progressively worsening over the past 2 weeks.
+
+**Medical History:**
+- Hidradenitis suppurativa (HS) Hurley stage III for 30 years
+- Hypertension
+- Major depressive disorder
+- Positive Mantoux test, treated with isoniazid 12 years ago
+
+**Physical Examination:**
+- Vital Signs: Hypotensive, tachycardic, tachypneic
+- Cardiac: Mild holosystolic murmur with S3 gallop at the apex
+- Respiratory: Crackles and rales in all lung fields
+- Extremities: Bilateral lower-extremity edema
+- Abdominal: Mild ascites without tenderness or guarding
+- Neurological: Alert and oriented, no confusion noted
+
+**Laboratory and Imaging Studies:**
+- Troponin: <0.015 ng/mL (normal)
+- CK-MB: <1.00 mg/mL (normal)
+- Total creatinine kinase: 15 IU/L (normal)
+- Pro-B natriuretic peptide: 77,660 pg/mL (elevated)
+- Electrocardiogram: Sinus rhythm, no acute ischemic changes or arrhythmia
+- Chest X-ray: Marked Kerley B lines, enlarged cardiac silhouette, bilateral pleural effusion
+- Echocardiogram: Ejection fraction (EF) 20-25%, global hypokinesis of the left ventricle, enlarged atria, mitral regurgitation
+- Chest CT scan: Bilateral pleural effusions, bibasilar compressive atelectasis, no pulmonary or infectious processes
+- Abdominal imaging: No intra-abdominal emergent processes
+- Blood cultures and pleural fluid culture: Negative, no systemic infection or sepsis
+
+**Clinical Course:**
+The patient was admitted for clinical stabilization and further evaluation of new-onset decompensated congestive heart failure (CHF). Initial treatment included monitoring and diagnostic studies to determine the etiology of CHF. Notably, the patient had been re-initiated on adalimumab 2 months prior to admission. Given the clinical deterioration and potential adverse drug reaction, adalimumab was discontinued.
+
+Despite the discontinuation of adalimumab, the patient's condition continued to decline, leading to increased hospital visits for symptom management. Unfortunately, on the 8th day of hospitalization, the patient succumbed to complications of decompensated heart failure and septicemia.
+
+**Disposition:**
+The patient was discharged to the care of the family following the unfortunate passing. Further follow-up with the primary care physician and specialists is recommended for ongoing management of his medical conditions.
+
+**Signatures:**
+[Physician Name]
+[Date]

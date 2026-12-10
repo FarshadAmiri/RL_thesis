@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Acute heart failure secondary to severe mitral regurgitation, infective endocarditis.
+
+**History of Present Illness:**
+The patient presented with shortness of breath exacerbated by exertion, fever, and a productive cough. He has a significant past medical history of chronic obstructive pulmonary disease. Upon admission, vital signs indicated tachycardia, with an oxygen saturation of 96% on two liters of nasal cannula.
+
+**Physical Examination:**
+- Patient appeared in no apparent distress.
+- Chest auscultation revealed rales.
+- Cardiac examination noted a 3/6 systolic murmur best heard at the apex.
+
+**Diagnostic Workup:**
+- Blood work showed an elevated white blood cell count.
+- Chest X-ray indicated pulmonary edema.
+- Cardiac catheterization revealed non-obstructive coronary artery disease.
+- Transthoracic echocardiogram (TTE) demonstrated severe mitral valve regurgitation with a posteriorly directed eccentric jet.
+- Transesophageal echocardiogram confirmed a flail anterior mitral valve leaflet (AMVL).
+
+**Hospital Course:**
+The patient was admitted for medical optimization and surgical intervention. Blood cultures grew Staphylococcus haemolyticus. Following medical stabilization, the patient underwent surgical management of the mitral valve.
+
+**Surgical Procedure:**
+- Procedure: Mitral valve replacement via mini right thoracotomy.
+- Cardiopulmonary bypass was established via left femoral cannulation.
+- The mitral valve was accessed through Sondergaard’s groove, revealing maximal prolapse at the A3 region of the AMVL due to complete papillary muscle detachment.
+- The mitral valve and papillary muscle were resected en bloc for culture and pathology.
+- A 31 mm St. Jude Medical Epic™ bioprosthetic valve was implanted.
+- The patient tolerated the procedure well without complications.
+
+**Postoperative Findings:**
+- Cultures from the surgical specimen confirmed S. haemolyticus, consistent with preoperative blood cultures.
+- Surgical pathology indicated extensive histological inflammation and myocardial necrosis consistent with infective endocarditis.
+- Infectious disease consultation initiated a six-week course of intravenous vancomycin.
+
+**Postoperative Course:**
+The patient had an unremarkable recovery. Repeat cultures after the initiation of antibiotic therapy showed no microbial growth. The patient was discharged home on postoperative day eight.
+
+**Follow-Up:**
+At the six-week follow-up, the patient reported no new symptoms of fever or chills. TTE results indicated a well-functioning bioprosthetic mitral valve with preserved ventricular function.
+
+**Discharge Medications:**
+- Intravenous vancomycin (for six weeks)
+
+**Instructions:**
+- Follow up with cardiology and infectious disease as scheduled.
+- Monitor for any new symptoms and report to healthcare provider immediately.
+
+**Prepared by:** [Your Name, Title]  
+**Date:** [Date of Summary Preparation]

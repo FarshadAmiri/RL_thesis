@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 52 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with sudden-onset palpitation and general fatigue.
+
+**History of Present Illness:**
+The patient was admitted to the hospital where electrocardiography revealed ventricular tachycardia with a heart rate of 180 beats per minute. Following prompt cardioversion, the heart rhythm reverted to sinus rhythm. He was subsequently referred to our institution for further evaluation.
+
+**Past Medical History:**
+- Right ventricular (RV) outflow tract reconstruction using a homograft.
+- Closure of a ventricular septal defect for tetralogy of Fallot (TOF) performed 47 years ago.
+- Lost to follow-up post-surgery.
+
+**Vital Signs upon Referral:**
+- Blood Pressure: 116/70 mmHg
+- Heart Rate: 80 beats/min
+- Oxygen Saturation: 99% on room air
+
+**Physical Examination:**
+- Jugular Venous Pulsation: Prominent a wave and deep y descent, indicating increased RV filling pressure and augmented right atrial contraction.
+- Auscultation Findings: 
+  - Harsh diastolic regurgitant murmur in the third left intercostal space.
+  - Widely split first heart sound (S1).
+  - Single second heart sound (S2).
+  - Presence of a right-sided third heart sound (S3) at the fourth parasternal border.
+
+**Diagnostic Studies:**
+- **Electrocardiogram:** Complete right bundle branch block with a QRS duration of 200 ms.
+- **Chest Radiography:** Cardiomegaly with dilation of bilateral pulmonary arteries.
+- **Transthoracic Echocardiography:** Complete regression of the pulmonary valve, free pulmonary regurgitation (PR), and significant RV dilation.
+- **Cardiac MRI:** 
+  - RV end-diastolic volume: 428 ml (RV end-diastolic volume index: 240 ml/m²).
+  - RV ejection fraction: 36%.
+  - Regurgitant fraction of PR: 74%.
+- **Multi-detector Row CT:** Confirmed complete regression of the pulmonary valve of the homograft.
+
+**Procedures:**
+The patient underwent catheter examination to assess hemodynamic status. Notable findings included:
+- RA pressure waveform with prominent a wave and deep y descent, correlating with S4 and S3 on phonocardiogram.
+- Pulmonary arterial end-diastolic pressure and RV end-diastolic pressure were nearly identical due to free PR.
+
+**Clinical Assessment:**
+The clinical evaluation confirmed severe right-sided heart failure with significant RV dilation due to complete regression of the pulmonary valve and resultant free PR, characterized by the "heart sound quintet" (harsh diastolic regurgitant murmur, widely split S1, single S2, right-sided S3, and S4).
+
+**Treatment:**
+The patient underwent pulmonary valve replacement surgery.
+
+**Outcome:**
+Post-surgery, the "heart sound quintet" completely resolved.
+
+**Discharge Instructions:**
+The patient is advised to follow up with a cardiologist for ongoing management and monitoring of cardiac function.
+
+**Follow-Up Appointment:**
+Scheduled for [Follow-Up Date].
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Contact Information]

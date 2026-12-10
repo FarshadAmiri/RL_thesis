@@ -1,0 +1,55 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 8 years
+- Weight: 26.5 kg
+- Body Surface Area: 0.93 m²
+- Diagnosis: Dilated cardiomyopathy (MYBPC3 mutation) with decompensated heart failure
+
+**Procedure:**
+- Date of Surgery: [Surgery Date]
+- Procedure: Uncomplicated HM3 implantation as a bridge to cardiac transplantation
+
+**Intraoperative Details:**
+- Red blood cells and platelets were transfused during the procedure.
+- Hemostasis was satisfactory; no coagulopathy was noted.
+- Intraoperative transesophageal echocardiography showed no intracardiac communication or thrombi.
+
+**Postoperative Course:**
+- Initial HM3 flows were below 2 L/min (indexed flows of 2.2 L/min/m² at 5200 RPM) due to marginal right ventricular function, with a low of 1.4 L/min at 12 hours postoperatively.
+- Supportive measures included afterload reduction, epinephrine, pacing, and sedation.
+- Blood pressure and cardiac output markers remained adequate; no significant coagulation derangement was observed.
+
+**Neurological Event:**
+- Eighteen hours post-surgery, sedation was lifted in anticipation of extubation. A dense left hemiparesis was noted (Pediatric NIH Stroke Scale of 17).
+- Unfractionated heparin (UFH) was held due to stroke risk, and urgent CT angiography was performed, revealing a right basal ganglia infarct with large vessel occlusion.
+
+**Intervention:**
+- Urgent endovascular thrombectomy was performed 2 hours after hemiparesis recognition.
+- Digital subtraction angiography confirmed no flow distal to the right carotid bifurcation.
+- Six endovascular passes achieved complete recanalization (Modified Thrombolysis in Cerebral Infarction Scale of 3).
+- Follow-up CTs showed no reperfusion injury, intracranial hemorrhage, or cortical infarct extension.
+- Therapeutic anticoagulation with UFH was initiated 6 hours post-thrombectomy after confirming no hemorrhagic conversion.
+
+**Recovery:**
+- Improvement in left-sided hemiparesis was observed 36 hours from symptom onset.
+- The patient was extubated uneventfully on postoperative day (POD) 4.
+- Aspirin was started on POD 5, and warfarin on POD 6 for INR target of 2 to 3.
+- Transferred to the cardiology ward on POD 9 for intensive rehabilitation.
+
+**Follow-Up:**
+- At 3 months follow-up, the patient shows ongoing neurological improvement with inpatient rehabilitation therapy.
+- Pediatric Stroke Outcome Measure: 1
+- Scores: 0.5 for left sensorimotor and cognitive/behavioral deficits (mild impairments, no functional impact).
+- The patient ambulates autonomously, can throw a ball, feeds orally, and converses normally.
+- Postural dystonic tremor and left upper extremity hyperesthesia improved with clonazepam and gabapentin therapy, respectively.
+
+**Plan:**
+- Continue outpatient rehabilitation therapy.
+- Monitor INR levels for warfarin therapy.
+- Follow-up appointments with cardiology and neurology as needed.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

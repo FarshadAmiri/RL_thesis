@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 52 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Consultants:** Cardiac Surgery, Interventional Cardiology
+
+**Chief Complaint:**  
+Worsening shortness of breath, orthopnea, and lower-extremity swelling.
+
+**History of Present Illness:**  
+The patient is a 52-year-old woman with a history of intravenous drug abuse and mitral valve infective endocarditis. She presented to the emergency room with a 1-week history of worsening shortness of breath on minimal exertion, orthopnea, and lower-extremity swelling. She also reported nausea, early satiety, and abdominal fullness/discomfort, with a notable weight gain of 9 kg since the onset of symptoms. 
+
+**Past Medical History:**  
+- Intravenous drug abuse  
+- Mitral valve infective endocarditis  
+- Sepsis and acute hypoxic respiratory failure (1 month prior)
+
+**Hospital Course:**  
+One month prior, the patient was admitted for sepsis and acute hypoxic respiratory failure due to acute respiratory distress syndrome, requiring intubation. She was diagnosed with methicillin-sensitive Staphylococcus aureus (MSSA) bacteremia and mitral valve endocarditis. A transthoracic echocardiogram revealed a large vegetation on the mitral valve with perforation and severe mitral regurgitation. Following transfer to our facility, she underwent emergent surgical bio-prosthetic mitral valve replacement and annular reconstruction due to continued deterioration and acute heart failure.
+
+Post-operatively, she experienced recurrent pericardial tamponade, necessitating a pericardial window placement. The patient recovered well and was discharged home with physical therapy. However, approximately one month post-discharge, she experienced increasing dyspnea and lower-extremity edema, leading to multiple hospital visits and admissions for treatment of congestive heart failure with intravenous diuretics.
+
+On this admission, a transthoracic echocardiogram showed no clear mitral regurgitation, but transesophageal echocardiography revealed dehiscence of the bio-prosthetic mitral valve and annular pericardial patch, with severe mitral regurgitation and high transmitral inflow pressure gradients.
+
+A multidisciplinary approach was taken, and due to her comorbidities, she was deemed inoperable. A decision was made to close the paravalvular leak (PVL) using a percutaneous device. The patient underwent a transseptal antegrade repair of the PVL using a 14-mm VSD occluder device under TEE guidance.
+
+**Procedure Details:**  
+- General anesthesia was administered, and a right internal jugular line was placed for monitoring.  
+- TEE was performed, followed by right heart catheterization.  
+- A transseptal puncture was made, and a Baylis wire was advanced into the left atrium.  
+- An Agilis sheath was used to access the left atrium, and a Glidewire was directed through the defect in the left ventricle.  
+- A 14-mm VSD occluder was deployed, resulting in a reduction of mitral regurgitation from 4+ to 2+ with significant hemodynamic improvement.  
+- TEE confirmed adequate tissue capture around all rims, and the device was released.
+
+**Discharge Condition:**  
+The patient made a good recovery and was discharged home a few days post-procedure. At follow-up, she reported no relapse of drug abuse.
+
+**Follow-Up Instructions:**  
+- Continue physical therapy as prescribed.  
+- Monitor for any signs of heart failure or complications.  
+- Follow up with cardiology as scheduled.
+
+**Medications at Discharge:**  
+[List of medications]
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

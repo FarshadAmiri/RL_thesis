@@ -1,0 +1,71 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 68 years
+- Gender: Male
+
+**Medical History:**
+- Ischemic cardiomyopathy
+- Status post-coronary artery bypass graft
+- Mitral valve replacement
+- HeartMate III left ventricular assist device (LVAD) implantation as a bridge to transplant (2020)
+- Immune thrombocytopenic purpura
+- On Coumadin; previously on aspirin (discontinued)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Reason for Admission: Recurrent low flow alarms from LVAD, occurring 3 days prior to admission.
+
+**Clinical Findings:**
+- LVAD interrogation on admission revealed:
+  - Speed: 5,800 rpm
+  - Flow rate: 3.8 LPM
+  - Pulsatility Index (PI): 2.8
+  - Power: 4.1 watts
+- Patient was euvolemic with mean arterial pressures (MAPs) around 80 mm Hg.
+- Continuous cardiac monitoring showed no arrhythmias.
+- Transthoracic echocardiogram (TTE) indicated:
+  - Optimally functioning LVAD
+  - Well-functioning bioprosthetic mitral valve without regurgitation
+  - Normal right ventricular size and function
+- Gated cardiac computed tomography angiography (CCTA) demonstrated:
+  - Focal narrowing of the LVAD outflow graft due to kinking and an eccentric thrombus.
+
+**Multidisciplinary Team Discussion:**
+- Involvement of advanced heart failure, interventional cardiology, vascular surgery, and cardiothoracic surgery.
+- Due to obesity (BMI 36.6 kg/m²), multiple prior surgeries, and lack of social support, the patient was deemed high-risk for transplant and pump/graft exchange.
+- A comprehensive assessment concluded that LVAD intervention was appropriate given the patient's health status.
+
+**Procedure Details:**
+- Date of Procedure: [Procedure Date]
+- Anesthesia was successfully initiated.
+- Right common femoral artery accessed under ultrasound guidance.
+- Systemic heparinization was performed.
+- Aortography and selective angiography were conducted.
+- Stenosis was treated with:
+  - Predilation using a 10 mm × 60 mm Armada 35 catheter.
+  - Deployment of a 12 mm × 60 mm EV3 self-expanding bare metal stent.
+  - Post-dilation with a 12 mm × 60 mm Armada 35 balloon.
+- Final angiography confirmed a well-apposed stent with no stenosis.
+
+**Post-Procedure Findings:**
+- Immediate improvement in hemodynamics with no low-flow alarms.
+- Post-procedural LVAD interrogation showed:
+  - Speed: 5,900 rpm
+  - Flow rate: 4.9 LPM
+  - PI: 3.1
+  - Power: 4.7 watts
+- Post-procedural CCTA indicated stent placement across the previously narrowed LVAD outflow with mild residual narrowing improved from prior exam.
+
+**Discharge Instructions:**
+- Discharged home on Coumadin after 2 days of hospitalization.
+- Follow-up in 2 weeks indicated no flow alarms; patient remains asymptomatic.
+
+**Follow-Up:**
+- Schedule follow-up appointment with cardiology.
+- Monitor INR levels regularly due to Coumadin therapy.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

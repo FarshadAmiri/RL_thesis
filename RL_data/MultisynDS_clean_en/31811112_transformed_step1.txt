@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 67 years
+- **Gender:** Female
+- **Date of Admission:** June 2016
+- **Date of Discharge:** [Discharge Date]
+- **Diagnosis:** Chronic heart failure due to dilated cardiomyopathy, severe mitral regurgitation, paroxysmal atrial fibrillation, hypothyroidism.
+
+**Clinical Presentation:**
+The patient presented with a three-week history of worsening heart failure, classified as New York Heart Association (NYHA) Functional Class IV, characterized by dyspnea, weakness, and weight gain. Initial evaluation revealed a left ventricular ejection fraction (LVEF) of 25% and severe mitral regurgitation. The patient had a history of recurrent pulmonary edema and required intubation and ventilation.
+
+**Hospital Course:**
+Upon admission to the Intensive Care Cardiac Therapy Clinic, the patient was treated with an intra-aortic balloon pump (IABP) via femoral artery access. Due to severe pulmonary hypertension, heart transplantation was initially contraindicated. After 115 days of hospitalization and unsuccessful attempts to remove the femoral IABP catheter, the access was changed to the external iliac artery.
+
+**Procedure Details:**
+An innovative four-stage IABP catheter placement technique was performed:
+1. **Stage 1:** Incision made in the lower left quadrant to expose the external iliac artery and perform a side-to-end anastomosis with an 8 mm Gelsoft prosthetic conduit.
+2. **Stage 2:** A small incision was made on the right abdomen to create a subcutaneous tunnel.
+3. **Stage 3:** The IABP catheter was advanced through the tunnel to the left side and placed in the descending thoracic aorta.
+4. **Stage 4:** Closure of the retroperitoneal wound was performed.
+
+The procedure was completed without complications.
+
+**Post-Procedure Outcome:**
+Post-IABP, the patient demonstrated significant functional improvements, including the ability to sit, stand, and ambulate with assistance. There were no neurological complications or signs of infection at the insertion site. Laboratory results showed decreased serum creatinine and total bilirubin levels. The patient successfully walked 290 meters during a six-minute walk test, indicating improved physical capacity. Cardiac function improved with reduced pulmonary hypertension and vascular resistance.
+
+**Follow-Up:**
+195 days post-procedure, the patient successfully underwent cardiac transplantation.
+
+**Recommendations:**
+- Continue regular follow-up with cardiology.
+- Monitor for any signs of rejection or complications post-transplant.
+- Engage in a structured rehabilitation program to enhance recovery.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

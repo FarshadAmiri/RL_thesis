@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 1 year
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+- Low-grade fever for two days, followed by generalized body swelling and tachypnea for one week.
+
+**History of Present Illness:**
+The patient was initially admitted to an outside hospital for five days with a diagnosis of congestive cardiac failure (CCF). During that admission, he presented with cardiomegaly on chest X-ray, iron deficiency anemia (Hb 6.3 g/dL), deranged liver function tests, and normal CRP levels. An echocardiogram revealed dilated ventricles with global hypokinesia and a left ventricular ejection fraction of 12%. 
+
+**Past Medical History:**
+- Non-contributory.
+  
+**Family History:**
+- Non-contributory.
+
+**Clinical Findings on Admission:**
+Upon presentation to our facility, the patient exhibited:
+- Tachycardia (heart rate 170/min)
+- Tachypnea (respiratory rate 36/min)
+- Oxygen saturation of 97% on room air
+- Signs of CCF with basal crepitations and hepatomegaly (4 cm enlargement)
+
+**Investigations:**
+- Chest X-ray: Cardiomegaly
+- Hemoglobin: 8.7 g/dL
+- Total Leukocyte Count: 12,200/mm³ (50% neutrophils, 43% lymphocytes)
+- Platelet Count: 74,000/mm³
+- Electrocardiogram: No abnormalities noted
+- rRTPCR for SAR-CoV-2: Positive (nasopharyngeal swab)
+
+**Management:**
+The patient was started on furosemide and dobutamine infusion due to severe left ventricular dysfunction and persistent CCF. He was admitted to the isolation ward for monitoring and treatment with inotropes and diuretics.
+
+**Clinical Course:**
+Despite aggressive management, the patient's condition did not improve, and the dosage of inotropes was increased. Unfortunately, the patient suffered a sudden cardiac arrest 33 hours after admission and could not be revived.
+
+**Disposition:**
+The patient was pronounced deceased following unsuccessful resuscitation efforts.
+
+**Recommendations:**
+- Follow-up with pediatric cardiology for further evaluation and management of similar cases in the future.
+- Consider genetic counseling and testing for underlying conditions contributing to cardiac dysfunction.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

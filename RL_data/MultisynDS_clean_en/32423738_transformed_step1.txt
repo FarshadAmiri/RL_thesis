@@ -1,0 +1,48 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 5 months
+- Diagnosis: Heart failure, Mucopolysaccharidosis type I-Hurler syndrome
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Irritability, low-grade fever, cough, runny nose, vomiting.
+
+**Clinical Findings:**
+- Initial assessment revealed pallor, slight respiratory distress, and bibasal pulmonary subcrackles.
+- Chest X-ray indicated cardiomegaly without consolidations.
+- Electrocardiogram showed sinus rhythm at 160 bpm and biventricular hypertrophy.
+- Previous echocardiogram (2 weeks prior) demonstrated left ventricular dilation (end diastolic diameter 39 mm, Z + 7.3) and ejection fraction (EF) of 30%.
+
+**Laboratory Results:**
+- Leukocyte count: 21,400/mm³ (neutrophils: 12,890/mm³)
+- C-reactive protein: 36 mg/L
+
+**Treatment Initiated:**
+- Fluid restriction and conventional oxygen therapy (1-2 LPM).
+- COVID-19 suspected; SARS-CoV-2 PCR positive.
+- Captopril was withdrawn prior to confirmation of COVID-19 diagnosis.
+
+**Clinical Course:**
+- 24 hours post-admission: Patient stable without oxygen therapy.
+- 48 hours post-admission: Increased bilateral pulmonary crackles and palpebral edema; low-grade fever noted, interpreted as worsening heart failure responsive to diuretics.
+- 72 hours post-admission: High fever (39.6°C) and respiratory distress; chest X-ray revealed extensive symmetric parahilar consolidations.
+- Blood tests showed no lymphopenia, elevated C-reactive protein (244 mg/L), and D-dimer (973 ng/mL). Blood culture negative.
+- Treatment included hydroxychloroquine and ceftriaxone; remdesivir was requested.
+
+**Critical Events:**
+- 2 hours after medication administration, the patient experienced cardiac arrest, necessitating intubation.
+- Following transfer to the pediatric intensive care unit, a second cardiac arrest occurred, which was fatal.
+
+**Plan:**
+- The patient did not survive the hospitalization. Further discussions regarding treatment options and potential interventions were held with the family prior to the critical events.
+
+**Follow-Up:**
+- Family advised to follow up with pediatric cardiology and genetics for ongoing management of mucopolysaccharidosis type I-Hurler syndrome and heart failure.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

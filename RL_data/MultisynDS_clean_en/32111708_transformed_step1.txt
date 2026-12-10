@@ -1,0 +1,63 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 66 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Admission Diagnosis: Acute decompensated heart failure (HF) and dermatomyositis (DM) with cervical cancer.
+
+**History of Present Illness:**
+The patient, a 66-year-old multiparous postmenopausal woman, presented to the emergency department with severe breathlessness at rest, which had progressively worsened over the past six months. Initially, she experienced breathlessness during moderate to severe exertion, but it later escalated to normal daily activities. She reported a cough with mucoid sputum, nocturnal breathlessness, and bilateral leg swelling. Additionally, she experienced difficulty rising from a seated position and climbing stairs, which worsened in the last week. There was no history of dysphagia, oral ulcers, or joint pains.
+
+**Past Medical History:**
+- No history of hypertension, diabetes, thyroid disorders, or cardiopulmonary diseases.
+- Family history unremarkable.
+- No history of drug use or addiction.
+- Postmenopausal for 18 years with a history of non-offensive, occasionally blood-tinged vaginal discharge for the past 8 months.
+
+**Examination Findings:**
+Upon examination, the patient was in respiratory distress, exhibiting mild pallor, cyanosis, and pitting edema. Vital signs included a pulse of 110 bpm, blood pressure of 90/40 mm Hg, and a respiratory rate of 30 per minute. Cardiac examination revealed soft heart sounds with audible S3 gallops. Chest auscultation showed extensive bibasilar rales. Dermatological examination indicated heliotrope rash and poikilodermatous changes consistent with DM.
+
+**Investigations:**
+- ECG: Sinus tachycardia with non-specific ST-T changes.
+- Echocardiography: Global hypokinesia, severely reduced left ventricular ejection fraction (LVEF) of 25%, and grade 3 left ventricular diastolic dysfunction (LVDD).
+- NT-proBNP: 4500 pg/mL (normal <115).
+- Troponin-I: 9.8 ng/mL (normal <0.04).
+- Muscle biopsy: Features consistent with DM.
+- Pap smear: High-grade squamous intraepithelial lesion.
+
+**Diagnosis:**
+1. Acute decompensated heart failure (HFrEF) due to non-ischaemic cardiomyopathy.
+2. Dermatomyositis.
+3. Cervical cancer (high-grade squamous intraepithelial lesion).
+
+**Treatment:**
+- **Heart Failure Management:** Initiated with oxygen therapy, intravenous diuretics, inotropes, and cardiac remodeling inhibitors. Transitioned to oral medications upon stabilization.
+- **Dermatomyositis Management:** Started on intravenous methylprednisolone, followed by oral prednisolone, methotrexate, and azathioprine. Daily physiotherapy was initiated.
+- **Cervical Cancer Management:** Elective total abdominal hysterectomy with bilateral salpingo-oophorectomy performed after stabilization of DM and HF.
+
+**Outcome and Follow-Up:**
+- **Cardiological Outcome:** The patient became hemodynamically stable within three days and was symptom-free by one week. Discharged on low-dose valsartan/sacubitril with normal echocardiography at follow-up.
+- **Rheumatological Outcome:** Gradual improvement in muscle strength and resolution of skin manifestations. Discharged on a regimen of prednisolone, azathioprine, calcium, vitamin D3, and methotrexate.
+- **Gynaecological Outcome:** Postoperative urge urinary incontinence managed conservatively. No residual tumor activity noted on follow-up.
+
+**Discharge Medications:**
+- Prednisolone 20 mg/day
+- Azathioprine 100 mg/day
+- Calcium + Vitamin D3 once daily
+- Methotrexate 10 mg/week
+
+**Follow-Up Appointments:**
+- Cardiology: [Date]
+- Rheumatology: [Date]
+- Gynaecology: [Date]
+
+**Instructions:**
+The patient is advised to continue medications as prescribed, attend follow-up appointments, and report any new symptoms immediately.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

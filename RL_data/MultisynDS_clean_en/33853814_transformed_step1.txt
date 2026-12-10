@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 48 years
+- Gender: Female
+- Occupation: Pharmacist
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with asthenia and dyspnoea on exertion (NYHA class III) worsening over the past month.
+
+**History of Present Illness:**
+The patient reported progressive fatigue and shortness of breath but denied fever, cough, nasal discharge, palpitations, or chest pain. She noted occasional macular, non-painful, non-itchy cutaneous lesions on her extremities over the last two years. No other significant symptoms were reported.
+
+**Past Medical History:**
+- Asthma
+- Allergic rhinitis
+- Nasal polyps
+- No recent acute exacerbations; regular follow-ups in ENT and pneumology clinics.
+
+**Social History:**
+- Non-smoker
+- No alcohol use
+- Resides in an urban area
+- No recent travel history
+
+**Clinical Examination:**
+- Severe congestion
+- Diminished bilateral breath sounds
+- Jugular vein distension
+- Peripheral oedema
+
+**Investigations:**
+- Blood tests: Peripheral eosinophilia (0.7×10^9/L), positive C-reactive protein, positive troponin I, elevated B-type natriuretic peptide.
+- ECG: Inverted T waves in lateral leads (aVL, V5-6).
+- Chest X-ray: Bilateral pleural effusion.
+- Abdominal ultrasound: Hepatomegaly and dilated suprahepatic veins.
+- Echocardiogram: Dilated left ventricle with severely depressed left ventricular ejection fraction (LVEF) and mild pericardial effusion.
+- Autoimmune workup: ANA-positive (1:320, dense fine granular pattern), ANCA-negative, negative anti-double-stranded DNA, normal serum complement proteins (C3 and C4).
+- Cardiac MRI: Non-hypertrophied enlarged left ventricle (end-diastolic volume 168 mL) with severe reduction in systolic function and delayed subendocardial enhancement.
+- Endomyocardial biopsy: Myocytes with usual morphology, slight intercellular oedema, and eosinophilic infiltrate.
+
+**Treatment:**
+The patient was admitted to the cardiac care unit for stabilization. Treatment included:
+- Levosimendan infusion with good hemodynamic response.
+- Prednisolone: High dose (500 mg for 3 days), then 1 mg/kg/day.
+- Cyclophosphamide: 15 mg/kg every 2 weeks for the first three cycles, with a planned 10-cycle regimen.
+
+**Outcome and Follow-Up:**
+One month post-discharge, the patient attended the outpatient heart failure clinic showing significant improvement on the following regimen:
+- Spironolactone 25 mg/day
+- Carvedilol 6.25 mg twice daily
+- Sacubitril/valsartan 24/26 mg half+half/day
+- Furosemide 40 mg twice daily
+- Prednisolone 45 mg/day
+- Calcium and vitamin D supplementation
+
+Follow-up echocardiogram indicated significant left ventricular remodeling with normal end-diastolic indexed volume (56 mL/m²) but maintained severely depressed systolic function (LVEF 34%); pericardial effusion was absent.
+
+**Recommendations:**
+Continue current medications and follow up in the heart failure clinic as scheduled. Monitor for any new symptoms or side effects from the treatment regimen. 
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

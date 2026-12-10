@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 64 years
+- Gender: Female
+- Ethnicity: Sudanese
+
+**Medical History:**
+- Hypertension
+- Type 2 Diabetes Mellitus
+- Chronic Kidney Disease
+- Coronary Artery Disease (status post-percutaneous coronary intervention with stent placement 8 years prior)
+- Preserved Ejection Fraction Heart Failure (recurrent admissions due to decompensation)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Abdominal distension, generalized abdominal pain, and increased bilateral lower limb swelling for one week.
+
+**Previous Admission:**
+- One month prior, the patient was admitted for similar complaints, diagnosed with decompensated heart failure secondary to medication noncompliance, and discharged on furosemide 40 mg twice daily.
+
+**Clinical Findings:**
+- Vital Signs: Blood pressure 150/77 mm Hg; other vital signs within normal limits.
+- Chest Examination: Bilateral equal air entry; no crackles or wheezes.
+- Cardiovascular Examination: Biventricular S3, loud P2, holosystolic murmur at left lower parasternal border; elevated jugular venous pressure with positive hepatojugular reflux.
+- Abdominal Examination: Severe distension, moderate tenderness in the right upper quadrant, positive shifting dullness; no hepatosplenomegaly.
+- Extremities: Severe bilateral pitting pedal edema.
+
+**Investigations:**
+- Blood Tests: Chronic anemia; stable renal function tests.
+- 24-hour Urinalysis: Protein 0.57 g/24 hours.
+- Chest X-ray: Cardiomegaly, prominent bronchovascular markings, clear costophrenic angles.
+- Electrocardiogram: Left axis deviation; no significant new changes.
+- Transthoracic Echocardiography (TTE): Left ventricular ejection fraction 56%, moderately dilated right ventricle, severely dilated left and right atria, mild mitral regurgitation, severe tricuspid regurgitation, severely increased pulmonary artery pressure (71 mm Hg).
+- Abdominal Ultrasound: Hepatomegaly (19.4 cm) with fatty liver infiltration; large ascites.
+
+**Procedures:**
+- Ultrasound-guided pigtail drainage catheter was inserted for abdominal paracentesis. 
+- Peritoneal fluid analysis: RBC 75,125/mm³; WBC 225/mm³ (neutrophils 4%, lymphocytes 49%, macrophages 43%, monocytes 3%); total protein 28.7 g/L; albumin 17.2 g/L; high serum ascites albumin gradient (SAAG) 14.8 g/L.
+- Cultures (bacterial and AFB) and cytology for malignant cells were negative.
+- Previous admission paracentesis showed similar findings with RBC 115,250/mm³; cultures and cytology were also negative.
+- Whole-body PET scan: Unremarkable.
+
+**Treatment:**
+- Managed as decompensated right-sided heart failure.
+- Initiated on intravenous furosemide and metolazone.
+- A total of 17 liters of peritoneal fluid were drained during the hospital stay.
+- Symptoms improved significantly.
+
+**Discharge Medications:**
+- Furosemide 80 mg three times daily.
+
+**Follow-up:**
+- Regular follow-ups scheduled at the heart failure clinic.
+
+**Instructions:**
+- Continue prescribed medications.
+- Monitor for any new or worsening symptoms.
+- Attend follow-up appointments as scheduled.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

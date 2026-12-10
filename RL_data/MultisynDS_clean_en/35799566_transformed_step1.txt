@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 66 years
+- Gender: Male
+- ASA Physical Status: 4E
+
+**Medical History:**
+- Advanced coronary artery disease
+- Type II diabetes mellitus
+- Hypertension
+- Dyslipidemia
+- Stage IV chronic kidney disease
+- Gastroesophageal reflux disease
+- Peripheral vascular disease
+- Previous triple vessel coronary artery bypass graft (20 years ago)
+- Dual-chamber pacemaker and internal cardiac defibrillator implant (6 years ago) for symptomatic AV conduction delay
+- iVAS system placement via right subclavian artery (February 2019)
+
+**Medications at Admission:**
+- Amlodipine 5 mg PO daily
+- Simvastatin 20 mg PO daily
+- Insulin glargine 5 units at bedtime
+- Warfarin 1-2 mg PO daily (INR goal 2, range 1.7 to 2.2)
+
+**Presenting Complaint:**
+The patient presented with an acute abdomen due to a strangulated umbilical hernia.
+
+**Examination Findings:**
+- Nonreducible swelling in the umbilical region
+- Stable hemodynamics and respiration
+- Blood work: Mild anemia (10.1 g/dL), elevated creatinine (4.6 mg/dL), hyperlactatemia (2.0 mmol/L), INR of 1.8
+
+**Imaging:**
+- CT scan of abdomen and pelvis: Umbilical hernia with partial upstream obstruction; no pneumatosis, portal venous gas, or perforation.
+
+**Intraoperative Management:**
+- iVAS set to 1:1 mode with full augmentation
+- EKG and echocardiogram showed atrial paced rhythm with AV conduction delay, reduced left ventricular systolic function (EF 20%-25%), and mild right ventricular dysfunction
+- Standard monitors and transcutaneous defibrillator pads were applied
+- ICD function deactivated with a magnet; pacemaker settings unchanged (AAI, 84/min)
+- General anesthesia was induced with etomidate, fentanyl, and rocuronium; airway secured with an 8.0 endotracheal tube
+- Open laparotomy performed using bipolar cautery; no interruption to pacemaker functionality
+- iVAS parameters remained unchanged; iVAS device nurse present for monitoring
+
+**Postoperative Course:**
+- Neuromuscular blockade reversed, magnet removed, and patient extubated
+- Transferred to the postanesthesia care unit, breathing spontaneously
+- Recovery was uneventful
+- Oral warfarin resumed on postoperative day #2 without the need for bridging therapy
+
+**Discharge Instructions:**
+- Follow-up appointments as scheduled
+- Continue prescribed medications
+- Monitor INR as per protocol
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

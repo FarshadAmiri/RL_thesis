@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 82 years
+- Gender: [Gender]
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Hypertension
+- Diabetes Mellitus
+- Dyslipidemia
+- Peripheral Artery Disease
+- Chronic Renal Failure
+- No prior history of heart disease
+
+**Chief Complaint:**
+- Anginal chest pain consistent with heart failure.
+
+**Clinical Findings:**
+- Upon arrival at the emergency room, the patient exhibited anginal chest pain. 
+- Electrocardiogram (ECG) revealed a 1 mm ST segment elevation in leads V2-V3 and DI-AVL, prompting activation of the infarction protocol.
+
+**Hospital Course:**
+- The patient was transferred to the electrophysiology laboratory in Killip class II.
+- A rapid polymerase chain reaction (PCR) test for SARS-CoV-2 was conducted as part of the protocol.
+- Coronary angiography indicated that coronary arteries were free of lesions.
+- Cardiac ventriculography demonstrated a significantly reduced left ventricular ejection fraction with extensive apical akinesia.
+- The PCR result returned positive, suggesting tako-tsubo syndrome related to viral infection.
+- Findings from ventriculography were corroborated by echocardiography.
+- Chest X-ray indicated mild heart failure without evidence of pneumonia.
+
+**Progression:**
+- The patient showed favorable progression, with improvement in heart failure symptoms and no development of lung involvement secondary to COVID-19.
+
+**Discharge Medications:**
+- Ongoing neurohormonal treatment.
+
+**Follow-Up:**
+- The patient is advised to follow up with their primary care physician and cardiologist for ongoing management of their conditions.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

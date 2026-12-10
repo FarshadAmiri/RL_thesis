@@ -1,0 +1,89 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 47 years
+- Gender: Female
+- Ethnicity: Caucasian
+- Height: 160 cm
+- Weight: 52 kg
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Fatigue and shortness of breath for several weeks.
+
+**Medical History:**
+- Ulcerative colitis (diagnosed 12 years ago, on mesalazine)
+- Mononeuritis multiplex (right ‘drop foot’, diagnosed 7 years ago)
+- Asthma (diagnosed 5 years ago, on inhaled corticosteroids)
+- No traditional cardiovascular risk factors noted.
+
+**Clinical Presentation:**
+- NYHA Class: II–III
+- Vital Signs: 
+  - Heart Rate: 95 beats/min
+  - Blood Pressure: 100/70 mmHg
+  - Peripheral Oxygen Saturation: 98%
+  - Temperature: Normal
+- Physical Examination: 
+  - No jugular vein distention
+  - Heart sounds normal, no murmurs
+  - Lung auscultation showed attenuation of respiratory murmur in lower lobes
+  - Abdomen: unremarkable
+  - Peripheral edema: absent
+  - Neurological: right dropped foot
+
+**Investigations:**
+- ECG: Sinus rhythm, 90/min, QS in leads V1–V4; no significant arrhythmias on telemetry.
+- Biochemistry: 
+  - Normal renal function and electrolytes
+  - Elevated AST (184 IU/mL) and ALT (137 IU/mL)
+  - Elevated high-sensitive troponin I (803 pg/mL)
+  - Elevated NT-proBNP (5085 pg/mL)
+  - Normal white blood count (8.820 K/μL) with marked eosinophilia (2140 μL, 24%)
+  - C-reactive protein: 7 mg/L
+- Echocardiography: 
+  - Normal LV and left atrium dimensions
+  - Impaired global LV systolic function (EF 30%)
+  - Estimated right ventricular systolic pressure: 40 mmHg
+  - Small pericardial effusion; multiple floating thrombi in LV.
+- Coronary Angiogram: Patent coronary arteries; no cardiac biopsy performed due to bleeding risk.
+- CT Scans: 
+  - Brain CT: Negative for stroke, maxillary sinus thickening consistent with EGPA.
+  - Chest CT: Ground glass opacities, bilateral pleural effusion, lung consolidation.
+  - Abdomen CT: Positive for splenic infarcts.
+- Immunological Tests: Negative for ANCA-PR3, ANCA-MPO, anti-CCP, rheumatoid factor, and antinuclear antibodies; normal C3 and C4; elevated IgE (188 IU/mL).
+
+**Diagnosis:**
+- Eosinophilic Granulomatosis with Polyangiitis (EGPA) with Churg-Strauss Syndrome (CSS) based on clinical findings and investigations.
+
+**Treatment:**
+- Initiated on low-molecular weight heparin, heart failure medications (metoprolol, eplerenone, empagliflozin, furosemide, ramipril).
+- High-dose corticosteroids and cyclophosphamide started after rheumatology consultation.
+- Daily transcranial Doppler monitoring showed no microembolic signals.
+
+**Clinical Course:**
+- Significant clinical improvement noted.
+- Repeat echocardiogram on day 7 showed thrombi resolution.
+- Cardiac MRI on day 9 indicated EF of 33% with signs of myocarditis and ischemia.
+
+**Discharge Medications:**
+- Acenocoumarol
+- Metoprolol 150 mg (divided into 3 doses)
+- Eplerenone 100 mg
+- Empagliflozin 10 mg
+- Ramipril 2.5 mg
+- Furosemide 20 mg
+- Tapering corticosteroids
+- Monthly intravenous cyclophosphamide
+- Budesonide and ipratropium for asthma
+
+**Follow-Up:**
+- NT-proBNP at discharge: 3311 pg/mL; eosinophil count: 130/μL (1.5% of total WBC).
+- No arrhythmias recorded; implantable cardioverter defibrillator not indicated.
+- Follow-up in 3 months for clinical stability and reassessment of anticoagulation duration.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

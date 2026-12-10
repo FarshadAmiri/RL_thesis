@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 86 years
+- Gender: Male
+- Medical History: Previous recurrent pulmonary embolism (last episode 30 years ago, currently on oral anticoagulants)
+
+**Admission Details:**
+- Date of Admission: [Insert Date]
+- Reason for Admission: Dyspnoea and relapsing retrosternal pain for 4 days
+
+**Clinical Findings:**
+- ECG: V2–V3 ST depression, DII, DIII, aVF ST elevation, and Q waves indicative of subacute inferior acute myocardial infarction (AMI).
+- High-sensitivity Troponin T (hTnT) at admission: 1085 ng/mL
+- Echocardiography: 
+  - Mid-basal inferior and inferoseptal akinesia
+  - Ejection fraction > 60%
+  - Dilated and hypokinetic right ventricle (RV)
+  - Indexed end-diastolic area: 17.8 cm²/m²
+  - TAPSE: 7 mm
+  - Fractional area change (FAC): 10%
+  - Estimated systolic pulmonary artery pressure: 40 mmHg
+  - Basal inferoseptal ventricular septal defect (VSD) (20 × 15 mm) with significant left-to-right shunt flow
+  - Caval plethora (IVC 28 mm, 7% inspiratory collapsibility)
+
+**ICU Admission:**
+- Hemodynamic and Respiratory Parameters:
+  - Blood Pressure: 123/88/70 mmHg
+  - Heart Rate: 87 bpm (sinus rhythm)
+  - Lactate: 1.79 mMol/L
+  - SvCO2: 50%
+  - SpO2: 95% on 3 L/min O2
+
+**Interventions:**
+- Impella CP was implanted percutaneously with a flow rate maintained at 3-3.4 L/min.
+- One hour post-implantation: 
+  - RV and IVC sizes reduced (indexed end-diastolic area: 15.3 cm²/m², IVC size: 27 mm, 18% collapsibility)
+  - RV function improved (TAPSE: 10 mm, FAC: 18%)
+  - Central venous pressure (CVP) decreased from 17 to 9 mmHg
+- Low-dose dobutamine (3 mcg/kg/min) initiated, further improving RV systolic function (TAPSE: 13 mm, FAC: 20%) and increasing SvCO2 to 67%.
+
+**Coronary Angiography:**
+- Findings: 100% occlusion of the mid-right coronary artery (culprit vessel), not treated due to the subacute nature of AMI and absence of ongoing ischemic signs on ECG.
+- Peak hTnT on Day 1: 1438 mcg/L
+- Impella CP support maintained for 7 days.
+
+**Clinical Course:**
+- The patient did not require mechanical ventilation.
+- NT-proBNP levels decreased from 27,072 pg/mL (pre-Impella) to 9,127 pg/mL (Day 1 post-Impella) and 8,020 pg/mL (Day 5 post-Impella).
+- Improvement in renal and liver function alongside RV function.
+- Neurological status remained stable.
+- Surgical VSD pericardial patch repair performed uneventfully on Day 7.
+
+**Discharge Details:**
+- Date of ICU Discharge: POD 12
+- Date of Hospital Discharge: POD 30
+- Follow-up: Respiratory and physical rehabilitation completed.
+
+**Follow-Up:**
+- At 6 months post-discharge: 
+  - Patient remains alive with normal hepatic and renal function tests.
+  - New York Heart Association (NYHA) class III.
+  - Functional capacity corresponding to <4 metabolic equivalents of task.
+
+**Recommendations:**
+- Continue monitoring and follow-up with cardiology and rehabilitation services. 
+
+**Physician's Signature:**
+[Insert Physician Name and Title]  
+[Insert Date]

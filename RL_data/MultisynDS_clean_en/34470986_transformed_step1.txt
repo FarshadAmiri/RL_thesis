@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 75 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Medical History:**
+- Hypertension
+- Paroxysmal supraventricular tachycardia
+- Previously diagnosed hypertrophic cardiomyopathy (confirmed by endo-myocardial biopsy)
+- History of heart failure with two prior hospitalizations in the last two years
+
+**Chief Complaint:**
+- Dyspnea on exertion (New York Heart Association class III)
+
+**Admission Medications:**
+- Carvedilol 2.5 mg/day
+- Enalapril 2.5 mg/day
+- Torasemide 4 mg/day
+
+**Clinical Findings on Admission:**
+- Blood Pressure: 141/92 mmHg
+- Heart Rate: 86 bpm
+- Oxygen Saturation: 97% on 2 L nasal cannula
+- Chest X-ray: Cardiomegaly and bilateral mild congestion
+- Trans-thoracic Echocardiography: 
+  - Left Ventricular End-Diastolic Diameter: 64 mm
+  - Left Ventricular Ejection Fraction: 26%
+  - Mild mitral regurgitation
+- Laboratory Results:
+  - Plasma BNP: 159 pg/mL
+  - NT-proBNP: 1,109 pg/mL
+  - Estimated Glomerular Filtration Rate (eGFR): 38.3 mL/min/1.73 m²
+
+**In-Hospital Course:**
+- Day 2: Initiated spironolactone 12.5 mg/day; blood pressure stabilized at 120-130 mmHg, potassium around 5.0 mEq/L, eGFR around 40 mL/min/1.73 m².
+- Days 4-5: Discontinued enalapril; on Day 6, initiated sacubitril/valsartan 100 mg/day for refractory heart failure.
+- Post-initiation of sacubitril/valsartan: 
+  - Blood Pressure: 110-120 mmHg
+  - Serum Potassium: ~5.0 mEq/L
+  - BNP: Increased from 168 pg/mL to 198 pg/mL (transiently)
+  - NT-proBNP: Decreased from 978 pg/mL to 451 pg/mL
+  - Notable increase in daily urine volume and a weight loss of approximately 1 kg led to the discontinuation of torasemide 4 mg/day.
+- Discharged on Day 10 with optimized heart failure symptoms.
+
+**Post-Discharge Course:**
+- 30 days post-discharge:
+  - NT-proBNP: Unchanged
+  - BNP: Decreased from 198 pg/mL to 80 pg/mL
+  - eGFR improved from 39.8 to 46.7 mL/min/1.73 m²
+
+**Discharge Medications:**
+- [List of medications upon discharge]
+
+**Follow-Up Recommendations:**
+- Schedule follow-up appointment within [time frame]
+- Monitor blood pressure, renal function, and heart failure symptoms regularly.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

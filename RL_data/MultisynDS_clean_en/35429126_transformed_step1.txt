@@ -1,0 +1,76 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 30 years
+- **Gender:** Male
+- **Diagnosis:** Idiopathic Pulmonary Arterial Hypertension (PAH)
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Referring Institution:** [Referring Institution Name]
+- **Reason for Referral:** Consideration for lung transplantation (LT)
+
+**Clinical History:**
+The patient was diagnosed with idiopathic PAH in 2005 and was referred to our institution for LT evaluation in 2015. He had been on intravenous epoprostenol (IV Epo) therapy via a Hickman catheter for over 10 years due to uncontrollable hemodynamics, following the initiation of oral PAH medications. Despite recurrent catheter infections and episodes of right heart failure (RHF) and transient renal dysfunction, IV Epo was maintained, with dose adjustments to oral medications.
+
+**Functional Status on Admission:**
+- **WHO Functional Class:** III
+- **Risk Classification:** Intermediate risk (ESC/ERS guidelines)
+- **Medications on Admission:** 
+  - IV Epo: 213 ng/kg/min
+  - Riociguat: 7.5 mg
+  - Macitentan: 10 mg
+  - Diuretics: Furosemide 80 mg, Trichlormethiazide 1 mg
+
+**Vital Signs:**
+- **Blood Pressure:** 104/58 mmHg
+- **Heart Rate:** [Heart Rate]
+
+**Laboratory Results:**
+- **Plasma BNP Level:** 173 pg/mL
+- **Serum Creatinine Level:** 0.89 mg/dL (eGFR = 105 mL/min/1.73 m²)
+
+**Echocardiography Findings:**
+- Normal left ventricular ejection fraction
+- Mild tricuspid regurgitation (TAPSE: 22 mm)
+
+**Right Heart Catheterization (RHC) Results:**
+- Mean Pulmonary Arterial Pressure (mPAP): 34 mmHg
+- Right Atrial Pressure (RAP): 9 mmHg
+- Pulmonary Artery Pulsatility Index (PAPi): 3.6
+- Cardiac Index (CI): 8.0 L/min/m²
+- Cardiac Power Index (CPI): 1.27
+- Pulmonary Arterial Wedge Pressure (PAWP): 11 mmHg
+- Pulmonary Vascular Resistance (PVR): 170 dynes/s/cm⁵
+
+**Course During Hospitalization:**
+Following LT registration, IV Epo was down-titrated, and tolvaptan was initiated. The patient was readmitted due to RHF exacerbation from a catheter infection, presenting with hypotension (BP: 88/46 mmHg) and elevated BNP (273 pg/mL). Echocardiography revealed severe tricuspid regurgitation (TAPSE: 12 mm). Despite increased diuretics and inotropic support, the patient developed acute kidney injury (AKI) with anuria.
+
+RHC during this admission showed:
+- RAP: 16 mmHg
+- mPAP: 39 mmHg
+- PAPi: 1.8
+- PAWP: 18 mmHg
+- CI: 8.2 L/min/m²
+- CPI: 0.98
+- PVR: 128 dynes/s/cm⁵
+
+Continuous renal replacement therapy (CRRT) was initiated for volume control, with fluid removal rates gradually increased. After 3 weeks of CRRT and medical management, mPAP decreased to 29 mmHg, and renal function improved (serum creatinine: 0.47 mg/dL; eGFR: 133 mL/min/m²). However, the patient remained dependent on regular renal replacement therapy due to irreversible renal insufficiency.
+
+**Discharge Plan:**
+Three months post-hospitalization, the patient transitioned to intermittent renal replacement therapy (IRRT) via a subcutaneously fixed superficial artery, which was effective in managing volume overload. He was switched from parenteral prostanoids to oral selexipag (Sel) and was discharged without an intravenous catheter.
+
+**Follow-Up:**
+One year post-discharge, RHC demonstrated stable hemodynamics (mPAP: 29 mmHg, RAP: 16 mmHg, PAPi: 1.4, PAWP: 10 mmHg, PVR: 195 dynes/s/cm⁵, CI: 4.0 L/min/m², CPI: 0.83) on oral Sel, macitentan, riociguat, and IRRT. The patient remained stable without readmission until his passing due to sepsis complicated by pancreatitis four years after starting IRRT, without significant deterioration in RHF.
+
+**Recommendations:**
+- Continue oral medications as prescribed.
+- Regular follow-up for renal function and hemodynamic status.
+- Monitor for signs of infection and manage promptly.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

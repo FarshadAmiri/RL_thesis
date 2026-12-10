@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with recent-onset palpitations and progressive dyspnoea over the past week.
+
+**History of Present Illness:**
+The patient denied any chest pain or syncope and reported no history of fever, cough, or myalgia. 
+
+**Vital Signs on Admission:**
+- Heart Rate: 152 beats per minute (tachycardic)
+- Blood Pressure: 117/97 mm Hg
+- Respiratory Rate: 14 breaths per minute
+- Temperature: Afebrile
+- Oxygen Saturation: 97% on room air
+
+**Physical Examination:**
+- Irregularly irregular pulse
+- Bibasal fine crepitations
+- Elevated jugular venous pressure (JVP)
+
+**Investigations:**
+- **ECG:** Atrial fibrillation (AF) with no ST segment changes.
+- **NT-pro-BNP:** Elevated at 3428 pg/mL (normal range: 0–400 pg/mL).
+- **High Sensitivity Troponin T:** 25 ng/L (normal range: 0–14 ng/L) without significant increase on serial data.
+- **White Cell Count:** Normal
+- **C-Reactive Protein:** 7 mg/L (normal range: 0–5 mg/L).
+- **Chest X-ray:** Consistent with acute heart failure, showing cardiomegaly, increased interstitial lung markings, and small effusions.
+- **Transthoracic Echocardiogram:** Severely impaired left ventricular ejection fraction (LVEF) of 20% and mitral regurgitation.
+- **CT Coronary Angiography (CTCA):** Minor coronary artery calcification with no obstructive coronary artery disease.
+- **Cardiac MRI (CMRI):** Biventricular dysfunction with an LVEF of 30%, biventricular oedema, and reduced myocardial T1, suggesting generalized severe myocarditis.
+- **SARS-CoV-2 PCR Test:** Positive.
+- **Autoimmune Screen:** Negative.
+
+**Differential Diagnosis:**
+- New diagnosis of congestive cardiac failure, likely triggered by AF with rapid ventricular response.
+- Alcohol-related cardiomyopathy due to the patient's alcohol history.
+- Tachycardia-induced cardiomyopathy due to fast AF.
+- Ischaemic cardiomyopathy, though CTCA showed no obstructive disease.
+- Final diagnosis: COVID-19-associated myocarditis.
+
+**Treatment:**
+- Initiated on intravenous diuretics and rate-control agents.
+- Anticoagulated.
+- Started on an ACE inhibitor and mineralocorticoid antagonist.
+
+**Outcome:**
+The patient remained afebrile throughout the admission and showed clinical improvement. 
+
+**Follow-Up:**
+The patient is discharged for outpatient follow-up. A repeat CMRI is planned in 3 months, and he will be followed up at the outpatient clinic for optimization of his heart failure medication regimen.
+
+**Discharge Instructions:**
+- Continue prescribed medications.
+- Monitor for any new symptoms such as chest pain, worsening dyspnoea, or palpitations.
+- Attend follow-up appointments as scheduled.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

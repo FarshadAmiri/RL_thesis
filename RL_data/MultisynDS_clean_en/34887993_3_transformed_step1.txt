@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Female
+- Gravida/Para: G3P3
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Referring Physician: [Referring Physician Name]
+- Reason for Admission: Acute heart failure with pulmonary embolism and multiple venous thrombosis, twelve days post vaginal delivery of third child.
+
+**Clinical Findings:**
+- Initial Examination: Patient was conscious and exhibited orthopnea.
+- Vital Signs: Pulse 123 bpm, Blood Pressure 100/50 mmHg.
+- Physical Examination: Signs of left pleural effusion and lower limb edema (negative Homan's sign).
+
+**Diagnostic Investigations:**
+- Electrocardiogram: Sinus tachycardia.
+- Laboratory Results: 
+  - Hemoglobin: 10.1 g/dl (anemia)
+  - Infectious syndrome present
+  - Liver function tests: Altered
+  - Renal function tests: Normal
+  - Troponin: Normal
+  - Thyroid hormone profile: Normal
+  - Viral serologies (HIV, Hepatitis B, C, Syphilis): Negative
+- Transthoracic Echocardiography: 
+  - Findings: Dilated left ventricle with severe left ventricular systolic dysfunction (ejection fraction 20%), global left ventricular hypokinesia, mild mitral and tricuspid valve regurgitation, no LV thrombus noted.
+- Computed Tomography Angiography: Bilateral pulmonary embolism with thrombosis extending to both jugular veins, subclavian veins, and brachial veins.
+- Venous Doppler Ultrasound: Mobile thrombus in the common femoral vein.
+
+**Treatment Provided:**
+- Initiated intravenous anticoagulation.
+- Administered diuretics, spironolactone, angiotensin-converting enzyme inhibitors, and low-dose beta-blockers.
+
+**Discharge Condition:**
+- The patient was discharged home one month after admission, on oral anticoagulation, and was asymptomatic at the time of discharge.
+
+**Follow-Up:**
+- The patient was advised to follow up with her primary care physician and cardiologist.
+
+**Outcome:**
+- One year post-discharge, the patient passed away at home from an unexplained cause.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

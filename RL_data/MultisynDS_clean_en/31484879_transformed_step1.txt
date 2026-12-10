@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 59 years
+- **Gender:** Male
+- **Diagnosis:** Advanced heart failure due to ischemic cardiomyopathy
+
+**Procedure:**
+- **Date of Heart Transplant (HT):** [Date]
+- **Technique Used:** Bicaval technique following mechanical support with a continuous-flow left ventricular assist device.
+
+**Donor Information:**
+- **Donor Age:** Late 50s, male
+- **Condition:** Hypoxic encephalopathy, no history of cardiac diseases
+- **Heart Rate at Harvest:** 70 bpm, normal sinus rhythm
+- **Total Ischemic Time:** 261 minutes
+
+**Postoperative Management:**
+- **Immunosuppressive Therapy Initiated:** Tacrolimus, mycophenolate mofetil, and prednisolone.
+- **Gastroprotective Therapy:** Esomeprazole continued post-HT.
+- **Temporary Epicardial Pacemaker:** Required following reperfusion.
+
+**Clinical Course:**
+- **NYHA Classification:** Class III due to persistent general fatigue and shortness of breath.
+- **Two Weeks Post-HT:**
+  - Heart Rate: 60 bpm
+  - Plasma BNP: 292 pg/mL
+  - Chest X-ray: Cardiomegaly and slight pulmonary congestion
+  - ECG: Sinus rhythm, HR 68 bpm
+  - Echocardiography: Normal left ventricular systolic function, end-diastolic diameter 41 mm, ejection fraction 70%
+  - RHC: Cardiac index (CI) 1.9 L/minute/m², HR 60 bpm, mean right atrial pressure 5 mmHg, mean pulmonary capillary wedge pressure 9 mmHg
+  - Endomyocardial Biopsy: Grade 1A acute cellular rejection, no antibody-mediated rejection
+  - Coronary Angiography: No significant lesions
+
+- **Management of Low Cardiac Output:**
+  - Initiated intravenous isoproterenol (0.003 μg/kg/minute)
+  - CI increased to 2.7 L/minute/m², HR increased to 85 bpm, symptomatic relief achieved (NYHA class II).
+
+- **Three Weeks Post-HT:**
+  - CI remained low at 1.7 L/minute/m², HR 63 bpm without isoproterenol.
+  - Transitioned to oral cilostazol (100 mg, twice daily) to maintain HR.
+  - Cilostazol successfully maintained HR around 80 bpm; symptoms stable post-isoproterenol discontinuation.
+  - RHC: CI 2.5 L/minute/m², BNP decreased to 77 pg/mL.
+
+**Discharge Details:**
+- **Date of Discharge:** 62 days post-HT
+- **Post-Discharge Management:**
+  - Continued cilostazol; HR gradually increased to 90 bpm.
+  - Cilostazol discontinued at three months post-HT with in-hospital monitoring.
+  - HR maintained around 75 bpm, asymptomatic.
+
+**Follow-Up:**
+- **Four Months Post-HT:**
+  - RHC: CI 2.4 L/minute/m², BNP concentration 46 pg/mL.
+  - No bleeding events reported during the course.
+
+**Plan:**
+- Continue regular follow-up appointments.
+- Monitor cardiac function and adjust medications as necessary.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

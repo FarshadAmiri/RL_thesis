@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 36 years
+- Sex: Female
+- Nationality: Filipino
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician's Name]
+- Admission Diagnosis: Heart failure with reduced ejection fraction, large left ventricular pseudoaneurysm, and secondary moderate to severe mitral regurgitation.
+
+**History of Present Illness:**
+The patient presented with progressive dyspnoea on exertion. She reported constitutional symptoms including low-grade fever, headache, and myalgia starting 7 years prior to admission. One year later, she experienced progressive left arm claudication, initially as discomfort and fatigue, worsening to the point of inability to wash clothes. Notably, her left arm consistently showed no recordable blood pressure compared to the right arm. Five years prior, she developed exertional dyspnoea, easy fatigability, and intermittent retrosternal chest pain. Symptoms of heart failure worsened over the last 8 months, prompting her to seek care at a tertiary facility after inadequate response to outpatient management.
+
+**Medical History:**
+- Non-smoker, non-alcoholic
+- Unremarkable family and obstetrical history
+
+**Physical Examination on Admission:**
+- Conscious, coherent, not in distress
+- Weight: 45 kg, Height: 5'2", BMI: 18.5 kg/m²
+- Vital Signs: BP (right arm) 100/60 mm Hg, non-recordable on left; HR 109 bpm; RR 22 breaths/min; O2 saturation 98% on room air
+- Pale conjunctivae, no cervical lymphadenopathy, bronchovesicular breath sounds
+- Cardiac exam: RV heave, grade 4/6 holosystolic murmur over left parasternal border and apex
+- Vascular exam: Left carotid bruit, faint pulses in distal upper extremities
+
+**Investigations:**
+- CBC: Normocytic normochromic anemia (Hb 9.7 mg/dL)
+- Elevated CRP (>12 µg/mL) and ESR (36 mm/hour)
+- ECG: Regular sinus rhythm, right axis deviation, RV hypertrophy, complete right bundle branch block
+- Chest X-ray: Cardiomegaly, soft tissue density at left cardiac border
+- Cardiac MRI: Large LV pseudoaneurysm (8x7.5x8.4 cm), mural thrombus, severe LV systolic impairment (EF 23%)
+- Carotid duplex: Total occlusion of mid to distal right common carotid artery, diffuse intimal thickening of left common carotid artery
+- CT aortogram: Segmental wall thickening along aortic arch and branches, significant luminal narrowing of left subclavian artery
+
+**Management:**
+The patient was managed for heart failure with reduced EF, suspected postviral myocarditis, and large LV pseudoaneurysm. She received immunosuppression with prednisone (1 mg/kg/day) prior to surgical intervention. 
+
+**Surgical Procedure:**
+- Date: [Surgery Date]
+- Procedure: Endoventricular patch closure and mitral valve repair
+- Findings: LV EF improved to 50% postoperatively, marked reduction in mitral regurgitation, and no intraoperative complications.
+
+**Pathology:**
+Biopsy of the resected LV wall showed neutrophilic and lymphocytic infiltrates with absence of elastic and collagen fibers.
+
+**Postoperative Course:**
+The patient demonstrated significant clinical improvement with resolution of heart failure symptoms and was stable for discharge.
+
+**Discharge Medications:**
+- [List of medications prescribed at discharge]
+
+**Follow-Up:**
+- Follow-up appointment scheduled with cardiology in [time frame].
+
+**Conclusion:**
+The patient was discharged in stable condition with improved cardiac function and resolution of heart failure symptoms. She was educated on her medications and the importance of follow-up care.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]

@@ -1,0 +1,68 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 86 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Reason for Admission:**
+The patient was admitted from the clinic due to worsening breathlessness and bilateral leg swelling.
+
+**Medical History:**
+- Ischaemic cardiomyopathy with severe left ventricular impairment
+- Percutaneous angioplasty to the right coronary artery
+- Implantation of a cardiac resynchronisation therapy defibrillator
+- Paroxysmal atrial fibrillation
+- Repeated ablations for ventricular tachycardia
+- Chronic kidney disease (CKD)
+
+**Medications on Admission:**
+- Amiodarone 100 mg/day
+- Bisoprolol 10 mg/day
+- Clopidogrel 75 mg/day
+- Ramipril 2.5 mg/day
+
+**Vital Signs on Admission:**
+- Respiratory Rate: 18/min
+- Heart Rate: 75 beats/min
+- Blood Pressure: 131/79 mm Hg
+- Oxygen Saturations: 96% on room air
+- Temperature: Afebrile
+
+**Physical Examination:**
+- Elevated JVP
+- Clear chest
+- Bilateral peripheral edema up to mid shins
+
+**Hospital Course:**
+Initially treated for decompensated heart failure with intravenous diuretics, followed by optimization of oral therapy including eplerenone 25 mg/day and dapagliflozin 5 mg/day. The patient developed central chest pain with dynamic ECG changes but non-elevated serial high sensitivity troponins. Treated for unstable angina with dual antiplatelet therapy, later switching from aspirin to rivaroxaban due to atrial fibrillation.
+
+The patient experienced a deterioration characterized by symptomatic hypotension, acute kidney injury, and declining urine output. Despite investigations, no infectious source was identified. Medications were adjusted, but hypotension persisted, leading to fluid overload. A bedside echocardiogram revealed a new large circumferential pericardial effusion, diagnosed as cardiac tamponade.
+
+**Investigations:**
+- Blood tests indicated worsening renal function and elevated inflammatory markers.
+- Chest radiograph showed pulmonary vascular congestion and a small left pleural effusion.
+- Echocardiogram confirmed severely impaired left ventricular function and new pericardial effusion.
+
+**Treatment:**
+The patient underwent urgent pericardiocentesis, draining 890 mL of blood-stained fluid, resulting in immediate improvement in blood pressure and urine output. Rivaroxaban was discontinued due to the finding of spontaneous haemopericardium. The patient remained hospitalized for two weeks for medication reintroduction and rehabilitation.
+
+**Outcome:**
+The patient was discharged in stable condition after two weeks, with significant improvement in symptoms and exercise capacity. Follow-up in the clinic two months post-discharge showed no signs of fluid overload.
+
+**Laboratory Analysis of Pericardial Fluid:**
+- Glucose: 2.9 mmol/L
+- Protein: 50 g/L
+- Cultures: Negative for bacteria and fungi
+- Cytology: Consistent with acute inflammation, no malignant cells detected.
+
+**Follow-Up Recommendations:**
+- Continue heart failure management and rehabilitation.
+- Regular follow-up appointments to monitor cardiac function and renal status.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

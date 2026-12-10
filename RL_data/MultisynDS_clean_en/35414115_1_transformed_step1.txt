@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 22 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+- Fever for 5 days.
+
+**History of Present Illness:**
+The patient presented with a fever that began 5 days prior to admission and had been treated with antibiotics. He has no significant past medical history.
+
+**Clinical Findings:**
+- **Vital Signs on Admission:** Severe tachycardia noted on electrocardiogram.
+- **Laboratory Results:** Elevated lactate levels.
+- **Imaging:** Transthoracic echocardiography (TTE) indicated impaired left ventricular function with a left ventricular ejection fraction (LVEF) of 15%.
+- **Microbiology:** Coxsackievirus A was identified via blood culture.
+
+**Hospital Course:**
+The patient was transferred to our facility for comprehensive evaluation and management of fulminant myocarditis. Due to unstable vital signs despite high doses of inotropic agents, an Impella CP device was implanted via the right femoral artery, achieving an assist flow of 2.439 L/min/m². Hemodynamic parameters showed improvement within the first 48 hours of Impella support.
+
+Subsequently, due to compromised right ventricular function, extracorporeal membrane oxygenation (ECMO) was initiated. Following the implementation of both Impella and ECMO, lactate levels significantly decreased. Inotropic support was gradually tapered, and ECMO was successfully removed on the 5th day post-insertion. The Impella device was removed 5 days later, at which point the LVEF had improved to 52%.
+
+The patient exhibited satisfactory recovery of symptoms, and postoperative blood tests demonstrated progressive improvement.
+
+**Discharge Condition:**
+The patient was discharged on day 19 post-admission in stable condition without any serious complications.
+
+**Follow-Up:**
+- Follow-up appointment scheduled for [Date].
+- Instructions for monitoring and medication adherence provided.
+
+**Physician's Signature:**
+[Physician's Name, Title]  
+[Date]

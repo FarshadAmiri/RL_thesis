@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 35 years
+- Gender: Male
+- Ethnicity: Hispanic
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Idiopathic Dilated Cardiomyopathy, Post-Implantation of HM3 LVAD
+
+**History of Present Illness:**
+The patient presented with cardiogenic shock (SCAI stage D, INTERMACS 1 profile) and a history of polysubstance abuse (methamphetamine, marijuana, and cocaine). He was unresponsive to dual inotropic therapy, necessitating the implantation of an HM3 LVAD. Pathological examination of the left ventricular apical core revealed significant subepicardial adipose tissue and focal contraction-band necrosis, consistent with idiopathic dilated cardiomyopathy. The postoperative course was uneventful.
+
+**Follow-Up:**
+Nine months post-implantation, the patient presented to the emergency department with asymptomatic low flow alarms (< 1 L/min at 5500 RPM). A transthoracic echocardiogram (TTE) indicated a well-seated HM3 device, LVEF of 40-45%, and a 4.6-cm LV end-diastolic diameter. There were no suction events, arrhythmias, hemolysis, or pump thrombosis. End-organ function was normal with creatinine at 0.78 mg/dL and liver function tests within normal limits. The patient was classified as New York Heart Association class 1. A ramp study confirmed LV recovery, making him a candidate for explantation.
+
+**Surgical Procedure:**
+The patient underwent a left anterolateral thoracotomy at the sixth interspace. LV function was assessed off cardiopulmonary bypass, confirming suitability for explantation. Following peripheral cannulation, cardiopulmonary bypass was initiated. A synthetic plug was created and secured within the ventriculotomy core. The HM3 pump was removed, and the patient was successfully weaned off cardiopulmonary bypass with stable hemodynamics.
+
+**Postoperative Course:**
+A postoperative CT scan confirmed the presence of the LVAD fixation ring and synthetic plug without thrombus. The patient had an uneventful recovery, with systemic heparin initiated on postoperative day 2. He was discharged on postoperative day 6 with an LVEF of 50% on TTE.
+
+**Follow-Up Care:**
+Anticoagulation therapy was continued for 6 months post-explantation without complications. A TTE performed 15 months after the explantation showed moderate LV systolic dysfunction (EF 35-39%) and mild diastolic dysfunction, with normal LV cavity size. These findings remained stable at the 2-year follow-up. The decision was made to discontinue anticoagulation beyond 6 months due to preserved LV wall motion.
+
+**Recommendations:**
+- Continue guideline-directed medical therapy.
+- Regular follow-up appointments for echocardiographic assessment.
+- Monitor for any signs of heart failure or complications.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

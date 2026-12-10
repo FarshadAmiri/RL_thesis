@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 65 years
+- Gender: Male
+
+**Diagnosis:**
+- Nonischemic heart failure
+
+**Clinical Findings:**
+- Baseline left bundle branch block with QRS duration of 170 ms
+- Left ventricular ejection fraction (LVEF): 24%
+- Pressure-strain loops analysis revealed:
+  - Septal circumferential work (CW): 187 mm Hg%
+  - Septal wasted work (WW): 386 mm Hg%
+  - Septal work efficiency (WE): 33%
+
+**Intervention:**
+- Cardiac resynchronization therapy (CRT) was initiated with the left ventricular lead positioned in the posterolateral region.
+
+**Follow-Up Results (6 months post-CRT):**
+- Septal CW significantly increased to 1,570 mm Hg%
+- Septal WW decreased to 55 mm Hg%
+- Restoration of septal WE to 97%
+- Global work efficiency (GWE) improved to 81%
+- LVEF improved to 40%
+- The patient was identified as a CRT responder.
+
+**Conclusion:**
+The analysis of pressure-strain loops and myocardial work indices before and after CRT implantation demonstrated significant improvements in myocardial mechanics, consistent with CRT principles. Elevated septal WW and relatively preserved global circumferential work at baseline were predictive of a favorable response to CRT.
+
+**Recommendations:**
+- Continue monitoring cardiac function and adjust therapy as needed.
+- Follow-up appointments to assess ongoing response to CRT and overall heart failure management.
+
+**Signatures:**
+[Physician's Name]
+[Date]

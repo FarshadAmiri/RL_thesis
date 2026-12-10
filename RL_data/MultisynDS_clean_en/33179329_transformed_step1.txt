@@ -1,0 +1,38 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 73 years
+- **Gender:** Male
+- **Diagnosis:** Idiopathic cardiomyopathy with heart failure with reduced ejection fraction (HFrEF), severe mitral regurgitation.
+
+**Clinical Background:**
+The patient presented with a left ventricular ejection fraction of 20% and a left ventricular end-diastolic volume index of 110 mL/m², classified as New York Heart Association class III. He was a carrier of a biventricular implantable cardioverter-defibrillator and was referred to our center due to a life-threatening electrical storm characterized by multiple shocks from recurrent, intolerable monomorphic ventricular tachycardias (VTs) with a cycle length of 410 ms.
+
+**Previous Interventions:**
+The patient had undergone two previous attempts at endo-epicardial VT ablation, received multiple oral anti-arrhythmic medications, and bilateral cardiac sympathetic denervation, all of which were ineffective in controlling the VTs.
+
+**Current Treatment:**
+Upon evaluation, VT morphology indicated an intramyocardial origin from the postero-lateral basal left ventricle. Continuous lidocaine infusion, in conjunction with oral amiodarone, was the only effective strategy for VT control. Given the critical clinical scenario, non-invasive VT ablation was considered.
+
+**Procedure Details:**
+A non-invasive mapping using electrocardiographic imaging was performed during clinical VT prior to the procedure. Data from previous invasive ablation and non-invasive mapping identified a clinical target volume of 12.6 mL of cardiac tissue in the left ventricular postero-lateral basal wall. After accounting for respiratory motion and cardiac motion, a final planning volume of 27.7 mL was established. The local Ethics Committee approved the intervention as compassionate treatment.
+
+The patient received a single dose of 25 Gy relative biological effectiveness delivered via two orthogonal proton beams using intensity-modulated particle therapy and respiratory gating.
+
+**Post-Procedure Outcome:**
+The patient remained free from VT for nearly 2 months following the STAR procedure, with no observed side effects. At 1 month post-procedure, the left ventricular global longitudinal peak systolic strain (LPSS) showed slight improvement (-4% vs. -2.7%). However, a local reduction in LPSS in the medio-basal postero-lateral left ventricle was noted, indicating effective targeting by the proton beams.
+
+Between days 54 and 59 post-STAR, the patient experienced 11 episodes of VT, which had the same morphology as the clinical VT but were slower in cycle length, better tolerated hemodynamically, and responsive to overdrive pacing. This was a significant reduction compared to 242 events recorded in the 2 months prior to the procedure. Following an increase in oral anti-arrhythmic medication dosage, no further VT episodes were documented.
+
+**Final Outcome:**
+Tragically, the patient succumbed to septic shock 77 days after the STAR procedure.
+
+**Recommendations:**
+- Continued monitoring and management of heart failure and arrhythmias.
+- Consideration of palliative care options due to the patient's complex medical history.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

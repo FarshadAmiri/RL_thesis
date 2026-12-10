@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Age:** 72 years
+- **Diagnosis:** Sinus node disease, paroxysmal atrial fibrillation, hypertension, newly diagnosed type II diabetes, stable coronary artery disease, chronic obstructive pulmonary disease, generalized atherosclerosis.
+
+**Admission Details:**
+- **Reason for Admission:** Pacemaker implantation.
+- **Previous Interventions:** Multiple coronary vessel interventions, including balloon angioplasty for in-stent restenosis due to unstable angina pectoris one year prior. Previous percutaneous interventions of mesenteric, renal, and femoral arteries, and laparoscopic cholecystectomy.
+
+**Echocardiography Findings:**
+- Ejection fraction: 60%
+- No segmental contractility disorders
+- No significant valvular pathologies
+
+**Procedure Details:**
+- **Type of Procedure:** Pacemaker implantation under local anesthesia.
+- **Device Used:** Biotronik Solia S60BP ventricular lead.
+- **Access:** Left subclavian vein via Selectra 3D-55-39 sheath.
+- **Lead Positioning:** Required multiple repositioning due to incorrect parameters or dislocation.
+- **Final Measurements:** 
+  - Bipolar ventricular channel sensing: 1.0–1.4 mV
+  - Bipolar pacing threshold: 2.0 V at 1.0 ms
+  - Efficient selective His-bundle pacing (HBP)
+- **Complications:** None reported.
+
+**Follow-Up Findings:**
+- **Time Frame:** Five months post-implantation.
+- **ECG Results:** Indicated successful selective HBP initially, but subsequent threshold testing in DDD mode showed His-bundle capture with minimal output.
+- **Ventricular Threshold:** 7.5 V at 1.5 ms in VVI mode, with unsuccessful capture and low right ventricular channel sensing amplitude.
+- **Lead Impedance:** Stable (Atrial lead = 514 Ohm; Ventricular lead = 495 Ohm).
+- **X-ray Examination:** No signs of lead dislocation.
+
+**Management Plan:**
+- Decision made to maintain the device in AAIR mode due to pacing indications for sick sinus syndrome without AV block and ineffective HBP.
+- Holter examination scheduled for follow-up.
+- No significant complaints reported over the subsequent nine months.
+
+**Additional Follow-Up:**
+- A 12-lead ECG recorded during follow-up indicated pseudocapture and non-effective His-bundle pacing.
+- Ventricular pacing threshold measurements showed successful pacing initially, followed by unsuccessful pacing after a decrease in pulse amplitude.
+
+**Conclusion:**
+The patient is stable and will continue to be monitored with scheduled follow-ups and Holter examinations as indicated.

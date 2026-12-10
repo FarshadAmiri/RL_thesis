@@ -1,0 +1,75 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 29 years
+- Gender: Female
+- Gravida/Para: G2P2
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+
+**Chief Complaint:**  
+The patient presented with a 1-week history of shortness of breath, 2-pillow orthopnea, weight gain of 7 kg over 6 months, and worsening leg edema.
+
+**Vital Signs on Admission:**  
+- Blood Pressure: 135/81 mm Hg  
+- Heart Rate: 101 beats per minute  
+- Respiratory Rate: 18 breaths per minute  
+- Oxygen Saturation: 97% on room air  
+
+**Physical Examination:**  
+- The patient was tachypneic with vesicular breath sounds.  
+- Tachycardic with an irregularly irregular rhythm.  
+- 1+ pitting edema of the lower extremities.  
+- No jugular venous distension (JVD) or hepatojugular reflux noted.
+
+**Past Medical History:**  
+- Paroxysmal atrial fibrillation  
+- Stroke (6 months prior)  
+- Asthma  
+- Major depressive disorder  
+- Generalized anxiety disorder  
+- Binge-eating disorder  
+
+**Recent Medical History:**  
+- The patient had a previous emergency department visit for palpitations, where EKG revealed atrial fibrillation, and she was electrically cardioverted.  
+- Three days later, she was diagnosed with a left middle cerebral artery stroke.  
+- A transthoracic echocardiogram (TTE) at that time showed an ejection fraction (EF) of 50-55% and grade-3 diastolic dysfunction.  
+- Discharged on a Holter monitor, which revealed rate-controlled atrial fibrillation.
+
+**Home Medications:**  
+- Apixaban 5 mg twice daily  
+- Albuterol as needed  
+- Montelukast 10 mg daily  
+- Atorvastatin 80 mg daily  
+- Metoprolol tartrate 25 mg twice daily (newly added)
+
+**Laboratory Results:**  
+- Troponin levels: <0.01 ng/mL  
+- ProBNP: 2788 pg/mL  
+
+**Imaging Studies:**  
+- Chest X-ray: Cardiomegaly with perihilar vascular congestion.  
+- EKG: Atrial fibrillation with rapid ventricular rate (116 bpm) and prolonged QTc.  
+- TTE: EF of 32%, left ventricular hypertrophy, moderate diffuse hypokinesis, grade-2 diastolic dysfunction, right ventricular enlargement, and severe left atrial dilation.  
+- Cardiac catheterization: Dominant RCA with full collateralization to the LCA system, no coronary artery disease, elevated LVEDP (35 mm Hg), moderate pulmonary artery hypertension (mean pressure of 50 mm Hg), and a small left to right shunt (QP/QS) of 1.1.  
+- CTA of coronary arteries: Anomalous LMC artery arising from the undersurface of the main pulmonary artery, dilated left ventricle and left atrium, mildly dilated main pulmonary artery (3.3 cm).
+
+**Consultations:**  
+Pediatric Cardiology/Adult Congenital Heart Service confirmed efficient collateral circulation from the right to the left coronary system. Current symptoms and signs of heart failure were attributed to cardiomyopathy and atrial fibrillation. Surgical intervention was deemed unnecessary at this time but may be considered in the future.
+
+**Procedures Performed:**  
+- Transesophageal echocardiogram (TEE)  
+- Electrical cardioversion (successful, patient remained in sinus rhythm)
+
+**Discharge Medications:**  
+- Guideline-directed medical therapy for nonischemic cardiomyopathy and paroxysmal atrial fibrillation.
+
+**Follow-Up:**  
+The patient is advised to follow up with her primary care physician and cardiologist for ongoing management of her conditions.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

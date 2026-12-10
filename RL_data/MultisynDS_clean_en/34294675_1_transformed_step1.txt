@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 29 years
+- Gender: Male
+- Admission Date: October 2020
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with fever, chills, sweats, palpitations, and shortness of breath for one week prior to admission.
+
+**History of Present Illness:**
+A 29-year-old man with no significant past medical history was admitted to the hospital with symptoms of fever, chills, and respiratory distress. Upon arrival at the Emergency Department, his vital signs indicated a temperature of 38.05°C, blood pressure of 124/72 mmHg, heart rate of 131 beats per minute, respiratory rate of 28 breaths per minute, and oxygen saturation of 91% on room air.
+
+**Physical Examination:**
+- General: Young man in mild respiratory distress.
+- Respiratory: Diffuse rhonchi bilaterally, decreased breath sounds at lung bases.
+- Cardiovascular: Irregularly irregular heart rate and rhythm.
+- Other systems: Unremarkable.
+
+**Laboratory Findings:**
+- WBC count: 7.3 K (normal)
+- Ferritin: 807 ng/mL (elevated)
+- BNP: 143 pg/mL (elevated)
+- CRP: 13.3 mg/dL (elevated)
+- ESR: 20 mm/h (elevated)
+- Troponin: 0.062 ng/mL (slightly elevated)
+- Arterial Blood Gas: pH 7.46, PCO2 26.5 mmHg, PaO2 64.1 mmHg
+- EKG: Irregularly irregular RR interval, no distinct P waves (consistent with atrial fibrillation).
+
+**Imaging:**
+Chest CT scan (pulmonary embolism protocol) revealed extensive bilateral ground-glass opacities without evidence of pulmonary embolism.
+
+**Microbiological Testing:**
+Respiratory Bio-Fire panel (nasopharyngeal swab) tested positive for SARS-CoV-2.
+
+**Treatment Course:**
+- Initially required 2 L of O2 via nasal cannula; progressed to high-flow nasal cannula therapy with 30 L of O2 and 70% FiO2 to maintain SaO2 above 94%.
+- Atrial fibrillation managed with metoprolol tartrate and flecainide, resulting in conversion to normal sinus rhythm.
+- Initiated full anticoagulation therapy with heparin drip, later switched to Eliquis.
+- Administered dexamethasone 6 mg IV daily, IV remdesivir, and 1 unit of convalescent plasma transfusion.
+- Echocardiogram showed severe global left ventricular dysfunction (ejection fraction 20-25%), moderate right ventricular hypokinesis, and severe left atrial enlargement.
+
+**Hospital Course:**
+The patient responded well to treatment, with gradual improvement in respiratory status. He was successfully weaned off supplemental oxygen and maintained good oxygen saturation on room air.
+
+**Discharge Condition:**
+The patient is stable and ready for discharge. He has been advised to follow up with his primary care physician and a cardiologist for ongoing management of his cardiac function.
+
+**Medications at Discharge:**
+- Lisinopril
+- Eliquis
+- [Other medications as needed]
+
+**Follow-Up:**
+- Schedule follow-up appointment with primary care and cardiology within 1-2 weeks post-discharge.
+
+**Discharge Instructions:**
+- Monitor for any signs of respiratory distress or cardiac symptoms.
+- Adhere to prescribed medication regimen.
+- Maintain hydration and a balanced diet.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

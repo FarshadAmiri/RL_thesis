@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Male
+- Ethnicity: African American
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** July 24, 2021  
+**Diagnosis:**
+- Class 1 obesity
+- Hypertension (HTN)
+- Diabetes mellitus type 2 (DM2)
+- Gout
+- Chronic systolic (congestive) heart failure secondary to nonischemic cardiomyopathy
+- COVID-19 infection
+
+**History of Present Illness:**
+The patient has a significant medical history, including Class 1 obesity, hypertension, diabetes mellitus type 2, gout, and chronic systolic heart failure secondary to nonischemic cardiomyopathy. He underwent the initial implantation of a HeartMate III left ventricular assist device (LVAD) on March 17, 2017, following a diagnosis of heart failure with an ejection fraction of less than 10%. 
+
+Prior to his heart failure diagnosis in October 2016, the patient was actively managing his company. He presented with worsening dyspnea on exertion, lower extremity edema, and orthopnea. Cardiac catheterization revealed near-normal coronary arteries and elevated left ventricular end-diastolic pressure (LVEDP). Despite optimization with medical therapy and the placement of an automatic implantable cardioverter defibrillator (AICD), he continued to experience heart failure symptoms and multiple hospital readmissions.
+
+On February 28, 2017, he presented in cardiogenic shock and required an intra-aortic balloon pump. Following the LVAD placement, he experienced postoperative complications, including right ventricular failure and fever of unknown origin, which were managed with prolonged milrinone and anticoagulation therapy.
+
+**Recent Hospitalization:**
+On July 20, 2021, the patient presented to the emergency department with dyspnea and was found to be COVID-19 positive (unvaccinated). He exhibited signs of acute hypoxic respiratory failure and was admitted to the ICU. Treatment included antibiotics (Zosyn and Azithromycin), dexamethasone, Remdesivir, and Tocilizumab. His respiratory support escalated to BiPAP due to increasing respiratory distress.
+
+On July 22, 2021, the LVAD alarm indicated decreased flow to 0.5 L/min. A CT cardiac angiogram revealed complete distal thrombosis of the LVAD outflow conduit and diffuse ground-glass opacities in the lungs. Due to the patient's unstable condition and multiple organ failures, he was deemed a non-surgical candidate. 
+
+To address the obstructive clot in the LVAD, tPA was initiated; however, the patient experienced increased bleeding complications. Despite treatment, LVAD flow did not improve significantly, leading to a family discussion regarding care options.
+
+**Disposition:**
+On July 24, 2021, after transitioning to comfort care, the LVAD was turned off. The patient subsequently stopped breathing and became pulseless.
+
+**Plan:**
+- Comfort care measures were implemented.
+- Family support and counseling provided.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]
