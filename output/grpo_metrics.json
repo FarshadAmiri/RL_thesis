@@ -4,7 +4,7 @@
   "step": 0,
   "summary_id": "25350173",
   "sequential_id": 0,
-  "started": 1796912434.785036,
+  "started": 1796914055.8499012,
   "steps": 2,
   "skipped": false,
   "loss": 0.00016514956951141357,
@@ -56,7 +56,7 @@
   "hallu_concepts": 0,
   "safety_unmeasured": 1,
   "hallucination_unmeasured": 0,
-  "seconds": 0.13,
+  "seconds": 0.14,
   "checkpoint": "D:\\Git_repos\\CS_Thesis\\project\\code_Qoder\\RL\\output\\checkpoints\\checkpoint_step_1"
  },
  {
@@ -64,7 +64,7 @@
   "step": 1,
   "summary_id": "25531204",
   "sequential_id": 1,
-  "started": 1796912434.9222314,
+  "started": 1796914055.9965043,
   "steps": 2,
   "skipped": false,
   "loss": 8.031725883483887e-05,
@@ -116,7 +116,7 @@
   "hallu_concepts": 1,
   "safety_unmeasured": 0,
   "hallucination_unmeasured": 0,
-  "seconds": 0.15,
+  "seconds": 0.17,
   "checkpoint": "D:\\Git_repos\\CS_Thesis\\project\\code_Qoder\\RL\\output\\final_adapter"
  }
 ]

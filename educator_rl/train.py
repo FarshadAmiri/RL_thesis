@@ -343,10 +343,18 @@ def compute_old_logps(model, tok, members, cfg):
     """pi_thetaold log-probs, taken once from the policy snapshot that produced the rollouts."""
     import torch
     device = next(model.parameters()).device
-    with torch.no_grad():
-        for m in members:
-            for r in m["records"]:
-                r["logp_old"] = _logps(model, tok, r, device).detach().cpu().tolist()
+    # Sampled with dropout off (eval), so the reference log-probs are taken the same way; the update that
+    # follows runs in train mode and the clip band absorbs the LoRA dropout difference.
+    was_training = model.training
+    model.eval()
+    try:
+        with torch.no_grad():
+            for m in members:
+                for r in m["records"]:
+                    r["logp_old"] = _logps(model, tok, r, device).detach().cpu().tolist()
+    finally:
+        if was_training:
+            model.train()
 
 
 def update_from_group(model, tok, members, cfg, optimizer, scaler_stats: dict) -> dict:

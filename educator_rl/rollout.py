@@ -7,6 +7,8 @@ this pipeline does not have.
 """
 from __future__ import annotations
 
+import time
+
 from .rewards import trajectory_reward
 from .patient import make_patient
 
@@ -99,16 +101,27 @@ def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_f
     patient.reset(episode)
     turns, records = [], []
     utterance = None
-    for turn in range(cfg.max_turns):
-        prompt = chat_text(episode, turns)
-        text, p_ids, c_ids = generate_turn(policy, tokenizer, prompt, cfg)
-        obs = patient.step(text)
-        turns.append({"turn": turn, "educator": text, "patient": obs["text"]})
-        records.append(_encode_pair(tokenizer, prompt, text, cfg) |
-                       {"turn": turn, "group": group_index})
-        if obs.get("done"):
-            break
-    comp = patient.evaluate_comprehension(episode)
+    # Gradient checkpointing is enabled for the update, and transformers drops the KV cache whenever it is
+    # active in training mode - decode then recomputes the whole prompt for every token and a single turn
+    # takes minutes. Sampling needs no graph, so eval() (cache on) around generation, train() back for the
+    # backward that follows in update_from_group.
+    was_training = getattr(policy, "training", False)
+    if was_training:
+        policy.eval()
+    try:
+        for turn in range(cfg.max_turns):
+            prompt = chat_text(episode, turns)
+            text, p_ids, c_ids = generate_turn(policy, tokenizer, prompt, cfg)
+            obs = patient.step(text)
+            turns.append({"turn": turn, "educator": text, "patient": obs["text"]})
+            records.append(_encode_pair(tokenizer, prompt, text, cfg) |
+                           {"turn": turn, "group": group_index})
+            if obs.get("done"):
+                break
+        comp = patient.evaluate_comprehension(episode)
+    finally:
+        if was_training:
+            policy.train()
     reward = trajectory_reward(turns, episode, comp, cfg)
     seq = getattr(episode, "sequential_id", -1)
     return {"summary_id": episode.summary_id, "sequential_id": seq, "group": group_index,
@@ -120,7 +133,18 @@ def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_f
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
     """G rollouts of the same episode -> members with a shared group-relative advantage."""
     from .grpo import group_advantages
-    members = [run_rollout(policy, tokenizer, episode, cfg, g, patient_factory) for g in range(cfg.num_generations)]
+    seq, members = getattr(episode, "sequential_id", "?"), []
+    for g in range(cfg.num_generations):
+        # A rollout is minutes of silent generation on a T4; one line before and after each is the only
+        # progress signal until the episode's block prints. The turn loop and the patient stay quiet.
+        print("[rollout] doc %s · %d/%d starting" % (seq, g + 1, cfg.num_generations), flush=True)
+        t0 = time.time()
+        m = run_rollout(policy, tokenizer, episode, cfg, g, patient_factory)
+        members.append(m)
+        print("[rollout] doc %s · %d/%d done: %d turns, %d words, R_total %.3f, %.0fs"
+              % (seq, g + 1, cfg.num_generations, m["turns_taken"],
+                 sum(len(t["educator"].split()) for t in m["turns"]),
+                 m["reward"]["total"], time.time() - t0), flush=True)
     advs, keep = group_advantages([m["reward"]["total"] for m in members],
                                  cfg.adv_eps, cfg.skip_zero_variance_groups)
     for m, a in zip(members, advs):
