@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 66 years
+- **Gender:** Male
+- **Medical History:** 8-year history of diabetes mellitus
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Peripheral edema, diagnosed as congestive heart failure and diabetic nephropathy.
+
+**Clinical Findings:**
+- **Renal Function:** Estimated glomerular filtration rate (eGFR) was 32.4 mL/min/1.73 m², indicating relatively preserved renal function.
+- **Urine Protein:** 7.9 g/g of creatinine.
+- **Urinalysis:** White blood cells present (50–99/high power field) without signs or symptoms of urinary infection.
+- **Imaging:** Computed tomography revealed no kidney atrophy.
+
+**Treatment Initiated:**
+- **Medications on Admission:**
+  - Dipeptidyl-peptidase 4 inhibitor: Sitagliptin 50 mg/day
+  - Angiotensin 2 receptor blocker: Candesartan 8 mg/day
+  - Calcium channel blocker: Amlodipine 10 mg/day
+- **Diuretics:** Azosemide 60 mg/day; however, urine output remained unchanged despite the addition of tolvaptan 15 mg/day due to refractoriness to loop diuretics.
+
+**Diagnostic Procedures:**
+- **Kidney Biopsy:** Conducted to exclude other conditions, including tubulointerstitial nephritis. 
+  - **Findings:** 
+    - Slight atrophy of renal cortex.
+    - Infiltration of inflammatory cells and severe atrophy of tubules in the medulla, with no staining of aquaporin-2 observed.
+  - **Consent:** Written informed consent was obtained for histopathological staining of aquaporin-2 and measurement of urine aquaporin-2 concentration.
+
+**Laboratory Data:** Refer to Table 1 for detailed laboratory results.
+
+**Plan at Discharge:**
+- Continue current medications as prescribed.
+- Monitor renal function and urine output closely.
+- Follow-up appointments scheduled to assess kidney function and manage diabetes.
+
+**Discharge Instructions:**
+- Educate the patient on recognizing symptoms of worsening heart failure and diabetic complications.
+- Encourage adherence to medication regimen and dietary modifications.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

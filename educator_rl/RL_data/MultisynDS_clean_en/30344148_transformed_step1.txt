@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** [Patient Age]
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Attending Physician:** [Physician Name]
+
+**Chief Complaint:**
+The patient presented with progressive fatigue, lightheadedness, bilateral leg swelling, and increased abdominal girth over a 5-week duration.
+
+**History of Present Illness:**
+The patient is an elderly woman with a history of chronic heart failure with preserved ejection fraction (HFpEF), chronic kidney disease stage III, chronic obstructive pulmonary disease, and rheumatoid arthritis. She was evaluated by her primary care physician and subsequently transferred to the hospital for further evaluation after an ECG revealed bifascicular heart block with bradyarrhythmia.
+
+**Hospital Course:**
+Upon arrival, the patient exhibited shortness of breath, dizziness, and generalized weakness. Telemetry confirmed severe bradycardia with frequent pauses, prompting emergent dual chamber pacemaker placement due to symptomatic sick sinus syndrome (SSS). Laboratory studies indicated elevated brain natriuretic peptide (BNP) and creatinine levels, and chest radiograph showed pulmonary venous congestion with bilateral pleural effusions. Transthoracic echocardiogram (TTE) revealed mild biatrial enlargement and grade II diastolic dysfunction, leading to a diagnosis of acute on chronic HFpEF and acute kidney injury (AKI).
+
+During her hospitalization, the patient developed intermittent dysphagia, prompting an esophagogastroduodenoscopy (OGD) which revealed multiple esophageal and duodenal ulcers. Pantoprazole was initiated, and her cardiac and renal functions improved with supportive treatment. She was discharged in stable condition to an extended care facility (ECF) on the 15th day of admission.
+
+**Readmission:**
+The patient returned to the hospital three weeks later with worsening shortness of breath. Investigations revealed acute pulmonary edema secondary to acute on chronic HFpEF. A biopsy of the esophageal and duodenal ulcers indicated amyloid deposits, leading to a diagnosis of systemic AL amyloidosis with multiple myeloma (MM). 
+
+**Treatment:**
+The patient was started on an induction chemotherapy regimen of Velcade® (bortezomib) and dexamethasone. Due to worsening dysphagia, a percutaneous gastrostomy tube was placed for nutrition. After discussions regarding her prognosis and treatment options, the patient and her family opted for hospice care.
+
+**Discharge Condition:**
+The patient was discharged to an ECF with comfort measures on the 21st day of hospitalization. She was declared deceased two days after discharge.
+
+**Follow-Up:**
+The family was advised to follow up with hospice services for ongoing support and care.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

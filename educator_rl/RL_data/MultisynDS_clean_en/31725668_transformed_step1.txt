@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 66 years
+- **Gender:** Male
+- **Ethnicity:** Japanese
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Consulting Physician:** [Consulting Physician Name]  
+
+**Chief Complaint:**
+The patient presented with progressive dyspnea and bilateral leg edema over the past week.
+
+**History of Present Illness:**
+The patient reported a low-grade fever (37.4°C), productive cough, and hypoxemia with a percutaneous oxygen saturation of 94% in ambient air. He is an ex-smoker, having smoked 10 cigarettes per day for 6 years between the ages of 20 and 25, with no significant past medical history or current medications.
+
+**Clinical Findings:**
+- **Vital Signs:** Low-grade fever noted.
+- **Physical Examination:** Dyspnea and bilateral leg edema observed.
+
+**Laboratory and Diagnostic Tests:**
+- **Initial Laboratory Tests:** 
+  - Hypoproteinemia
+  - Proteinuria
+  - Moderate renal insufficiency
+- **Electrocardiography:** Low voltage and prolonged QT interval.
+- **Chest X-ray:** Cardiac shadow dilation and bilateral pleural effusion.
+- **Echocardiography:** Left ventricular hypertrophy (mean wall thickness 15 mm) and granular high echoic spots at the septum.
+- **Plasma Brain Natriuretic Peptide Level:** Elevated at 448.7 pg/mL (normal range < 18.4 pg/mL).
+
+**Biopsy Results:**
+- **Percutaneous Kidney and Endoscopic Gastric Mucosal Biopsy:** 
+  - PAS-positive hyalinization in glomeruli and vessel walls.
+  - Congophilic lesions indicative of systemic amyloidosis.
+  - Immunofluorescent staining showed strong deposition of IgA and lambda (λ) chain, minimal IgG and IgM, and no kappa (κ) light chain deposition.
+  - Electron microscopy revealed amyloid deposits with randomly oriented fibrils (mean diameter 10 nm).
+- **Bone Marrow Aspiration Biopsy:** Minimal atypical plasma cell infiltration (<1%) with no evidence of myeloma.
+
+**Treatment and Management:**
+The patient was referred to hematology for further management and subsequently transferred to another facility for chemotherapy with melphalan and dexamethasone.
+
+**Follow-Up:**
+The patient was followed for 15 months post-diagnosis and remains alive.
+
+**Discharge Instructions:**
+- Continue follow-up with hematology for ongoing treatment.
+- Monitor for any new symptoms or changes in condition.
+- Adhere to prescribed medication regimen.
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]

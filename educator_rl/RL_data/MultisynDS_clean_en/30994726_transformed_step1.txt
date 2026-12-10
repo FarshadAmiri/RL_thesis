@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 36 years
+- Gender: Male
+- Admission Date: October 20, 2015
+- Discharge Date: March 28, 2016
+
+**Referring Physician:**
+- [Referring Physician Name]
+
+**Diagnosis:**
+- Heart failure refractory to medical treatment
+- Idiopathic dilated cardiomyopathy
+- Atrioventricular block
+- Ventricular tachycardia
+- Hypothyroidism secondary to amiodarone
+
+**History of Present Illness:**
+The patient was referred for surgical intervention due to heart failure that was unresponsive to pharmacological management. He had a history of 1st-degree atrioventricular block and non-sustained ventricular tachycardia diagnosed at age 26. Over the years, he experienced episodes of pre-syncope and worsening heart failure symptoms, leading to multiple hospitalizations.
+
+**Clinical Findings:**
+- Initial MRI (09/29/2010) revealed:
+  - Diastolic diameter: 59 mm
+  - Systolic diameter: 49 mm
+  - Left ventricular ejection fraction (LVEF): 48%
+  - Right ventricular ejection fraction (RVEF): 53%
+  - Late enhancement imaging suggested infero-septal fibrosis.
+
+- Significant deterioration in cardiac function was noted, with an echocardiogram revealing severe left ventricular systolic dysfunction (LVEF = 21%) and marked mitral regurgitation.
+
+**Hospital Course:**
+The patient was admitted for heart failure management, requiring high-dose inotropic support. He underwent an electrophysiological study, leading to the implantation of an implantable cardioverter-defibrillator (ICD) and subsequent initiation of amiodarone therapy. Despite treatment, he developed acute pulmonary edema and was transferred to the Heart Institute for potential heart transplantation.
+
+During the ICU stay, he was prioritized for cardiac transplantation due to ongoing need for vasoactive medications. The patient was placed on the transplant list on November 9, 2015.
+
+**Transplantation:**
+The patient underwent successful bicaval orthotopic heart transplantation in March 2016 without complications. Post-operative care included immunosuppressive therapy with prednisone, cyclosporine, and mycophenolate. Endomyocardial biopsies indicated grade I rejection, which was managed accordingly.
+
+**Discharge Medications:**
+- Cyclosporine: 100 mg + 75 mg daily
+- Prednisone: 40 mg once daily
+- Mycophenolate sodium: 720 mg every 12 hours
+- Tacrolimus: 4 mg twice daily
+- Diltiazem: 30 mg three times daily
+- Simvastatin: 10 mg once daily
+- Vitamin D: 900 mg daily
+- Omeprazole: 20 mg once daily
+
+**Follow-Up:**
+The patient was discharged in stable condition with improved cardiac function (LVEF = 68%) and normal pulmonary artery pressure (35 mmHg). He is scheduled for outpatient follow-up and remains asymptomatic as of April 2017.
+
+**Recommendations:**
+- Continue prescribed medications as directed.
+- Regular follow-up appointments for monitoring cardiac function and medication side effects.
+- Report any new symptoms such as chest pain, shortness of breath, or signs of infection immediately.
+
+**Physician Signature:**
+[Physician Name]
+[Title]
+[Date]

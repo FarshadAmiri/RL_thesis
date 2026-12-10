@@ -1,0 +1,96 @@
+{
+  "document_id": "30313032",
+  "source_text_file": "30313032_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "LIMA) anastomosed to the proximal LAD"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013404",
+      "C0748355",
+      "C0085619",
+      "C1306063",
+      "C3551535",
+      "C1457887",
+      "C2958200",
+      "C0232164",
+      "C1737267",
+      "C4759654",
+      "C1956346",
+      "C3531898",
+      "C0340366"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take LIMA) anastomosed to the proximal LAD exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "orthopnea": "shortness of breath when lying flat",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "echocardiogram": "an ultrasound scan of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "LIMA) anastomosed to the proximal LAD",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "LIMA) anastomosed to the proximal LAD was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Ignore new or worsening symptoms",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

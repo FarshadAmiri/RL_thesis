@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician Name]
+
+**Chief Complaint:**
+The patient presented with a 2-day history of increasing shortness of breath.
+
+**Medical History:**
+- Chronic Myelogenous Leukaemia (CML) diagnosed 4 years ago, treated with dasatinib.
+- Chronic Obstructive Pulmonary Disease (COPD).
+- Heart failure with preserved ejection fraction.
+- Two previous admissions in the past year for shortness of breath with bilateral pleural effusions.
+
+**Social History:**
+- Smoker: 5 cigarettes daily for 40 pack years.
+- No significant surgical or family history.
+
+**Physical Examination:**
+- Respiratory distress noted; required 3 L of oxygen to maintain saturation above 89%.
+- Diminished breath sounds bilaterally, more pronounced on the right side.
+
+**Investigations:**
+- Laboratory Results: 
+  - Elevated Brain Natriuretic Peptide: 1131 pg/mL
+  - Hemoglobin: 9.5 g/dL
+  - White Blood Cell Count and Electrolytes: Within normal limits.
+- Imaging:
+  - Chest X-ray: Large right-sided pleural effusion.
+  - CT Angiogram: Confirmed pleural effusion; no evidence of pulmonary embolism or lesions.
+  - Echocardiogram: Ejection fraction of 61%, moderate to severely dilated right ventricle, right ventricular systolic pressure of 60 mm Hg.
+- Thoracentesis: 2.2 L of pleural fluid removed; analysis showed:
+  - Triglycerides: 700 mg/dL
+  - Cholesterol: 145 mg/dL
+  - LDH: 125 U/L
+  - Total Protein: 4.2 g/dL
+  - Pleural fluid white cell count: 1100 (82% lymphocyte predominance); cytology negative for malignant cells.
+
+**Differential Diagnosis:**
+- Chylothorax secondary to dasatinib was considered due to recurrent effusions and negative cytology for malignancy.
+- Other causes such as lymphoma, trauma, and pulmonary sarcoidosis were ruled out.
+
+**Treatment:**
+- Initiated on supplemental oxygen, nebulized ipratropium bromide-albuterol, prednisone, doxycycline, ceftriaxone, and furosemide.
+- Thoracentesis performed for persistent hypoxia.
+- Dasatinib was switched to nilotinib due to recurrent pleural effusions despite dose reduction.
+
+**Outcome and Follow-up:**
+- The patient was discharged in stable condition.
+- Follow-up scheduled with primary care physician for 1 year.
+- Review of electronic medical records and phone interview confirmed no evidence of recurrent chylothorax.
+
+**Discharge Medications:**
+- [List of medications prescribed at discharge]
+
+**Instructions:**
+- Follow up with primary care physician.
+- Monitor for any signs of respiratory distress or recurrence of symptoms.
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

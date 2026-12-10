@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 60 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with severe dyspnoea, orthopnoea, and tachycardia.
+
+**Medical History:**
+- Childhood tuberculosis
+- Bronchial asthma
+- Partial thyroidectomy due to goitre
+- No significant past medical history of cardiac disease
+
+**Physical Examination:**
+- Extensive rales in lung bases
+- Continuous grade 4/6 murmur over pericardium and lower left sternum, radiating to left axilla, maximum intensity over mitral area
+- No peripheral oedema
+- Functional status: New York Heart Association (NYHA) Class III–IV
+
+**Investigations:**
+- **Electrocardiogram:** Sinus rhythm, heart rate 95 bpm, incomplete left bundle branch block, left ventricular hypertrophy with strain.
+- **Laboratory Tests:** Normal routine results; elevated NT-proBNP level (1763 pg/mL).
+- **Chest X-ray:** Cardiomegaly with mild bilateral pleural effusion and congestion.
+- **Transthoracic Echocardiography (TTE):** 
+  - LVEF: 46%
+  - Dilated left and right ventricles
+  - Enlarged left and right atria
+  - Severe secondary mitral regurgitation (EROA: 0.31 cm²)
+  - Moderate tricuspid regurgitation with elevated PASP (55 mmHg)
+  - Suggestive of coronary aneurysm with significant left-to-right shunt (Qp/Qs: 2.159).
+- **Cardiac MRI:** Dilated, hypokinetic left ventricle, severe MR, abnormality in posterior interventricular sulcus.
+- **CTA:** No significant atherosclerotic coronary artery disease; aneurysmal enlargement of circumferential artery.
+
+**Hospital Course:**
+After 1.5 months of optimized heart failure therapy, the patient experienced a deterioration of symptoms requiring intervention. Due to the size of the coronary artery fistula (CAF) and tortuosity, transcatheter procedures were not feasible. The patient underwent combined heart surgery involving CAF ligation and mitral ring annuloplasty.
+
+**Surgical Details:**
+- Cardiopulmonary bypass with standard aortic and bicaval cannulation.
+- Mitral valve explored via transseptal incision; significant annular dilatation noted.
+- A 34 mm semi-rigid annuloplasty ring was placed.
+- Main pulmonary artery transected to access arteriovenous shunt; fistula ligated distal to LCX orifice.
+
+**Postoperative Complications:**
+- Developed atrial fibrillation treated with amiodarone.
+- Subsequent atrial flutter and third-degree AV block managed without temporary pacing.
+- A DDD-R pacemaker was implanted due to tachy-brady syndrome.
+
+**Discharge Medications:**
+The patient was discharged on guideline-recommended optimal medical therapy.
+
+**Follow-Up:**
+- Pre-discharge echocardiogram: Mild MR, LVEF 47%, decreased PASP (36 mmHg), NT-proBNP (968 pg/mL).
+- At 18 months follow-up: Improvement in left ventricular function (LVEF 55%), mild-to-moderate mitral and mild tricuspid regurgitation, normal right-sided chamber sizes, estimated PASP 35 mmHg, minimal residual shunt flow. Functional status: NYHA Class I–II (NT-proBNP: 524 pg/mL). Catheter closure of residual CAF not indicated.
+
+**Recommendations:**
+The patient is advised to continue follow-up with cardiology and adhere to prescribed medications. 
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]

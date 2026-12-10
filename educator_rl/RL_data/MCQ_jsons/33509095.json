@@ -1,0 +1,103 @@
+{
+  "document_id": "33509095",
+  "source_text_file": "33509095_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "furosemide",
+      "spironolactone"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0037982"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0031039",
+      "C1096624",
+      "C0027497",
+      "C0011991",
+      "C0013404",
+      "C0008031",
+      "C0010200",
+      "C2960127",
+      "C0149721",
+      "C0520863",
+      "C0013687",
+      "C0020564",
+      "C0018801",
+      "C2939420",
+      "C0027651",
+      "C1336746"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take spironolactone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "nausea": "feeling sick to the stomach",
+    "dyspnea": "shortness of breath",
+    "hypertrophy": "thickening of the heart muscle",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "furosemide",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath"
+      ],
+      "correct_index": 3,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

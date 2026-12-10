@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 43 years
+- Gender: Male
+- Diagnosis: Steinert disease (Myotonic Dystrophy Type 1)
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Exacerbation of congestive heart failure (CHF) symptoms including fatigue, muscle weakness, dyspnea, orthopnea, edema, and palpitations (NYHA class III).
+
+**Clinical Findings:**
+- Vital Signs: BP 100/60 mmHg, HR 60 bpm
+- Physical Examination: Crackles in the basal lung fields, pretibial edema
+- Chest X-ray: Cardiac dilation and pulmonary congestion
+
+**Medical History:**
+- Diagnosed with DM1 in 2003 based on family history and clinical features, confirmed by molecular testing.
+- Previous interventions include:
+  - 2005: Bicameral pacemaker implantation due to first-degree AV block and paroxysmal atrial flutter.
+  - 2013: Upgrade to cardioverter defibrillator (ICD) due to non-sustained ventricular tachycardia (NSVT).
+  - 2016: Routine follow-up revealed signs of CHF; echocardiography showed left ventricular dilation and dysfunction (EF 25%).
+
+**Intervention:**
+- Indication for cardiac resynchronization therapy (CRT) due to recurrent acute heart failure episodes.
+- Procedure: Epicardial lead placement via left antero-lateral thoracotomy under general anesthesia.
+- Post-operative care included monitoring in the cardiac surgery recovery unit for 24 hours.
+
+**Post-operative Follow-up:**
+- One month post-procedure: Optimization of atrio-ventricular and inter-ventricular intervals.
+- Six-month follow-up: Patient reported no relief of symptoms; remained in NYHA class III. ECG showed paced biventricular rhythm with a wide QRS interval (150 ms). Echocardiogram indicated no improvement in EF or LV stroke volume. ICD analysis revealed sustained monomorphic ventricular tachycardia requiring external cardioversion.
+
+**Plan:**
+- Continue monitoring and adjusting medical therapy as needed.
+- Schedule regular follow-up appointments to assess heart function and device performance.
+- Educate the patient on recognizing symptoms of heart failure and when to seek immediate medical attention.
+
+**Discharge Medications:**
+- Loop diuretics
+- β-blockers
+- Spironolactone
+- ACE inhibitors
+
+**Follow-up Appointment:**
+- [Date and Time of Next Appointment]
+
+**Physician's Signature:**
+[Physician's Name]
+[Title]
+[Date]

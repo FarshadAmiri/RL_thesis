@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Acute decompensated heart failure
+- Pulmonary edema
+- Suspected cardiac amyloidosis with musculoskeletal involvement
+
+**History of Present Illness:**
+The patient was admitted to the intensive cardiac care unit due to fatigue, shortness of breath, and bilateral leg edema. He has a history of hospitalization for acute decompensated heart failure and pulmonary edema. During his previous hospitalization, a diagnostic coronary angiography was performed, which revealed patent coronary arteries.
+
+**Physical Examination:**
+- Upper extremity musculoskeletal examination indicated bunching of the biceps upon arm flexion, suggestive of a rupture of the distal biceps tendon.
+
+**Diagnostic Studies:**
+- **Electrocardiogram (ECG):** Revealed low QRS voltage and ST-T segment abnormalities.
+- **Echocardiography:** Showed normal ejection fraction with massive ventricular hypertrophy. Tissue Doppler imaging indicated restrictive filling patterns with an E/A ratio >2.0 and an E/e’ ratio >15, consistent with grade III diastolic dysfunction.
+
+**Impression:**
+The combination of findings, including biceps tendon rupture, QRS hypovoltage, massive ventricular hypertrophy, and grade III diastolic dysfunction, raised suspicion for cardiac amyloidosis.
+
+**Hematologic Work-Up:**
+Monoclonal globulins were detected in both serum and urine protein electrophoresis, identified as lambda light chains via immunofixation electrophoresis. The patient was diagnosed with AL amyloidosis, involving both cardiac and musculoskeletal systems.
+
+**Treatment and Management:**
+The patient was managed with appropriate diuretics for heart failure symptoms and was referred for further evaluation and treatment of AL amyloidosis.
+
+**Discharge Instructions:**
+- Follow-up with cardiology and hematology for ongoing management of cardiac amyloidosis.
+- Monitor for any new symptoms such as increased shortness of breath, swelling, or pain in the upper extremities.
+- Adhere to prescribed medications and dietary recommendations.
+
+**Follow-Up Appointments:**
+- Cardiology: [Date]
+- Hematology: [Date]
+
+**Physician Signature:**
+[Physician Name]
+[Title]
+[Date]

@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 55 years
+- Gender: Male
+- Admission Date: February 2017
+- Discharge Date: March 31, 2017
+
+**Medical History:**
+- Insulin-dependent diabetes mellitus (DM) with visual complications
+- Chronic kidney disease (CKD)
+
+**Admission Details:**
+- Reason for Admission: Nocturnal dyspnea
+- Diagnosis: Non-ST-segment elevation myocardial infarction (AMI)
+- Admission Findings:
+  - Elevated myocardial injury markers: CKMB 70 ng/mL, Troponin 2 ng/mL
+  - ECG: ST-segment depression from V2 to V6
+  - Coronary Angiography: 30% lesion in right coronary artery; left coronary artery without lesions
+  - Echocardiogram: Diffuse left ventricular hypokinesia, ejection fraction 36%
+  - Creatinine: 1.8 mg/dL
+
+**Post-Discharge Complications:**
+- Date of Transfer to InCor: March 22, 2017
+- Diagnosis: Decompensated heart failure
+- Symptoms: Orthopnea, lower limb edema
+
+**Physical Examination on Transfer:**
+- Vital Signs: BP 100/70 mmHg, HR 90 bpm, O2 saturation 92%
+- Findings: Jugular turgescence, bilateral crackles in lung bases, ++/4+ edema in lower limbs, no hepatomegaly
+
+**Medications:**
+- Acetylsalicylic acid 100 mg
+- Enalapril 20 mg
+- NPH human insulin
+
+**Diagnostic Tests:**
+- ECG (March 22, 2017): Sinus rhythm, low voltage QRS, ST segment depression
+- Chest Radiography (March 23, 2017): Massive bilateral pleural effusion, cardiomegaly
+- Laboratory Tests: Anemia, increased creatinine
+- Echocardiography (March 23, 2017): Ejection fraction 22%, mild to moderate mitral regurgitation
+- Serologies: Negative for Chagas disease and cytomegalovirus
+- MRI: Marked biventricular systolic dysfunction, left ventricular ejection fraction 11%
+
+**Hospital Course:**
+- Developed fever and leukocytosis; diagnosed with bronchopneumonia, treated with vancomycin and tazobactam
+- Worsening renal function with oliguria; shilley catheter placed but hemodialysis not possible due to instability
+- Required long-term non-invasive ventilation and right hemithorax drainage
+- Cardiopulmonary arrest on March 31, 2017; resuscitated but evolved into refractory shock
+
+**Outcome:**
+- Date of Death: March 31, 2017, at 12:05 PM
+
+**Summary:**
+The patient was admitted for acute myocardial infarction and subsequently developed decompensated heart failure, bronchopneumonia, and severe renal impairment. Despite aggressive management, the patient succumbed to complications related to his cardiac and respiratory status.

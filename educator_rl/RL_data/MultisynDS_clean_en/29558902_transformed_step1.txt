@@ -1,0 +1,47 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 82 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Acute decompensated severe aortic stenosis (AS) with cardiorenal syndrome.
+
+**Clinical History:**
+The patient presented to the emergency department with aggravated dyspnea classified as New York Heart Association functional class IV. He had a prior diagnosis of severe aortic stenosis one year ago, at which time surgical aortic valve replacement was recommended but refused. Upon examination, he exhibited hypotension (BP: 94/56 mmHg), tachycardia (pulse: 110 bpm), and altered mental status (drowsiness).
+
+**Investigations:**
+- **Electrocardiogram:** Atrial fibrillation with occasional premature ventricular complexes.
+- **Chest X-ray:** Cardiomegaly with bilateral pulmonary edema.
+- **Laboratory Tests:** 
+  - Creatinine: 3.8 mg/dL
+  - Estimated Glomerular Filtration Rate (eGFR): 16 mL/min/1.73 m²
+  - N-type pro-brain natriuretic peptide: 20,774 pg/mL.
+- **Transthoracic Echocardiography (TTE):** 
+  - Aortic valve area: 0.69 cm² (2D planimetry), 0.86 cm² (continuity equation)
+  - Mean systolic pressure gradient: 16.3 mmHg
+  - Left ventricular ejection fraction: 34%
+  - Annulus diameter: 20.6 mm.
+
+**Treatment and Procedure:**
+Due to the patient's high-risk status for open heart surgery (Society of Thoracic Surgeons Predicted Risk of Mortality score: 21.153%) and lack of improvement with medical management (intravenous dobutamine and furosemide), an emergent transcatheter aortic valve replacement (TAVR) was performed under general anesthesia. 
+
+Pre-procedural imaging via 3D transesophageal echocardiography (TEE) indicated an annulus diameter of 23.5 mm, suitable for a 26-mm CoreValve (Evolute-R™, Medtronic). The left common femoral artery was accessed, and peripheral angiography confirmed adequate vascular access. A 26-mm self-expanding CoreValve was successfully deployed under fluoroscopic guidance without rapid pacing.
+
+**Post-Procedure Course:**
+Post-procedure, the patient demonstrated significant improvement in dyspnea. Follow-up chest X-ray showed marked improvement, and TTE revealed enhanced left ventricular systolic function (ejection fraction: 45%) with a well-functioning CoreValve (aortic valve area: 2.15 cm², mean systolic pressure gradient: 3.22 mmHg). Renal function also improved, with creatinine levels decreasing to 1.4 mg/dL and eGFR increasing to 52 mL/min/1.73 m².
+
+**Discharge Condition:**
+The patient was stable at the time of discharge, 7 days post-procedure. He was advised to follow up in 3 months for echocardiography, which showed no significant changes from immediate post-procedural findings.
+
+**Follow-Up:**
+- **Next Appointment:** [Follow-Up Date]
+- **Instructions:** Continue monitoring vital signs, adhere to prescribed medications, and report any new symptoms.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

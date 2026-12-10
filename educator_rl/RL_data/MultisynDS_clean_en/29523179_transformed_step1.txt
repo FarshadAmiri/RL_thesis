@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 21 years
+- Gender: Female
+- Nationality: Sri Lankan
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with shortness of breath for one week, which worsened to occur at rest.
+
+**History of Present Illness:**
+The patient, a previously healthy university student, experienced exertional shortness of breath that progressed to rest. She reported low-grade fever, malaise, and profuse sweating over the past week. Her weight and appetite remained stable. There was no history of long-term medication use or recent minor ailments that could suggest drug-induced hypersensitivity. The patient denied any history of conjunctivitis, rhinitis, sinusitis, or allergies. She had received worm treatment six months prior and had no significant family history of cardiovascular disease. She is a non-smoker, non-alcoholic, and has no history of illicit drug use.
+
+**Physical Examination:**
+- Vital Signs: Mild fever, tachycardia (120 bpm), blood pressure 100/70 mmHg.
+- General: No pallor or icterus; no generalized or ankle edema.
+- Cardiovascular: Elevated jugular venous pressure (5 cm above the angle of Louis), muffled heart sounds with gallop rhythm.
+- Respiratory: Bilateral basal fine end inspiratory crackles.
+- Abdominal: Mild, non-tender hepatomegaly and splenomegaly.
+
+**Investigations:**
+- Full Blood Count: Eosinophilia (21.6 × 10^3/μL, 63.5%).
+- Erythrocyte Sedimentation Rate: 60 mm/h.
+- Electrocardiogram: Sinus tachycardia with widespread ST depression.
+- Chest X-ray: Normal except for signs of heart failure.
+- 2D Echocardiogram: Global left ventricular hypokinesia, ejection fraction 40%, thin pericardial effusion.
+- Troponin I: Elevated (35.4 ng/dL).
+- Brain Natriuretic Peptide: Elevated (1280.5 pg/mL).
+- Liver Function Tests: Elevated liver enzymes (3 times upper limit of normal).
+- Negative serologies for Filaria, Toxoplasma, Toxocara, Epstein-Barr virus, Cytomegalovirus, Mycoplasma, retroviral infection, and tuberculosis.
+- Bone Marrow Biopsy: Hypereosinophilia without malignancy.
+- Ultrasound: Mild hepatosplenomegaly, no lymphadenopathy.
+
+**Diagnosis:**
+- Idiopathic Hypereosinophilic Syndrome with Eosinophilic Myocarditis.
+
+**Treatment:**
+The patient received supportive care for heart failure and was monitored in the high dependency unit. On day four, she required inotropic support due to hypotension (80/60 mmHg) and was treated with intravenous Noradrenaline. Upon diagnosis of hypereosinophilic syndrome, she was started on methylprednisolone (1 g/day for 3 days) followed by prednisolone (1 mg/kg). Clinical improvement was noted, with a decrease in eosinophil count and normalization of troponin levels over the following weeks.
+
+**Discharge Condition:**
+The patient was discharged after three weeks with an eosinophil count of 1.11 × 10^3/μL (7.5%) and an ejection fraction of 50% on follow-up echocardiography. The pericardial effusion had resolved, and her left ventricular function improved to normal (EF 60%).
+
+**Follow-Up Plan:**
+- The steroid dose will be tapered after one month, with a long-term maintenance dose of 5 mg daily for at least 6 months to 1 year.
+- Regular outpatient follow-up for monitoring blood counts and cardiac function.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

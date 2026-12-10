@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 49 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient has a history of acromegaly and was admitted with recurrent shortness of breath and dyspnea on exertion over the past two years. He experienced an episode of presyncope two weeks prior to admission. The patient has no significant family history of diseases and no past medical history of hypertension, diabetes mellitus, sleep apnea, or sudden cardiac death. He is a non-smoker and does not consume alcohol. He has undergone stereotactic radiosurgery twice in the past decade and has been compliant with treatment using a somatostatin analog (octreotide, 40 mg monthly) since his diagnosis 20 years ago.
+
+**Physical Examination:**
+- Height: 1.85 m (73 inches)
+- Weight: 134 kg
+- BMI: 39 kg/m²
+- Blood Pressure: 110/60 mmHg
+- Heart Rate: 92 beats/min, sinus rhythm
+- Notable skeletal features: Prominent superciliary arches, enlarged tongue and lips, large hands and feet.
+
+**Cardiovascular Examination:**
+- Irregular premature beats and pathological third heart sound noted on auscultation.
+- Systolic murmur over the apex and aortic area.
+- Bilateral extensive borders of cardiac dullness observed.
+
+**Diagnostic Tests:**
+- **Electrocardiogram:** Sinus rhythm with wide QRS duration (160 ms) indicating left bundle branch block (LBBB).
+- **Magnetic Resonance Imaging:** Revealed pituitary macroadenoma.
+- **Blood Tests:** Elevated brain natriuretic peptide (740 pg/ml) indicating cardiac failure; excessive secretion of GH and IGF-1.
+- **Holter Monitor:** Sinus rhythm with frequent ventricular premature beats and nonsustained ventricular tachycardia.
+- **Chest X-ray:** Cardiothoracic ratio (CTR) of 78%.
+- **Echocardiography:** LVEF of 16%, ventricular hypertrophy, and dilation with moderate mitral and mild tricuspid regurgitation.
+- **Coronary Angiography:** Normal coronary arteries; left ventriculography showed EF of 20% with diffuse LV hypokinesis.
+
+**Diagnosis:**
+Secondary dilated cardiomyopathy due to acromegaly, progressing to congestive heart failure.
+
+**Treatment:**
+The patient was managed with diuretics, vasodilators, ACE inhibitors, β-blockers, and spironolactone for heart failure. Octreotide was adjusted to 200 μg/day for GH control. Despite initial improvement in hormone levels, the patient was readmitted due to worsening cardiac failure. Following a comprehensive evaluation, cardiac resynchronization therapy with defibrillator (CRT-D) implantation was recommended and performed.
+
+**Discharge Condition:**
+The patient was discharged home 5 days post-CRT-D implantation. He reported symptom improvement at follow-up one month later and has been stable with ongoing pharmacotherapy.
+
+**Follow-Up Plan:**
+- Follow-up appointments scheduled at 1 month, 3 months, and 6 months post-intervention.
+- Last visit showed improved LVEF of 54% and reduced CTR of 60%. The patient is currently in NYHA functional class II.
+
+**Recommendations:**
+Continue current pharmacotherapy and adhere to follow-up schedule. Monitor for any new symptoms or changes in condition.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 64 years
+- Gender: Female
+- Medical History: Lifelong smoker, no previous cardiac history
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Dyspnoea on minimal exertion for 4 days (NYHA Class III)
+
+**Clinical Findings:**
+- Electrocardiogram: Broad complex monophasic ventricular tachycardia (VT)
+- Laboratory Results: Elevated troponin T
+- Echocardiography: Severely dilated left ventricle (LV) with a large aneurysm and severely impaired ventricular function; ejection fraction < 10%
+- Coronary Angiography: Long segment of moderate to severe disease in the left coronary system; small right coronary artery with no flow-limiting disease
+
+**Treatment Summary:**
+- Initial treatment included intravenous amiodarone and adenosine, which were ineffective.
+- Persistent and intractable VT led to multiple attempts at direct current cardioversion (over 20 attempts) with only transient success.
+- Percutaneous coronary intervention was successfully performed on the left anterior descending artery to alleviate ischemic burden, requiring multiple defibrillations during the procedure.
+- Intra-aortic counterpulsation balloon pump and transvenous pacing were implemented due to increasing hemodynamic instability and unresponsive VT.
+
+**Surgical Intervention:**
+- The patient underwent emergency left ventricular remodelling combined with subendocardial resection of arrhythmogenic scar tissue.
+- An elliptical patch of porcine pericardium was inserted at the junction of normal myocardium and scar tissue, guided by three-dimensional transoesophageal echocardiography (TOE).
+
+**Postoperative Course:**
+- Immediate postoperative TOE revealed an ejection fraction of 67.2% (improved from 10% preoperatively) and an estimated LV stroke volume of 58.2 ml.
+- The patient had an uneventful recovery with complete resolution of VT.
+
+**Discharge Instructions:**
+- The patient was discharged home on [Discharge Date], ten days post-surgery, with instructions for follow-up care and medication management.
+
+**Follow-Up:**
+- Schedule follow-up appointment with cardiology within 1-2 weeks post-discharge.
+
+**Physician Signature:**
+- [Physician Name]
+- [Title]
+- [Date]

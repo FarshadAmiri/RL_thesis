@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 23 months
+- Gender: Male
+
+**Medical History:**
+- Birth History: Hypoxic-ischaemic encephalopathy with good brain motor potential and normal psychomotor development.
+- Cardiac History: Personal history of restrictive cardiomyopathy; included in a cardiac transplant program at 16 months of age.
+- Device Implantation: Required implantation of an external Berlin Heart biventricular support device.
+- Antithrombotic Therapy: Underwent double antiplatelet and anticoagulant treatment to prevent embolic events.
+
+**Presenting Condition:**
+- At 23 months, the patient presented with disconnection and right hemiparesis. 
+
+**Investigations:**
+- CT Scan: Revealed a hyperdense left middle cerebral artery (MCA) and a chronic right parietotemporal infarction.
+- Blood Analysis: 
+  - Red Cells: 4.16 × 10^6 µ/L
+  - Hemoglobin: 11.4 g/dL
+  - APTT: 93 seconds
+  - INR: 1.08
+
+**Intervention:**
+- Due to contraindications for intravenous thrombolytic treatment (ongoing double antiplatelet and anticoagulant therapy), an intra-arterial thrombectomy was performed.
+- Procedure Details: 
+  - Under general anesthesia, the right femoral artery was accessed, and an 11 cm long 4F sheath was placed.
+  - A 4F vertebral Radiofocus catheter was utilized to confirm occlusion of the M1 segment of the left MCA.
+  - Mechanical thrombectomy was performed using a 3 mm × 20 mm Trevo XP Pro Vue device, successfully recanalizing the artery in one pass.
+  - An iatrogenic dissection of the left internal carotid artery was noted during the control run, which was clinically insignificant due to collateral circulation via the anterior communicating artery.
+
+**Follow-Up:**
+- One month post-procedure, the patient successfully underwent heart transplantation.
+- Neurological Outcome: The only long-term sequel from the stroke is spasticity of the right upper limb.
+
+**Discharge Instructions:**
+- Continue follow-up with cardiology and neurology.
+- Monitor for any signs of neurological deficits or complications.
+- Adhere to prescribed medications and rehabilitation protocols.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

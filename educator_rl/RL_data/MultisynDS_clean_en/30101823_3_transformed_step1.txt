@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 49 years
+- **Gender:** Male
+
+**Medical History:**
+- Congenitally corrected transposition of the great arteries (CCTGA)
+- Situs inversus
+- Atrial septal defect (ASD)
+- Ventricular septal defect (VSD)
+- Pulmonic stenosis
+- Pulmonary hypertension
+
+**Surgical History:**
+- Intracardiac repair at age 13
+
+**Presenting Condition:**
+- The patient was admitted at age 48 for acute on chronic heart failure with cardiogenic shock, requiring inotropic and vasopressor support, as well as an intra-aortic balloon pump.
+
+**Procedure:**
+- An HVAD (Medtronic, Minneapolis, MN, USA) was implanted as a bridge to heart transplantation. 
+- Surgical approach included:
+  - Exposure of the femoral artery and vein
+  - Redo median sternotomy
+  - Initiation of cardiopulmonary bypass via the groin
+  - Inflow ring sewn to the diaphragmatic side of the systemic anterior ventricle
+  - Placement of the inflow cannula
+  - Outflow graft laid over the right side of the heart and anastomosed to the ascending aorta
+  - Due to situs inversus, the HVAD was implanted in the normal pericardial position but located in the right chest.
+
+**Postoperative Course:**
+- The patient was discharged home on postoperative day 49.
+- He was supported with the HVAD for a total of 4 years without any device-related complications.
+
+**Outcome:**
+- The patient ultimately passed away due to complications related to a stroke after 4 years of HVAD support.
+
+**Follow-Up:**
+- Continued monitoring and management of underlying conditions are recommended. 
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

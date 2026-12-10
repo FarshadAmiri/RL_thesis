@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 51 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Fatigue and dyspnoea secondary to pazopanib treatment; history of synoviosarcoma with metastasis.
+
+**Medical History:**
+- Synoviosarcoma diagnosed 4 years ago, treated with right pneumonectomy, cerebral resection, adjuvant radiotherapy, and chemotherapy (ifosfamide, etoposide, adriamycin).
+- One year prior, large chest wall recurrence treated with trabectedine, resulting in disease stabilization.
+
+**Presenting Complaint:**
+The patient presented with significant fatigue and dyspnoea following the initiation of pazopanib at 600 mg daily.
+
+**Clinical Findings:**
+- Initial examination: Normal blood pressure (120/60 mm Hg), heart rate (80 bpm), normal lung auscultation, no signs of cardiac overload.
+- Laboratory results: Normal haemogram, electrolytes, renal and liver function; Troponin-I not elevated; ECG unremarkable.
+- CT scan indicated partial tumour response, no pulmonary embolism or pleuropericardial effusion.
+
+**Hospital Course:**
+- Hospitalized for grade 3 fatigue and grade 2 dyspnoea 15 days after starting pazopanib.
+- Pazopanib was interrupted for 7 days, leading to clinical improvement, then reintroduced at 200 mg daily.
+- Seven days later, readmitted for grade 3 dyspnoea and worsening fatigue; vital signs showed elevated heart rate (105 bpm) but normal blood pressure (120/70 mm Hg).
+- Investigations revealed slightly elevated Troponin-I (20 pg/mL) and significantly elevated BNP (>5000 pg/mL). ECG showed sinus tachycardia with T-wave abnormalities. Echocardiography indicated severe biventricular dysfunction (LVEF estimated at 10%).
+
+**Treatment:**
+- Immediate discontinuation of pazopanib.
+- Initiated treatment with aspirin and a low-dose ACE inhibitor.
+
+**Outcome:**
+Despite initial stabilization, the patient's condition deteriorated, leading to signs of circulatory insufficiency and ischaemic hepatitis. The patient ultimately succumbed to her condition despite inotropic support in the cardiac intensive care unit.
+
+**Follow-Up:**
+The patient did not survive; further follow-up is not applicable.
+
+**Prepared by:** [Your Name]  
+**Date:** [Preparation Date]

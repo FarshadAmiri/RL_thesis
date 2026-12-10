@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 52 years
+- Gender: Male
+- Ethnicity: Japanese
+- Height: 172 cm
+- Weight: 51.4 kg
+- Body Mass Index: 17.5 kg/m²
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Reason for Admission: Disturbance of consciousness due to alcohol abuse and malnutrition.
+
+**Clinical Findings:**
+- Vital Signs on Admission:
+  - Blood Pressure: 117/81 mmHg
+  - Pulse Rate: 100 beats/min (regular)
+  - Respiratory Rate: 30 breaths/min
+  - Body Temperature: 37.7°C
+- Glasgow Coma Scale: 14 (E4V4M6)
+- Physical Examination: No signs of heart failure or focal neurological deficits; muscular grasping pain noted.
+
+**Laboratory Results:**
+- Blood Glucose: 168 mg/dL
+- Aspartate Transaminase: 247 U/L
+- Alanine Transaminase: 134 U/L
+- Electrolytes:
+  - Potassium: 1.1 mmol/L (low)
+  - Phosphate: 2.0 mg/dL (low)
+  - Magnesium: 1.4 mg/dL (low)
+  - Albumin-corrected Calcium: 8.63 mg/dL (low)
+- Creatine Kinase: 11,064 U/L (elevated)
+- Metabolic Alkalosis: pH 7.62, pCO2 46.5 mmHg, HCO3- 47.7 mmol/L
+- Chest X-ray: 47% cardio-thoracic ratio, no pulmonary congestion.
+- ECG: Sinus rhythm at 100 beats/min, prolonged corrected QT interval (654 ms).
+
+**Treatment Provided:**
+- Intravenous correction of electrolytes, minerals, and vitamins.
+- Initiated enteral alimentation at 300 kcal/day to prevent refeeding syndrome.
+
+**Progress:**
+- Day 4: Patient experienced shortness of breath after excessive water intake; chest X-ray showed bilateral pulmonary congestion. ECG revealed prolonged corrected QT interval (626 ms) and T-wave inversion. Blood tests indicated re-elevation of creatine kinase (14,123 U/L) and increased MB isoform (60 IU/L). Brain natriuretic peptide increased to 361 pg/mL. Magnesium and potassium levels were corrected.
+- Transthoracic echocardiogram showed severe hypokinesis (ejection fraction 35%). Administered 10 mg of furosemide with symptom relief. Patient declined coronary angiography.
+- Day 7: Thallium-201 myocardial scintigraphy indicated preserved perfusion; 123I-metaiodobenzylguanidine scintigraphy showed a 34% increased washout rate.
+- Day 8: Follow-up chest X-ray showed improved pulmonary congestion.
+- Day 12: Notable improvement in T-wave inversion on ECG; echocardiogram revealed significant improvement in LV systolic function (ejection fraction 55%).
+
+**Discharge Plan:**
+- Transferred to rehabilitation hospital on day 15 post-admission for continued recovery and rehabilitation.
+
+**Follow-Up:**
+- Recommended follow-up with cardiology and rehabilitation services.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

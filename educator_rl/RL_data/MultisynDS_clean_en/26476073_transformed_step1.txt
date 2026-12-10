@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Refractory cytopenia with multilineage dysplasia, acute cardiac failure, pericarditis with cardiac tamponade, acute cutaneous GVHD, acute GVHD of the upper gastrointestinal tract.
+
+**Clinical History:**
+The patient was admitted with pancy-topenia following adjuvant chemotherapy with titanium silicate-1 after surgical resection of colon cancer. Bone marrow aspiration revealed 2.2% blast cells and multilineage dysplasia. Karyotyping showed a del (13)(q?) in 3 of 20 mitoses. Due to the need for regular blood transfusions and frequent febrile neutropenia episodes, a cord blood transplant was planned.
+
+**Pre-Transplant Evaluation:**
+- Physical examination: Normal
+- Laboratory results:
+  - WBC: 1.3 × 10^9/L
+  - Hemoglobin: 8.3 g/dL
+  - Platelets: 64 × 10^9/L
+  - Serum Ferritin: 1861 ng/mL
+  - NT-proBNP: 30 pg/mL
+- Transthoracic echocardiography: LVEF 66%, no valve or motion abnormalities, no pericardial effusion.
+- Body weight: 55 kg
+
+**Transplant Details:**
+- Date of transplant: February 28, 2011
+- Conditioning regimen: 
+  - 12 Gy TBI (days -8 to -6)
+  - Cytosine arabinoside (3 g/m² every 12 hours on days -5 and -4)
+  - Cyclophosphamide (60 mg/kg/day on days -3 and -2)
+- GVHD prophylaxis: Tacrolimus and methotrexate
+- Donor source: Unrelated cord blood (4 of 6 HLA matches)
+
+**Post-Transplant Course:**
+- Day 9: Weight gain and leg edema; weight increased to 61 kg, dyspnea developed.
+- Day 11: Peripheral capillary oxygen saturation decreased to 88%. Chest radiographs showed left pleural effusion, congestion, and cardiomegaly. Diagnosed with acute cardiac failure; treated with carperitide, furosemide, and dopamine.
+- Day 23: Developed acute cutaneous GVHD (stage 1, grade 1); resolved with topical corticosteroids.
+- Day 28: Complained of dyspnea; laboratory studies indicated worsening cardiac function. Diagnosed with pericarditis and cardiac tamponade; pericardiocentesis performed on day 29, draining bloody exudative fluid.
+- Laboratory analysis of pericardial fluid showed no malignant cells; human herpesvirus-6 variant B DNA identified.
+- Day 31: Drainage tube removed; body weight decreased to 56 kg.
+- Day 56: Heart failure treatment discontinued.
+- Day 30: Neutrophil engraftment confirmed.
+- Day 72: Acute GVHD of the upper gastrointestinal tract developed; resolved with systemic corticosteroids.
+
+**Discharge Condition:**
+The patient was stable at the time of discharge, with no remarkable symptoms. Follow-up care and monitoring for potential complications were discussed.
+
+**Follow-Up:**
+- Schedule follow-up appointments for ongoing monitoring of blood counts and potential GVHD.
+- Educate the patient on signs and symptoms of complications to report immediately.
+
+**Body Weight at Discharge:** 56 kg  
+**Final Remarks:** The patient is advised to maintain regular follow-up and report any concerning symptoms promptly.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

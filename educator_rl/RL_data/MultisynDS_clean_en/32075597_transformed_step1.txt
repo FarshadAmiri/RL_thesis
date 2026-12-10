@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient's Name]
+- **Age:** 2.5 years
+- **Gender:** Male
+- **Parents:** Healthy non-consanguineous Brazilian couple
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Reason for Admission:** Cardiac decompensation and respiratory distress
+
+**Clinical History:**
+The patient was noted to have fetal ascites and bilateral hydrocele during second trimester ultrasonography. Prenatal screening for infectious diseases was negative, and there was no drug abuse reported during pregnancy. The child was born at term via cesarean section, with a birth weight of 3400 g, length of 48 cm, and occipitofrontal circumference of 35.5 cm. Initial clinical examination revealed hydrocele, diastasis recti, and unilateral clubfoot, with no signs of hepatomegaly or splenomegaly. An echocardiogram at 4 days of life showed a patent foramen ovale.
+
+At 6 months, the mother reported a progressive mass in the lower back, which was investigated due to respiratory symptoms. The patient had frequent upper respiratory tract infections, requiring hospitalization for wheezing. Physical examination revealed a gibbus deformity, raising suspicion for mucopolysaccharidosis (MPS). Biochemical testing confirmed MPS type VI, with arylsulfatase B deficiency.
+
+**Hospital Course:**
+At 7 months, the patient presented with respiratory distress. Chest X-ray indicated possible lung congestion, and echocardiogram revealed tricuspid regurgitation and mitral valve prolapse with moderate to severe regurgitation. Treatment included furosemide, captopril, and spironolactone. 
+
+At 9 months, the patient was hospitalized for cardiac decompensation. Echocardiogram showed worsening mitral regurgitation, and the patient was transferred to the ICU, where dobutamine and dopamine were initiated. Following stabilization, carvedilol was introduced. 
+
+By 10 months, the patient developed congestive heart failure, necessitating the resumption of dobutamine. After stabilization, the patient was discharged on multiple medications, including furosemide, captopril, spironolactone, carvedilol, digoxin, aspirin, and domperidone.
+
+**Readmission:**
+A few days post-discharge, the patient was readmitted due to hyporexia, irritability, and vomiting. Physical examination revealed tachycardia, hypoxemia, respiratory distress, and hepatomegaly. The patient was placed on BiPAP in the ICU due to worsening cardiac function. A multidisciplinary team decided on cardiac surgery, which was performed at 11 months of age, involving valvuloplasty with mitral valve ring reduction.
+
+**Postoperative Course:**
+One month post-surgery, the patient began enzyme replacement therapy (ERT) with galsulfase weekly. The latest echocardiography indicated discrete mitral insufficiency, and urinary glycosaminoglycan levels were within normal range. Growth parameters have improved since surgery.
+
+**Current Status:**
+The patient is currently 2.5 years old, exhibiting mild motor delay (sat alone at 18 months and walked at 23 months).
+
+**Medications at Discharge:**
+- Furosemide
+- Captopril
+- Spironolactone
+- Carvedilol
+- Digoxin
+- Aspirin
+- Domperidone
+
+**Follow-Up:**
+The patient requires regular follow-up with cardiology and genetics for ongoing management of MPS type VI and cardiac health.
+
+**Prepared by:**
+[Physician's Name]
+[Title]
+[Date]

@@ -1,0 +1,92 @@
+{
+  "document_id": "32986689",
+  "source_text_file": "32986689_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0007193",
+      "C0239202",
+      "C0013404",
+      "C0018801",
+      "C4086268",
+      "C0747635",
+      "C0023211"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "cardiomegaly": "an enlarged heart",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "beta-blocker": "a medication that slows the heart rate and lowers the heart's workload"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Diuretics",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "Diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Dyspnea, progressive",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

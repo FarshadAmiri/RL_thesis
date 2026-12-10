@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 58 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Admission Diagnosis:**
+- Acute heart failure with mitral valve prosthesis dysfunction.
+
+**Surgical History:**
+- Mitral valve replacement for rheumatic heart disease.
+- Mitral restenosis following open mitral commissurotomy (9 years ago).
+
+**Hospital Course:**
+The patient was admitted to the intensive care unit due to acute heart failure and dysfunction of the mitral valve prosthesis. On the following day, she underwent reoperation involving the placement of an ON-X-27/29 mechanical valve and De Vega 2 tricuspid annuloplasty. Postoperatively, the patient experienced critical conditions characterized by severe cardiovascular insufficiency, multiple organ failure, and sepsis.
+
+On the fourth postoperative day, the patient exhibited abdominal distension with stool and gas retention. The abdomen remained soft with no signs of peritoneal irritation, and there was no reaction to palpation. Percussion indicated tympanitis above the large intestine, and auscultation revealed weak peristalsis. Intra-abdominal pressure was measured at 20 cmH2O. Imaging studies, including X-ray and ultrasound, demonstrated pronounced pneumatosis without Kloiber's cups.
+
+A multislice spiral computed tomography scan with contrast confirmed a significant dilation of the large intestine, particularly the cecum, which measured 8 cm in diameter. The wall thickness of the large intestine was noted to be 2 mm, with moderate contrast accumulation in the arterial phase, and no intralumenal masses were present. Perifocal adipose tissue appeared edematous.
+
+A diagnosis of acute colonic pseudo-obstruction (Ogilvie syndrome) was established. The patient underwent nasogastric intubation and a flatus tube was inserted rectally. Prokinetic therapy was initiated with 2 mg of proserine (0.05% solution) and 250 mg of erythromycin diluted in 250 mL of saline, administered intravenously every 8 hours. These interventions led to improvement in abdominal symptoms within 3 days.
+
+By the ninth postoperative day, the patient's abdominal complaints had resolved, and she was stable for discharge.
+
+**Diagnosis at Discharge:**
+- Acute colonic pseudo-obstruction (Ogilvie syndrome) resolved.
+
+**Recommendations:**
+- Continue monitoring for any recurrence of symptoms.
+- Follow-up with primary care physician or gastroenterologist as needed.
+- Maintain a balanced diet and hydration.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

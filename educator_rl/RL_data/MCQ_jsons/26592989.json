@@ -1,0 +1,97 @@
+{
+  "document_id": "26592989",
+  "source_text_file": "26592989_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "aspirin"
+    ],
+    "prescribed_cuis": [
+      "C0004057"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0010200",
+      "C0032617",
+      "C0085602",
+      "C0011849",
+      "C0242966",
+      "C0026766",
+      "C0262567",
+      "C0264714",
+      "C3495814",
+      "C5394395",
+      "C1397869",
+      "C0035410"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take aspirin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "diabetes mellitus": "high blood sugar (diabetes)",
+    "hypertension": "high blood pressure",
+    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "aspirin"
+      ],
+      "correct_index": 3,
+      "explanation": "aspirin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

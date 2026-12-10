@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: GSA
+- Age: 55 years
+- Gender: Male
+- Ethnicity: White
+- Occupation: Forklift Operator
+- Origin: São Paulo, Brazil
+
+**Admission Details:**
+- Date of Admission: [Insert Date]
+- Date of Discharge: [Insert Date]
+- Reason for Admission: Dyspnea on exertion, asthenia, inappetence, weight loss, and night sweats.
+
+**Medical History:**
+- Known Conditions: Hypothyroidism (on levothyroxine sodium) and dyslipidemia (on simvastatin).
+- No history of fever reported.
+
+**Physical Examination:**
+- Vital Signs: Afebrile, eupneic.
+- Cardiovascular: Irregular rhythm, no murmurs, normal heart sounds.
+- Jugular Stasis: Mild.
+- Abdominal Exam: Discrete hepatomegaly noted.
+
+**Diagnostic Tests:**
+- Biochemical Tests: Normal.
+- HIV Serology: Negative.
+- Sputum Analysis: Negative for alcohol-acid-resistant bacilli.
+- Electrocardiogram: Atrial fibrillation noted.
+- Chest Radiographs: Extensive pericardial calcification involving right ventricular and right atrial chambers.
+- Color Doppler Echocardiogram: Echogenic image prior to right atrium and ventricle, asynchronous movement of the right ventricle, impaired left ventricular systolic function.
+- Magnetic Resonance Imaging: Pericardial thickening with calcifications, largest thickness of 3 cm in anterior and lower anterior walls.
+
+**Surgical Intervention:**
+- Procedure: Pericardiectomy via median sternotomy.
+- Findings: Distended pericardium with a large volume of necrotic material (caseous necrosis) and significant calcium deposits compressing the right ventricle.
+- Extracorporeal Circulation: Established for hemodynamic stability during surgery.
+- Surgical Outcome: Complete removal of thickened pericardium, calcium, and caseous necrosis. 
+
+**Postoperative Care:**
+- ICU Stay: 5 days for stabilization and weaning off vasoactive drugs.
+- Pathological Findings: Chronic non-specific pericarditis with hyalinized fibrosis, vascular neoformation, and extensive dystrophic calcification. Culture negative for alcohol-acid-resistant bacilli.
+
+**Discharge Condition:**
+- The patient showed significant improvement with biventricular normofunction on Doppler echocardiogram prior to discharge.
+- Due to the clinical picture suggestive of tuberculosis, antituberculosis therapy was initiated (Rifampicin, Isoniazid, Pirazinamide in the first phase; Rifampicin, Isoniazid in the second phase).
+
+**Follow-Up:**
+- The patient is advised to follow up with their primary care physician for ongoing management and monitoring.
+
+**Discharge Instructions:**
+- Resume daily activities as tolerated.
+- Adhere to prescribed medications and follow-up appointments.
+
+**Physician's Signature:**
+[Insert Physician's Name and Title]  
+[Insert Date]

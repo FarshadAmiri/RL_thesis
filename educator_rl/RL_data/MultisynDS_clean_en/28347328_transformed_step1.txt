@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 61 years
+- Gender: Male
+- Ethnicity: Chinese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Recurrent chest discomfort on exertion for 3 months and one episode of presyncope on exertion.
+
+**Medical History:**
+- 11 months prior to admission, the patient underwent aortic valve replacement due to congenital bicuspid aortic valve, with a 21-mm Hancock II porcine bioprosthesis implanted. Postoperative transthoracic echocardiography (TTE) indicated normal bioprosthesis function, and the patient had an uneventful recovery, being discharged on the 10th postoperative day on anticoagulation therapy with warfarin (target INR: 1.8-2.5) for 6 months.
+
+**Clinical Findings:**
+- Upon admission, physical examination revealed:
+  - Tachycardia
+  - III grade systolic murmur in the aortic valve area
+  - Diffuse moist rales in both lungs
+
+**Diagnostic Workup:**
+- Transesophageal echocardiography (TEE) indicated:
+  - Severe aortic bioprosthesis stenosis (mean transvalvular gradient: 58 mmHg, peak velocity: 4.95 m/sec, aortic valve area: 0.6 cm²)
+  - Deterioration of left ventricular function (ejection fraction: 45%)
+- Coagulation function tests showed INR within target range. Other laboratory tests were unremarkable.
+
+**Clinical Course:**
+- Due to significant hemodynamic instability and poor recognition of bioprosthetic valve thrombosis (BPVT), an emergent salvage procedure was deemed necessary.
+- Intraoperative findings included thrombosis of all three cusps on the aortic side, leading to restricted leaflet motion and stenosis. A decision was made to perform thrombectomy rather than redo valve replacement to minimize ischemic myocardial damage and improve short-term prognosis.
+
+**Surgical Procedure:**
+- Regular cardiopulmonary bypass (CPB) was established after re-sternotomy. 
+- Thrombectomy was successfully performed with an aortic cross-clamp time of 25 minutes and CPB time of 41 minutes. The weaning from CPB was uneventful.
+
+**Postoperative Course:**
+- Microbiological investigations were negative. Histopathological analysis confirmed the presence of thrombus composed mainly of platelets, erythrocytes, and fibrin.
+
+**Discharge Medications:**
+- Warfarin with a target INR of 2–2.5 for 6 months.
+
+**Follow-Up:**
+- The patient will continue to be followed up for over 3 years without any increase in transvalvular gradient.
+
+**Recommendations:**
+- Regular follow-up appointments to monitor INR levels and cardiac function.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: Josephine
+- Age: 70 years
+- Gender: Female
+- Height: 5 feet 4 inches
+- Weight: 165 pounds (increased by 6 pounds since last measurement)
+
+**Medical History:**
+- Former heavy smoker
+- Hypertension
+- Chronic heart failure (admitted for acute heart failure (AHF) 1 year ago)
+- Chronic obstructive pulmonary disease (COPD)
+- Pneumonia (admitted 4 months ago)
+
+**Presenting Complaint:**
+Josephine presented to the emergency department with progressively worsening breathlessness over the past 7 days, now present at rest, along with orthopnea, a mildly productive cough, and wheezing for the last 2 days.
+
+**Vital Signs on Examination:**
+- Blood Pressure: 160/100 mm Hg
+- Heart Rate: 95 beats/min (regular)
+- Temperature: 38.0°C
+
+**Physical Examination Findings:**
+- Wet rales and wheezes (more prominent on the left side)
+- Jugular venous distension: 10 cm
+- Audible fourth heart sound
+- Mild pitting edema in both legs
+
+**Investigations:**
+- Chest Radiograph: Pulmonary venous congestion, no infiltrates
+- 12-lead Electrocardiogram: Left ventricular hypertrophy, normal sinus rhythm, no ischemia or infarction
+- Laboratory Results:
+  - High-sensitivity cardiac troponin I: 100 ng/L (upper reference limit 24–30 ng/L)
+  - Blood urea nitrogen: 47 mg/dL
+  - Serum creatinine: 1.1 mg/dL
+  - Estimated glomerular filtration rate: 52 mL/min/1.73 m²
+  - White blood cell count: 12,500 cells/mm³
+  - Mildly increased liver enzymes
+
+**Current Medications:**
+- Enalapril 10 mg twice daily
+- Bisoprolol 10 mg once daily
+- Triamterene 100 mg twice daily
+
+**Assessment:**
+Josephine's symptoms and examination findings are consistent with acute heart failure. Differential diagnoses considered included pneumonia, exacerbation of COPD, pulmonary embolism, acute coronary syndrome, and asthma. 
+
+**Plan:**
+- Continue current medications for heart failure and hypertension.
+- Monitor vital signs and symptoms closely.
+- Consider further evaluation with echocardiogram if symptoms persist or worsen.
+- Educate the patient on recognizing signs of worsening heart failure and when to seek medical attention.
+
+**Follow-Up:**
+Josephine is advised to follow up with her primary care physician within one week or sooner if her symptoms do not improve.
+
+**Discharge Condition:**
+Stable, with instructions provided for home care and follow-up.

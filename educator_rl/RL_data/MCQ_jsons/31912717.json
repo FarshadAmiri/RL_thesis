@@ -1,0 +1,105 @@
+{
+  "document_id": "31912717",
+  "source_text_file": "31912717_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous loop diuretics",
+      "thiazide diuretic"
+    ],
+    "prescribed_cuis": [
+      "C0354100",
+      "C0012802"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C3805211",
+      "C0235527",
+      "C5848920",
+      "C0003962",
+      "C0032227",
+      "C0151603",
+      "C0476273",
+      "C0020542",
+      "C0018801",
+      "C0012634",
+      "C0232804",
+      "C2939070",
+      "C0741241",
+      "C5441965",
+      "C0519092",
+      "C3714514",
+      "C0006826",
+      "C3696954"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous loop diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take thiazide diuretic exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "ascites": "fluid accumulation in the abdomen",
+    "pleural effusion": "fluid collection around the lungs",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "hypertension": "high blood pressure",
+    "diuretic": "a water pill that helps the body remove excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "intravenous loop diuretics",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "intravenous loop diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They are optional once you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

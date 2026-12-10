@@ -1,0 +1,98 @@
+{
+  "document_id": "29695277",
+  "source_text_file": "29695277_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous diuretics",
+      "gentamicin",
+      "ceftriaxone"
+    ],
+    "prescribed_cuis": [
+      "C0012798",
+      "C3854019",
+      "C0007561"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0239574",
+      "C0003123",
+      "C0015672",
+      "C0028081",
+      "C3531901",
+      "C5395209",
+      "C0549433",
+      "C1285498",
+      "C5395247"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take gentamicin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "shortness of breath": "difficulty breathing",
+    "hypertension": "high blood pressure",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "echocardiogram": "an ultrasound scan of the heart",
+    "diuretic": "a water pill that helps the body remove excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "intravenous diuretics"
+      ],
+      "correct_index": 3,
+      "explanation": "intravenous diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

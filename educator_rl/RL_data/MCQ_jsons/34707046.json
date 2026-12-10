@@ -1,0 +1,112 @@
+{
+  "document_id": "34707046",
+  "source_text_file": "34707046_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "vasodilators",
+      "vitamin K antagonist",
+      "calcium-channel blocker",
+      "beta blocker",
+      "diuretics",
+      "angiotensin II receptor blocker"
+    ],
+    "prescribed_cuis": [
+      "C0042402",
+      "C3653316",
+      "C0006684",
+      "C0001645",
+      "C0012798",
+      "C3536793"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0581377",
+      "C1834155",
+      "C0020538",
+      "C2037144",
+      "C0036974",
+      "C0036982",
+      "C1456822",
+      "C3496579",
+      "C0018801",
+      "C0027051",
+      "C0587044",
+      "C1393529",
+      "C0149721",
+      "C0002940",
+      "C0333205",
+      "C3163633",
+      "C0812372"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take vasodilators exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take vitamin K antagonist exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "aneurysm": "a bulging, weakened area of a blood vessel wall",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "vasodilators",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "vasodilators was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

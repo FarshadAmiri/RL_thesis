@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 64 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted with complaints of dyspnea.
+
+**History of Present Illness:**
+The patient has a 4-year history of dyspnea, having sought treatment at various medical centers without satisfactory improvement. 
+
+**Past Medical History:**
+- Right nephrectomy due to renal calculi 33 years ago.
+
+**Clinical Findings on Admission:**
+- **Vital Signs:** Tachypnea, normal blood pressure, no fever.
+- **Oxygen Saturation:** Low initially, improved to 95% with supplemental oxygen.
+- **Cardiac Examination:** Sinus rhythm at 90 bpm, no pathological signs.
+- **Neck Examination:** Jugular distention observed.
+- **Pulmonary Examination:** Fine rales noted in the basal lung areas.
+- **Abdominal Examination:** Ascites and hepatomegaly (lower border 2 cm below the costal margin). A high-pitched continuous murmur was detected in the right periumbilical region, unchanged with position.
+- **Lower Extremities:** Edema present.
+
+**Investigations:**
+- **Chest X-ray:** Blunted costophrenic angles; no signs of infective or tumoral infiltration.
+- **Echocardiography:** Normal findings.
+- **Abdominal Doppler Ultrasonography:** Identified communication between the right renal artery and the inferior vena cava (IVC).
+- **Computed Tomography:** Revealed a dilated right renal artery (11 mm) with a fistula draining into the IVC.
+
+**Treatment and Management:**
+After stabilization of heart failure symptoms with diuretics, peripheral angiography confirmed the presence of a renal arteriovenous fistula (AVF). Following consultation with the vascular surgery department, a decision was made to proceed with percutaneous closure using an Amplatzer vascular plug (AVP) II. The AVP II (12×9 mm) was successfully delivered via the transfemoral approach and implanted in the proximal region of the right renal artery. Selective right renal artery angiography post-procedure confirmed occlusion of flow through the renal artery and IVC.
+
+**Outcome:**
+The patient experienced a dramatic resolution of heart failure signs and symptoms. 
+
+**Discharge Condition:**
+The patient was discharged in good health.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and the vascular surgery department for ongoing management.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

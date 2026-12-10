@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 18 years
+- Gender: Female
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Reason: Sudden disturbance of consciousness lasting over 8 hours.
+
+**Medical History:**
+The patient has a history of contractures affecting the elbows, knees, and heels, accompanied by muscle wasting. She was diagnosed with Emery-Dreifuss muscular dystrophy (EDMD) at age 9, confirmed by genetic screening that identified mutations in the LMNA gene (c.810 + 1G > T). The patient has a history of atrial fibrillation (AF) and has undergone multiple catheter ablations without anticoagulant therapy.
+
+**Clinical Findings on Admission:**
+- Neurological Examination: Consciousness disturbance (Japan Coma Scale score of 20), disorientation, right conjugate deviation, slight dysarthria, and right hemiplegia. NIHSS score: 19.
+- Vital Signs: Blood pressure 110/70 mm Hg, irregular heart rate of 70 beats/min.
+- Laboratory Results: Normal blood glucose, HbA1c, and LDL-cholesterol levels; elevated B-type natriuretic peptide (465.6 pg/mL).
+- Cardiac Evaluation: Electromyography indicated atrial fibrillation with premature ventricular contractions; cardiac ultrasound showed mild atrial and severe ventricular dilatation with a low ejection fraction (34%).
+- Imaging: MRI revealed cerebral infarction in the left insular cortex and putamen, with occlusion of the left internal carotid artery, suspected as an embolic infarction.
+
+**Treatment Provided:**
+Due to the timing of the patient's presentation, recombinant tissue plasminogen activator therapy was not administered. Instead, endovascular therapy was performed, resulting in complete recanalization of the left internal carotid artery. Following this intervention, the patient's neurological symptoms, including consciousness disturbance, improved significantly.
+
+**Post-Treatment Plan:**
+The etiology of the stroke was determined to be a cardiac embolism secondary to atrial fibrillation. Direct oral anticoagulation therapy was initiated the day after the procedure. The patient's NIHSS score improved to 2 by day 14 post-admission.
+
+**Disposition:**
+The patient was transferred to a rehabilitation hospital for further recovery and rehabilitation.
+
+**Follow-Up:**
+Continued monitoring and rehabilitation are recommended, along with regular follow-up appointments to manage her cardiac condition and monitor for any potential complications.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

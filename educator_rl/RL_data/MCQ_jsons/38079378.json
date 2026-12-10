@@ -1,0 +1,101 @@
+{
+  "document_id": "38079378",
+  "source_text_file": "38079378_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous ceftriaxone",
+      "doxycycline",
+      "rifampin",
+      "antibiotics",
+      "Doxycycline",
+      "Rifampin"
+    ],
+    "prescribed_cuis": [
+      "C0007561",
+      "C0013090",
+      "C0035608",
+      "C0003232"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0741197",
+      "C0009676",
+      "C1510412",
+      "C0020542",
+      "C0039240",
+      "C0004239",
+      "C4524105",
+      "C0745681"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous ceftriaxone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take doxycycline exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "hypertension": "high blood pressure",
+    "tachycardia": "a heart rate that is faster than normal"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "intravenous ceftriaxone"
+      ],
+      "correct_index": 3,
+      "explanation": "intravenous ceftriaxone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels"
+      ],
+      "correct_index": 3,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

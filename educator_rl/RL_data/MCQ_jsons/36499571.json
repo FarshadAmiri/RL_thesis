@@ -1,0 +1,104 @@
+{
+  "document_id": "36499571",
+  "source_text_file": "36499571_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "carbimazole",
+      "Carbimazole",
+      "Propranolol",
+      "genetic counseling"
+    ],
+    "prescribed_cuis": [
+      "C0006983",
+      "C0033497",
+      "C0017382"
+    ],
+    "contraindicated_cuis": [
+      "C2827447"
+    ],
+    "diagnoses_cuis": [
+      "C0746810",
+      "C0018021",
+      "C0348024",
+      "C0232197",
+      "C0018800",
+      "C0034063",
+      "C0581377",
+      "C1457887",
+      "C0004238",
+      "C0018801",
+      "C0205360",
+      "C0020564"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take carbimazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Carbimazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary edema": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "carbimazole",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "carbimazole was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

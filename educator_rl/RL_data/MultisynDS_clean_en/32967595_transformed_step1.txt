@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 38 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with exertional dyspnea.
+
+**Clinical Findings:**
+- Diagnosis: Dilated cardiomyopathy
+- Transthoracic Echocardiography Results:
+  - Ejection Fraction: 28%
+  - Systolic Pulmonary Artery Pressure: 35 mm Hg
+  - Left Ventricular End-Diastolic Diameter: 6.8 cm
+  - Severe Tricuspid Insufficiency
+  - Tricuspid Annular Plane Systolic Excursion: 1.4 cm
+- Pulmonary Vascular Resistance: 2 Wood units (documented via right heart catheterization)
+
+**Interventions:**
+- Cardiac resynchronization therapy defibrillator was implanted.
+- Patient placed on the heart transplant elective list.
+
+**Hospital Course:**
+- Follow-up revealed clinical deterioration; the patient was hospitalized.
+- Initiated dobutamine infusion; classified as Interagency Registry for Mechanically Assisted Circulatory Support profile 3.
+- HeartWare HVAD durable ventricular assist device implanted, along with tricuspid valve ring annuloplasty via median sternotomy.
+- Extubated on postoperative day 1.
+
+**Complications:**
+- Developed Klebsiella pneumoniae infection and pneumonia, leading to right ventricular failure (RVF).
+- Intubated and treated for RVF with inhaled nitric oxide, sildenafil, milrinone, and dobutamine.
+- Extubated after clinical improvement.
+- Experienced severe RVF and hypoxia on postoperative day 73, requiring intubation and ECMO support.
+- Percutaneous femoral VA-ECMO was inserted; patient listed as high urgent.
+- ECMO circuit changed after 35 days due to ineffective oxygenation and hemolysis.
+- Multiple interventions for bleeding and graft placement were performed, including:
+  - Right femoral artery repair with interposition graft.
+  - Left femoral embolectomy due to impalpable left distal pulse.
+- After 139 days of ECMO support, successfully bridged to heart transplant.
+
+**Postoperative Course:**
+- Uneventful intraoperative and postoperative course.
+- Extubated on postoperative day 2.
+- Two endomyocardial biopsies showed no evidence of rejection (grade 0).
+
+**Current Medications:**
+- Triple immunosuppressive therapy: corticosteroids, mycophenolate mofetil, and cyclosporine.
+
+**Discharge Condition:**
+- Patient is ambulatory with excellent cognitive and physical status.
+
+**Follow-Up:**
+- Routine follow-up appointments to monitor heart function and medication adherence.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

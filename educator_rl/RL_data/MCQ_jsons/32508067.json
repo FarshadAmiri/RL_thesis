@@ -1,0 +1,108 @@
+{
+  "document_id": "32508067",
+  "source_text_file": "32508067_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Oral propranolol",
+      "Prednisolone",
+      "Levothyroxine",
+      "Diuretics",
+      "Propranolol",
+      "Oral prednisolone",
+      "propranolol"
+    ],
+    "prescribed_cuis": [
+      "C0360151",
+      "C0032950",
+      "C0040165",
+      "C0012798",
+      "C0033497",
+      "C0358513"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C3714614",
+      "C0086582",
+      "C0020676",
+      "C5830458",
+      "C0238246",
+      "C2242456",
+      "C0020433",
+      "C0268047",
+      "C0002871",
+      "C0013604",
+      "C0221045",
+      "C0018916"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Oral propranolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Prednisolone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "hepatomegaly": "an enlarged liver",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "cardiomegaly": "an enlarged heart",
+    "edema": "swelling caused by excess fluid",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "hypothyroidism": "an underactive thyroid gland"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Oral propranolol",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "Oral propranolol was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 0,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Date of Birth:** [DOB]
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**History of Presenting Complaint:**
+The patient was readmitted two weeks after the previous discharge with a fever of 39.1°C, intermittent inability to weight bear on the right leg, and increased work of breathing.
+
+**Examination Findings:**
+- **Vital Signs:** Haemodynamically stable.
+- **Respiratory Examination:** Clear chest sounds, respiratory rate of 50 breaths per minute, SpO2 of 98% on room air.
+- **Cardiovascular Examination:** New pansystolic murmur noted, capillary refill time <2 seconds both centrally and peripherally.
+- **Skin Examination:** Erythematous maculopapular rash on the back, trunk, and anterior thighs bilaterally, with no facial involvement. Documented images of rash evolution were provided by the parent.
+- **Oropharyngeal Examination:** Congested tonsils without exudate.
+- **Musculoskeletal Examination:** Multiple subcutaneous nodules bilaterally on the knuckles.
+
+**Investigations:**
+- **Echocardiogram:** Moderate mitral regurgitation, trivial aortic regurgitation, mild tricuspid regurgitation, no vegetations observed.
+- **Additional Tests:** Elevated ASO titre from the previous admission; rapid antigen testing indicated high specificity but low sensitivity.
+
+**Working Diagnosis and Management:**
+The working diagnosis was acute rheumatic fever (ARF). The case was discussed with a paediatric cardiologist and an infectious disease specialist at a regional tertiary centre, leading to the patient's transfer for ongoing management. The presence of fever and a new murmur raised suspicion for infective endocarditis, but echocardiogram findings showed no vegetations. The diagnosis of ARF with rheumatic carditis was confirmed based on clinical symptoms and investigation results.
+
+**Treatment:**
+Upon transfer to the local tertiary cardiology centre, the patient was started on:
+- Intravenous penicillin
+- Prednisolone to reduce inflammation
+- Aspirin due to hypercoagulable state associated with ARF
+
+The patient's condition deteriorated the following day, with repeat echocardiogram revealing worsening mitral and tricuspid regurgitation and acute left ventricular failure with bilateral pleural effusions. Treatment was escalated to include diuretics, non-invasive ventilation, and milrinone. Captopril was introduced, leading to gradual improvement in left ventricular function. By day 5, milrinone was discontinued, and by day 8, non-invasive ventilation was also stopped. A discharge echocardiogram showed mild tricuspid and moderate mitral regurgitation. The patient was placed on long-term phenoxymethylpenicillin prophylaxis and a 4-week tapering course of prednisolone.
+
+**Outcome and Follow-Up:**
+- **Follow-Up Arrangements:** Regular follow-up with local paediatric cardiology and infectious diseases was arranged prior to discharge.
+- **Post-Discharge Outcome:** The patient re-presented 10 days later with increased lethargy and re-emergence of an erythema marginatum-type rash. She was diagnosed with suspected group A streptococcus infection and recrudescence of rheumatic fever. Echocardiogram findings remained unchanged. Treatment included a 10-day course of intravenous penicillin and a restarted prednisolone tapering plan over 13 weeks. At discharge, the patient was on diuretics, captopril, a tapering dose of oral prednisolone, aspirin, and 10 mg of oral omeprazole. She completed a 10-day course of penicillin and continues on benzathine penicillin prophylaxis (600,000 units intramuscularly every 3 weeks).
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

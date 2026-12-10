@@ -1,0 +1,99 @@
+{
+  "document_id": "31512669",
+  "source_text_file": "31512669_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "6 L/min oxygen"
+    ],
+    "prescribed_cuis": [
+      "C0030054"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0235710",
+      "C0476273",
+      "C3714660",
+      "C0027765",
+      "C0041657",
+      "C0042963",
+      "C0231613",
+      "C1271007",
+      "C0019010",
+      "C0149854",
+      "C0039082",
+      "C0232164",
+      "C1145670",
+      "C0393983",
+      "C0019080"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take 6 L/min oxygen exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "chest radiograph": "a chest x-ray picture",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "6 L/min oxygen",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "6 L/min oxygen was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New or worsening chest pain or pressure",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Ignore new or worsening symptoms",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

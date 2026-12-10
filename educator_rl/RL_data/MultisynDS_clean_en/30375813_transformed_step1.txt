@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 61 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Cardiac tamponade due to pericarditis
+
+**History of Present Illness:**
+The patient presented to the emergency department with severe dyspnea. He has a history of gastroesophageal reflux disease managed with proton pump inhibitors and a significant history of cigarette smoking. He reported recent fever and chest pain, with a prior diagnosis of bronchitis for which he was receiving antibiotic and anti-inflammatory therapy.
+
+**Vital Signs at Admission:**
+- Blood Pressure: 110/70 mmHg
+- Heart Rate: 110 beats/minute
+- Oxygen Saturation: 76% (FiO2 21%)
+- Respiratory Rate: 32 breaths/minute
+- Body Temperature: 35.7°C
+
+**Physical Examination:**
+- **Chest:** Wheezing noted.
+- **Cardiovascular:** Muffled heart sounds, normal peripheral pulses, no leg edema, jugular vein distension present.
+- **Abdomen:** Normal examination.
+
+**Laboratory and Imaging Studies:**
+- **Arterial Blood Gas Analysis:** Metabolic lactic acidosis with mild respiratory acidosis and severe hypoxemia.
+- **ECG:** Sinus tachycardia with mild electrical alternans.
+- **B-type Natriuretic Peptide:** 500 pg/mL.
+- **Ultrasound Examination:** Integrated lung-heart-inferior vena cava ultrasound revealed:
+  - Lung: Normal pleural sliding with multiple vertical comet-tail artifacts (B-lines) indicating diffuse bilateral interstitial syndrome suggestive of pulmonary edema.
+  - Heart: Severe pericardial effusion with tamponade, evidenced by right chamber and left atrium collapse, impaired left ventricular filling, and circumferential effusion greater than 2 cm in thickness.
+  - Inferior Vena Cava: Dilated and fixed at 2.5 cm with no respiratory variation.
+- **Chest X-ray:** No new information.
+
+**Treatment:**
+The patient received oxygen therapy via a 60% Venturi mask. An emergency pericardiocentesis was performed, followed by continuous positive airway pressure (CPAP) therapy set at 10 cmH2O for 6 hours, resulting in prompt symptom improvement. 
+
+**Hospital Course:**
+The patient was admitted to the sub-intensive care unit and remained stable. After 2 days, he was transferred to the cardiology ward for further management. 
+
+**Discharge Instructions:**
+The patient was discharged 7 days post-admission with instructions for follow-up care and monitoring for any recurrence of symptoms.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology clinic within one week of discharge.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

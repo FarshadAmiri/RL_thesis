@@ -1,0 +1,76 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 83 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Diagnosis:**
+- Heart Failure (HF) secondary to moderate mitral regurgitation (MR) with left atrial (LA) enlargement
+- Atrial fibrillation (AF)
+- Diabetes Mellitus (DM)
+- Chronic kidney disease
+- Hyperuricemia
+- Dyslipidemia
+- Peripheral artery disease
+
+**Clinical History:**
+The patient has a history of severe heart failure, having been hospitalized four times in the past five years due to HF exacerbations. He was discharged six months after his last hospitalization, with HF classified as New York Heart Association (NYHA) Class III. At discharge, the patient continued to require home oxygen therapy.
+
+**Medications at Discharge:**
+- Rabeprazole 10 mg
+- Warfarin 3 mg
+- Febuxostat 20 mg
+- Pitavastatin 2 mg
+- Bisoprolol 5 mg
+- Azosemide 15 mg
+- Perindopril 2 mg
+- Sitagliptin 50 mg
+- Beraprost 40 μg
+- Pimobendan 2.5 mg
+- Tolvaptan 15 mg/day
+
+**Laboratory Results at Discharge:**
+- Creatinine: 1.03 mg/dL
+- Estimated Glomerular Filtration Rate (eGFR): 53.0 mL/min/1.73m²
+- Fasting Plasma Glucose (FPG): 100 mg/dL
+- Hemoglobin A1C (HbA1C): 6.8%
+- Brain Natriuretic Peptide (BNP): 191.4 pg/mL
+
+**Imaging Studies:**
+- **Chest X-ray:** Significant increase in cardiothoracic ratio (CTR) at 69.2%.
+- **Electrocardiography:** Atrial fibrillation and complete right bundle branch block (QRS duration: 166 msec).
+- **Transthoracic Echocardiography:** Moderate MR, LA enlargement, left ventricular (LV) enlargement (LVDd/Ds: 72.6/51.4 mm), preserved ejection fraction (EF: 54.5%).
+
+**Follow-Up and Management:**
+Due to persistent Class III HF and hyperglycemia, ipragliflozin was initiated. One year post-initiation, improvements were noted:
+- BNP: 122.5 pg/mL
+- FPG: 110 mg/dL
+- HbA1C: 6.6%
+- Creatinine: 1.27 mg/dL
+- eGFR: 41.9 mL/min/1.73m²
+- CTR: 66.3%
+- LVDd/Ds: 69.2/48.2 mm
+- EF: 60.5%
+- Weight reduction from 79.0 kg to 76.2 kg
+- Improvement in symptoms from NYHA Class III to II
+- Blood pressure maintained (104/75 to 125/74 mmHg)
+
+**Cardiac Sympathetic Nerve Function:**
+Evaluated via 123I-MIBG scintigraphy, showing:
+- Pre-treatment: Early H/M: 1.44, Delayed H/M: 1.41, Washout Rate (WR): 43.3%
+- Post-treatment: Early H/M: 2.17, Delayed H/M: 1.92, WR: 35.6%
+
+**Conclusion:**
+The patient has shown significant clinical improvement and has not been re-hospitalized for heart failure in the two years following the initiation of ipragliflozin. Oral medications, aside from ipragliflozin, remain unchanged.
+
+**Follow-Up Recommendations:**
+- Continue current medication regimen
+- Regular follow-up appointments to monitor heart failure status and renal function
+- Lifestyle modifications to manage diabetes and cardiovascular health
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

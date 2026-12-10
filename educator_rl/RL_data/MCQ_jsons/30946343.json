@@ -1,0 +1,112 @@
+{
+  "document_id": "30946343",
+  "source_text_file": "30946343_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Bortezomib",
+      "dexamethasone",
+      "Cyclophosphamide"
+    ],
+    "prescribed_cuis": [
+      "C1176309",
+      "C0011777",
+      "C0010583"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0239202",
+      "C1956415",
+      "C0085619",
+      "C0015672",
+      "C5980104",
+      "C0032285",
+      "C0013687",
+      "C5190658",
+      "C0040147",
+      "C0039082",
+      "C0012634",
+      "C0019080",
+      "C0876973",
+      "C0018801",
+      "C0009566",
+      "C5401369",
+      "C0020564",
+      "C2919849",
+      "C0520863",
+      "C1136085",
+      "C0178650",
+      "C0002726",
+      "C0268381"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Bortezomib exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take dexamethasone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand that stopping smoking protects the heart and improves recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "orthopnea": "shortness of breath when lying flat",
+    "fatigue": "unusual tiredness or lack of energy",
+    "pneumonia": "a lung infection",
+    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+    "echocardiography": "an ultrasound scan of the heart (echo)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Bortezomib",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "Bortezomib was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Dyspnea, progressive",
+        "Mild dry skin",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

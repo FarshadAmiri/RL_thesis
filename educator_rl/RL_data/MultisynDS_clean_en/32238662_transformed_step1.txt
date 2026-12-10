@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 79 years
+- Gender: Female
+- Ethnicity: Japanese
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency room with presyncope and nausea.
+
+**History of Present Illness:**
+The patient experienced bradycardia associated with chronic atrial fibrillation (AF) during monitoring, leading to her admission for further evaluation and management.
+
+**Past Medical History:**
+- Paroxysmal AF treated with pulmonary vein isolation (PVI) in 2010, progressed to chronic AF.
+- Tricuspid valve replacement (TVR) in March 2016 for tricuspid valve insufficiency.
+- Endoscopic polypectomy for early gastric cancer in 2016.
+- Stent placement for lower extremity arteriosclerosis obliterans (ASO) in 2016.
+- Chronic heart failure, chronic obstructive pulmonary disease, hypertension, chronic renal failure, pulmonary hypertension, and diabetes.
+
+**Physical Examination:**
+- Temperature: 36.7 °C
+- Blood Pressure: 182/80 mmHg
+- Pulse: 45 bpm, irregular
+- No heart murmurs or abnormal respiratory sounds.
+
+**Laboratory Findings:**
+- Chronic anemia (Hb 9.4 g/dL)
+- Renal dysfunction (BUN 27.7 mg/dL, Cr 1.5 mg/dL)
+- Normal thyroid function (TSH 2.32 μIU/mL, FT3 2.51 pg/mL, FT4 1.38 ng/dL)
+- Normal cardiac enzymes (CK, CK-MB, troponin I)
+- Normal liver function tests
+- Elevated NT-proBNP (8,464 pg/mL)
+
+**Imaging Studies:**
+- **ECG:** Atrial fibrillation (HR: 20-50 bpm), complete right bundle branch block (QRS=144 ms), inverted T waves in leads II, III, aVF, and V1-4.
+- **Chest X-ray:** Cardiomegaly (cardiothoracic ratio: 61%) and pulmonary congestion.
+- **Echocardiography:** 
+  - LV ejection fraction (LVEF): 69%
+  - LV end-diastolic dimension (LVDd): 54 mm
+  - LV end-systolic dimension (LVDs): 33 mm
+  - IVSTd: 10 mm
+  - PWTd: 10 mm
+  - Trivial tricuspid regurgitation, mild to moderate pulmonary regurgitation, right atrial and ventricular enlargement, left atrial enlargement (LAD: 47 mm).
+
+**Hospital Course:**
+The patient's β-blocker (bisoprolol fumarate, 0.625 mg) was discontinued, and diuretic doses were adjusted. Due to persistent bradycardia and episodes of lightheadedness, a permanent VVI pacemaker was implanted. An LV lead for cardiac resynchronization therapy (CRT) was placed in the coronary sinus. 
+
+**Pacemaker Details:**
+- Model: Edora 8 SR-T (Biotronik, Berlin, Germany)
+- Settings: VVI-CLS, lower rate 60 ppm, sensor rate 120 ppm
+- R-wave sensing: 12.1 mV
+- Ventricular pacing threshold: 0.6 V at 0.4 ms
+- Lead impedance: 526 Ω
+
+Post-implantation, the patient's lightheadedness and signs of heart failure improved. The patient was monitored with ECG Holter, showing effective pacing and good CLS functionality.
+
+**Follow-Up:**
+The patient was discharged 10 days post-implantation with adjusted oral medications. A post-discharge chest X-ray showed no pulmonary congestion.
+
+**Recommendations:**
+- Follow-up with cardiology for pacemaker management.
+- Monitor for any recurrence of symptoms.
+- Continue current medication regimen as prescribed.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

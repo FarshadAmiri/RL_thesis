@@ -1,0 +1,102 @@
+{
+  "document_id": "29855329",
+  "source_text_file": "29855329_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Diuretics"
+    ],
+    "prescribed_cuis": [
+      "C0012798"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0024305",
+      "C0340293",
+      "C1532338",
+      "C0348873",
+      "C0344404",
+      "C3551535",
+      "C0040961",
+      "C0264716",
+      "C3532952",
+      "C0264787",
+      "C4720856",
+      "C5974192",
+      "C0013604",
+      "C4285909",
+      "C0012634",
+      "C0001511",
+      "C0020564",
+      "C0018802"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+    "edema": "swelling caused by excess fluid",
+    "ascites": "fluid accumulation in the abdomen",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "pleural effusion": "fluid collection around the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Diuretics",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "Diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

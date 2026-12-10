@@ -1,0 +1,34 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 48 years
+- Gender: Female
+- Ethnicity: Caucasian
+- Admission Date: June 2017
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Hypoxic respiratory failure secondary to right heart failure and massive fluid overload (ascites, pleural effusion, and anasarca).
+
+**Clinical Course:**
+The patient was admitted to the intensive care unit due to severe respiratory distress requiring non-invasive ventilation. Initial renal Doppler ultrasonography indicated a renal venous outlet flow index (RVSI) of 0.74 and a monophasic inferior renal venous flow (IRVF) pattern. Right heart catheterization revealed severe pre- and postcapillary pulmonary hypertension attributed to heart failure with preserved ejection fraction, fluid overload, and a history of recurrent distal thromboembolic disease.
+
+Despite treatment with intravenous loop diuretics and a thiazide diuretic, the patient remained anuric. Invasive hemodynamic assessment showed elevated mean pulmonary arterial pressure and pulmonary wedge pressure, alongside a reduced cardiac index. 
+
+To manage the massive ascites, a peritoneal dialysis catheter was implanted under local anesthesia. Over 15 days, 35 liters of ascitic fluid were drained, with laboratory tests confirming transudative ascites without infection or malignancy. Once the ascitic output decreased to below 500 mL per day, peritoneal ultrafiltration was initiated using icodextrin, which was later discontinued as the patient's renal function improved.
+
+Throughout the ICU stay, renal Doppler ultrasonography demonstrated progressive improvement in RVSI and IRVF patterns, indicating effective decongestion. Continuous renal replacement therapy (RRT) was successfully terminated as the patient experienced significant weight loss and increased diuresis, with stable renal function (eGFR > 30 mL/min/1.73 m², serum creatinine 158 µmol/L, urine output 2 L/day).
+
+Right-ventricular function improved, as evidenced by enhanced tricuspid annular plane systolic excursion and a significant decrease in b-type natriuretic peptide levels. Invasive hemodynamic reassessment confirmed precapillary pulmonary hypertension, which responded well to riociguat therapy. A catheter-based pulmonary angiography indicated inoperable chronic thromboembolic disease, leading to the initiation of targeted pulmonary hypertension therapy.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with no recurrence of ascites. The peritoneal dialysis catheter was removed in September 2017.
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology and nephrology teams for ongoing management of her pulmonary hypertension and renal function.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

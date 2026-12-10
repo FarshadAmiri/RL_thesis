@@ -1,0 +1,115 @@
+{
+  "document_id": "32111713",
+  "source_text_file": "32111713_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Prograf",
+      "Mycophenolate",
+      "Amlodipine",
+      "Aranesp",
+      "Bisoprolol",
+      "Calcium acetate"
+    ],
+    "prescribed_cuis": [
+      "C0678125",
+      "C0883242",
+      "C0051696",
+      "C1134440",
+      "C0053799",
+      "C0717537"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0748648",
+      "C0022661",
+      "C0085697",
+      "C1717849",
+      "C0262421",
+      "C0030578",
+      "C0231807",
+      "C0043144",
+      "C0232292",
+      "C0221045",
+      "C0162521",
+      "C1457887",
+      "C0009566",
+      "C0039239",
+      "C5849517",
+      "C5194182",
+      "C0020542",
+      "C0333331",
+      "C5395153",
+      "C0013687"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Prograf exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Mycophenolate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "chest radiograph": "a chest x-ray picture",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Prograf",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "Prograf was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "SHORTNESS OF BREATH PROGRESSIVE",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Adding extra salt to improve taste",
+        "Replacing water with salty sports drinks",
+        "Eating only canned and processed foods",
+        "Reducing salt (sodium) in your meals"
+      ],
+      "correct_index": 3,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

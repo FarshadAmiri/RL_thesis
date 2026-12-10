@@ -1,0 +1,109 @@
+{
+  "document_id": "31674934",
+  "source_text_file": "31674934_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "bolus intravenous loop diuretics",
+      "bronchodilators",
+      "Ramipril",
+      "Metoprolol",
+      "Spironolactone",
+      "Furosemide",
+      "intravenous amiodarone",
+      "oral amiodarone",
+      "prednisone",
+      "Prednisolone"
+    ],
+    "prescribed_cuis": [
+      "C0012798",
+      "C0072973",
+      "C0025859",
+      "C0037982",
+      "C0016860",
+      "C0002598",
+      "C3206493",
+      "C0032952",
+      "C0032950"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0231807",
+      "C1536131",
+      "C0004238",
+      "C0018801",
+      "C0021368",
+      "C0155686",
+      "C1883018"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take bolus intravenous loop diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take bronchodilators exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "tachycardia": "a heart rate that is faster than normal",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "bolus intravenous loop diuretics",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "bolus intravenous loop diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Dyspnea on exertion",
+        "Mild dry skin"
+      ],
+      "correct_index": 2,
+      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

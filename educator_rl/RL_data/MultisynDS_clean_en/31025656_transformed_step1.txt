@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 65 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Diagnosis:**
+1. Ischemic cardiomyopathy
+2. Acute heart failure due to aortic stenosis
+3. Non-ST-segment elevation myocardial infarction (NSTEMI)
+4. Multivessel coronary disease
+5. Severe aortic valve stenosis
+6. Visceral ischemia
+
+**Clinical History:**
+The patient was referred to our hospital with a history of ischemic cardiomyopathy and acute heart failure secondary to aortic stenosis. Notable cardiovascular risk factors included mixed hyperlipidemia and hypertension. Upon presentation, the patient exhibited symptomatic bradycardia.
+
+**Investigations:**
+- **Coronary Angiography:** Revealed total occlusion of the right coronary artery and 80% stenosis in the left anterior descending artery and second marginal branch. No aortic obstruction was detected.
+- **Iliac Artery Arteriography:** Showed 80% stenosis in the left external iliac artery and 60% stenosis in the right external iliac artery, with symptoms indicative of visceral ischemia.
+- **Echocardiography:** Indicated severe aortic valve stenosis and ischemic cardiomyopathy with reduced left ventricular contractility (end-diastolic dimension: 55 mm, end-systolic dimension: 44 mm, left ventricular ejection fraction: 40%).
+- **Chest X-ray:** No abnormalities were observed.
+
+**Surgical Intervention:**
+The patient underwent coronary artery bypass grafting and aortic valve replacement. A 23-mm biological valve (St. Jude Medical, St. Paul, Minnesota, United States) was implanted. Three coronary artery bypass grafts were performed:
+1. Left internal thoracic artery to left anterior descending artery
+2. Aortic root to left obtuse marginal branch
+3. Aortic root to posterior descending artery
+
+**Postoperative Course:**
+Post-surgery, both electrocardiography and echocardiography findings were normal. The patient experienced abdominal pain during hospitalization, prompting a computed tomography (CT) scan, which revealed massive calcifications with multiple channels in the proximal descending aorta and a similar lesion at the aortic bifurcation. The CT findings suggested enteroparesis as the cause of the abdominal pain.
+
+**Outcome:**
+The patient unfortunately passed away two days following the surgical procedure. An autopsy was performed, revealing massive heart revascularization, ischemic cardiomyopathy of the left ventricle, and arteriosclerosis. A calcified thrombus was identified in the proximal descending aorta, significantly obstructing blood flow, along with a similar lesion above the aortic bifurcation. Critical obstruction of the right femoral artery was also noted. The cause of death was determined to be early visceral ischemia.
+
+**Recommendations:**
+- Follow-up with a cardiologist for ongoing management of ischemic heart disease.
+- Consideration for further vascular evaluation and management of peripheral artery disease.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

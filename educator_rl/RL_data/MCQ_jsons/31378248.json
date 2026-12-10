@@ -1,0 +1,116 @@
+{
+  "document_id": "31378248",
+  "source_text_file": "31378248_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "furosemide",
+      "metoprolol tartrate",
+      "carvedilol",
+      "lisinopril",
+      "long-term apixaban",
+      "Amiodarone"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0700548",
+      "C0054836",
+      "C0065374",
+      "C1831808",
+      "C0002598"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0231807",
+      "C0235710",
+      "C0013404",
+      "C0043094",
+      "C1737247",
+      "C1956415",
+      "C0162521",
+      "C0220870",
+      "C0012833",
+      "C0004238",
+      "C3839346",
+      "C1960445",
+      "C0231221",
+      "C0018801",
+      "C0018818",
+      "C0028754",
+      "C4082695",
+      "C0013604",
+      "C0748243",
+      "C0745677",
+      "C0162770"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take metoprolol tartrate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "tachycardia": "a heart rate that is faster than normal"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "furosemide"
+      ],
+      "correct_index": 3,
+      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Eating only canned and processed foods",
+        "Reducing salt (sodium) in your meals",
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste"
+      ],
+      "correct_index": 1,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

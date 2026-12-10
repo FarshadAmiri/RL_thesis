@@ -1,0 +1,62 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaints:**
+- Acute heart failure
+- Acute exacerbation of chronic obstructive pulmonary disease (AECOPD)
+- Ulcers on the right leg
+
+**History of Present Illness:**
+The patient was referred to the hospital with acute heart failure, AECOPD, and multifocal ulcers on the right leg, which had developed over two months. The ulcers measured 2–4 cm and exhibited purulent discharge. The patient denied any history of trauma or plant cultivation.
+
+**Past Medical History:**
+- Chronic Obstructive Pulmonary Disease (COPD) - 1 year
+- Hypertension - 11 years
+- No history of diabetes mellitus
+
+**Physical Examination on Admission:**
+- Dyspneic with a respiratory rate of 30 breaths per minute
+- Wheezing and moist rales in both lungs
+- Slight pitting edema and cyanosis in cold extremities
+
+**Laboratory and Diagnostic Findings:**
+- WBC: 18 × 10^9/mL; N%: 92; CRP: 15 mg/L; PCT: 0.74 ng/mL; GFR: 32 mL/min
+- Arterial blood gas analysis indicated acute decompensated metabolic acidosis
+- Gram stains from ulcers showed moderate Gram-negative bacteria and numerous leukocytes
+- Chest X-ray revealed pulmonary infection
+
+**Treatment Initiated:**
+- Management for heart failure
+- Incision and drainage of purulent ulcers
+- Antibiotic therapy with cefoperazone/sulbactam (2:1)
+
+**Progress During Hospitalization:**
+- **Day 3:** Dyspnea improved; wheezing and moist rales resolved. Microbiological culture identified Klebsiella pneumoniae and Proteus vulgaris. Laboratory reexamination showed elevated PCT (3.86 ng/mL), N% (90%), and CRP (66 mg/L). BDG was 554 pg/mL. Echocardiography showed no vegetation. Chest X-ray indicated improvement in pulmonary infection. Antibiotics were discontinued, and dressing changes were performed.
+
+- **Day 7:** No dyspnea; however, body temperature rose to 38.5 °C. Right leg ulcers showed dryness and granulation but no further healing. Laboratory tests indicated abnormal PCT (1.02 ng/mL), N% (85%), and CRP (68 mg/L). GFR improved to 51 mL/min. Fungal hyphae were found in pus from the ulcers. MRI indicated inflammatory changes. Intravenous voriconazole and piperacillin/tazobactam were initiated. The patient remained afebrile thereafter.
+
+- **Subsequent Days:** GFR decreased to 40 mL/min after three days of voriconazole; treatment was switched to oral voriconazole. Lesions improved with anti-infection treatment and dressing changes. Fungal cultures identified Corynespora cassiicola. Laboratory tests showed improvement in PCT (0.9 ng/mL), N% (67%), and CRP (40 mg/L).
+
+**Discharge Condition:**
+The patient was discharged two weeks after the initiation of voriconazole treatment, with a plan for continued oral voriconazole therapy at the outpatient clinic. 
+
+**Follow-Up:**
+- One month post-discharge: Most lesions crusted and showed signs of healing. Voriconazole treatment was completed after six weeks, and lesions were treated with potassium permanganate (1:5000) daily.
+- Two-month follow-up: All lesions healed completely.
+
+**Medications at Discharge:**
+- Oral voriconazole
+
+**Recommendations:**
+- Continue outpatient follow-up for monitoring and further treatment as necessary.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,113 @@
+{
+  "document_id": "28883252",
+  "source_text_file": "28883252_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Inotropic support",
+      "landiolol",
+      "muscle strength recovery"
+    ],
+    "prescribed_cuis": [
+      "C5147552",
+      "C0905464"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0026766",
+      "C0740401",
+      "C1262477",
+      "C0232461",
+      "C0013404",
+      "C0030252",
+      "C1850534",
+      "C0232492",
+      "C0011206",
+      "C0022353",
+      "C0151603",
+      "C0085619",
+      "C2678378",
+      "C0004238",
+      "C0020550",
+      "C0449820",
+      "C0031154",
+      "C0267356",
+      "C0746674",
+      "C0026848",
+      "C0009566",
+      "C0747635",
+      "C0220981",
+      "C0418598",
+      "C0456260"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Inotropic support exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take landiolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "orthopnea": "shortness of breath when lying flat",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Inotropic support"
+      ],
+      "correct_index": 3,
+      "explanation": "Inotropic support was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
+      "options": [
+        "The upper heart chambers beat in an irregular, often rapid way",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 0,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

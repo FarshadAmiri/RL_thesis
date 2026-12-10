@@ -1,0 +1,91 @@
+{
+  "document_id": "32043814_2",
+  "source_text_file": "32043814_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "oral anticoagulants"
+    ],
+    "prescribed_cuis": [
+      "C0354604"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013922",
+      "C0013404",
+      "C0030193",
+      "C0354604",
+      "C0264700",
+      "C0155626"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take oral anticoagulants exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "embolism": "a blockage of a blood vessel by a traveling clot",
+    "dyspnea": "shortness of breath",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "troponin": "a blood test that detects heart muscle injury",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "oral anticoagulants",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "oral anticoagulants was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
+      "options": [
+        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

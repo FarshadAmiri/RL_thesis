@@ -1,0 +1,70 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 65 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with several months of lethargy, malaise, and progressive dyspnoea.
+
+**Medical History:**
+- Adult-onset asthma
+- Allergic rhinitis
+- Peripheral neuropathy
+- Previous skin rash diagnosed as physical urticaria
+- No significant cardiovascular disease or family history
+
+**Medications on Admission:**
+- Salbutamol inhaler
+
+**Clinical Findings:**
+Upon examination, the patient exhibited signs of biventricular heart failure. 
+
+**Investigations:**
+- Initial laboratory tests indicated:
+  - Eosinophil count: 23×10^9/L (significantly elevated)
+  - High-sensitivity cardiac troponin T (hs-cTnT): 3153 ng/L (elevated)
+  - Normal full blood count, renal, and liver function tests
+  - Normal serum complement levels
+  - Indeterminate pattern of antineutrophil cytoplasmic antibodies (ANCA)
+  - Elevated IgE and rheumatoid factor
+- Additional tests for secondary eosinophilia (stool examination, HIV, trypanosomiasis) were unremarkable.
+- Resting 12-lead ECG: Normal
+- Chest radiograph: Increased cardiothoracic ratio of 0.54 with pulmonary venous congestion; no pulmonary infiltrates.
+- CT pulmonary angiogram: No pulmonary embolism, consolidation, or cardiomegaly; tiny bilateral pleural effusions noted.
+- Transthoracic echocardiogram (TTE): Non-dilated left ventricle with poor systolic function (LVEF <30%), severe hypokinesis.
+- Coronary angiogram: Normal coronary arteries.
+- Cardiac MRI: Patchy mid-wall delayed enhancement, low LVEF of 28%, pleural and pericardial effusions, myocardial oedema suggestive of myocarditis.
+- Endomyocardial biopsy: Confirmed eosinophilic myocarditis (EM) with no evidence of vasculitis.
+- Bone marrow aspirate and trephine: Consistent with reactive eosinophilia; negative for myeloproliferative syndrome features.
+
+**Diagnosis:**
+- Eosinophilic Granulomatosis with Polyangiitis (EGPA) was suspected based on the combination of asthma, peripheral neuropathy, and findings from the endomyocardial biopsy and cardiac MRI.
+
+**Differential Diagnosis:**
+- Hypereosinophilic syndrome
+- Eosinophilic leukaemia
+- Both were ruled out due to the absence of pulmonary involvement and reactive bone marrow findings.
+
+**Treatment:**
+- Initiated high-dose intravenous systemic glucocorticoids, conventional heart failure medications, and loop diuretics.
+- No requirement for inotropic or vasopressor support.
+- Transitioned to oral prednisone and glucocorticoid-sparing therapy with azathioprine (AZA) after clinical improvement and reduction in eosinophil levels.
+- Cardiac resynchronisation therapy (CRT) was performed due to ongoing heart failure and poor LV systolic function.
+
+**Outcome and Follow-up:**
+- Repeat cardiac MRI after 3 months of treatment showed improvement in LVEF from 28% to 42%.
+- The patient is advised to follow up with cardiology and rheumatology for ongoing management.
+
+**Recommendations:**
+- Continue prescribed medications.
+- Regular follow-up appointments to monitor cardiac function and eosinophil levels.
+- Education on recognizing symptoms of heart failure and asthma exacerbations.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

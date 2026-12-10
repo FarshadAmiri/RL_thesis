@@ -1,0 +1,68 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 45 years
+- Gravida: 4
+- Para: 2
+- Ethnicity: African American
+- Gestational Age: 39 weeks and 2 days
+
+**Admission Details:**
+- Date of Admission: March 25, 2020
+- Reason for Admission: Contractions and emesis
+
+**Medical History:**
+- Previous Deliveries: 2 full-term vaginal deliveries
+- Gestational Diabetes: Diet-controlled (GDMA1)
+- Body Mass Index (BMI): 44.6 kg/m²
+- Significant Medical History: Obesity, advanced maternal age
+- Medications: Daily prenatal vitamin
+- COVID-19 Exposure: No known contact; no recent travel outside the U.S.
+
+**Clinical Findings on Admission:**
+- Vital Signs: 
+  - Heart Rate: 120 beats/min (tachycardia)
+  - Fetal Heart Rate: 170 beats/min (fetal tachycardia)
+  - Temperature: 99.6°F
+- Admission for: IV fluid hydration and prolonged monitoring
+
+**Hospital Course:**
+- Developed fever of 100.8°F 2 hours post-admission; chest radiograph showed pulmonary edema and ground-glass opacities.
+- Six hours after presentation, severe hypertension noted (BP: 183/114 mm Hg), tachycardia (HR: 130 beats/min), increased respiratory rate (RR: 26 breaths/min), and decreased oxygen saturation (SpO2: 96%).
+- Preeclampsia panel results: Proteinuria 1+, Platelets 274,000/mcL, AST 32 IU/L, ALT 24 IU/L. Diagnosis of preeclampsia established; magnesium sulfate initiated for seizure prophylaxis.
+- Respiratory distress worsened (RR: 40 breaths/min, SpO2: 80% on nasal cannula). Decision made for cesarean delivery for maternal resuscitation.
+- Primary cesarean delivery performed on March 26, 2020.
+
+**Postoperative Findings:**
+- POD 0: ABG showed pH 7.27, pCO2 31 mm Hg, pO2 117 mm Hg, HCO3 16 mEq/L, BE -11 mmol/L.
+- Chest radiograph indicated small peripheral bilateral opacities; differential diagnoses included atypical pneumonia, viral pneumonia, and congestive heart failure.
+- Magnesium sulfate discontinued; furosemide administered. Echocardiogram revealed LVEF of 40% with global hypokinesis; diagnosed with acute heart failure with reduced EF.
+- COVID-19 test (GeneXpert) returned positive.
+
+**Laboratory Findings:**
+- Troponin: 0.046 ng/mL (normal)
+- BNP: 114 pg/mL (elevated)
+- Procalcitonin: 0.13 ng/mL (normal)
+
+**Clinical Deterioration:**
+- POD 4: Worsening bilateral lung infiltrates; SpO2 could not be maintained above 90%.
+- Initiated on methylprednisolone and hydroxychloroquine; desaturation to 86% on 6 L nasal cannula.
+- ABG indicated severe acidosis; placed on nonrebreather mask.
+- Intubation required on POD 5 due to desaturation to 80%. Cardiac arrest occurred; CPR initiated with return of spontaneous circulation after 5 minutes.
+
+**Current Status:**
+- As of April 2, 2020 (POD 7): Patient remains intubated and ventilated in the ICU, arousable, moving all extremities, SpO2 96%, on norepinephrine drip (20 mcg/min), methylprednisolone (100 mg IV daily), and hydroxychloroquine (400 mg orally daily).
+- Significant laboratory values: Troponin 0.046 ng/mL, procalcitonin markedly elevated at 48.21 ng/mL.
+
+**Plan:**
+- Continue current management in the ICU with close monitoring and supportive care.
+
+**Discharge Instructions:**
+- Follow-up with maternal-fetal medicine and cardiology as needed.
+- Monitor for any signs of respiratory distress or other complications.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

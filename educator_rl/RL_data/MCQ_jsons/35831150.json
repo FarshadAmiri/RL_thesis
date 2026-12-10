@@ -1,0 +1,99 @@
+{
+  "document_id": "35831150",
+  "source_text_file": "35831150_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Intravenous furosemide",
+      "Dobutamine",
+      "noninvasive positive pressure ventilation"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0012963",
+      "C1458061"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0473390",
+      "C0743323",
+      "C0700292",
+      "C0041427",
+      "C0476273",
+      "C0231239",
+      "C0235886",
+      "C0242073",
+      "C0039239",
+      "C0027540"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Dobutamine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Acute dyspnea as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "cardiomegaly": "an enlarged heart",
+    "anemia": "a lower-than-normal level of red blood cells"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Intravenous furosemide",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "Intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Acute dyspnea",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Acute dyspnea can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Stop all medicines as soon as you feel better",
+        "Ignore new or worsening symptoms"
+      ],
+      "correct_index": 0,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

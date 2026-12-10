@@ -1,0 +1,99 @@
+{
+  "document_id": "31475958",
+  "source_text_file": "31475958_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Posterior leaflet resection",
+      "Tricuspid bicuspidization Implantation",
+      "rigid ring to the annulus"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0574066",
+      "C0030252",
+      "C0424551",
+      "C5395154",
+      "C2004489",
+      "C0012634",
+      "C0034088",
+      "C0344981",
+      "C0700124",
+      "C0546959",
+      "C0040962",
+      "C0026267",
+      "C5395151",
+      "C3279654"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Posterior leaflet resection exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Tricuspid bicuspidization Implantation exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "mri": "a scan that uses magnets to take detailed pictures of the heart",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "shortness of breath": "difficulty breathing"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Posterior leaflet resection",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "Posterior leaflet resection was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "A racing, pounding, or irregular heartbeat",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Stop all medicines as soon as you feel better",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 2,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

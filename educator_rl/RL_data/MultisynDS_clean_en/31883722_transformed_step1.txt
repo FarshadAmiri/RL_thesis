@@ -1,0 +1,29 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 85 years
+- Gender: Male
+- Diagnosis: Chronic obstructive pulmonary disease (COPD), congestive heart failure secondary to severe aortic valve stenosis (AS)
+
+**Referral Information:**
+The patient was referred to our institution for the management of congestive heart failure attributed to severe aortic valve stenosis.
+
+**Pre-Procedural Assessment:**
+- Imaging: Pre-procedural computed tomography revealed type 1 functional bicuspid aortic valve stenosis with fused right and left coronary cusps.
+- Surgical Risk: The patient was assessed to have a high surgical risk, with a Society of Thoracic Surgeons (STS) score of 13.4%.
+
+**Procedure:**
+- Intervention: Transcatheter aortic valve replacement (TAVR) was performed using a 29-mm self-expandable CoreValve Evolut R (Medtronic, Minneapolis, Minnesota).
+
+**Post-Procedure Findings:**
+- Complications: Post-TAVR, moderate paravalvular leakage was noted due to a paravalvular gap created by bulky calcified lesions located between the left and noncoronary cusps.
+- Clinical Course: The patient did not experience any heart failure-related hospitalizations following the intervention.
+
+**Follow-Up:**
+- Outcome: Unfortunately, the patient passed away 2.5 years post-procedure due to exacerbation of chronic obstructive pulmonary disease.
+
+**Autopsy Findings:**
+- The autopsy indicated that the paravalvular gap, caused by significant calcification, led to considerable aortic regurgitation. Additionally, it was noted that the commissure tab of the CoreValve was aligned with the right coronary ostium.
+
+**Conclusion:**
+The patient was managed for severe aortic valve stenosis with TAVR, which was complicated by paravalvular leakage. Despite initial success, the long-term outcome was adversely affected by the progression of chronic obstructive pulmonary disease.

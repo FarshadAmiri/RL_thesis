@@ -1,0 +1,116 @@
+{
+  "document_id": "30996179",
+  "source_text_file": "30996179_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Bisoprolol fumarate",
+      "Enalapril maleate",
+      "Rivaroxaban",
+      "Ursodeoxycholic acid",
+      "CelestamineⓇ",
+      "dobutamine",
+      "Oral hydrocortisone"
+    ],
+    "prescribed_cuis": [
+      "C0543473",
+      "C0700452",
+      "C1739768",
+      "C0042105",
+      "C0012963",
+      "C0360554"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0241898",
+      "C0013404",
+      "C0008312",
+      "C2103610",
+      "C0029456",
+      "C0018801",
+      "C1960445",
+      "C2585653",
+      "C0748243",
+      "C0741292",
+      "C0085610",
+      "C0872084",
+      "C0085577",
+      "C0036980",
+      "C0948268",
+      "C0549099",
+      "C1536093",
+      "C1739395",
+      "C0020683",
+      "C0456260"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Bisoprolol fumarate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Enalapril maleate exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "cardiomegaly": "an enlarged heart",
+    "congestion": "buildup of fluid in body tissues or organs",
+    "pleural effusion": "fluid collection around the lungs",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Bisoprolol fumarate",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "Bisoprolol fumarate was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

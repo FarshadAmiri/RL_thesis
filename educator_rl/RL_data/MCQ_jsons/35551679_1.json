@@ -1,0 +1,117 @@
+{
+  "document_id": "35551679_1",
+  "source_text_file": "35551679_1_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous calcium",
+      "diuretics",
+      "cholecalciferol",
+      "magnesium",
+      "calcitriol",
+      "intravenous furosemide",
+      "Ramipril",
+      "carvedilol"
+    ],
+    "prescribed_cuis": [
+      "C0006675",
+      "C0012798",
+      "C0008318",
+      "C0024467",
+      "C0006674",
+      "C0016860",
+      "C0072973",
+      "C0054836"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0424811",
+      "C0028643",
+      "C0427209",
+      "C0004096",
+      "C5767706",
+      "C5922281",
+      "C0342342",
+      "C0235357",
+      "C1850534",
+      "C0002170",
+      "C0039239",
+      "C1277187",
+      "C0745677",
+      "C1533591",
+      "C1389280",
+      "C0020626",
+      "C0013604",
+      "C4316913"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous calcium exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "edema": "swelling caused by excess fluid",
+    "tachycardia": "a heart rate that is faster than normal"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "intravenous calcium"
+      ],
+      "correct_index": 3,
+      "explanation": "intravenous calcium was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 0,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

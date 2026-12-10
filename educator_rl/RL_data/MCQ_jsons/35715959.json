@@ -1,0 +1,102 @@
+{
+  "document_id": "35715959",
+  "source_text_file": "35715959_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "furosemide"
+    ],
+    "prescribed_cuis": [
+      "C0016860"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1168330",
+      "C5395154",
+      "C0042514",
+      "C0042510",
+      "C1998319",
+      "C0085298",
+      "C0020621",
+      "C0036974",
+      "C0013604",
+      "C3806829",
+      "C0026766",
+      "C0476454",
+      "C0235195",
+      "C5883703",
+      "C2700378",
+      "C0018823",
+      "C0301952",
+      "C0035015"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "lvad) support": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "edema": "swelling caused by excess fluid",
+    "hypokalemia": "a lower-than-normal level of potassium in the blood",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "furosemide",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle is diseased and pumps less effectively"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

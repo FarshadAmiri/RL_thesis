@@ -1,0 +1,91 @@
+{
+  "document_id": "35057855_2",
+  "source_text_file": "35057855_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "guiding catheter"
+    ],
+    "prescribed_cuis": [
+      "C0993789"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0020538",
+      "C0242339",
+      "C0264652",
+      "C1704436",
+      "C0021775",
+      "C0230446",
+      "C4284232",
+      "C0018801",
+      "C0264716",
+      "C0940885"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take guiding catheter exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "stenosis": "narrowing of a heart valve or blood vessel"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "guiding catheter"
+      ],
+      "correct_index": 3,
+      "explanation": "guiding catheter was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 0,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

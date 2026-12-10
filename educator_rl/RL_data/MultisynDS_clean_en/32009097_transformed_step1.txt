@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 92 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+1. Chronic kidney disease with renal anemia
+2. Atrial fibrillation with slow ventricular response
+3. Chronic heart failure of unknown cause
+4. Ostium secundum atrial septal defect (ASD) with left-to-right shunt
+5. Pulmonary hypertension
+
+**History of Present Illness:**
+The patient was admitted to the hospital due to progressive shortness of breath and systemic edema. He had a history of chronic kidney disease and heart failure, which had been managed with intravenous diuretics; however, the treatment response was inadequate, leading to a deterioration in renal function. He was subsequently transferred to our facility for advanced management.
+
+**Clinical Findings on Admission:**
+- Blood Pressure: 98/48 mmHg
+- Heart Rate: 44 beats/min
+- Oxygen Saturation: 96% (room air)
+- Physical Examination: Severe leg edema, prominent jugular venous distention, abdominal distention consistent with right heart failure.
+- Cardiac Auscultation: Bradycardia, irregular rhythm, prominent second heart sound with fixed splitting, and a Levine III/VI systolic regurgitant murmur.
+
+**Investigations:**
+- Chest Radiography: Cardiomegaly and bilateral pulmonary effusion.
+- Electrocardiography: Atrial fibrillation with slow ventricular response and complete right bundle branch block.
+- Transthoracic Echocardiography: Significant right atrial and ventricular dilatation, severe tricuspid regurgitation, and a pressure gradient of 45 mmHg across the tricuspid valve indicating pulmonary arterial hypertension. An ostium secundum ASD was also identified.
+- Transesophageal Echocardiography: Confirmed the presence of a 13×13 mm ostium secundum ASD with a dominant left-to-right shunt.
+- Cardiac Catheterization: Pulmonary artery pressure of 34/8 mmHg, mean pressure 16 mmHg, and significant step-up in oxygen saturation from the superior vena cava to the right ventricle.
+
+**Treatment:**
+The patient was managed with intravenous dobutamine, high-dose diuretics (furosemide and tolvaptan), and warfarin. Despite these interventions, heart failure remained refractory, attributed to the hemodynamic disturbances from the ASD and associated tricuspid regurgitation.
+
+After a multidisciplinary team discussion, transcatheter closure of the ASD was performed on the 32nd hospital day under general anesthesia. A Figulla Flex II® occluder was successfully deployed without complications.
+
+**Post-Procedure Course:**
+Post-ASD closure, the patient's hemodynamics stabilized, and he no longer required inotropic support or intravenous diuretics. Renal function showed gradual improvement. The patient was discharged on the 9th day after the procedure with a regimen of warfarin and clopidogrel.
+
+**Follow-Up:**
+At one month post-procedure, the patient exhibited significant improvement in heart function, with resolution of cardiomegaly and pleural effusion. His cardiac output improved from 2.8 L/min to 4.4 L/min. At 10 months post-ASD closure, he achieved NYHA functional class I and continues to care for his wife at home.
+
+**Medications at Discharge:**
+- Warfarin 2 mg/day
+- Clopidogrel 75 mg/day
+
+**Recommendations:**
+- Regular follow-up with cardiology
+- Monitoring of renal function and anticoagulation therapy
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

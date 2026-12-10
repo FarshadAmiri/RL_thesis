@@ -1,0 +1,101 @@
+{
+  "document_id": "34098884",
+  "source_text_file": "34098884_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "telmisartan",
+      "bisoprolol",
+      "spironolactone",
+      "regular follow-up"
+    ],
+    "prescribed_cuis": [
+      "C0248719",
+      "C0053799",
+      "C0037982",
+      "C5911564"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0008033",
+      "C3266752",
+      "C0812413",
+      "C0018801",
+      "C0232164",
+      "C0742758",
+      "C0749225",
+      "C0265135",
+      "C0264545",
+      "C0242707"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take telmisartan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take bisoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "a biventricular assist device": "a pump that helps a weakened heart pump blood to the body",
+    "biventricular assist device": "a pump that helps a weakened heart pump blood to the body"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "telmisartan",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "telmisartan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "New or worsening chest pain or pressure",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

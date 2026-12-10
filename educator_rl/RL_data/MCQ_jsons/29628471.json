@@ -1,0 +1,95 @@
+{
+  "document_id": "29628471",
+  "source_text_file": "29628471_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "CRT-D) implanted",
+      "right ventricular shock lead",
+      "bi-ventricular pacing",
+      "Non-Competitive Atrial Pacing",
+      "inadequate bi-ventricular pacing"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0392077",
+      "C0232164",
+      "C0042514",
+      "C0037052",
+      "C0018801",
+      "C0085612",
+      "C0546959",
+      "C4716986",
+      "C0032285"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take CRT-D) implanted exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take right ventricular shock lead exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "pneumonia": "a lung infection",
+    "tachycardia": "a heart rate that is faster than normal",
+    "arrhythmia": "an abnormal heart rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "CRT-D) implanted",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 2,
+      "explanation": "CRT-D) implanted was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

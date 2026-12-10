@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 10 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Acute cardiopulmonary arrest, severe left ventricular dysfunction, and ventricular tachyarrhythmia.
+
+**History of Present Illness:**
+The patient, a previously healthy 10-year-old male, experienced an acute cardiopulmonary arrest at home. Emergency medical services defibrillated and stabilized him in the field, subsequently transporting him to our facility with an amiodarone infusion.
+
+**Diagnostic Workup:**
+Upon admission, diagnostic evaluations included:
+- Transthoracic echocardiogram: Revealed severely dilated left ventricle (end-diastolic volume: 303 mL/m²) with severely diminished function (ejection fraction: 13%).
+- Cardiac magnetic resonance imaging: Showed a large basilar to apical inferior to inferolateral wall aneurysm and evidence of subendocardial fibrosis, with no significant noncompaction.
+- Cardiac catheterization: Demonstrated normal coronary arteries and normal right and left heart pressures (left ventricular end-diastolic pressure: 8 mm Hg; pulmonary vascular resistance: 1.76 indexed Wood units).
+
+**Clinical Course:**
+The patient was extubated 5 days post-admission; however, he developed refractory ventricular tachyarrhythmia, necessitating multiple rounds of cardiopulmonary resuscitation and cardioversion. Due to worsening ventricular dysrhythmias, he was treated with high-dose antiarrhythmics, sedation, and paralysis, which led to significant bradycardia and compromised cardiac output.
+
+To stabilize the patient, temporary mechanical support was initiated using a 29F Protek Duo cannula (LivaNova PLC, London, UK) inserted transapically, along with a paracorporeal continuous-flow left ventricular assist device. Post-implantation, the patient was extubated and tolerated enteral nutrition with normal end-organ function while awaiting surgical planning for durable left ventricular assist device support.
+
+The SynCardia TAH-t was selected for durable support to mitigate malignant ventricular arrhythmias and concerns regarding tissue integrity around the left ventricular aneurysm. Based on a virtual fit study from the cardiac MRI, a 50-cc device was chosen as a bridge to transplant.
+
+**Postoperative Course:**
+The patient returned to the intensive care unit with an open chest. He was weaned off vasopressors and underwent sternal closure the following morning. Anticoagulation with bivalirudin was initiated on postoperative day (POD) 4 and transitioned to warfarin sodium on POD 21. Aspirin therapy commenced on POD 6. The patient demonstrated ambulation by POD 7.
+
+The patient remained on SynCardia TAH-t support for 69 days prior to transplantation without significant complications. His post-transplant course was uncomplicated, and he was discharged home 9 days after the heart transplant.
+
+**Follow-Up:**
+The patient continues to do well and is progressing as expected.
+
+**Recommendations:**
+- Regular follow-up appointments for monitoring heart function and medication management.
+- Continued support for rehabilitation and school attendance.
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]

@@ -1,0 +1,91 @@
+{
+  "document_id": "33045427",
+  "source_text_file": "33045427_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "common cardiotropic infectious agents"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1175175",
+      "C5400891",
+      "C0013404",
+      "C1457887",
+      "C0013687",
+      "C5574851",
+      "C0021368",
+      "C0332448"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take common cardiotropic infectious agents exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "necrosis": "death of tissue cells",
+    "myocarditis": "inflammation of the heart muscle",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "troponin": "a blood test that detects heart muscle injury"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "common cardiotropic infectious agents",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "common cardiotropic infectious agents was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Ignore new or worsening symptoms"
+      ],
+      "correct_index": 2,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

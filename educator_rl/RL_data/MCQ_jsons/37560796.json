@@ -1,0 +1,104 @@
+{
+  "document_id": "37560796",
+  "source_text_file": "37560796_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "apixaban"
+    ],
+    "prescribed_cuis": [
+      "C1831808"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C6090724",
+      "C5395033",
+      "C0748648",
+      "C2368394",
+      "C0520861",
+      "C0747474",
+      "C0189896",
+      "C0412244",
+      "C2733492",
+      "C0522523",
+      "C4330907",
+      "C1457887",
+      "C0013687",
+      "C0018794",
+      "C0004238",
+      "C0748243",
+      "C0265135",
+      "C1546635",
+      "C0344925"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take apixaban exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "shortness of breath": "difficulty breathing",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "apixaban",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "apixaban was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "SHORTNESS OF BREATH PROGRESSIVE",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

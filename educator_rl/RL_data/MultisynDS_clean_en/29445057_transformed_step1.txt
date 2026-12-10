@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 39 years
+- Gender: Female
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Gestational Age at Admission: 37 weeks and 2 days
+
+**Medical History:**
+- Coarctation of the aorta (CoA) and patent ductus arteriosus (PDA) diagnosed at 8 months of age.
+- PDA ligation and CoA repair performed at 2 years of age.
+- Bicuspid aortic valve with severe aortic regurgitation and mild aortic stenosis diagnosed at 25 years of age; surgical valve replacement was offered but refused.
+- Non-sustained ventricular tachycardia (NSVT) detected at 30 years of age; experienced cardiopulmonary arrest with ventricular fibrillation at 31 years, successfully resuscitated.
+- Underwent aortic valve replacement with a biological valve and ICD implantation.
+- Two previous Cesarean sections at ages 32 and 34 due to obstetric reasons.
+- ICD replaced with Evera XT ICD VR at age 36 due to battery depletion.
+
+**Current Pregnancy:**
+- Early gestational echocardiography showed preserved valve function and left ventricular ejection fraction (LVEF) of 58%. Diastolic dysfunction was noted.
+- NSVT recorded at 27 weeks of gestation; no significant symptoms or heart failure observed.
+- At 36 weeks, BNP levels increased, echocardiography showed preserved LVEF and mild pulmonary hypertension (TRPG: 35 mmHg).
+
+**Delivery:**
+- Admitted for repeat Cesarean section at 37 weeks and 2 days.
+- Preoperative echocardiography showed elevated TRPG of 45 mmHg; diuretics (furosemide) administered.
+- Cesarean section performed at 37 weeks and 6 days; infant delivered weighing 2,548 g with total bleeding of 540 mL.
+
+**Postoperative Course:**
+- Postoperative day 1: Cardiothoracic ratio on chest X-ray was 67%, indicating significant enlargement.
+- Initiated diuretics (furosemide and spironolactone); chest X-ray showed improvement by postoperative day 3.
+- After diuretic discontinuation, patient experienced weight gain and worsening bilateral peripheral edema; BNP levels increased, prompting re-initiation of diuretics.
+- Pulmonary hypertension persisted (TRPG: 43 mmHg) on postoperative day 8; blood pressure elevated, calcium antagonist added.
+- Discharged on postoperative day 9 with prescriptions for mexiletine, diuretics, and a calcium antagonist.
+
+**Device Interrogation:**
+- ICD function was normal throughout the clinical course, with regular interrogations performed.
+
+**Follow-Up:**
+- The patient is advised to follow up with her cardiologist and obstetrician for ongoing management of her cardiac condition and postpartum care.
+
+**Discharge Medications:**
+- Mexiletine
+- Furosemide
+- Spironolactone
+- Calcium antagonist
+
+**Instructions:**
+- Monitor for any signs of heart failure or arrhythmia.
+- Maintain regular follow-up appointments for cardiac evaluation and medication management. 
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

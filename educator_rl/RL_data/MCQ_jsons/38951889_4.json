@@ -1,0 +1,108 @@
+{
+  "document_id": "38951889_4",
+  "source_text_file": "38951889_4_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Diuretics",
+      "vasoactive",
+      "inotropic agents"
+    ],
+    "prescribed_cuis": [
+      "C0012798",
+      "C1980011",
+      "C0304509"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0026269",
+      "C0032227",
+      "C0015672",
+      "C0028961",
+      "C0232804",
+      "C0020649",
+      "C0546959",
+      "C1980011",
+      "C0304509",
+      "C2826285",
+      "C0876973",
+      "C0036983",
+      "C0392535",
+      "C0005823",
+      "C0030231",
+      "C1261287",
+      "C3279654",
+      "C0020542",
+      "C3714514"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take vasoactive exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "stenosis": "narrowing of a heart valve or blood vessel",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "pleural effusion": "fluid collection around the lungs",
+    "fatigue": "unusual tiredness or lack of energy",
+    "hypotension": "low blood pressure",
+    "echocardiography": "an ultrasound scan of the heart (echo)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "Diuretics",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "Diuretics was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

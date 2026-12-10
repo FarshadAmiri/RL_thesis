@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 46 years
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Chief Complaint:**
+Progressive dyspnea on exertion for three months.
+
+**History of Present Illness:**
+The patient has a significant past medical history of testicular cancer involving the right testis, diagnosed 32 years ago, which had metastasized to the lungs and lymph nodes. Initial treatment included orchiectomy, chemotherapy, and radiation therapy. Eight years post-treatment, a pulmonary nodule was identified and surgically removed, confirmed as a teratoma. The patient remained asymptomatic until the recent onset of dyspnea.
+
+**Investigations:**
+- **Transthoracic Echocardiogram (TTE):** Revealed two large, well-circumscribed, partially mobile masses in the right ventricle (RV): one in the right ventricular outflow tract (RVOT) measuring 2.8×2.0 cm and another toward the RV apical free wall measuring 3.3×2.9 cm. Mild RV dilation was noted, with normal RV and left ventricular (LV) systolic function.
+- **Cardiac Magnetic Resonance Imaging (MRI):** Confirmed the presence of the two intra-cardiac masses, with dynamic perfusion MRI suggesting necrosis.
+- **Chest Computed Tomography (CT):** Showed the RV masses and additional findings of nodularity in peripheral pulmonary arteries, likely due to tumor emboli, along with supraclavicular and gastro-hepatic adenopathy concerning for metastatic disease.
+- **Laboratory Tests:** Elevated brain natriuretic peptide (466 pg/mL), minimal elevations in α-fetoprotein (32 ng/mL), and LDH (300 U/L). B-HCG was negative, and mild thrombocytopenia was noted.
+
+**Hospital Course:**
+The patient was admitted for further evaluation and management of the RV masses. Due to concerns of RVOT obstruction and early RV failure, the patient underwent surgical resection of the masses. Intra-operatively, one mass was identified as pedunculated and was completely resected, while the second was debulked to preserve ventricular integrity.
+
+**Pathology Results:**
+Both masses were positive for glypican 3, pancytokeratin, CDX2, and AFP, with a high Ki-67 proliferative index. Histological examination was consistent with yolk sac carcinoma, characterized by Schiller-Duval bodies and mixed mesenchymal and epithelial structures.
+
+**Postoperative Course:**
+Following surgery, the patient experienced clinical deterioration with worsening right-sided heart failure, necessitating multiple vasopressor medications. The initial plan for PET/CT imaging and subsequent chemotherapy could not be executed due to hemodynamic instability. The patient unfortunately passed away 14 days post-surgery. The family declined an autopsy, leaving the staging of cancer incomplete.
+
+**Discharge Condition:**
+Deceased.
+
+**Recommendations:**
+- Family counseling and support services were provided.
+- Follow-up with oncology for the family to discuss potential genetic implications and future screening.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

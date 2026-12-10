@@ -1,0 +1,59 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 69 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient has a history of treated hypertension and adult-onset asthma. He presented with several months of exertional dyspnoea, non-cardiac chest pain, and a rash on both lower legs. There was no significant family history of cardiovascular disease.
+
+**Medications on Admission:**
+- Montelukast 10 mg once daily
+- Ventolin inhaler
+- Seretide inhaler
+- Aspirin 75 mg once daily
+- Simvastatin 40 mg once daily
+
+**Clinical Findings:**
+- **Chest Radiograph:** Increased cardiothoracic ratio of 0.6 with clear lung fields.
+- **ECG:** Sinus rhythm with complete left bundle branch block (LBBB) and left atrial enlargement.
+- **Laboratory Tests:** 
+  - Eosinophil count: 23×10^9/L
+  - hs-cTnT level: 5491 ng/mL
+  - Renal function: eGFR 44 ml/min
+  - Serum complement levels and ANCA: Normal
+- **Echocardiogram (TTE):** Dilated left ventricle (LV) with poor systolic function (LVEF 21%).
+- **Cardiac MRI:** Confirmed dilated LV with poor systolic function (LVEF 27%), moderate to severe mitral regurgitation, and mildly impaired right ventricular systolic function. Notable subendocardial delayed enhancement in multiple LV segments, with no features of myocarditis.
+
+**Differential Diagnosis:**
+The differential diagnoses included:
+- Eosinophilic endomyocardial fibrosis (EM)
+- Triple vessel coronary disease (ruled out by coronary angiography)
+- Aspirin-exacerbated respiratory disease (unlikely due to systemic involvement)
+- Hypereosinophilic syndrome and eosinophilic leukaemia (unlikely due to absence of pulmonary involvement and reactive bone marrow)
+
+**Histopathology:**
+A skin biopsy revealed eosinophilic dermopathy and features consistent with vasculitis. The combination of eosinophilia, vasculitis rash, adult-onset asthma, and cardiac findings led to the conclusion of eosinophilic granulomatosis with polyangiitis (EGPA) as the likely underlying diagnosis.
+
+**Treatment:**
+The patient received:
+- High-dose intravenous glucocorticoids
+- Conventional heart failure (HF) medications and loop diuretics
+- Oral prednisone and glucocorticoid-sparing therapy with azathioprine (AZA) after initial improvement
+- Rituximab under rheumatology supervision due to persistent heart failure
+- Cardiac resynchronization therapy (CRT) due to ongoing heart failure and poor LV function
+
+**Outcome and Follow-Up:**
+Despite treatment, the patient remained in significant heart failure and showed poor clinical response after three months of therapy. A repeat cardiac MRI indicated complications from steroid therapy. The patient ultimately succumbed to septic shock later in the same year, attributed to complications from immunosuppressive therapy.
+
+**Recommendations:**
+- Continued monitoring for patients with similar presentations.
+- Consideration of early intervention strategies in cases of eosinophilic conditions with cardiac involvement.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

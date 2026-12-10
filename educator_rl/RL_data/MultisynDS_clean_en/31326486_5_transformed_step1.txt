@@ -1,0 +1,40 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Patient 1:** 41-year-old female
+- **Patient 2:** 25-year-old male
+
+**Diagnosis:**
+- Both patients were diagnosed with Hypertrophic Cardiomyopathy (HCM).
+
+**Clinical Findings:**
+- **Patient 1:** 
+  - Left Ventricular Ejection Fraction (LVEF): 61%
+  - Imaging: Anteroseptal hypertrophy with associated fibrosis observed on contrast-enhanced magnetic resonance imaging.
+  - Strain Analysis: Peak systolic strain measured at –13% and Global Work Efficiency (WE) at 38% in the affected segment.
+  - Hemodynamic Parameters: 
+    - Global Work Efficiency (GWE): 86%
+    - Global Cardiac Work (GCW): 1,713 mm Hg%
+    - Global Work Waste (GWW): 284 mm Hg%
+  
+- **Patient 2:**
+  - LVEF: 55% (normal)
+  - Maximal Hypertrophy: 22 mm in the anteroseptal, lateral, and posterior walls of the left ventricle.
+  - Strain Analysis: 
+    - Global Work Index (GWI): 793 mm Hg%
+    - Global Work Efficiency (GWE): 81%
+    - Global Cardiac Work (GCW): 872 mm Hg%
+    - Global Work Waste (GWW): 76 mm Hg% (not significantly altered)
+
+**Discussion:**
+- Both patients exhibit myocardial impairment characteristic of HCM, despite preserved LVEF. The reduction in GCW in Patient 1 suggests underlying myocardial fibrosis, which is a common finding in HCM patients. The pressure-strain loop analysis indicates significant myocardial dysfunction in both cases.
+
+**Recommendations:**
+- Continued monitoring and management of HCM.
+- Consideration of further imaging and possible therapeutic interventions based on clinical progression.
+
+**Follow-Up:**
+- Schedule follow-up appointments to assess cardiac function and adjust treatment as necessary. 
+
+**Conclusion:**
+- Both patients demonstrate distinct presentations of HCM, highlighting the variability in clinical manifestations and the importance of comprehensive cardiac evaluation.

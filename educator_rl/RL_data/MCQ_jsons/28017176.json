@@ -1,0 +1,108 @@
+{
+  "document_id": "28017176",
+  "source_text_file": "28017176_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "packed red blood cells",
+      "fresh frozen plasma",
+      "packed red cells"
+    ],
+    "prescribed_cuis": [
+      "C2316467",
+      "C0016709"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0000921",
+      "C0020538",
+      "C0694539",
+      "C0018802",
+      "C0034065",
+      "C0301609",
+      "C0520679",
+      "C0242339",
+      "C0080203",
+      "C0740985",
+      "C0264714",
+      "C0301608",
+      "C0748297",
+      "C5848920",
+      "C2711489",
+      "C2973725",
+      "C0948268",
+      "C0420204",
+      "C0028756",
+      "C0004238"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take packed red blood cells exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take fresh frozen plasma exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "arrhythmia": "an abnormal heart rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "packed red blood cells",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "packed red blood cells was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "document_id": "31143348",
+  "source_text_file": "31143348_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous liposomal amphotericin B",
+      "itraconazole"
+    ],
+    "prescribed_cuis": [
+      "C1145701",
+      "C0064113"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015967",
+      "C0850149",
+      "C0013404",
+      "C1971624",
+      "C1262477",
+      "C0020507",
+      "C0446065",
+      "C2973725",
+      "C2004489",
+      "C0428643",
+      "C1457887",
+      "C3163633",
+      "C0085615",
+      "C5395153",
+      "C0013687"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous liposomal amphotericin B exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take itraconazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "cyanosis": "bluish skin color caused by low oxygen",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "regurgitation": "leaking (backward flow) through a heart valve"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "intravenous liposomal amphotericin B",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "intravenous liposomal amphotericin B was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown",
+        "It replaces the need for any blood tests",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 0,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "document_id": "33561115",
+  "source_text_file": "33561115_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "albumin"
+    ],
+    "prescribed_cuis": [
+      "C5966160"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030252",
+      "C0039070",
+      "C1837098",
+      "C1262477",
+      "C1997301",
+      "C5194214",
+      "C1960546",
+      "C0234234",
+      "C0039239",
+      "C0085615",
+      "C0019163",
+      "C0019196",
+      "C0019682",
+      "C0027149",
+      "C0006826"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take albumin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "syncope": "fainting or passing out",
+    "shortness of breath": "difficulty breathing",
+    "cyanosis": "bluish skin color caused by low oxygen",
+    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "albumin",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "albumin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "A racing, pounding, or irregular heartbeat",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 1,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement",
+        "Stop all medicines as soon as you feel better"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It measures how tall you have grown",
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

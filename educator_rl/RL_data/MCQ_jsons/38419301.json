@@ -1,0 +1,101 @@
+{
+  "document_id": "38419301",
+  "source_text_file": "38419301_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "alteplase"
+    ],
+    "prescribed_cuis": [
+      "C0032143"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013404",
+      "C0232493",
+      "C0013604",
+      "C0476273",
+      "C5230913",
+      "C0020542",
+      "C0018790",
+      "C1960149",
+      "C1546956",
+      "C0004238",
+      "C0748243",
+      "C0085615",
+      "C1547308",
+      "C0042510",
+      "C0750197",
+      "C6009854"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take alteplase exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "edema": "swelling caused by excess fluid",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "chest x-ray": "a picture of the chest taken with x-rays"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "alteplase",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "alteplase was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 0,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

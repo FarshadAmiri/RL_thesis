@@ -1,0 +1,61 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 54 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+- Medical Record Number: [MRN]
+
+**Diagnosis:**
+- Alcohol-related liver cirrhosis
+- End-stage liver disease (ESLD)
+- Complications: Hepatic encephalopathy, ascites, spontaneous bacterial peritonitis (SBP), esophageal varices
+
+**Preoperative Assessment:**
+- MELD Score: 28
+- Transthoracic Echocardiogram (TTE) (10 months prior): 
+  - Normal ventricular size and systolic function (EF 65%)
+  - Bi-atrial dilatation and diastolic dysfunction (E/A ratio 0.9, DT 278 ms)
+- Dobutamine Stress Echocardiogram (DSE): Negative for ischemia
+- Electrocardiogram (EKG): Normal sinus rhythm, prolonged QTc interval (476 ms)
+
+**Surgical Procedure:**
+- Type: Deceased donor liver transplantation (LT)
+- Intraoperative Events: 
+  - Blood loss: 5.5 L
+  - Resuscitation: 3 L crystalloids, 1 L 5% albumin, 16 units FFP, 15 units PRBC, 3 units platelet concentrate, 3 units cryoprecipitate
+  - Hemodynamic stability maintained with minimal norepinephrine support
+
+**Postoperative Course:**
+- Admission to Surgical Intensive Care Unit (SICU) in stable condition
+- Initial intubation and sedation with propofol and fentanyl; weaning attempts unsuccessful due to agitation and hypertension
+- Neurological status remained unchanged despite normal hepatic Doppler study; brain MRI on POD 3 was normal
+- Significant improvement in mental status on POD 5; extubation followed by acute pulmonary edema managed with diuresis and CPAP
+- Recurrence of pulmonary edema on POD 6, minimally responsive to treatment
+
+**Cardiac Assessment:**
+- TTE on POD 6: EF 25%, diffuse LV hypokinesis, dilated atria and RV
+- EKG: Prolonged QTc (510 ms), no new ST-T changes
+- Cardiac enzymes: Negative
+- New onset atrial flutter requiring re-intubation and mechanical ventilation
+
+**Further Management:**
+- Placement of pulmonary artery catheter and initiation of dobutamine infusion
+- Progressive hypotension and renal function deterioration; CRRT initiated
+- Veno-arterial extracorporeal membrane oxygenation (VA-ECMO) initiated on POD 10 due to cardiogenic shock
+- Impella® device placed for ventricular decompression; gradual improvement in LV function (EF 40%)
+- Liver transaminases increased; Doppler evaluation showed left portal vein thrombosis despite heparin therapy
+
+**Final Outcome:**
+- Postoperative transfusions: 20 U PRBC, 1 U FFP, 8 U platelets
+- Care discussions with family led to withdrawal of treatment
+- Patient expired on POD 31
+
+**Plan:**
+- Follow-up with family regarding post-mortem care and support services.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

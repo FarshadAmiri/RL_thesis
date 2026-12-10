@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 50 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with progressive dyspnea, paroxysmal nocturnal dyspnea, orthopnea, fatigue, and abdominal distension.
+
+**History of Present Illness:**
+The patient’s symptoms began 2 months prior to admission, following a diagnosis of bacterial pneumonia complicated by bilateral parapneumonic effusion at another facility, which required drainage.
+
+**Past Medical History:**
+- Bilateral lipoma, surgically treated 1 year prior to admission.
+- Thyroiditis, diagnosed 3 years prior.
+- Regular moderate alcohol intake (100 g/week).
+- History of smoking (20 cigarettes/day for 30 years).
+
+**Physical Examination:**
+- **Vital Signs:** Respiratory rate 20 breaths/min, pulse 102 beats/min, blood pressure 98/65 mm Hg.
+- **Skin:** Scattered bleeding points and hemorrhagic purpura around the eye orbit.
+- **Cardiovascular:** No murmurs; third heart sound present.
+- **Respiratory:** Jugular venous distention; abolition of bilateral basilar breath sounds.
+
+**Diagnostic Studies:**
+- **Echocardiography:** Small bilateral pleural effusions, diffuse left ventricular hypertrophy, enlarged atria, mild mitral and tricuspid regurgitation, severe diastolic dysfunction, and mildly impaired systolic function.
+- **ECG:** Sinus rhythm, poor R-wave progression, right axis deviation, low voltage criteria.
+- **Cardiac MRI:** Diffuse, subendocardial delayed gadolinium enhancement.
+- **Laboratory Tests:** 
+  - Troponin I: 0.14 ng/mL (elevated).
+  - NT-proBNP: 15,000 pg/mL (elevated).
+  - Serum electrophoresis: No monoclonal gammopathy; free lambda light chains detected.
+  - Serum free light-chain analysis: Altered kappa/lambda ratio of 0.01; lambda light chains increased at 1240 mg/L.
+  - Bone marrow examination: Benign monoclonal gammopathy with 8.5% plasma cells; Congo red stain negative.
+  - Urine: No Bence-Jones protein detected.
+  - Periumbilical fat aspirate: Confirmed amyloidosis.
+
+**Diagnosis:**
+AL amyloidosis with cardiac and skin involvement, classified as stage III using the Mayo 2012 staging system.
+
+**Therapeutic Plan:**
+The patient was treated with:
+- Bortezomib (1.3 mg/sqm/d) and dexamethasone (20 mg/d) for 3 cycles.
+- Cyclophosphamide (300 mg/d) on specified days of each cycle.
+
+**Clinical Course:**
+Five days after the second cycle of therapy, the patient exhibited an increase in NT-proBNP (from 15,000 to 31,100 pg/mL) and troponin I (from 0.14 to 0.463 ng/mL). The patient subsequently developed a fulminant syndrome characterized by infiltrative pulmonary disease with hemorrhage, severe pulmonary infection, and heart failure.
+
+**Outcome:**
+The patient unfortunately passed away due to the aforementioned complications.
+
+**Follow-Up:**
+The family has been informed of the patient's condition and the treatment course. Further discussions regarding the case and management options will be conducted with the family.
+
+**Prepared by:**
+[Your Name, Title]
+[Date]

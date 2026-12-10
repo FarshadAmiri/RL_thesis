@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 73 years
+- **Gender:** Male
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the Emergency Department with shortness of breath, peripheral edema, and episodes of syncope.
+
+**Medical History:**
+- Hypertension
+
+**Examination Findings:**
+- **Vital Signs:** [Insert vital signs]
+- **Physical Examination:** 
+  - Elevated jugular venous pressure
+  - Peripheral edema
+- **Cardiac Auscultation:** Systolic murmur noted at the second left intercostal space.
+
+**Diagnostic Imaging:**
+- **Echocardiography:** 
+  - Transthoracic and transoesophageal echocardiography revealed:
+    - Large right sinus of Valsalva aneurysm protruding into the right ventricular outflow tract
+    - Systolic gradients of 78 mm Hg
+    - Dilated right ventricle and atrium with right ventricular systolic dysfunction
+    - Flattening of the interventricular septum (D-shaped left ventricle) due to significant right ventricular overload
+    - Moderate aortic regurgitation
+    - Moderate tricuspid regurgitation
+- **Aortography:** Confirmed the presence of a giant, unruptured right sinus of Valsalva aneurysm originating from the right coronary cusp.
+
+**Procedures:**
+- The patient underwent surgical repair of the sinus of Valsalva. 
+- Intraoperative transesophageal echocardiography post-repair indicated moderate-to-severe aortic regurgitation, necessitating aortic valve replacement.
+
+**Hospital Course:**
+The patient tolerated both procedures well and was monitored postoperatively. There were no complications during the hospital stay.
+
+**Discharge Condition:**
+The patient was discharged in stable condition, with instructions for follow-up care and medication management.
+
+**Follow-Up:**
+- [Insert follow-up appointment details]
+- [Insert any additional instructions or medications]
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

@@ -1,0 +1,95 @@
+{
+  "document_id": "30847947",
+  "source_text_file": "30847947_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "oral levodopa",
+      "carbidopa"
+    ],
+    "prescribed_cuis": [
+      "C3217772",
+      "C0006982"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018801",
+      "C2609414",
+      "C0030567",
+      "C0239202",
+      "C0035078",
+      "C0034063",
+      "C0476273",
+      "C0009566"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take oral levodopa exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take carbidopa exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "renal failure": "the kidneys are not working properly",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "dyspnea": "shortness of breath"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "oral levodopa"
+      ],
+      "correct_index": 3,
+      "explanation": "oral levodopa was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Dyspnea, progressive",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 1,
+      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

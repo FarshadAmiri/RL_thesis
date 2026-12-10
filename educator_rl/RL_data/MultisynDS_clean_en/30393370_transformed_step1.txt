@@ -1,0 +1,31 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 25 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with a one-week history of non-productive cough, chest pain, and mild exertional dyspnea.
+
+**History of Present Illness:**
+The patient, a 20-year-old male, had a significant medical history of acute lymphoblastic leukemia (ALL) diagnosed at the age of 3. He underwent chemotherapy, including a cumulative dose of cyclophosphamide (15.6 g/m²), achieving complete remission. The ALL relapsed at age 9, and he was treated again with cyclophosphamide, resulting in a second complete remission. Notably, he did not experience any pulmonary adverse events during his previous treatments, and his chest X-ray at the cessation of chemotherapy at age 11 was normal. He was lost to follow-up for several years until he presented to our hospital at age 20 with respiratory symptoms.
+
+**Hospital Course:**
+Upon admission at age 23, the patient was in respiratory failure, with a respiratory rate of 52 breaths per minute and oxygen saturation (SpO2) of 75%. Chest imaging revealed pleural thickening and platythorax, characterized by flattening of the chest and a reduced anteroposterior (AP) diameter. Chest computed tomography (CT) showed diffuse infiltrates and bilateral pleural thickening. His pulmonary vital capacity was measured at 0.56 L (13.3% of the predicted value). 
+
+No signs of respiratory infections were identified, and evaluations did not indicate the presence of collagen or autoimmune diseases. Non-invasive positive pressure ventilation (PPV) with oxygen was initiated for respiratory failure. The patient subsequently developed severe dyspnea, classified as New York Heart Association (NYHA) class IV heart failure, secondary to pulmonary fibrosis, which progressively worsened.
+
+**Outcome:**
+The patient succumbed to cardiopulmonary failure at the age of 25, five years after the onset of respiratory symptoms. An autopsy was not performed, but it was hypothesized that the platythorax may have resulted from pulmonary hypoplasia and fibrosis, as evidenced by elevated diaphragm noted on chest X-ray films. The clinical diagnosis was determined to be cyclophosphamide-related late-onset pulmonary fibrosis leading to platythorax.
+
+**Plan:**
+- No further interventions were possible due to the patient's deteriorating condition.
+- Family was informed of the diagnosis and prognosis.
+
+**Signature:**
+[Physician's Name]
+[Title]
+[Date]

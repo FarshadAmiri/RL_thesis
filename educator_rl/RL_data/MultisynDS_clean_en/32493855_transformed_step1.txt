@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 65 years
+- Gender: Female
+- Medical Record Number: [MRN]
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Referring Physician: [Referring Physician Name]
+- Admission Diagnosis: Congestive heart failure secondary to cancer therapeutics-related cardiac dysfunction (CTRCD)
+
+**History of Present Illness:**
+The patient is a 65-year-old female with a history of clinical stage IIa, triple-negative invasive ductal carcinoma of the right breast, treated with postoperative chemotherapy including epirubicin, cyclophosphamide, paclitaxel, and bevacizumab. Nine months post-epirubicin and three months post-bevacizumab, she presented with dyspnea on exertion. Cardiac enlargement, pleural effusion, and intracardiac thrombi were identified via contrast-enhanced CT.
+
+**Clinical Findings on Admission:**
+- Blood Pressure: 150/101 mmHg
+- Pulse Rate: 102/min
+- Oxygen Saturation: 98% on room air
+- Physical Examination: Jugular vein distension, third heart sound, abdominal fullness
+- Chest X-ray: Lung congestion, cardiomegaly, pleural effusion
+- ECG: Sinus tachycardia with complete right bundle branch block
+- NT-pro-BNP Level: 7,648 pg/mL
+- Echocardiography: Severe left ventricular hypokinesis (EF: 24%), LV hypertrophy, mural thrombus in LV apex and left atrium
+
+**Hospital Course:**
+The patient was diagnosed with CTRCD and initiated on intravenous carperitide, furosemide, and unfractionated heparin, followed by warfarin. She showed significant improvement in congestion, leading to a transition to oral medications including enalapril and carvedilol. A coronary angiogram revealed no coronary artery lesions, and endomyocardial biopsy showed mild cardiomyocyte hypertrophy without fibrosis. Anticoagulation therapy was effective, resulting in the resolution of intracardiac thrombi by day 19. The patient was discharged on day 32 without residual cardiovascular symptoms.
+
+**Post-Discharge Plan:**
+Following discharge, the patient experienced local recurrence of breast cancer and underwent reoperation without cardiovascular complications. Postoperative chemotherapy with capecitabine was planned, and echocardiography showed improved left ventricular function (EF: 52%). Warfarin was discontinued due to potential interactions with capecitabine, given the patient's recovered cardiac function.
+
+**Follow-Up:**
+At the 8-month follow-up, chest X-ray and echocardiography demonstrated normal cardiac findings, with NT-pro-BNP levels decreasing to 89 pg/mL and normal LV systolic function (EF: 63%). The patient is currently on a new chemotherapy regimen with a low risk of cardiotoxicity.
+
+**Recommendations:**
+- Continue monitoring cardiac function and NT-pro-BNP levels.
+- Follow-up with oncology for chemotherapy management.
+- Educate the patient on signs of heart failure and the importance of adherence to follow-up appointments.
+
+**Physician Signature:**
+[Physician Name]  
+[Title]  
+[Date]

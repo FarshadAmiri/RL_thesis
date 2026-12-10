@@ -1,0 +1,112 @@
+{
+  "document_id": "37341412",
+  "source_text_file": "37341412_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "melphalan",
+      "bortezomib",
+      "dexamethasone",
+      "tafamidis"
+    ],
+    "prescribed_cuis": [
+      "C0025241",
+      "C1176309",
+      "C0011777",
+      "C2745274"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C2316810",
+      "C0031139",
+      "C1136085",
+      "C0013362",
+      "C5395243",
+      "C0520863",
+      "C2586056",
+      "C0241898",
+      "C0020564",
+      "C0344720",
+      "C5959210",
+      "C0011560",
+      "C1457887",
+      "C0027719",
+      "C2939462",
+      "C0085649",
+      "C0004238",
+      "C1735340",
+      "C0031039",
+      "C0744264",
+      "C0268381"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take melphalan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take bortezomib exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "hypertension": "high blood pressure",
+    "dyspnea": "shortness of breath",
+    "peripheral edema": "swelling of the legs, ankles, or feet caused by excess fluid",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "melphalan",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "melphalan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The upper heart chambers beat in an irregular, often rapid way"
+      ],
+      "correct_index": 3,
+      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

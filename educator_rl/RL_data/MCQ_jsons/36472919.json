@@ -1,0 +1,124 @@
+{
+  "document_id": "36472919",
+  "source_text_file": "36472919_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "vincristine",
+      "doxorubicin",
+      "dexamethasone",
+      "rituximab"
+    ],
+    "prescribed_cuis": [
+      "C0042679",
+      "C0013089",
+      "C0011777",
+      "C0393022"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C5980104",
+      "C0241898",
+      "C0581394",
+      "C0015672",
+      "C0239340",
+      "C0009806",
+      "C3830476",
+      "C2363736",
+      "C0027497",
+      "C0741246",
+      "C0035078",
+      "C0017181",
+      "C0086565",
+      "C0030312",
+      "C0746883",
+      "C0085584",
+      "C0743336",
+      "C0025289",
+      "C0024299",
+      "C1536570",
+      "C4076282",
+      "C4265203",
+      "C0020538",
+      "C0020473",
+      "C0162316",
+      "C2919802",
+      "C0012634",
+      "C0006826",
+      "C4082695",
+      "C0013604",
+      "C0456863",
+      "C0006413",
+      "C0009566"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take vincristine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take doxorubicin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "orthopnea": "shortness of breath when lying flat",
+    "shortness of breath": "difficulty breathing",
+    "nausea": "feeling sick to the stomach",
+    "hypertension": "high blood pressure",
+    "edema": "swelling caused by excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "vincristine",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "vincristine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "New or worsening chest pain or pressure",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 1,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

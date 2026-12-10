@@ -1,0 +1,126 @@
+{
+  "document_id": "31319486",
+  "source_text_file": "31319486_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Aspirin",
+      "Hydrochlorothiazide",
+      "Irbesartan",
+      "Duloxetine",
+      "Gabapentin",
+      "Clonazepam",
+      "Tramadol",
+      "dobutamine",
+      "lisinopril"
+    ],
+    "prescribed_cuis": [
+      "C0004057",
+      "C0020261",
+      "C0288171",
+      "C0245561",
+      "C0060926",
+      "C0009011",
+      "C0040610",
+      "C0012963",
+      "C0065374"
+    ],
+    "contraindicated_cuis": [
+      "C0001948"
+    ],
+    "diagnoses_cuis": [
+      "C0085605",
+      "C0009676",
+      "C0745473",
+      "C0027497",
+      "C0042963",
+      "C0011991",
+      "C0000737",
+      "C0876926",
+      "C0458219",
+      "C0600139",
+      "C0011570",
+      "C0020538",
+      "C0030705",
+      "C5147552",
+      "C3550456",
+      "C1820858",
+      "C0241407",
+      "C0039239",
+      "C0023211",
+      "C0149721",
+      "C0012634",
+      "C0015695",
+      "C0442856"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Aspirin exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Hydrochlorothiazide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "nausea": "feeling sick to the stomach",
+    "hypertension": "high blood pressure",
+    "cyanosis": "bluish skin color caused by low oxygen",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
+    "echocardiogram": "an ultrasound scan of the heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Aspirin",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "Aspirin was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
+      "options": [
+        "The heart muscle is diseased and pumps less effectively",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 23 years
+- Gender: Female
+- Ethnicity: White
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Methicillin-resistant Staphylococcus aureus (MRSA) sepsis, infective endocarditis (IE) secondary to intravenous drug abuse.
+
+**Clinical Course:**
+The patient was admitted 8 months ago with MRSA sepsis and was diagnosed with infective endocarditis. Transesophageal echocardiography revealed significant vegetations on the tricuspid and mitral valves, leading to severe mitral regurgitation. She underwent salvage repair and reconstruction of both valves and was discharged with close cardiology follow-up.
+
+Four months post-discharge, the patient developed heart failure due to medication noncompliance and underwent redo surgery for mitral valve replacement with a 25 mm St Jude Epic™ bioprosthesis. She was discharged home with a prolonged course of antibiotics and a referral to an extensive outpatient drug rehabilitation program.
+
+**Recent Admission:**
+Two months after valve replacement, the patient was transferred for suspected meningitis. She reported subjective fevers, headache, and myalgia associated with recurrent IV drug use. Upon examination, she was febrile (40.4 °C), hypotensive (90/60 mmHg), tachycardic (147 bpm), and tachypneic (32 breaths/min). Neurologically, she had a Glasgow Coma Scale score of 14 with altered sensorium but no meningeal signs.
+
+**Laboratory Findings:**
+- Serum Sodium: 127 mEq/L
+- Potassium: 2.0 mEq/L
+- Bicarbonate: 17 mEq/L
+- Blood Urea Nitrogen: 28 mg/dL
+- Serum Creatinine: 1.4 mg/dL
+- Hemoglobin: 9.2 g/dL
+- Platelets: 58 k/mm³
+- Urine Drug Screen: Positive for methamphetamine and heroin.
+
+**Imaging and Procedures:**
+- Electrocardiogram: Sinus tachycardia, first-degree AV block.
+- Chest X-ray: Unremarkable.
+- CT Imaging: No acute intracranial pathology.
+- Lumbar Puncture: Elevated protein (57 mg/dL), glucose (67 mg/dL), neutrophilic pleocytosis (217 WBC/mm³), no organisms on Gram stain or culture.
+
+**Treatment:**
+The patient was admitted to the intensive care unit for aggressive fluid resuscitation and empiric antibiotics for suspected meningitis. Blood cultures grew methicillin-sensitive Staphylococcus aureus (MSSA), leading to a change in antibiotic therapy to nafcillin and gentamicin. Echocardiography indicated severe mitral stenosis with no vegetations but showed significant thickening of the bioprosthetic leaflets and infected pannus formation.
+
+**Palliative Care Transition:**
+Due to the extent of her endocarditis and prohibitive surgical risk associated with ongoing drug abuse, a decision was made to transition to palliative care. The patient was kept comfortable until her passing a few days later.
+
+**Follow-Up:**
+The patient’s family was provided with support and resources for bereavement care.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

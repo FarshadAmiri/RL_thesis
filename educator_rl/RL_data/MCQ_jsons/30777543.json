@@ -1,0 +1,105 @@
+{
+  "document_id": "30777543",
+  "source_text_file": "30777543_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "levosimendan"
+    ],
+    "prescribed_cuis": [
+      "C0246904"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1561643",
+      "C2367389",
+      "C0031154",
+      "C0745117",
+      "C0020538",
+      "C0022658",
+      "C0006684",
+      "C1998319",
+      "C1960761",
+      "C0015672",
+      "C0242073",
+      "C0268000",
+      "C0239340",
+      "C0425422",
+      "C3714514",
+      "C0035015",
+      "C1704410",
+      "C0745681",
+      "C4230702",
+      "C0332853"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take levosimendan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "pulmonary congestion": "fluid accumulation in the lungs",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "stenosis": "narrowing of a heart valve or blood vessel",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "edema": "swelling caused by excess fluid"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "levosimendan",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "levosimendan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Eating only canned and processed foods",
+        "Adding extra salt to improve taste",
+        "Replacing water with salty sports drinks",
+        "Reducing salt (sodium) in your meals"
+      ],
+      "correct_index": 3,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

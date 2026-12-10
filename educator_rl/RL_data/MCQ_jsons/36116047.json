@@ -1,0 +1,90 @@
+{
+  "document_id": "36116047",
+  "source_text_file": "36116047_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "dobutamine"
+    ],
+    "prescribed_cuis": [
+      "C0012963"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0269972",
+      "C0018802",
+      "C0038454",
+      "C0040038",
+      "C0087086",
+      "C0040053"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take dobutamine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "left ventricular assist device (lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "left ventricular assist device (lvad)": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "the hm ii lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "heartmate iii (hm iii) lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+    "ventricular assist device": "a pump that helps a weakened heart pump blood to the body"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "dobutamine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "dobutamine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

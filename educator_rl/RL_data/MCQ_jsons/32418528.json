@@ -1,0 +1,102 @@
+{
+  "document_id": "32418528",
+  "source_text_file": "32418528_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "hydralazine",
+      "ongoing outpatient scheduled dialysis"
+    ],
+    "prescribed_cuis": [
+      "C0020223"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C2609414",
+      "C4720856",
+      "C4039867",
+      "C0020538",
+      "C0020473",
+      "C0017658",
+      "C0020542",
+      "C0003507",
+      "C0235480",
+      "C0013604",
+      "C0333280",
+      "C0019080",
+      "C5891139",
+      "C0003460",
+      "C0022661",
+      "C1561643"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take hydralazine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take ongoing outpatient scheduled dialysis exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypertension": "high blood pressure",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "edema": "swelling caused by excess fluid",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "pulmonary edema": "fluid accumulation in the lungs",
+    "chronic kidney disease": "long-term reduced kidney function"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "hydralazine"
+      ],
+      "correct_index": 3,
+      "explanation": "hydralazine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 0,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

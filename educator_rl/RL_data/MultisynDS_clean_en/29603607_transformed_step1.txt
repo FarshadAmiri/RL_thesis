@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 55 years
+- Gender: Male
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Reason for Admission: Hypoxemia and chest pain
+
+**Medical History:**
+The patient has a history of standard whole-organ orthotopic liver transplantation performed 18 years ago due to primary sclerosing cholangitis. His post-transplant course was unremarkable, with no episodes of rejection and no need for instrumentation of the liver or biliary tract. He was maintained on tacrolimus monotherapy for immunosuppression.
+
+**Clinical Findings:**
+Upon presentation, laboratory studies indicated:
+- Normal liver function tests
+- Elevated creatinine levels
+- Hyperkalemia
+- Supratherapeutic tacrolimus level
+
+The patient required intubation for respiratory support, and systemic anticoagulation was initiated due to concerns regarding pulmonary embolism.
+
+**Diagnostic Imaging:**
+- Transthoracic echocardiogram revealed:
+  - Elevated right ventricular volume and pressure
+  - Severe pulmonary hypertension (mean pulmonary artery pressure of 48 mmHg)
+  - Dilated inferior vena cava
+  - Moderately enlarged right ventricle with global hypokinesis
+  - Left ventricular size and systolic function were normal.
+
+- Cardiac catheterization did not show significant coronary artery disease.
+
+- Computed tomography (CT) of the chest, abdomen, and pelvis with IV contrast identified:
+  - Abnormality in the liver allograft
+  - Multiple pulmonary emboli
+
+- Right upper quadrant abdominal ultrasound with color Doppler confirmed:
+  - A large, dilated vascular structure with multiple branching vessels in the right hepatic lobe.
+
+**Treatment and Management:**
+The patient underwent appropriate treatment, which resulted in the improvement of his cardiac pathophysiology and normalization of liver function tests.
+
+**Discharge Condition:**
+The patient is stable for discharge with improved clinical status.
+
+**Follow-Up:**
+The patient is advised to follow up with his primary care physician and specialists as needed for ongoing management of his liver transplant and pulmonary health.
+
+**Physician's Signature:**
+[Physician Name]
+[Title]
+[Date]

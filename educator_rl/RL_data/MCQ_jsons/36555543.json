@@ -1,0 +1,107 @@
+{
+  "document_id": "36555543",
+  "source_text_file": "36555543_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "digitalis",
+      "diuretics",
+      "ACE inhibitors",
+      "anticoagulants"
+    ],
+    "prescribed_cuis": [
+      "C0304520",
+      "C0012798",
+      "C0003015",
+      "C0003280"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0427065",
+      "C0013264",
+      "C0231712",
+      "C0311394",
+      "C1389695",
+      "C0241889",
+      "C0239067",
+      "C0158350",
+      "C5396246",
+      "C0042514",
+      "C0020542",
+      "C2700378",
+      "C0007193",
+      "C0018790",
+      "C0151636",
+      "C0450254",
+      "C3816499"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take digitalis exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "hypertension": "high blood pressure",
+    "tachycardia": "a heart rate that is faster than normal",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "digitalis"
+      ],
+      "correct_index": 3,
+      "explanation": "digitalis was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission",
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

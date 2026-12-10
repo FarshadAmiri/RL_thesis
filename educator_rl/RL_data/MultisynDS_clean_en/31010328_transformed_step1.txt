@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 24 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+- Acute onset of shortness of breath.
+
+**Clinical Summary:**
+The patient presented to the hospital with acute shortness of breath. Initial evaluation indicated cardiogenic shock, acute kidney injury (serum creatinine level of 2.54 mg/dL), and thrombocytopenia (platelet count of 69,000). 
+
+**Diagnostic Findings:**
+- Heart catheterization revealed an ejection fraction of 20%.
+- Laboratory tests showed:
+  - Hematuria with red blood cell casts
+  - Proteinuria (0.7 g/dL)
+  - Anemia (Hemoglobin 11.5 g/dL)
+  - Low haptoglobin levels (<8)
+  - Decreased C3, C4, and CH50 activity
+  - Normal ADAMTS 13 levels (84% activity)
+- Negative results for:
+  - Diarrhea history
+  - STEC PCR in stool
+  - ANA, p-ANCA, c-ANCA, hepatitis panel, and antiphospholipid antibodies.
+
+Based on the clinical presentation and laboratory findings, a diagnosis of atypical Hemolytic Uremic Syndrome (aHUS) was established. 
+
+**Treatment and Hospital Course:**
+The patient developed a skin rash on his arm during hospitalization, which was biopsied. Histopathological examination revealed features consistent with thrombotic microangiopathy, with positive staining for fibrin and C4d, confirming a diagnosis of complement-mediated microangiopathy or aHUS. 
+
+The patient experienced spontaneous remission prior to the initiation of complement blockade therapy, due to his concerns regarding the safety profile of immunotherapy medications and his desire for a second opinion.
+
+**Discharge Condition:**
+The patient demonstrated significant improvement in renal function, cardiac function, and normalization of platelet count by the time of discharge.
+
+**Follow-Up:**
+The patient is advised to have close follow-up at a higher-level center for ongoing management.
+
+**Discharge Medications:**
+[List any medications prescribed at discharge, if applicable.]
+
+**Instructions:**
+- Follow up with [specific specialist or center] within [time frame].
+- Monitor for any recurrence of symptoms and report immediately.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

@@ -1,0 +1,100 @@
+{
+  "document_id": "34212908",
+  "source_text_file": "34212908_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "betamethasone"
+    ],
+    "prescribed_cuis": [
+      "C0005308"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0042963",
+      "C0010200",
+      "C0032241",
+      "C0012634",
+      "C5212823",
+      "C0035439",
+      "C0018824",
+      "C0231187",
+      "C0013604",
+      "C0035435",
+      "C3640049",
+      "C0860268",
+      "C0004144",
+      "C0032227",
+      "C1961112"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take betamethasone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "chest radiograph": "a chest x-ray picture",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "edema": "swelling caused by excess fluid",
+    "pleural effusion": "fluid collection around the lungs",
+    "pulmonary edema": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "betamethasone",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "betamethasone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Ignore new or worsening symptoms",
+        "Stay in bed all day and avoid all movement",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
+      ],
+      "correct_index": 3,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "To keep your condition controlled and stop it from getting worse",
+        "They are optional once you feel better",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 0,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

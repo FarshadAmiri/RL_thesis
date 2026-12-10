@@ -1,0 +1,36 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 44 years
+- **Gender:** Male
+
+**Admission Details:**
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+- **Diagnosis:** Dilated cardiomyopathy with heart failure
+
+**Clinical Course:**
+The patient was admitted with heart failure secondary to dilated cardiomyopathy. Despite receiving maximum inotropic therapy, he progressed to cardiogenic shock. An Impella 5.0 device (Abiomed, Danvers, MA, USA) was implanted to support cardiac function, resulting in clinical and hemodynamic improvement.
+
+However, on the following day, the patient exhibited dark red urine and a decrease in hemoglobin levels from 10.2 to 9.0 mg/dL, without evidence of bleeding, indicating possible hemolysis. Laboratory tests revealed:
+- Total bilirubin: increased from 1.4 to 5.8 mg/dL
+- Lactate dehydrogenase: increased from 266 to 1,149 U/L
+- Haptoglobin: decreased from 72 to <9 mg/dL
+
+Emergency echocardiography was performed, which confirmed that the suction port of the Impella device was positioned 35 mm from the aortic valve, within manufacturer recommendations. However, it was noted that the device was making contact with the left ventricular (LV) septal wall. Fluoroscopy demonstrated a significant swinging motion of the Impella device within the LV.
+
+To address this issue, the Impella device was repositioned, moving the suction port to 55 mm from the aortic valve to eliminate the pendulum motion. Within one hour post-repositioning, the patient's urine returned to a yellowish color, and signs of hemolysis began to diminish.
+
+**Assessment and Plan:**
+The clinical team hypothesizes that the pendulum motion of the Impella device was responsible for creating shear stress between the septal wall and the suction port, leading to hemolysis. The patient will continue to be monitored for any further complications.
+
+**Discharge Instructions:**
+- Follow-up appointments with cardiology
+- Monitor for any signs of hemolysis or changes in urine color
+- Adhere to prescribed medications and lifestyle modifications
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

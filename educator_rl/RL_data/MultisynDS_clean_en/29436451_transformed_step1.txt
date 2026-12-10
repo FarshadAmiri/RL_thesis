@@ -1,0 +1,37 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 68 years
+- Gender: Female
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Cardiac Amyloidosis secondary to Multiple Myeloma
+
+**Clinical Summary:**
+The patient presented with dyspnoea and had a recent diagnosis of multiple myeloma. She was evaluated in the cardiology clinic where an echocardiogram was performed. The echocardiogram revealed moderate concentric pseudo hypertrophy and subendocardial signal hyperechogenicity, suggestive of infiltration. Although the left ventricular ejection fraction was within normal limits, significant diastolic dysfunction was noted, consistent with cardiac amyloidosis. 
+
+Additional laboratory findings included:
+- Brain Natriuretic Peptide: 293.8 pg/mL
+- Troponin I: 0.2 μg/L (normal value <0.04 μg/L)
+
+A non-gated, contrast-enhanced venous-phase CT scan, conducted for myeloma staging, demonstrated an extensive low-density area in the subendocardial layer of the left ventricle, accompanied by a small pericardial effusion and bilateral pleural effusions.
+
+**Clinical Course:**
+Given the clinical presentation and echocardiographic findings, a diagnosis of cardiac amyloidosis was presumed, and the patient was urgently admitted for inpatient chemotherapy. Upon examination, significant signs of right-sided heart failure were observed, including a raised jugular venous pulse and bilateral pitting oedema extending to the knees. 
+
+An electrocardiogram (ECG) performed on admission revealed ventricular tachycardia, which was managed with amiodarone. On the second day of hospitalization, the patient developed a junctional rhythm, followed by a progressively broad complex ventricular escape rhythm, necessitating the insertion of a permanent pacemaker.
+
+Unfortunately, post-pacemaker insertion, the patient experienced pulseless electrical activity (PEA) cardiac arrest and could not be resuscitated. No pericardial effusion or pneumothorax was detected following the procedure.
+
+**Disposition:**
+The patient was unable to be resuscitated and expired during hospitalization.
+
+**Recommendations:**
+- Continued monitoring and management of cardiac amyloidosis in similar cases.
+- Consideration of advanced directives and palliative care options for patients with severe cardiac involvement in the context of multiple myeloma.
+
+**Prepared by:** [Your Name]  
+**Title:** [Your Title]  
+**Date:** [Date of Summary Preparation]

@@ -1,0 +1,65 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the Emergency Department with persistent chest pain resembling pressure, which began 3 hours prior to admission.
+
+**Medical History:**
+- Hypertension: 10 years
+- Diabetes: None
+- Smoking Status: Nonsmoker
+
+**Clinical Findings:**
+Upon admission, the electrocardiogram (ECG) indicated ST-segment elevation, leading to a suspicion of ST-segment elevation myocardial infarction (STEMI). The patient underwent an emergency coronary artery angiogram (CAG), which revealed no significant stenosis in the large coronary artery, with a TIMI flow grade of 3. Chest pain was relieved shortly after admission, and the patient was transferred to the coronary care unit (CCU) for monitoring.
+
+Troponin levels were monitored every 6 hours, peaking at 123 ng/mL, consistent with STEMI. A contrast-enhanced computed tomography scan indicated decreased contractility of the anterior wall and reduced ejection fraction (EF). Transthoracic echocardiography (TTE) showed:
+- Left Atrial Diameter: 31 mm
+- Left Ventricular End-Diastolic Diameter: 48 mm
+- Ejection Fraction: 50%
+
+A diagnosis of Myocardial Infarction with Non-Obstructive Coronary Arteries (MINOCA) was made. The patient was discharged after 5 days with a treatment plan including dual antiplatelet therapy, statin, angiotensin-converting enzyme inhibitor, and β-blockers.
+
+**Follow-Up:**
+Ten days post-discharge, the patient experienced shortness of breath and palpitations. Physical examination revealed a laterally displaced point of maximal impulse. TTE findings included:
+- Left Atrial Diameter: 41 mm
+- Left Ventricular End-Diastolic Diameter: 60 mm
+- Ejection Fraction: 38%
+- Apex Ventricular Aneurysm: 5.7 mm thickness, 30 mm range without contractility
+- NT-ProBNP Level: 7420 pg/mL
+
+Cardiac magnetic resonance imaging confirmed left ventricular thrombus and decreased EF. The patient was diagnosed with heart failure (HF), ventricular aneurysm, and mural thrombosis. Diuretic treatment alleviated symptoms, and Rivaroxaban was added to the treatment regimen.
+
+**Subsequent Admissions:**
+One week later, the patient returned to the emergency room with palpitations and shortness of breath. ECG revealed ventricular tachycardia (VT). The patient was admitted to the CCU, where treatment with amiodarone was initiated but failed to terminate the VT. Subsequently, lidocaine and esmolol were administered, but VT persisted alongside worsening HF. After 5 days, VT was successfully terminated via 100 J synchronized electrical cardioversion. 
+
+Epicardial radiofrequency ablation was performed, and no VT was observed immediately post-ablation. However, VT recurred 14 days later, requiring synchronized cardioversion. An implantable cardioverter-defibrillator (ICD) was placed with no shock delivered during the 7-day follow-up, and several VT episodes were managed with antitachycardia pacing (ATP).
+
+**Surgical Intervention:**
+Following a cardiac surgeon's consultation, the patient was transferred for surgical removal of the ventricular aneurysm to restore heart geometry. One month post-surgery, TTE showed:
+- Left Atrial Diameter: 31 mm
+- Left Ventricular End-Diastolic Diameter: 50 mm
+- Ejection Fraction: 50%
+- Mitral Valve Regurgitation: Greatly improved
+
+**Follow-Up:**
+The patient remained event-free during the 3-month follow-up period after surgery.
+
+**Discharge Medications:**
+- Dual Antiplatelet Therapy
+- Statin
+- Angiotensin-Converting Enzyme Inhibitor
+- β-Blockers
+- Rivaroxaban
+
+**Recommendations:**
+The patient is advised to follow up with cardiology as scheduled and adhere to the prescribed medication regimen. 
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

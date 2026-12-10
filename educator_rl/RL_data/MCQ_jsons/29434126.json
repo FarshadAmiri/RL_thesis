@@ -1,0 +1,106 @@
+{
+  "document_id": "29434126",
+  "source_text_file": "29434126_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "thiamazole",
+      "beta blockers",
+      "diuretics",
+      "anticoagulants"
+    ],
+    "prescribed_cuis": [
+      "C0025644",
+      "C0001645",
+      "C0012798",
+      "C0003280"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030252",
+      "C0013404",
+      "C0012634",
+      "C0020550",
+      "C0581377",
+      "C0004238",
+      "C0040156",
+      "C0748243",
+      "C0018801",
+      "C0013604",
+      "C0700148",
+      "C0002871",
+      "C0340369",
+      "C5395153",
+      "C3163633"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take thiamazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take beta blockers exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "dyspnea": "shortness of breath",
+    "hyperthyroidism": "an overactive thyroid gland",
+    "edema": "swelling caused by excess fluid",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "congestion": "buildup of fluid in body tissues or organs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "thiamazole",
+        "Cough syrup with codeine",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 1,
+      "explanation": "thiamazole was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "A racing, pounding, or irregular heartbeat",
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 0,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe"
+      ],
+      "correct_index": 3,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

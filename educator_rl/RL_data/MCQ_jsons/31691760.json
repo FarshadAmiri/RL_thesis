@@ -1,0 +1,112 @@
+{
+  "document_id": "31691760",
+  "source_text_file": "31691760_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Acetylsalicylic acid",
+      "Enalapril",
+      "NPH human insulin",
+      "vancomycin",
+      "tazobactam"
+    ],
+    "prescribed_cuis": [
+      "C0004057",
+      "C0014025",
+      "C0795633",
+      "C0042313",
+      "C0075870"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0011854",
+      "C1285470",
+      "C1561643",
+      "C0344357",
+      "C1276061",
+      "C0155626",
+      "C0581377",
+      "C0085619",
+      "C0239340",
+      "C0015967",
+      "C0023518",
+      "C0006285",
+      "C0028961",
+      "C0600228",
+      "C1565489",
+      "C0009566",
+      "C0747635",
+      "C0002871",
+      "C0349412"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Acetylsalicylic acid exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Enalapril exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Nocturnal dyspnea as an emergency red flag and seek immediate medical attention.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "troponin": "a blood test that detects heart muscle injury",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "echocardiogram": "an ultrasound scan of the heart",
+    "echocardiography": "an ultrasound scan of the heart (echo)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Acetylsalicylic acid",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 0,
+      "explanation": "Acetylsalicylic acid was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "Nocturnal dyspnea",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Nocturnal dyspnea can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

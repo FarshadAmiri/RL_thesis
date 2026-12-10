@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 10 days
+- Gender: Male
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+
+**Clinical Summary:**
+The patient was a 10-day-old male born at 38 weeks of gestation, presenting with tachypnea at a rate of 65 breaths per minute. Upon examination, the liver margin was palpable 4 cm below the left costal margin. Cardiac assessment revealed a normal heart rhythm with a grade II-IV systolic murmur.
+
+**Laboratory Findings:**
+- Brain Natriuretic Peptide (BNP): >5000 pg/ml
+- CKMB: 110 U/L
+- C-reactive Protein: 23.4 mg/L
+- Alpha Fetoprotein: >1210 ng/ml
+- Prothrombin Time Activity (PTA): 54%
+- International Normalized Ratio (INR): 1.6
+- Activated Partial Thromboplastin Time (APTT): 50 s
+- Fibrinogen (FIB): 1.5 g/L
+- D-dimer: 1064 μg/L
+- Hemoglobin (HGB): 123 g/L
+- Mean Corpuscular Hemoglobin (MCH): 36.4 pg
+- Total Bilirubin (BilT): 196.7 umol/L
+- Direct Bilirubin (BilD): 13.2 umol/L
+- Alanine Aminotransferase (ALT): 44 U/L
+- Aspartate Aminotransferase (AST): 23 U/L
+
+**Blood Gas Analysis:**
+- Carbon Dioxide Pressure: 53.4 mmHg
+- Oxygen Partial Pressure: 62.5 mmHg
+
+**Imaging Studies:**
+Echocardiography revealed:
+- Small Patent Ductus Arteriosus (PDA) measuring 1.5-1.8 mm with right-to-left shunting
+- Large Atrial Septal Defect (ASD) with left-to-right shunting
+- Severe right atrial and right ventricular enlargement
+- Severe systolic pressure gradient of 70 mmHg indicating elevated pulmonary artery pressure
+
+Color Doppler scanning of the liver showed abundant blood flow to the lesion, with the left hepatic vein dilated to 8 mm and associated with two large branches feeding the mass. The right hepatic artery and a branch from the abdominal aorta were also closely associated with the lesion.
+
+Contrast-enhanced computed tomography (CT) demonstrated an irregularly enhancing lesion in the left lobe of the liver, which appeared hypodense on plain scan with peripheral enhancement in the arterial phase and centripetal fill-in during the portal venous phase. In delayed phases, the lesion's density was slightly higher than that of the liver parenchyma.
+
+**Treatment and Management:**
+The patient was managed with diuretic therapy, fluid restriction, low-flow oxygen, and infection control for heart failure. Following treatment, the patient's respiratory distress improved. Subsequently, the patient was transferred to Beijing Children’s Hospital for surgical intervention.
+
+**Surgical Findings:**
+During surgery, adhesion between the tumor and the intestine was noted.
+
+**Outcome:**
+Unfortunately, the patient succumbed to postoperative complications and multiple organ failure.
+
+**Follow-Up:**
+The family has been informed of the situation and provided with support resources.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

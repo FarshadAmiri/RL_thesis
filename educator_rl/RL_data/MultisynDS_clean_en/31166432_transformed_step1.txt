@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 49 years
+- Gender: Male
+- Marital Status: Married
+- Place of Birth: Paraíba
+- Residence: São Paulo (capital) for 20 years
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+
+**Chief Complaint:**
+The patient presented with a history of hypertension and recent onset of evening edema.
+
+**Medical History:**
+- Hypertension diagnosed at age 39.
+- Reports of snoring, dyspnea on moderate exertion, fatigue, and weakness affecting professional activities.
+- Denies consumption of industrialized products, alcohol, and smoking.
+
+**Medications:**
+- Hydrochlorothiazide 25 mg once daily
+- Atenolol 50 mg once daily
+- Amlodipine 5 mg twice daily
+- Losartan 50 mg twice daily
+
+**Vital Signs on Examination:**
+- Blood Pressure: 180/100 mmHg upon initial observation, later recorded at 160/90 mmHg
+- Jugular venous distension noted at 45º
+- Cervical Circumference: 48 cm
+- Abdominal Circumference: 103.5 cm
+- Hip Circumference: 109 cm
+- Body Mass Index: 34.5 kg/m²
+
+**Physical Examination:**
+- General: Jugular venous distension noted; otherwise unremarkable.
+- Respiratory and Cardiovascular: No significant changes except for jugular venous distension.
+- Abdominal, Neurological, and Muscular Exams: Normal findings.
+
+**Laboratory Tests:**
+- Biochemical tests: Within normal range.
+
+**Imaging Studies:**
+- **12-lead Electrocardiogram:** 
+  - Findings: Sinus bradycardia, normal axis (+60), signs of left atrial and ventricular overload (Morris signal and altered Cornell index).
+  
+- **Total Abdominal Ultrasound:** 
+  - Findings: Moderate hepatic steatosis (grade II) and a renal cyst on the left.
+
+- **Endoscopic Examination (Esophagogastroduodenoscopy):** 
+  - Findings: Intense enanthematous pangastritis; Helicobacter pylori urease test positive.
+
+- **Polysomnography:** 
+  - Findings: Fragmented sleep with mild obstructive sleep apnea.
+
+- **Echocardiogram:** 
+  - Findings: Increased left atrial volume, preserved left ventricle dimensions, increased myocardial thickness (LV mass estimated at 358 g, mass index 186 g/m²), indicating concentric left ventricle hypertrophy. Left ventricular systolic function preserved (ejection fraction 70%) with signs of diastolic dysfunction (degree I).
+
+**Plan:**
+- The patient was advised to seek further medical evaluation and to return to service as appropriate.
+- Continue current medication regimen and monitor blood pressure regularly.
+- Follow-up appointments for management of hypertension and further evaluation of sleep apnea.
+
+**Discharge Instructions:**
+- Maintain a low-salt diet.
+- Monitor weight and blood pressure at home.
+- Schedule follow-up appointments with a primary care physician and a cardiologist.
+
+**Signature:**
+[Physician's Name]  
+[Physician's Title]  
+[Date]

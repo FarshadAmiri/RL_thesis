@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 52 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- INTERMACS III nonischemic advanced heart failure
+- Acute kidney injury (KDIGO stage 3)
+
+**Medical History:**
+- Stable Parkinson's disease, treated with oral levodopa/carbidopa (200/50 mg SR and 150/37.5 mg 5 times daily).
+
+**Clinical Findings:**
+- Severe left ventricular dilation (End-Diastolic Diameter: 94 mm)
+- Elevated filling pressures:
+  - Central Venous Pressure (CVP): 17 mm Hg
+  - Pulmonary Capillary Wedge Pressure (PCWP): 41 mm Hg
+- Fick calculated cardiac output: 3.8 L/min
+
+**Procedures:**
+- HeartMate 3 implantation performed without complications.
+
+**Postoperative Course:**
+- Day 5: Discharged to the ward but subsequently developed progressive dyspnea and renal failure.
+- Two weeks post-surgery: Readmitted to the ICU with pulmonary edema and anuric acute kidney injury.
+
+**ICU Management:**
+- LVAD parameters were stable:
+  - RPM: 5200
+  - Flow: 4.0 L/min
+  - Power: 3.8
+  - Pulse Index: 3.5
+- NT-pro-BNP level: 7319 pmol/L
+- Intubation required due to respiratory distress.
+- Right heart catheterization results:
+  - Cardiac Output: 5.1 L/min/m²
+  - Systemic Vascular Resistance: 722 dynes/sec/cm⁵
+  - CVP: 14 mm Hg
+  - PCWP: 23 mm Hg
+  - SvO2: 0.61
+- Transoesophageal echocardiography showed:
+  - Dilated left ventricle
+  - Rightward bulging of the septum
+  - Frequent aortic valve opening
+
+**Interventions:**
+- Increased LVAD RPM to 6200 to achieve:
+  - Flow: 5.5 L/min
+  - Cardiac Output: 8.5 L/min
+  - SvO2: 0.72
+- Resulted in improved aortic valve opening (1:2), increased diuresis, resolution of pulmonary edema, and full recovery of renal function.
+
+**Investigations:**
+- Blood cultures: Negative
+- Endocrine pathology: None identified
+- Device interrogation: Normal function
+- Chest CT: Normal positioning of LVAD and vascular prosthesis
+- Catecholamine levels measured; elevated dopamine levels noted (median 635 pg/mL; normal < 60 pg/mL).
+
+**Discharge Condition:**
+- The patient demonstrated significant improvement with a 6-minute walk distance of 362 m at discharge (normal: > 380 m).
+
+**Follow-Up:**
+- Continued monitoring of heart function and renal status is recommended.
+- Further evaluation of the potential systemic vasodilatory effects of levodopa is suggested.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

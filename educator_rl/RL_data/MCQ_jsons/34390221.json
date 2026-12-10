@@ -1,0 +1,124 @@
+{
+  "document_id": "34390221",
+  "source_text_file": "34390221_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "XELOX",
+      "nivolumab",
+      "Metoprolol succinate",
+      "Lisinopril",
+      "Spironolactone",
+      "Oral amiodarone",
+      "intravenous dopamine infusion",
+      "nitroprusside",
+      "milrinone"
+    ],
+    "prescribed_cuis": [
+      "C3657270",
+      "C0724633",
+      "C0065374",
+      "C0037982",
+      "C3206493",
+      "C0430118",
+      "C0028193",
+      "C0128513"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0030252",
+      "C2024891",
+      "C0699790",
+      "C0018213",
+      "C0239340",
+      "C0009170",
+      "C0001418",
+      "C0021083",
+      "C1735911",
+      "C0027497",
+      "C0750197",
+      "C0235527",
+      "C0020649",
+      "C0947912",
+      "C0009319",
+      "C0019158",
+      "C4048329",
+      "C0027059",
+      "C1457887",
+      "C0033144",
+      "C0009566",
+      "C0039239",
+      "C4720856",
+      "C1532671"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take XELOX exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take nivolumab exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
+    "Patient must stay as active as medically advised, balancing rest and light activity.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "syncope": "fainting or passing out",
+    "orthopnea": "shortness of breath when lying flat",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "XELOX",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 2,
+      "explanation": "XELOX was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Mild dry skin",
+        "A racing, pounding, or irregular heartbeat",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 1,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

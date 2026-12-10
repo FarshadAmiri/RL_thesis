@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 24 years
+- Gravida/Para: G1P0
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Clinical Summary:**
+The patient is a 24-year-old woman with a history of unspecified congenital heart disease status post-repair in childhood, presenting at 34 weeks and 5 days of gestation with increasing bilateral lower extremity edema and abdominal distension. Initial fetal ultrasound revealed polyhydramnios, thickened placenta, and an estimated fetal weight of 3900 g (97th percentile). The fetus exhibited significant generalized skin edema, bilateral pleural effusion, possible pericardial effusion, ascites, hepatosplenomegaly, and suspected calcifications.
+
+Upon admission, routine laboratory tests were normal. Maternal blood type was A Rh positive with a negative antibody screen. Due to significant fetal skin edema, fetal middle cerebral artery Doppler measurements could not be obtained. A diagnosis of Mirror syndrome was established after evaluation of maternal and fetal conditions. A cesarean delivery was planned due to the large estimated fetal weight, maternal volume overload, oliguria, and Mirror syndrome.
+
+**Preoperative Assessment:**
+The patient was afebrile with stable vital signs. Notable findings included a III/VI systolic murmur, jugular venous distension, and significant lower body edema. An echocardiogram showed normal biventricular function. Combined spinal-epidural anesthesia was successfully administered.
+
+**Operative Details:**
+- Procedure: Cesarean delivery
+- Estimated Blood Loss: 1000 mL
+- Urine Output: 70 mL over 106 minutes
+
+The fetus was delivered in a hydropic state, and immediate neonatal resuscitation was initiated. Unfortunately, fetal demise was declared after 1 hour and 8 minutes despite resuscitative efforts. The placenta was grossly edematous.
+
+**Postoperative Course:**
+The patient was monitored in the obstetric intensive care unit and later transferred to a telemetry monitored bed. She received IV furosemide with improvement in oliguria and edema. Vital signs remained stable, and renal function was normal. The patient was discharged in stable condition on postoperative day 2, with complete resolution of shortness of breath and edema by postoperative day 11.
+
+**Laboratory Findings:**
+- Positive cytomegalovirus IgG, negative IgM, and high avidity indicating nonrecent exposure.
+- Kleihauer-Betke test showed no fetal-to-mother hemoglobin transfer.
+- Thyroid function tests were normal.
+- Cardiac operative report confirmed previous repairs of atrial septal defects and pulmonary valvotomy.
+
+**Family History:**
+Significant for congenital heart disease. No known consanguinity or recessive genetic diseases reported. The patient denied tobacco, alcohol, or illicit substance use.
+
+**Follow-Up:**
+The patient is advised to follow up with her obstetrician and cardiologist as needed. 
+
+**Discharge Condition:**
+Stable, with resolved symptoms and normal vital signs.
+
+**Provider Signature:**
+[Provider Name, Title]  
+[Date]

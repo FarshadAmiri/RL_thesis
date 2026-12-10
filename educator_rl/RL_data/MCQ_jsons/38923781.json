@@ -1,0 +1,119 @@
+{
+  "document_id": "38923781",
+  "source_text_file": "38923781_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "furosemide",
+      "bisoprolol",
+      "allopurinol",
+      "aspirin",
+      "linagliptin",
+      "insulin glargine",
+      "dialysis catheter",
+      "conventional intermittent hemodialysis sessions"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0053799",
+      "C0002144",
+      "C0004057",
+      "C2746078",
+      "C0907402",
+      "C0179747"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1561643",
+      "C1510446",
+      "C2919802",
+      "C0162316",
+      "C4720856",
+      "C0871269",
+      "C0033774",
+      "C1837098",
+      "C0019004",
+      "C1414313",
+      "C0392209",
+      "C3272265",
+      "C1457887",
+      "C0549433",
+      "C0041582",
+      "C4282406",
+      "C0268000",
+      "C0002871",
+      "C0239981",
+      "C1455780",
+      "C0151636"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take bisoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "chronic kidney disease": "long-term reduced kidney function",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "regurgitation": "leaking (backward flow) through a heart valve",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "furosemide",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'diabetes mellitus' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "Blood sugar levels are higher than normal"
+      ],
+      "correct_index": 3,
+      "explanation": "Blood sugar levels are higher than normal. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It replaces the need for any blood tests",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

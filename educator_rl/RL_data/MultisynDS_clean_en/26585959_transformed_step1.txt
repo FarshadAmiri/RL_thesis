@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 70 years
+- **Gender:** Female
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Medical History:**
+- Chronic glomerulonephritis requiring hemodialysis for 23 years.
+- Dual-chamber permanent pacemaker implantation 2 years prior due to complete atrioventricular block.
+
+**Chief Complaint:**
+- Exertional dyspnea and lower limb edema.
+
+**Clinical Findings:**
+- **Temperature:** 36.3 °C
+- **C-reactive protein:** 6.45 mg/dl
+- **Brain natriuretic peptide:** 916 pg/ml
+- **Blood cultures:** Negative
+- **Chest radiography:** Cardiomegaly and pulmonary congestion.
+
+**Echocardiography Results:**
+- **Transthoracic echocardiography (TTE):** 
+  - Mitral annulus calcification (MAC)
+  - Severe mitral regurgitation (MR) with a volume of 70 ml and regurgitant fraction of 60%
+  - Moderate tricuspid regurgitation (TR) with a pressure gradient of 47 mmHg
+  - Two mobile masses attached to the mitral and tricuspid valve annuli.
+- **Transesophageal echocardiography (TEE):** 
+  - Mobile, highly echoic mass on the A1-anterior commissure and septal annulus of the tricuspid valve, suggestive of a cardiac tumor or vegetation.
+
+**Treatment:**
+- Initiated on 3 g/day sulbactam-ampicillin and 60 mg/day gentamicin.
+- Surgical intervention performed on the 14th day post-admission, which included:
+  - Mitral valve replacement (MVR)
+  - Tricuspid annuloplasty (TAP)
+  - Tumor resection
+  - Extraction of permanent pacing leads due to concerns of infective endocarditis.
+
+**Surgical Findings:**
+- Tumor attached to the A1-anterior commissure and septal annulus of the tricuspid valve, infiltrating the right ventricular septum.
+- Pathological examination revealed calcified nodules in a background of amorphous fibrinous material and focal chronic inflammation, diagnosed as a cardiac tumor (CAT).
+
+**Postoperative Course:**
+- Heart failure was effectively managed.
+- The patient's clinical course post-surgery was uneventful.
+
+**Discharge Condition:**
+- The patient is stable and ready for discharge with follow-up appointments scheduled.
+
+**Follow-Up:**
+- [Specify follow-up instructions and appointments]
+
+**Physician's Signature:**
+- [Physician Name]
+- [Date]

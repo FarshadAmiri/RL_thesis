@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 44 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with shortness of breath on exertion.
+
+**Medical History:**
+- No significant past medical history of hypertension, diabetes mellitus, or cardiovascular diseases.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 106/78 mmHg
+- Pulse Rate: 108 bpm
+- Oxygen Saturation: 97% on room air
+
+**Physical Examination:**
+- Cardiac: Levine 3/6 holosystolic murmur, third heart sound at the apex
+- Respiratory: Bilateral rales
+- Other: Jugular venous distention, moderate pitting edema of bilateral pretibials
+
+**Investigations:**
+- **Chest Radiography:** Cardiac enlargement (cardiothoracic ratio 66%), pulmonary congestion, mild pleural effusion.
+- **Electrocardiogram (ECG):** Sinus rhythm with complete left bundle branch block (QRS width: 132 ms).
+- **Laboratory Results:** 
+  - Serum aspartate transaminase, serum creatinine, and serum uric acid mildly elevated.
+  - Brain natriuretic peptide: 885 pg/mL
+  - Troponin T: 0.057 ng/mL
+- **Transthoracic Echocardiography:** 
+  - LV dilatation (LVDd: 70 mm), global hypokinesis (ejection fraction: 25%), prominent intertrabecular recesses, increased NC/C ratio (>2.0), apical aneurysm with spontaneous echo contrast and two thrombi (10×13 mm in the inferior wall, 15×8 mm in the anterior wall).
+- **Cardiac Magnetic Resonance Imaging (cMRI):** Late gadolinium enhancement in the endocardium of the apical anterolateral wall, increased NC/C ratio (>2.3), and two thrombi in the apical aneurysm.
+- **Coronary Angiography:** No significant obstructive stenosis; left ventriculogram showed an apical aneurysm.
+- **Pathological Analysis:** No evidence of secondary cardiomyopathy (myocarditis, sarcoidosis, amyloidosis, or hemochromatosis).
+
+**Diagnosis:**
+Left Ventricular Non-Compaction (LVNC) complicated by apical aneurysm.
+
+**Genetic Testing:**
+No genetic mutations associated with LVNC or other cardiomyopathies were detected. The patient has no family history of LVNC or significant valvular heart disease.
+
+**Treatment:**
+The patient was started on:
+- Carvedilol
+- Enalapril
+- Furosemide
+- Warfarin
+
+**Clinical Course:**
+After four weeks of anticoagulation, the apical thrombi resolved without clinical signs of embolism; however, a CT scan revealed a right cerebellar infarction. Eight months post-treatment, there was improvement in LV dimensions (LVDd: 63 mm) and systolic function (LVEF: 34%), but the thickness of the NC and C layers remained relatively unchanged (NC: 28.8 mm, C: 8.2 mm).
+
+**Discharge Medications:**
+- Carvedilol
+- Enalapril
+- Furosemide
+- Warfarin
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology for ongoing management of LVNC and monitoring for potential complications.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

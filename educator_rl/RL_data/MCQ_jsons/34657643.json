@@ -1,0 +1,111 @@
+{
+  "document_id": "34657643",
+  "source_text_file": "34657643_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous Furosemide",
+      "Methimazole",
+      "Metoprolol",
+      "Aspirin",
+      "Lasix",
+      "Lisinopril",
+      "Aldactone"
+    ],
+    "prescribed_cuis": [
+      "C0016860",
+      "C0025644",
+      "C0025859",
+      "C0004057",
+      "C0699992",
+      "C0065374",
+      "C0591054"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0010200",
+      "C0566515",
+      "C0013404",
+      "C0007193",
+      "C0878544",
+      "C0020538",
+      "C0015300",
+      "C0034063",
+      "C0039239",
+      "C4267729",
+      "C3714514",
+      "C5442561",
+      "C0027059",
+      "C3854584"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous Furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Methimazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "tachycardia": "a heart rate that is faster than normal",
+    "hypertension": "high blood pressure",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart",
+    "pulmonary edema": "fluid accumulation in the lungs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "intravenous Furosemide"
+      ],
+      "correct_index": 3,
+      "explanation": "intravenous Furosemide was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
+      "options": [
+        "The heart muscle is inflamed (swollen and irritated), often after an infection",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

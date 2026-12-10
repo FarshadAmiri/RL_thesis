@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: Patient 3
+- Age: 53 years
+- Weight: 85 kg
+- Medical Record Number: [Insert MRN]
+
+**Admission Date:** [Insert Admission Date]  
+**Discharge Date:** [Insert Discharge Date]  
+
+**Diagnosis:**
+1. Hypertrophic obstructive cardiomyopathy
+2. End-stage renal failure secondary to glomerulonephritis
+3. Cardiac event with prolonged preoperative hypotension
+
+**History:**
+The patient has a significant medical history of hypertrophic obstructive cardiomyopathy, necessitating cardiac ablation therapy and the placement of an implantable defibrillator. He also has a history of end-stage renal failure, initially managed with peritoneal dialysis (PD) and subsequently with renal transplantation. Following transplant failure, the patient returned to PD, which was complicated by peritonitis, leading to a transition to hemodialysis (HD).
+
+**Dialysis History:**
+The patient began in-center HD three times per week, experiencing frequent hypotensive episodes. Cardiac function was compromised, with an ejection fraction (EF) of 45% and moderate mitral regurgitation. He trained for home HD using the NxStage System One, starting a regimen of six 2.5-hour sessions per week with 25 liters of dialysate. This led to symptom improvement and enhanced exercise tolerance.
+
+**Recent Hospitalization:**
+The patient was admitted for surgical intervention but experienced a cardiac event characterized by prolonged preoperative hypotension. During this hospitalization, cardiac function deteriorated, with an EF dropping to 35%, and the patient became symptomatic, experiencing breathlessness with minimal exertion. He received HD three times per week during this period.
+
+**Treatment and Progress:**
+The patient expressed a desire to return to home dialysis, a decision supported by his care partner. His dialysis regimen was modified to five sessions per week for three hours each, utilizing 30 liters of dialysate. Over the following six months, the patient's blood pressure stabilized, an angiotensin receptor blocker (ARB) was added to his medication regimen, and his breathlessness resolved. 
+
+**Follow-Up Investigations:**
+- Coronary angiography revealed no significant coronary artery disease.
+- A repeat echocardiogram demonstrated a notable improvement in cardiac function, with an EF of 65%.
+
+**Discharge Medications:**
+- [List medications, dosages, and instructions]
+
+**Follow-Up Care:**
+The patient is advised to follow up with his nephrologist and cardiologist within [insert time frame]. He should monitor his symptoms and report any significant changes.
+
+**Conclusion:**
+The patient is stable for discharge and has shown significant improvement in both renal and cardiac function. He will continue with home dialysis and follow-up care as outlined.
+
+**Physician's Signature:**  
+[Insert Physician's Name]  
+[Insert Date]

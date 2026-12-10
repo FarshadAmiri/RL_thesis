@@ -1,0 +1,100 @@
+{
+  "document_id": "31811112",
+  "source_text_file": "31811112_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "ventilation"
+    ],
+    "prescribed_cuis": [
+      "C2945579"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0264716",
+      "C0007193",
+      "C5393153",
+      "C0235480",
+      "C0020676",
+      "C0018801",
+      "C0748123",
+      "C0013404",
+      "C3714552",
+      "C0043094",
+      "C5395247",
+      "C0009566",
+      "C0020542",
+      "C0042380",
+      "C0035015"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take ventilation exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "hypothyroidism": "an underactive thyroid gland",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "dyspnea": "shortness of breath",
+    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+    "edema": "swelling caused by excess fluid",
+    "hypertension": "high blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "ventilation"
+      ],
+      "correct_index": 3,
+      "explanation": "ventilation was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

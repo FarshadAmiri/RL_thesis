@@ -1,0 +1,51 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 25 years
+- **Gender:** Female
+- **Height:** 107 cm
+- **Weight:** 33 kg
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Heart failure (biventricular), severe pulmonary regurgitation (PR), tricuspid regurgitation (TR), late-onset severe mitral stenosis (MS), cirrhosis.
+
+**History of Present Illness:**
+The patient was born at 39 weeks of gestation via Cesarean section due to polyhydramnios, weighing 3295 g. Notable physical features at birth included short stature and abnormal facial characteristics. At 1 year, she was diagnosed with pulmonary valve stenosis (PS). Surgical interventions included balloon valvuloplasty at age 5 and surgical valvuloplasty at age 6, which alleviated the PS pressure gradient. 
+
+The patient maintained yearly follow-ups until she discontinued care at age 18 while studying abroad. She experienced transient leg edema and, at age 21, presented with dyspnea, edema, and abdominal bloating, leading to an emergency hospitalization in Japan where she was diagnosed with acute decompensated heart failure primarily due to severe PR and TR, alongside protein-losing enteropathy.
+
+**Clinical Findings:**
+Upon readmission at age 25, the patient exhibited:
+- Vital Signs: Temperature 36.8 °C, BP 90/50 mmHg, Pulse 125 bpm, Respiratory Rate 18 breaths/min, Oxygen Saturation 95% (room air).
+- Physical Exam: Jugular venous distention, regurgitant murmurs, decreased breath sounds, abdominal distention, and significant leg edema.
+
+**Investigations:**
+- **Chest Radiography:** Heart enlargement (cardiothoracic ratio 63%), pulmonary edema, bilateral pleural effusion.
+- **Electrocardiogram:** Sinus tachycardia with right axis deviation.
+- **Echocardiogram:** Right heart enlargement, severe PR, TR, and severe MS (mean pressure gradient 10 mmHg).
+- **Cardiac Catheterization:** Mean pulmonary artery pressure 49 mmHg, mean pulmonary artery wedge pressure 33 mmHg, left ventricular end-diastolic pressure 24 mmHg, low cardiac index 1.9 L/min/m², severe MS (mitral valve area 0.81 cm²/m²).
+- **Abdominal Imaging:** Massive ascites, pleural effusion, atelectasis in the right lung.
+
+**Diagnosis:**
+- Biventricular heart failure secondary to severe PR and TR post-surgical valvuloplasty for PS, late-onset severe MS of uncertain etiology, and cirrhosis likely due to chronic right-sided heart failure.
+
+**Treatment:**
+The patient was managed with:
+- Diuretics (furosemide, tolvaptan)
+- Cardiac medications (beta-blocker, ACE inhibitor, aldosterone inhibitor)
+- Abdominal and chest drainage for fluid management.
+
+**Surgical Considerations:**
+Surgical options including mitral valve replacement and tricuspid valvuloplasty were deemed high risk due to low left ventricular function, cirrhosis, and low albumin levels. Transcatheter interventions were not available.
+
+**Follow-Up Plan:**
+The patient was advised to continue optimal medical treatment and occasional drainage for recurrent ascites. Unfortunately, after multiple hospitalizations for ascites and edema, the patient succumbed to decompensated heart failure two years later.
+
+**Conclusion:**
+The patient’s complex medical history, including congenital heart defects and subsequent complications, culminated in severe heart failure and associated conditions, leading to her untimely demise.
+
+**Prepared by:** [Your Name]  
+**Date:** [Date of Summary Preparation]

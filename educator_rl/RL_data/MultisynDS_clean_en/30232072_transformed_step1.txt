@@ -1,0 +1,72 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 46 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+Progressive shortness of breath for 5 months.
+
+**History of Present Illness:**
+The patient presented with a history of recurrent epistaxis and a family history of similar symptoms. She reported difficulty climbing two flights of stairs and bilateral leg edema. Initial treatment at an outside facility did not alleviate her symptoms, which worsened over two months, leading to abdominal distension and increased leg edema.
+
+**Examination Findings:**
+- Blood Pressure: 122/72 mm Hg
+- Pulse: 80 beats per minute
+- Oxygen Saturation: 92% on room air, decreased to 90% after 6 minutes of walking
+- Physical Examination: 
+  - Multiple telangiectasias noted on the neck
+  - Mild conjunctival pallor
+  - Elevated jugular venous pressure up to the mandible with giant CV wave
+  - Apical beat at the fifth intercostal space, 2 cm lateral to the midclavicular line, with right ventricular heaving
+  - Auscultation revealed normal S1, loud and palpable P2, and a grade III/VI holosystolic murmur at the left lower sternal border with positive Carvallo’s sign
+  - Clear lung auscultation
+  - Mild abdominal distension with liver enlarged 2 cm below the costal margin (liver span 15 cm)
+  - No palpable spleen, liver bruit, or shifting dullness
+  - Pitting edema in both legs
+
+**Investigations:**
+- **Transthoracic Echocardiogram:** 
+  - Normal left ventricular size with flattening of the interventricular septum (D-shaped LV)
+  - Normal LV systolic and diastolic function
+  - Severe right ventricular dilation with impaired systolic function
+  - Dilated right atrium and main pulmonary artery
+  - Moderate tricuspid regurgitation; peak tricuspid regurgitation velocity of 4.2 m/s indicating severe pulmonary hypertension
+  - No intracardiac shunt detected
+
+- **CT Pulmonary Angiogram:** 
+  - Dilated main pulmonary artery without evidence of pulmonary embolism
+  - No pulmonary arteriovenous malformation
+
+- **Abdominal CT:** 
+  - Multiple intraparenchymal arteriovenous shunts
+  - Dilated and tortuous hepatic arteries with confluent vascular masses consistent with hereditary hemorrhagic telangiectasia (HHT)
+
+- **Gastroscopy:** 
+  - No telangiectasia found
+
+- **Right Heart Catheterization:** 
+  - Severe pulmonary hypertension with mean pulmonary arterial pressure of 60 mm Hg (85/42/60 mm Hg)
+  - Increased pulmonary vascular resistance (PVR) of 3.6 Wood units
+  - Elevated pulmonary artery wedge pressure (18 mm Hg)
+  - Markedly elevated cardiac index (CI) of 7.0 L/min/m²
+
+**Treatment:**
+The patient was diagnosed with pulmonary hypertension secondary to high output cardiac failure from massive left-to-right shunt via hepatic arteriovenous malformations (AVM). Treatment included:
+- Furosemide to alleviate congestive symptoms
+- Sildenafil, a phosphodiesterase-5 inhibitor, for pulmonary hypertension management
+
+**Outcome and Follow-Up:**
+The patient experienced intolerance to sildenafil, presenting with headaches and increased frequency of epistaxis. After one week of oral furosemide, her heart failure symptoms improved, with resolution of abdominal distension and leg edema; however, she continued to experience some dyspnea. The patient has been enlisted for liver transplantation.
+
+**Plan:**
+- Continue monitoring pulmonary hypertension and heart failure symptoms
+- Follow-up for liver transplantation evaluation
+- Consider alternative therapies for pulmonary hypertension management if symptoms persist
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

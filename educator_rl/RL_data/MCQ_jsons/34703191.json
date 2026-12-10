@@ -1,0 +1,102 @@
+{
+  "document_id": "34703191",
+  "source_text_file": "34703191_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "intravenous ceftriaxone",
+      "furosemide"
+    ],
+    "prescribed_cuis": [
+      "C0007561",
+      "C0016860"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0015967",
+      "C0085619",
+      "C1956415",
+      "C0239134",
+      "C0018801",
+      "C0264757",
+      "C0032285",
+      "C0002940",
+      "C0234234",
+      "C0836924",
+      "C0743345",
+      "C1704353",
+      "C0036980",
+      "C0242084",
+      "C0237477",
+      "C1444565"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take intravenous ceftriaxone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "shortness of breath": "difficulty breathing",
+    "orthopnea": "shortness of breath when lying flat",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "intravenous ceftriaxone"
+      ],
+      "correct_index": 3,
+      "explanation": "intravenous ceftriaxone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

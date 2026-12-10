@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 75 years
+- **Gender:** Male
+- **Admission Date:** [Admission Date]
+- **Discharge Date:** [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with worsening dyspnea and leg edema.
+
+**History of Present Illness:**
+The patient was previously admitted six months ago to another facility for similar symptoms, where he was diagnosed with heart failure with preserved ejection fraction (HFpEF) following a transthoracic echocardiography (TTE) that revealed moderate diastolic dysfunction. He was treated with diuretics, resulting in significant symptomatic improvement. Prior to that admission, the patient was healthy, physically active, and had no cardiovascular risk factors.
+
+**Vital Signs on Admission:**
+- Blood Pressure: 90/40 mmHg
+- Pulse: 78 beats per minute (regular)
+- Temperature: 36.7°C
+- Oxygen Saturation: 98% on room air
+
+**Physical Examination:**
+The patient appeared cachexic but was awake and not in respiratory distress. Notable findings included:
+- Increased jugular venous pressure (JVP)
+- Decreased air entry to the right lobe without crackles or wheezes
+- Normal expirium
+- Bilateral pitting edema +2
+
+**Laboratory Findings:**
+- **Complete Blood Count:** Mild microcytic anemia (Hb 11.5 g/dl), normal white blood cell count, and platelets.
+- **Blood Chemistry:** 
+  - Creatinine: 1.4 mg/dl (acute kidney injury)
+  - BUN: 47 mg/dl
+  - Mild direct hyperbilirubinemia (total bilirubin 1.7 mg/dl, direct bilirubin 1 mg/dl)
+  - Elevated alkaline phosphatase (252 U/L) and gamma-glutamyl transferase (90 U/L)
+- **Electrolytes:** Within normal range
+- **ECG:** Sinus rhythm with low voltage and first-degree AV block
+- **Chest X-ray:** Large right-sided pleural effusion
+
+**Diagnosis:**
+Acute decompensated heart failure with predominant right-sided manifestations.
+
+**Treatment:**
+The patient was started on intravenous diuretics, leading to improvement in symptoms and vital signs during hospitalization. A comprehensive clinical workup was performed, including TTE, which indicated normal left ventricular systolic function with abnormal diastolic function and signs suggestive of restrictive infiltrative cardiomyopathy, specifically cardiac amyloidosis. Cardiac MRI confirmed the diagnosis of cardiac amyloidosis, likely amyloid light-chain type. 
+
+**Discharge Plan:**
+The patient was discharged with oral diuretics and advised to undergo outpatient bone marrow and fat pad biopsies.
+
+**Follow-Up:**
+The patient was scheduled for follow-up appointments to monitor his condition and further evaluate the underlying causes of his heart failure.
+
+**Outcome:**
+Unfortunately, one month post-discharge, the patient was readmitted to a different hospital due to worsening dyspnea and weakness, where he ultimately succumbed to his condition. Cultures from the pericardial effusion were positive for Listeria monocytogenes.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

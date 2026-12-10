@@ -1,0 +1,42 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 49 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Diagnosis:**
+- Systemic Lupus Erythematosus (SLE)
+- Class III and IV Lupus Nephritis
+- Renal Failure
+- Heart Failure (Post-Infarction and Dilated Cardiomyopathy)
+- Severe Mitral and Tricuspid Valve Regurgitation
+- Hepatitis B Virus (HBV) and Hepatitis C Virus (HCV) Positive
+
+**History:**
+The patient has a long-standing history of SLE since the age of 13, with significant renal involvement leading to lupus nephritis. She has undergone various immunosuppressive therapies, including steroids, cyclophosphamide, methotrexate, and azathioprine, achieving partial remission of nephrotic syndrome. The patient has been on dialysis for the past four years due to progressive renal failure.
+
+**Cardiac History:**
+At age 20, the patient experienced early coronary atherosclerosis and myocardial infarction. In 2009, she required an implantable cardioverter-defibrillator (ICD) due to severe post-infarction and dilated cardiomyopathy. In 2014, she underwent mitral and tricuspid valve repair and left ventricle volume reduction surgery, which was complicated by low cardiac output syndrome.
+
+**Preoperative Assessment:**
+Prior to kidney transplantation, the patient exhibited laboratory remission of lupus with normal complement levels and negative ANA. However, she presented with significant circulatory insufficiency, reduced exercise capacity, and elevated BNP levels. Transthoracic echocardiography revealed enlarged left ventricle and left atrium with severely reduced left ventricular systolic function (LVEF 26%).
+
+**Surgical Procedure:**
+The patient underwent kidney transplantation with careful consideration of her cardiac status. Cardioprotective therapy with Levosimendan was initiated preoperatively. Anesthesia management focused on optimizing kidney perfusion and avoiding nephrotoxic agents. Postoperatively, the patient received standard immunosuppressive therapy, including steroids and tacrolimus, with adjustments made due to leukopenia and cytomegalovirus infection.
+
+**Postoperative Course:**
+The patient experienced delayed graft function requiring hemodialysis for nearly six weeks. A kidney biopsy revealed acute rejection (AR II B Banff 2015) with acute tubular necrosis. 
+
+**Discharge Condition:**
+On the 67th postoperative day, the patient was discharged with a serum creatinine level of 1.4 mg/dL and a BNP level of 1794 pg/mL. One month post-transplant, echocardiographic assessments showed improved left ventricular dimensions and function (EF increased to 30%, GLS improved to -6). The tricuspid regurgitant flow gradient decreased, indicating a low probability of pulmonary hypertension. The patient's exercise capacity improved from NYHA class III/IV to II.
+
+**Follow-Up:**
+The patient is advised to follow up with nephrology and cardiology for ongoing management of her renal and cardiac health. Continued monitoring of renal function and cardiac status is essential.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

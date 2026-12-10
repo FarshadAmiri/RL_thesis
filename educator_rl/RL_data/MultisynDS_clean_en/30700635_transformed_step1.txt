@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 58 years
+- Gender: Female
+- Medical History: No prior medical history
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Cardiogenic shock secondary to viral myocarditis
+
+**Clinical Findings:**
+- The patient presented with cardiogenic shock and was found to have angiographically normal coronary arteries.
+- Bedside echocardiogram revealed global hypokinesis of the left ventricle (LV) with a left ventricular ejection fraction (LVEF) of 10%. Right ventricular (RV) function was severely impaired.
+
+**Interventions:**
+- The patient required biventricular mechanical circulatory support (MCS).
+- Under moderate sedation, an Impella CP (Abiomed) was placed percutaneously via the left axillary artery.
+- A Protek Duo device (LivaNova) was subsequently inserted into the right internal jugular (IJ) vein, positioned distally in the main pulmonary artery (PA), and connected to a TandemHeart pump (LivaNova).
+
+**Hospital Course:**
+- The patient was able to ambulate with careful supervision during her stay.
+- Biventricular support led to stable hemodynamics.
+- The biventricular support devices were successfully weaned and removed on hospital day 6.
+- Upon discharge, the LVEF improved to 50%.
+
+**Discussion:**
+- This case represents the first reported instance of full biventricular MCS utilizing the combination of Impella and Protek Duo.
+- The Protek Duo is a dual-lumen cannula inserted via the right IJ vein, with the proximal inflow lumen in the right atrium and the distal lumen in the main PA, connected to the TandemHeart pump, allowing for a flow of up to 5 L/min.
+- An alternative for RV support is the Impella RP (Abiomed), which requires placement in the femoral vein, limiting ambulation.
+
+**Follow-Up:**
+- The patient is advised to follow up with her cardiologist for ongoing management and monitoring of cardiac function.
+
+**Physician's Signature:**
+[Physician Name]
+[Date]

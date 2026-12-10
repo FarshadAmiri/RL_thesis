@@ -1,0 +1,67 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Age: 70 years
+- Gender: Male
+- Nationality: U.S. tourist
+
+**Admission Details:**
+- Date of Admission: [Insert Date]
+- Admission via: Emergency Medical Services
+- Hospital: General University Hospital, Prague
+
+**Chief Complaint:**
+- Sudden onset of dizziness and palpitations.
+
+**Medical History:**
+- Liver transplant for autoimmune hepatitis
+- Chronic immunosuppression with everolimus and mycophenolate
+- Ulcerative colitis
+- Colorectal carcinoma treated by total colectomy
+- Heart block with permanent dual-chamber pacemaker
+
+**Clinical Findings on Admission:**
+- Conscious and conversant
+- Vital Signs: Blood pressure 125/88 mmHg, Pulse rate 200 bpm
+- ECG: Ventricular tachycardia (VT)
+- Initial lab results: Elevated NT-proBNP (26,742 ng/l), lactate (4.21 mmol/l), and mildly elevated liver enzymes.
+
+**Hospital Course:**
+- The patient became unstable, lost consciousness, and required urgent electrical cardioversion, which resulted in an atrio-ventricular paced rhythm.
+- Recurrent sustained VTs led to progressive cardiogenic shock.
+- Echocardiogram: Severely reduced bi-ventricular function with low cardiac output.
+- Coronary angiography: Unremarkable.
+- Initiated combined antiarrhythmic therapy (amiodarone, propafenone, mesocaine) and inotropic support (levosimendan).
+
+**Electrophysiological Assessment:**
+- Urgent electrophysiological assessment and myocardial mapping revealed extensive arrhythmogenic substrate in the right ventricular free wall and outflow tract (RVOT).
+- Conducted extensive radio-frequency (RF) ablation of all apparent foci. Rapid VT ceased, but a slower VT emerged hours later.
+
+**Endomyocardial Biopsy (EMBx):**
+- Conducted early in the clinical course due to unclear etiology of heart failure and arrhythmias.
+- Findings: Inflammatory cellular infiltrate (lymphocytes, eosinophils, neutrophils, multinucleated giant cells), fibrosis, and necrotic myocytes consistent with giant cell myocarditis.
+- Immunohistochemistry: Predominance of CD68 positive histiocytes and fewer CD3 lymphocytes.
+
+**Treatment Initiated:**
+- High-dose methylprednisolone, tacrolimus, and mycophenolate; everolimus was discontinued.
+- Malignant dysrhythmias abated, and the patient was stabilized for transfer.
+
+**Transfer and Further Management:**
+- Transferred to University of Utah Hospital for continued management.
+- Additional imaging: Cardiac MRI showed multi-focal epicardial and mid-myocardial delayed gadolinium enhancement; PET scan showed patchy myocardial uptake.
+- Patient remained with decreased left ventricular ejection fraction (LVEF) and started on guideline-directed medical therapy for new systolic heart failure.
+- Pacemaker upgraded to cardiac resynchronization therapy/defibrillator (CRT-D).
+
+**Discharge Condition:**
+- Date of Discharge: [Insert Date]
+- Clinical Status: Stable
+- NYHA Class: II symptoms
+- LVEF: 35%
+- Mildly reduced right ventricular function by echocardiography.
+
+**Follow-Up:**
+- Recommended follow-up with cardiology for ongoing management of heart failure and monitoring of arrhythmias.
+
+**Physician Signature:**
+[Insert Physician Name]
+[Insert Date]

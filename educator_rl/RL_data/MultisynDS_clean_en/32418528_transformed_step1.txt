@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 75 years
+- Gender: Female
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+
+**Chief Complaint:**  
+The patient presented with acute kidney injury, generalized volume overload, and acute hypoxemic respiratory failure requiring intubation and mechanical ventilation.
+
+**Past Medical History:**  
+- Hypertension  
+- Hyperlipidemia  
+- Biopsy-proven Membranoproliferative Glomerulonephritis (MPGN)  
+- Chronic Kidney Disease (CKD) Stage III  
+- Pulmonary Hypertension  
+- Aortic Stenosis  
+- Paroxysmal Atrial Fibrillation  
+
+**Hospital Course:**  
+Upon admission, a chest X-ray revealed diffuse patchy bilateral airspace opacities and interstitial prominence, suggestive of atypical pulmonary edema or diffuse hemorrhage. A CT scan confirmed consolidative opacities corresponding to the X-ray findings. A transthoracic echocardiogram indicated normal systolic function with mild diastolic dysfunction and preserved ejection fraction. 
+
+Bronchoscopy with bronchoalveolar lavage confirmed diffuse pulmonary hemorrhage, necessitating multiple bronchoscopies for blood suctioning from the airways. 
+
+Due to deteriorating renal function, a renal biopsy was performed. The biopsy revealed pauci-immune focal crescentic glomerulonephritis, differing from the previously diagnosed MPGN with immune-complex deposition. Immune workup showed:
+- Highly elevated ANA titer (1:1280)  
+- Positive anti-Histone and anti-MPO antibodies  
+- Low complements (C3 and C4)  
+- Normal serum immunofixation  
+- Negative anti-ds-DNA, anti-Ro (SS-A), and anti-La (SS-B) antibodies  
+
+The patient had been on hydralazine (100 mg TID for 4 years) for hypertension management, which was discontinued. The patient was started on pulse steroids but did not show significant clinical improvement. Due to anuria, she was initiated on hemodialysis and subsequently started on plasmapheresis and Rituximab for hydralazine-induced ANCA vasculitis treatment. 
+
+The patient's condition improved, and she was discharged to a skilled nursing facility for weaning off supplemental oxygen. A follow-up chest X-ray indicated improving airspace opacities. 
+
+**Discharge Condition:**  
+The patient was stable at the time of discharge but required ongoing outpatient scheduled dialysis without recovery of renal function. She was declared to have end-stage renal disease (ESRD) after 3 months.
+
+**Follow-Up Care:**  
+- Outpatient dialysis  
+- Regular follow-up with nephrology and pulmonology  
+
+**Medications at Discharge:**  
+[List of medications]  
+
+**Recommendations:**  
+- Continue scheduled dialysis  
+- Monitor renal function and electrolytes  
+- Follow up with primary care physician and specialists as needed  
+
+**Signature:**  
+[Physician Name]  
+[Title]  
+[Date]

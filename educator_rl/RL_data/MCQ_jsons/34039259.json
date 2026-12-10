@@ -1,0 +1,100 @@
+{
+  "document_id": "34039259",
+  "source_text_file": "34039259_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Potassium"
+    ],
+    "prescribed_cuis": [
+      "C0032821"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C2169546",
+      "C0019079",
+      "C0239340",
+      "C0030705",
+      "C1457887",
+      "C0149871",
+      "C0700148",
+      "C0021308",
+      "C0007193",
+      "C0340369",
+      "C0175895",
+      "C1336708",
+      "C0034065",
+      "C0153594",
+      "C0020542"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Potassium exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "troponin": "a blood test that detects heart muscle injury",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "tachycardia": "a heart rate that is faster than normal",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "cardiomegaly": "an enlarged heart"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Potassium"
+      ],
+      "correct_index": 3,
+      "explanation": "Potassium was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Which dietary change is recommended for your condition?",
+      "options": [
+        "Eating only canned and processed foods",
+        "Replacing water with salty sports drinks",
+        "Adding extra salt to improve taste",
+        "Reducing salt (sodium) in your meals"
+      ],
+      "correct_index": 3,
+      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "document_id": "35895224_1",
+  "source_text_file": "35895224_1_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Sacubitril/valsartan",
+      "Bisoprolol",
+      "Furosemide",
+      "Spironolactone",
+      "tolvaptan",
+      "empagliflozin",
+      "Goreisan"
+    ],
+    "prescribed_cuis": [
+      "C4033631",
+      "C0053799",
+      "C0016860",
+      "C0037982",
+      "C1176308",
+      "C3490348",
+      "C0672468"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0013404",
+      "C5230917",
+      "C2960127",
+      "C0020538",
+      "C2585653",
+      "C0018801",
+      "C0264716",
+      "C0004238"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Sacubitril/valsartan exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take Bisoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "hypertension": "high blood pressure",
+    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+    "cardiomegaly": "an enlarged heart",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "stenosis": "narrowing of a heart valve or blood vessel"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "Sacubitril/valsartan"
+      ],
+      "correct_index": 3,
+      "explanation": "Sacubitril/valsartan was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Sudden or worsening shortness of breath",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is completely missing",
+        "The heart has completely stopped beating",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It replaces the need for any blood tests",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It shows how much muscle you gained overnight"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

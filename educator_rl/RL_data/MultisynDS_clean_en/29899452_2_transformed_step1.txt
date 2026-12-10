@@ -1,0 +1,46 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient 2]
+- **Age:** 9 years
+- **Diagnosis:** PROS/CLOVES syndrome with PIK3CA c.3140A>G (H1047R) mosaicism (12% mosaicism)
+
+**Clinical History:**
+The patient was diagnosed with PROS/CLOVES syndrome two years prior to this evaluation. She presented with multiple complications including scoliosis, left leg hypertrophy, vascular malformations, and hypertrophic back muscles. Additionally, she had a significant cystic lymphangioma affecting the left kidney and gastrointestinal tract. Imaging studies, including a PET scan, indicated metabolic fixation in the thymus, back muscles, and left leg muscles.
+
+**Functional Status:**
+- **Karnofsky Score:** 50%
+- **ECOG Score:** 3
+
+**Treatment:**
+The patient was initiated on BYL719 at a starting dose of 50 mg per day. 
+
+**Clinical Response:**
+Following the commencement of treatment, the patient exhibited notable clinical improvement:
+- Improved comfort levels reported by the patient.
+- A 24% reduction in left leg volume and decreased left foot volume.
+- A 14% reduction in abdominal circumference after 12 months.
+- Hypertrophic back muscles demonstrated rapid shrinkage.
+- Remarkably, scoliosis was reversed after 6 months without additional interventions.
+
+**Imaging Findings:**
+MRI assessments revealed:
+- 40% reduction in intra-abdominal tumor volume at 4 months.
+- 54% reduction at 6 months.
+- 71% reduction at 12 months.
+PET scans corroborated these findings, showing significant decreases in metabolic activity of the affected tissues.
+
+**Functional Improvement:**
+- **Karnofsky Score:** Improved to 100%
+- **ECOG Score:** Improved to 0
+
+**Growth and Metabolic Monitoring:**
+- The patient’s height increased by 0.6 cm per month during the 6 months prior to treatment initiation and remained stable at the same rate during the 12-month treatment period.
+- Glycaemia levels remained normal throughout the treatment.
+- Glycated hemoglobin (HbA1c) levels were 5.5% prior to treatment and improved to 5.1%, 4.9%, and 5.0% at 3, 6, and 12 months of treatment, respectively.
+
+**Current Status:**
+The patient continues to receive BYL719 treatment and will be monitored for ongoing progress and any potential side effects. 
+
+**Recommendations:**
+Regular follow-up appointments are advised to assess continued response to treatment and manage any emerging concerns.

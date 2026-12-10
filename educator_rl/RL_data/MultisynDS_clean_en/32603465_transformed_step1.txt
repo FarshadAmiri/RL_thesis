@@ -1,0 +1,58 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 24 years
+- Gender: Female
+- Ethnicity: Black
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+- Anorexia nervosa
+- Chronic anemia (baseline hemoglobin: 9.5–11 g/dL)
+- Major depression
+- Previous admission for failure to thrive due to poor oral intake resulting in a 30-lb weight loss and metabolic abnormalities.
+
+**Presenting Complaints:**
+- Progressive dyspnea and cough two weeks prior to admission, attributed to a respiratory tract infection.
+- Disturbed gait, right-limb weakness, facial drooping, and slurred speech on the day of presentation.
+
+**Diagnosis:**
+- Acute right-sided middle cerebral artery stroke.
+
+**Hospital Course:**
+- The patient was treated with intravenous tissue plasminogen activator, leading to gradual recovery of neurologic function.
+- Notable findings on physical examination included prominent jugular venous pulsations, a soft right ventricular heave, and a left ventricular S3.
+- Transthoracic echocardiogram (TTE) revealed a dilated left ventricle with severely reduced function (LVEF of 0.10).
+- Right-sided heart catheterization indicated elevated right atrial pressure and pulmonary capillary wedge pressure, with a low cardiac output.
+- Cardiac magnetic resonance imaging showed severe biventricular failure and moderate pericardial effusion, with no evidence of thrombi.
+- Endomyocardial biopsy and viral assays were negative for acute inflammatory changes.
+
+**Treatment Initiated:**
+- Conventional therapy for advanced heart failure was started.
+- Zinc levels were tested and found to be low (34 μg/dL). The patient was prescribed oral zinc supplementation (220 mg/d) and dietary modifications.
+
+**Discharge Medications:**
+- Carvedilol 12.5 mg twice daily
+- Lisinopril 10 mg daily
+- Spironolactone 50 mg daily
+- Torsemide 10 mg daily
+- Hydralazine 10 mg daily
+- Isosorbide dinitrate 10 mg three times daily
+- Zinc 220 mg daily
+
+**Follow-Up and Prognosis:**
+- The patient showed improvement in LVEF, increasing to 0.25 after one month and 0.35 after three months.
+- Zinc supplementation was temporarily discontinued but resumed after a decline in zinc levels and poor dietary intake.
+- One year post-discharge, the patient reported resolution of heart failure symptoms, with an LVEF of 0.60 and zinc levels at 62 μg/dL.
+
+**Follow-Up Recommendations:**
+- Outpatient follow-up for mental health and cardiac care.
+- Continued monitoring of zinc levels and dietary intake.
+- Regular assessments of cardiac function and medication adherence.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

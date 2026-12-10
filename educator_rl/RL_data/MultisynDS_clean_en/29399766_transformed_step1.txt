@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 37 years
+- Gender: Female
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admission Diagnosis: Non-compaction cardiomyopathy with chronic heart failure exacerbation
+
+**History:**
+The patient has a history of non-compaction cardiomyopathy and underwent mitral valve replacement in 2015 (Carpentier-Edwards Perimount 29 mm). She has a history of recurrent hospitalizations and is currently on an active transplant list.
+
+**Clinical Presentation:**
+Upon admission to the cardiac emergency department, the patient exhibited marked symptoms and signs of pulmonary and peripheral congestion. 
+
+**Investigations:**
+Echocardiography findings included:
+- Left Ventricular Ejection Fraction (LVEF): 10%
+- Left Ventricular Diameter: 63/60 mm
+- Right Ventricular Diameter: 33 mm
+- Tricuspid Annular Plane Systolic Excursion: 11 mm
+
+**Hospital Course:**
+Despite intensive medical management, including diuretics and inotropic support, the patient progressed to cardiogenic shock. A temporary mechanical circulatory support device, Impella CP® (Abiomed, USA), was inserted via the right femoral artery, achieving a flow of up to 4 L/min. Inotropic agents were gradually reduced as the patient's clinical and hemodynamic condition improved. Anticoagulation was maintained with unfractionated heparin, titrated to an activated partial thromboplastin time of 60–80 seconds.
+
+24 hours post-Impella insertion, the patient developed evidence of hemolysis and subsequent hemolytic anemia. An attempt to wean off the Impella support was unsuccessful, leading to the decision for emergency upgrade to long-term mechanical ventricular support.
+
+On the fifth day of hospitalization, a less-invasive, sternum-sparing left ventricular assist device (LVAD) implantation was performed. The HeartMate 3™ LVAD was placed extrapericardially via a left anterolateral thoracotomy, with the outflow graft anastomosed to the ascending aorta using a reversed T-upper mini-sternotomy. The Impella CP was surgically removed, and a thrombectomy with surgical reconstruction of the right femoral artery was performed due to partial thrombosis of the rotor.
+
+**Post-Operative Course:**
+The patient was extubated 8 hours post-surgery with minimal inotropic support and was transferred to an intermediate care unit two days later. Improvement in LVEF to 20% was noted, along with stabilization of liver and renal function. Resolution of hemolysis was immediate.
+
+**Discharge Condition:**
+The patient is stable and has shown significant improvement in her clinical condition. 
+
+**Follow-Up:**
+The patient is advised to follow up with the cardiology team for ongoing management of her LVAD and overall cardiac health.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]

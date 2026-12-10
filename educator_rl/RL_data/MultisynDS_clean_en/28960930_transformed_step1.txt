@@ -1,0 +1,73 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 15 years
+- Gender: Female
+- Residence: Inner Mongolia
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Admitting Physician: [Physician Name]
+- Admission Diagnosis: Acute decompensated heart failure, Takayasu arteritis, multiple ventricular thrombosis, pulmonary tuberculosis.
+
+**History of Present Illness:**
+The patient presented with a one-year history of intermittent claudication, low-grade fever (37.5°C), bilateral rash on lower limbs, and hair loss. Initial treatment at a local hospital included thymosin and traditional Chinese medicine for a diagnosis of erythema nodosum. Despite the resolution of fever and rash, claudication worsened, leading to decreased appetite, intermittent vomiting, cough with white frothy sputum, and pitting edema of lower limbs and eyelids. One week prior to admission, the patient experienced sudden shortness of breath and hemoptysis.
+
+**Clinical Findings:**
+Upon admission:
+- Height: 163 cm
+- Weight: 57.5 kg
+- BMI: 21.6 kg/m²
+- Blood Pressure: 160/110 mmHg (left), 140/90 mmHg (right)
+- Heart Rate: 120 bpm
+- Respiratory Rate: 25/min
+- Oxygen Saturation: 98% on room air
+
+Physical examination revealed:
+- 3/6 systolic murmur over the right cervical region
+- Asymmetrical radial pulses
+- Absence of dorsalis pedis artery pulses
+- Jugular vein distention, bilateral rales, liver enlargement, and pitting edema.
+
+**Investigations:**
+- Blood tests: Low albumin (23 g/L), elevated BNP (2009 ng/L).
+- Urine analysis: 24-hour urine albumin 5.2 g with G/P 100%.
+- Electrocardiogram: Normal sinus rhythm, left atrial overload, left ventricular enlargement.
+- Echocardiography: Enlarged heart, mural thrombus in both ventricles, diffuse hypokinesis, estimated LVEF 12%, moderate pulmonary hypertension (49 mmHg), small pericardial effusion.
+- Vascular ultrasounds: Multiple arterial stenosis.
+
+**Consultations:**
+Rheumatology, pulmonology, and infectious diseases were consulted. Diagnoses included:
+1. Acute decompensated heart failure
+2. Takayasu arteritis (met four out of five diagnostic criteria)
+3. Multiple ventricular thrombosis
+4. Pulmonary tuberculosis
+
+**Treatment:**
+The patient was treated with:
+- Continuous intravenous nitroglycerin, furosemide, and oral beta blockers for heart failure.
+- Subcutaneous low molecular weight heparin for anticoagulation.
+- Intravenous methylprednisolone and cyclophosphamide for Takayasu arteritis.
+- Anti-tuberculosis regimen: oral isoniazid, rifampicin, ethambutol, and pyrazinamide.
+
+**Progress:**
+After one week, the patient showed improvement with decreased BNP and urine albumin levels. ESR increased to 96 mm/h. After two weeks, echocardiography indicated normalization of heart dimensions with LVEF of 41%. Cardiac MRI showed small patches of delayed enhancement. Thoracic CT revealed improvement in the left lobe and persistent infiltrates in the right lobe, with CT pulmonary angiogram confirming multiple emboli in the right pulmonary artery.
+
+**Discharge Medications:**
+- Transitioned from low molecular weight heparin to warfarin.
+- Switched from intravenous methylprednisolone to oral prednisone.
+
+**Follow-Up:**
+At the two-month follow-up, warfarin was discontinued as echocardiography and CTPA showed complete resolution of thrombus. By the four-month follow-up, pulmonary lesions had disappeared, and the patient continued on steroid and anti-tuberculosis therapy.
+
+**Recommendations:**
+- Continue follow-up with cardiology and pulmonology.
+- Adhere to prescribed medication regimen.
+- Monitor for any recurrence of symptoms.
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

@@ -1,0 +1,66 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 60 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Idiopathic Hypereosinophilia Syndrome (HES) with cardiac involvement
+
+**History of Present Illness:**
+The patient presented with progressively worsening dyspnea on exertion and paroxysmal nocturnal dyspnea for the past 20 days. He has an unremarkable prior medical history.
+
+**Physical Examination:**
+- Vital signs: Stable
+- General: Within normal limits
+- Respiratory: Bilateral crackles at lung bases
+
+**Laboratory Findings:**
+- Complete Blood Count: 
+  - White Blood Cell Count: 7280/mL
+  - Neutrophils: 30%
+  - Lymphocytes: 13%
+  - Eosinophils: 5%
+  - Absolute Eosinophil Count: 3610/mL (normal range: 20–520/mL)
+- Pro-B-type Natriuretic Peptide: 3710 pg/mL (severely elevated)
+
+**Imaging Studies:**
+- **Echocardiography:** 
+  - Apical left ventricular infiltration with a 14 × 7 mm thrombus
+  - Leaflet restriction with moderate mitral and tricuspid valve regurgitation
+  - Enlarged atriums and restrictive left ventricular filling pattern
+  - Normal dimensions of both ventricles with preserved systolic function (LVEF: 64%)
+  - Estimated systolic pulmonary artery pressure: 71 mm Hg
+- **Electrocardiography (ECG):** Right axis deviation and T wave changes
+- **Cardiac MRI:** Intense, linear, delayed gadolinium enhancement of the endocardium of the lateral wall of the left ventricle and obliteration of the left ventricular apex
+
+**Bone Marrow Analysis:**
+- Smear and biopsy revealed markedly elevated eosinophil count (>36%) without dysplasia or blasts, ruling out myeloproliferative disorder.
+- FIP1L1-PDGFRA fusion gene positive in 82% of segmented nucleated cells (FISH analysis).
+
+**Final Diagnosis:**
+Idiopathic Hypereosinophilia Syndrome (HES) with cardiac involvement.
+
+**Treatment:**
+The patient was started on warfarin and a high dose of prednisone (1 mg/kg/day). 
+
+**Clinical Course:**
+Over the following months, the patient experienced significant improvement in symptoms, with no complaints of shortness of breath or dyspnea on exertion. Eosinophil counts normalized.
+
+**Discharge Medications:**
+- Warfarin: [Dosage and instructions]
+- Prednisone: [Dosage and instructions]
+
+**Follow-Up:**
+The patient is advised to follow up with [Specialist/Primary Care Physician] in [time frame] for ongoing management and monitoring of eosinophil levels and cardiac function.
+
+**Patient Education:**
+The patient was educated on the importance of medication adherence, recognizing symptoms of potential complications, and the need for regular follow-up appointments.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

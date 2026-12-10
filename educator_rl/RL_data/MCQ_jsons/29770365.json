@@ -1,0 +1,107 @@
+{
+  "document_id": "29770365",
+  "source_text_file": "29770365_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "CRT",
+      "atrio-ventricular and inter-ventricular intervals",
+      "Loop diuretics β-blockers",
+      "Spironolactone ACE inhibitors"
+    ],
+    "prescribed_cuis": [],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018802",
+      "C4086268",
+      "C0015672",
+      "C0151786",
+      "C0013404",
+      "C0085619",
+      "C0013604",
+      "C0030252",
+      "C3715208",
+      "C0741292",
+      "C0750194",
+      "C3152138",
+      "C3887504",
+      "C5767867",
+      "C5927898",
+      "C3838995",
+      "C0018801",
+      "C0418981",
+      "C5933017",
+      "C0333606",
+      "C0242073"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take CRT exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take atrio-ventricular and inter-ventricular intervals exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "fatigue": "unusual tiredness or lack of energy",
+    "dyspnea": "shortness of breath",
+    "orthopnea": "shortness of breath when lying flat",
+    "edema": "swelling caused by excess fluid",
+    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "CRT",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "CRT was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild dry skin",
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 1,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 0,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

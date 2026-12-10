@@ -1,0 +1,101 @@
+{
+  "document_id": "32193186",
+  "source_text_file": "32193186_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "amiodarone infusion",
+      "oral beta blockers",
+      "warfarin"
+    ],
+    "prescribed_cuis": [
+      "C0001645",
+      "C0043031"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0518960",
+      "C1837098",
+      "C0013604",
+      "C5980104",
+      "C0018799",
+      "C4325505",
+      "C0027149",
+      "C0004238",
+      "C1457887",
+      "C0574002",
+      "C0235983",
+      "C3163633",
+      "C3279654"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take amiodarone infusion exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take oral beta blockers exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of atrial fibrillation and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "amiodarone infusion"
+      ],
+      "correct_index": 3,
+      "explanation": "amiodarone infusion was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The upper heart chambers beat in an irregular, often rapid way",
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 1,
+      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They can be doubled safely without medical advice",
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 2,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

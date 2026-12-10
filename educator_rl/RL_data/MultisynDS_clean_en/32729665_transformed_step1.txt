@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**  
+- **Date of Discharge:** [Insert Date]  
+- **Patient ID:** [Insert ID]  
+- **Diagnosis:** Aortic Valve Replacement (AVR) and Left Ventricular Assist Device (LVAD) Surgery  
+
+**Procedure Details:**  
+During the hospitalization, a total of 11 patients (11%) underwent an AVR. The breakdown of procedures is as follows:  
+- Nine patients received concomitant AVR during LVAD surgery.  
+- One patient underwent trans-catheter AVR 337 days post-LVAD surgery.  
+- One patient had surgical AVR 520 days post-LVAD surgery.  
+
+**Imaging and Follow-Up:**  
+All patients underwent a computed tomography (CT) angiogram to assess the AVR position and function. The median follow-up duration post-LVAD surgery was 23.5 days (range: 20.0–654.0 days). Four patients (36%) were diagnosed with aortic root thrombosis via CT angiogram. The diagnoses were made as follows:  
+- Three patients had CT angiograms during routine follow-up.  
+- One patient had suspicious transthoracic echocardiogram (TTE) results, which were confirmed by CT angiogram.  
+
+Notably, none of the patients without AVR experienced aortic root thrombosis. The thrombosis in the four affected patients originated from the left coronary cusp, impacting all cusps, with sizes ranging from 3 to 5 mm, preventing the aortic valve from opening. A comparison of aortic anatomy via CT angiogram between patients with and without aortic root thrombosis revealed no significant differences in aortic root diameter or pathology that would increase thrombosis risk.
+
+**Laboratory Findings:**  
+No significant differences were noted in platelet counts pre- and post-LVAD surgery between patients with and without aortic root thrombosis:  
+- Pre-LVAD: 181.0 [157.0–211.0] vs. 167.5 [115.3–204.0], P = 0.788  
+- Post-LVAD: 102.0 [95.0–156.0] vs. 90.0 [65.3–115.5], P = 0.648  
+
+All patients had no prior history of bleeding disorders or thromboembolic events.
+
+**Post-Operative Management:**  
+Heparin was initiated on Day 1 post-surgery, with gradual dose increases for both groups. The median time to achieve therapeutic heparin dosage was similar: 3.5 days (1.0–5.0) for patients with thrombosis and 4.0 days (2.0–7.0) for those without. Some patients required temporary reductions in heparin dosage due to post-operative bleeding. Upon discharge from the intensive care unit without bleeding events, intravenous heparin was transitioned to an oral vitamin K antagonist. 
+
+Aspirin was introduced later in patients with aortic root thrombosis compared to those without, with median times of 22.0 days (12.0–32.0) and 10.0 days (5.0–39.0), respectively. The delay was attributed to high bleeding risk or actual bleeding events.
+
+**Complications:**  
+One patient with aortic root thrombosis experienced an ischemic stroke 24 days post-AVR, resulting in extensive neurological damage and subsequent death 39 days post-AVR. The remaining patients had no thromboembolic events during follow-up.
+
+**Recommendations:**  
+- Continue monitoring for thromboembolic events.  
+- Adhere to prescribed anticoagulation and antiplatelet therapy.  
+- Schedule follow-up appointments for ongoing assessment of cardiac function and valve status.  
+
+**Physician's Signature:**  
+[Insert Physician Name]  
+[Insert Title]  
+[Insert Date]

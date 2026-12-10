@@ -1,0 +1,110 @@
+{
+  "document_id": "34670545",
+  "source_text_file": "34670545_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "thiamazole",
+      "metoprolol",
+      "alendronate",
+      "furosemide"
+    ],
+    "prescribed_cuis": [
+      "C0025644",
+      "C0025859",
+      "C0102118",
+      "C0016860"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0032285",
+      "C0020550",
+      "C0004238",
+      "C0039231",
+      "C0562483",
+      "C0004144",
+      "C0231807",
+      "C0015672",
+      "C1971624",
+      "C0013404",
+      "C0085649",
+      "C1306577",
+      "C0342208",
+      "C0013687",
+      "C1961112",
+      "C0006285",
+      "C1383860",
+      "C0022116",
+      "C4049375"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take thiamazole exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take metoprolol exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of atrial fibrillation and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "pneumonia": "a lung infection",
+    "hyperthyroidism": "an overactive thyroid gland",
+    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+    "tachycardia": "a heart rate that is faster than normal",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "fatigue": "unusual tiredness or lack of energy"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine",
+        "thiamazole",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 2,
+      "explanation": "thiamazole was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Dyspnea on exertion",
+        "Mild dry skin"
+      ],
+      "correct_index": 2,
+      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The upper heart chambers beat in an irregular, often rapid way",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 1,
+      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 1,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

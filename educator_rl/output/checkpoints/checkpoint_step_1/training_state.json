@@ -1,0 +1,10 @@
+{
+ "step": 1,
+ "saved_at": 1796891415.67,
+ "timestamp": "2026-12-10 12:00:15",
+ "episode_index": 1,
+ "epoch": 0,
+ "trigger": "episodes",
+ "max_turns": 2,
+ "num_generations": 2
+}

@@ -1,0 +1,89 @@
+{
+  "document_id": "35038791_2",
+  "source_text_file": "35038791_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "pacing lead"
+    ],
+    "prescribed_cuis": [
+      "C3879925"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1963123",
+      "C0428977",
+      "C1457887",
+      "C5453004",
+      "C0428772",
+      "C2911683",
+      "C1710085"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take pacing lead exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "bradycardia": "a heart rate that is slower than normal",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+    "pacemaker": "an implanted device that keeps the heart beating at a safe rate",
+    "myocardial": "relating to the heart muscle"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "pacing lead"
+      ],
+      "correct_index": 3,
+      "explanation": "pacing lead was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement",
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
+      ],
+      "correct_index": 3,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

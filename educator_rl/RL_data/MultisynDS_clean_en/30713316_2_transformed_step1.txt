@@ -1,0 +1,41 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 75 years
+- Gender: Female
+- Diagnosis: Multiple Myeloma (MM)
+
+**History:**
+The patient was diagnosed with multiple myeloma six years ago and has undergone over 20 cycles of chemotherapy. She has not received VAD therapy or undergone peripheral blood stem cell transplantation (PBSCT). Due to refractory multiple myeloma, KRd therapy was initiated.
+
+**Clinical Findings:**
+- No prior history of heart disease.
+- Echocardiography revealed normal left ventricular (LV) function with an LVEF of 58% (Teichholtz method).
+- At the start of KRd therapy, renal function was preserved (creatinine clearance: 64 mL/min), with hypoalbuminemia (albumin: 3.1 g/dL) and normal serum calcium levels (total calcium: 8.2 mg/dL).
+- The patient received 16 units of red blood cells over the 16 months preceding KRd therapy due to anemia (RBC: 256×10^4/μL; Hb: 8.4 g/dL; ferritin: 676 ng/mL).
+
+**Course of Treatment:**
+Five months into KRd therapy, the patient developed lower limb edema. Despite concerns regarding potential cardiotoxic effects of carfilzomib (CFZ), KRd therapy was continued, and diuretics were administered, as the treatment was effective (M protein decreased from 787 mg/day to 110 mg/day).
+
+One month later, the patient reported dyspnea on exertion, worsening lower limb edema, and exhibited coarse crackles bilaterally upon examination. Chest radiography indicated cardiomegaly, pulmonary artery congestion, and bilateral pleural effusion. NT-proBNP levels rose to 8,812 pg/mL, and echocardiography showed diffuse left ventricular wall hypokinesis, reduced LVEF (35% by Teichholtz), dilated left ventricular end diastolic diameter (LVDd: 57.2 mm), and normal left ventricular wall thickness. Moderate mitral regurgitation (MR) due to tethering was also noted. 
+
+Coronary angiography and cardiac biopsy did not reveal specific findings, and Congo-red staining was negative, ruling out cardiac amyloidosis. It was concluded that the cardiac manifestations were likely associated with CFZ administration, leading to the discontinuation of KRd therapy and an increase in diuretic treatment.
+
+**Outcome:**
+The patient’s heart failure symptoms resolved within 10 days, with improvements noted in left ventricular dilatation and MR (LVDd improved from 57.2 mm to 46.1 mm; MR reduced from moderate to trivial). However, cardiac function did not fully recover, with LVEF remaining at 36% post-cessation of CFZ. It was determined that the prolonged use of CFZ after the onset of cardiac symptoms hindered recovery from cardiac injury.
+
+**Plan:**
+- Continue monitoring cardiac function.
+- Evaluate alternative treatment options for multiple myeloma.
+- Regular follow-up appointments to assess renal function and overall health status.
+
+**Discharge Condition:**
+Stable, with improved heart failure symptoms but ongoing monitoring required for cardiac function. 
+
+**Follow-Up:**
+Scheduled for [insert follow-up date]. 
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]

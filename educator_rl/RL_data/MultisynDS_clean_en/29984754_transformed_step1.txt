@@ -1,0 +1,52 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 73 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient was admitted due to worsening dyspnea and bilateral lower extremity edema.
+
+**History of Present Illness:**
+The patient has a history of rheumatoid arthritis and was on methotrexate (4 mg weekly), prednisolone (3 mg daily), and etodolac (400 mg daily). She had no prior history of heart failure, chronic kidney disease, hypohidrosis, or peripheral pain.
+
+**Examination Findings:**
+- Vital Signs: Blood pressure 124/66 mmHg, heart rate 74 beats/min (regular sinus rhythm), oxygen saturation 98%.
+- Physical Examination: Decreased bilateral pulmonary sounds, bilateral pitting edema in the legs.
+- Neurological Examination: No abnormalities noted.
+
+**Laboratory Results on Admission:**
+- Blood Urea Nitrogen: 20.0 mg/dL
+- Serum Creatinine: 1.13 mg/dL
+- N-terminal pro-brain natriuretic peptide: 6,749 pg/mL
+- D-dimer: 4.6 μg/mL
+- Urinalysis: No sugar, protein, or red blood cells.
+
+**Imaging Studies:**
+- Chest Radiography: Small bilateral pleural effusions.
+- 12-lead Electrocardiogram: Normal sinus rhythm, left axis deviation, poor R wave progression.
+- Echocardiography: Global left ventricular hypokinesis, left ventricular ejection fraction of 30%, interventricular septum thickness 7.2 mm, left ventricular posterior wall thickness 8.1 mm, presence of thrombus in the left ventricle.
+- Coronary Computed Tomography Angiography: No significant stenoses in coronary arteries.
+
+**Diagnosis:**
+Heart failure.
+
+**Treatment During Hospitalization:**
+The patient was treated with azosemide and enalapril, leading to gradual improvement of symptoms. Carvedilol was prescribed upon stabilization. Urinary sediment analysis revealed mulberry cells and bodies, and leukocyte α-GAL activity was slightly decreased at 45.5 nmol/mg. Genetic testing identified a missense heterozygous mutation (c. 395 G/G>G/A, p. G132E) in the GLA gene. A myocardial biopsy was not performed due to the patient's refusal of invasive procedures. The left ventricular apical thrombus resolved after one month of anticoagulant therapy with warfarin.
+
+**Family Screening:**
+The patient's children underwent genetic screening following her diagnosis. The daughter tested positive for the same mutation and was found to have mild left ventricular hypertrophy on echocardiography, while the son exhibited normal findings.
+
+**Discharge Condition:**
+The patient demonstrated significant symptom improvement and was discharged in stable condition.
+
+**Follow-Up:**
+The patient is advised to follow up with her primary care physician and a cardiologist for ongoing management of her heart failure and monitoring of her condition.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Date]  
+[Contact Information]

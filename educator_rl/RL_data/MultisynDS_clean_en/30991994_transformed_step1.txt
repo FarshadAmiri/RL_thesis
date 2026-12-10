@@ -1,0 +1,60 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 52 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Admission Diagnosis:**
+- Idiopathic irreversible pulmonary hypertension
+
+**History of Present Illness:**
+The patient was admitted to the Department of Cardiology for medical assessment and treatment planning due to increasing dyspnea on exertion and signs of right ventricular failure, including cyanosis. The patient has a significant medical history, including a right-sided spontaneous pneumothorax treated 35 years ago and multiple hospitalizations for paroxysmal atrial fibrillation and heart failure over the past several years.
+
+**Past Medical History:**
+- 1976: Right-hand pneumothorax
+- 2007: Three hospitalizations for atrial fibrillation; treated with cardioversion and coronary angiography, which showed normal coronary arteries.
+- 2010-2011: Progressive shortness of breath and heart failure symptoms; echocardiography indicated indirect features of pulmonary hypertension. Multiple CT scans excluded pulmonary embolism and interstitial lung disease.
+
+**Clinical Findings at Admission:**
+- WHO Functional Class: III
+- Physical Examination: 
+  - Accentuation of the second heart sound (S2) with widened split
+  - Holosystolic murmur of tricuspid regurgitation
+  - Peripheral and central cyanosis
+  - Hepatomegaly, bilateral peripheral edema, and varicose veins
+- Vital Signs: SaO2 at 88% via pulse oximetry
+- Electrocardiography: Atrial fibrillation, right axis deviation, negative T waves in precordial leads V1-V3
+- NT-proBNP: 3383 pg/ml
+- Six-Minute Walk Test: 373 m, Borg dyspnea score: 7/10
+
+**Diagnostic Imaging:**
+- Echocardiography: Severe pulmonary hypertension, right ventricular enlargement, severe tricuspid regurgitation, RVSP of 112 mmHg, mild pericardial effusion.
+- Right Heart Catheterization (RHC): Severe precapillary pulmonary hypertension, no left-to-right shunt, and irreversible response to vasoreactivity testing.
+
+**Treatment Initiated:**
+- Inhaled iloprost (Ventavis) 6 × 5 μg
+- Oral sildenafil (Revatio) 3 × 20 mg
+- Digoxin (0.1 mg daily)
+- Warfarin (INR range: 2–3)
+- Furosemide (40 mg orally daily)
+- Spironolactone (100 mg daily)
+
+**Follow-Up and Progress:**
+- One Month Later: Improved physical capacity, WHO Class II, NT-proBNP decreased to 1014 pg/ml, six-minute walk distance increased to 471 m.
+- Five Months Later: RHC showed elevated pulmonary artery pressure and pulmonary vascular resistance. Angiography revealed vascular malformations, leading to selective embolization of fistulas.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with ongoing management for pulmonary hypertension. Follow-up appointments and continued monitoring of pulmonary function and heart failure symptoms were advised.
+
+**Recommendations:**
+- Continue prescribed medications
+- Regular follow-up with cardiology
+- Monitor for signs of heart failure or worsening pulmonary symptoms
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

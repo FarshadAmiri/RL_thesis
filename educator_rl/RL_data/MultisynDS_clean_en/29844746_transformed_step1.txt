@@ -1,0 +1,49 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 63 years
+- Gender: Female
+- Height: 165 cm
+- Weight: 65 kg
+- BMI: 23.6 kg/m²
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Diagnosis:** Long-standing nonischemic cardiomyopathy, progressive heart failure
+
+**Clinical Summary:**
+The patient was referred to our institution due to a progressive decline in her condition characterized by severe dyspnea on exertion, peripheral edema, and cardiac cachexia. Initial evaluation revealed significant volume overload and severely impaired left ventricular function, with an ejection fraction of <0.15 and a cardiac index of 0.7 L/min/m².
+
+**Interventions:**
+1. **Ventricular Assist Device (VAD) Implantation:**
+   - After stabilization with milrinone infusions, the patient underwent implantation of a left-sided HeartWare™ HVAD™ System.
+   - Postoperatively, she exhibited signs of right-sided heart failure, confirmed by transesophageal echocardiography.
+   - Treatment included inhaled epoprostenol, increased milrinone dosage, and aggressive diuresis, but her hemodynamic status continued to decline.
+
+2. **Second VAD Implantation:**
+   - Due to ongoing instability, a second HeartWare device was implanted to provide long-term right ventricular support.
+   - The procedure involved cardiopulmonary bypass and careful placement of the outflow graft to the pulmonary artery trunk.
+   - The patient was extubated on postoperative day 4.
+
+**Postoperative Management:**
+- The biventricular assist device (BiVAD) system was managed with careful titration of pump speeds.
+- Anticoagulation therapy with warfarin was initiated, and the patient received comprehensive dual-device training along with physical therapy.
+
+**Discharge and Follow-Up:**
+The patient was discharged on postoperative day 46 after a stable recovery. Over the next 216 days, she underwent routine outpatient monitoring without significant complications. She remained ambulatory and active, managing the equipment for the two devices with minimal inconvenience.
+
+**Transplantation:**
+After 262 days of BiVAD support, the patient received a suitable donor organ and underwent successful orthotopic heart transplantation. She tolerated the procedure well, was extubated on postoperative day 0, and discharged on postoperative day 16.
+
+**Follow-Up:**
+The patient continues to do well more than a year post-transplant, with ongoing outpatient follow-up.
+
+**Recommendations:**
+- Continue routine outpatient monitoring.
+- Adhere to prescribed medications and follow-up appointments.
+- Engage in physical rehabilitation as tolerated.
+
+**Physician's Signature:**  
+[Physician Name]  
+[Date]

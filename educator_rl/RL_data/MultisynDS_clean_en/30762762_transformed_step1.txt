@@ -1,0 +1,74 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 30 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with paroxysmal atrial tachycardia and severe preeclampsia following the birth of twins two days prior to admission.
+
+**Medical History:**
+- Known paroxysmal atrial tachycardia
+- Severe preeclampsia
+
+**Pre-admission Investigations:**
+- Prenatal ECG: Sinus rhythm
+- Transthoracic Echocardiography (TTE): 
+  - Left Ventricular End-Diastolic Dimension (LVEDD): 53 mm
+  - Left Ventricular End-Systolic Dimension (LVESD): 35 mm
+  - Left Ventricular Ejection Fraction (LVEF): 62%
+
+**Clinical Presentation:**
+On admission, the patient reported sudden palpitations at 10:20, accompanied by chest tightness and shortness of breath. Examination findings included:
+- Heart Rate: 150 beats/min
+- Blood Pressure: 161/113 mm Hg
+- SpO2: 90% (on 5 L/min oxygen via nasal tube)
+- Lung examination revealed moist rales; heart sounds were regular without murmurs.
+
+**Hospital Course:**
+At 16:02, ECG indicated possible atrial tachycardia or atrial flutter with a ventricular rate of 150 beats/min. The patient was diagnosed with cardiac arrhythmia and acute left heart failure (HF). Treatment initiated included furosemide and sodium nitroprusside. 
+
+At 16:20, intravenous amiodarone (150 mg at 15 mg/min) was administered, later adjusted to 1 mg/min. However, at 16:50, the patient experienced exacerbated palpitations with a heart rate of 206 beats/min. ECG confirmed possible atrial tachycardia or atrial flutter at this rate. Amiodarone was discontinued at 17:23 and replaced with esmolol, resulting in cessation of palpitations and a return to sinus rhythm with a ventricular rate of 100 beats/min.
+
+Continued treatment included furosemide, sodium nitroprusside, and esmolol.
+
+**Procedures:**
+Four days post-admission, the patient underwent an electrophysiologic study (EPS) and radiofrequency ablation. Preoperative TTE showed:
+- LVEDD: 61 mm
+- LVESD: 43 mm
+- LVEF: 55%
+
+EPS findings confirmed focal atrial tachycardia induced by S1S1 and S1S2 stimulation in the right atrium.
+
+**Postoperative Monitoring:**
+Three days after surgery, a 24-hour dynamic ECG revealed:
+- Average Heart Rate: 84 beats/min
+- Single Atrial Premature Beats: 13 occurrences
+- Short Atrial Tachycardia: 1 occurrence
+- Single Ventricular Premature Beats: 2942 occurrences
+
+**Follow-up TTE Results:**
+- 14 days post-surgery: 
+  - LVEDD: 57 mm
+  - LVESD: 41 mm
+  - LVEF: 49%
+- 5 months post-surgery: 
+  - LVEDD: 47 mm
+  - LVESD: 32 mm
+  - LVEF: 61%
+
+**Discharge Condition:**
+The patient was discharged in stable condition, reporting no palpitations or chest tightness.
+
+**Follow-up Recommendations:**
+- Regular follow-up appointments for cardiac monitoring
+- Adherence to prescribed medications
+- Lifestyle modifications as advised
+
+**Physician's Signature:**
+[Physician Name]  
+[Date]  
+[Contact Information]

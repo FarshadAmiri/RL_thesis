@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 70 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented to the emergency department with chest tightness, severe dyspnea, nausea, and vomiting.
+
+**History of Present Illness:**
+The patient reported intermittent episodic headaches for the past year. Upon presentation, vital signs were as follows: pulse 110 beats/min, blood pressure 154/96 mm Hg, body temperature 36°C, respiratory rate 30 breaths/min, and oxygen saturation 98% on 3 L of oxygen via nasal cannula.
+
+**Diagnostic Workup:**
+- Electrocardiogram: Sinus tachycardia with ST-elevation in leads V1 through V4.
+- Chest X-ray: Borderline heart size with bilateral increased basal lung infiltration.
+- Cardiac catheterization: No significant coronary artery stenosis; left ventricular angiography showed apical akinesis and excessive basal/middle contractions. LV end-diastolic pressure was 20 mm Hg.
+- Laboratory Results: 
+  - Pro-BNP: 40,300 pg/mL
+  - Troponin I: 33.4 μg/L (<0.5 μg/L)
+  - CK: 738 U/L (30–223 U/L)
+  - CK-MB: 123.6 ng/mL (0.6–6.3 ng/mL)
+
+**Clinical Course:**
+Four hours post-procedure, the patient experienced a sudden drop in blood pressure to 72/50 mm Hg, acute shortness of breath, diaphoresis, and a cold appearance, necessitating endotracheal intubation due to respiratory failure and profound shock. Hemodynamic evaluation via the PICCO system revealed:
+- Cardiac Index (CI): 1.42 L/min/m²
+- Systemic Vascular Resistance Index (SVRI): 5177 dyn.sec/cm⁵.m²
+- Intrathoracic Blood Volume Index (ITBVI): 812 mL/m²
+- Global End-Diastolic Volume Index (GEDVI): 650 mL/m²
+
+Echocardiography indicated apical akinesis with preserved basal wall motion, and the LV ejection fraction (LVEF) was 11%. 
+
+The patient was treated with intensive hydration, inotropic agents, antibiotics, and steroids due to suspected myocarditis. Following treatment, PICCO data improved significantly:
+- CI: 3.69 L/min/m²
+- SVRI: 1929 dyn.sec/cm⁵.m²
+- ITBVI: 701 mL/m²
+Echocardiography showed improved contraction in the apical wall, with LVEF rising to 64%.
+
+On the fifth hospital day, urine catecholamine levels indicated elevated epinephrine (320.1 μg/d), norepinephrine (305.5 μg/d), and dopamine (80.4 μg/d), with VMA at 25.06 mg/d. An alpha blocker was initiated under suspicion of adrenal pheochromocytoma. The patient was subsequently transferred to a regular ward in stable condition.
+
+**Surgical Intervention:**
+A contrast-enhanced CT scan of the abdomen revealed a left adrenal heterogeneous mass measuring 3.9 x 3.4 cm. The patient underwent an uncomplicated adrenalectomy, with pathology confirming pheochromocytoma. Post-surgery, urine VMA was 3.7 mg/dL, and antihypertensive medication was gradually tapered.
+
+**Discharge Condition:**
+The patient was discharged in stable condition with instructions for follow-up care.
+
+**Patient Consent:**
+Informed consent was obtained for all procedures and treatments.
+
+**Follow-Up:**
+The patient is advised to follow up with [Specialist/Primary Care Provider] for ongoing management and monitoring of her condition. 
+
+**Physician's Signature:**
+[Physician Name, Title]  
+[Date]

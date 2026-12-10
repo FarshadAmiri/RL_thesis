@@ -1,0 +1,106 @@
+{
+  "document_id": "33516166",
+  "source_text_file": "33516166_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "hydroxychloroquine",
+      "lopinavir/ritonavir",
+      "tocilizumab"
+    ],
+    "prescribed_cuis": [
+      "C0020336",
+      "C0939237",
+      "C1609165"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C3714514",
+      "C0264490",
+      "C0034065",
+      "C0026766",
+      "C0024291",
+      "C1145670",
+      "C0028754",
+      "C0020538",
+      "C4554139",
+      "C1850534",
+      "C1382398",
+      "C1444783",
+      "C1412002",
+      "C0344893",
+      "C0332448",
+      "C0022660",
+      "C5574851",
+      "C0319232",
+      "C0009566"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take hydroxychloroquine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take lopinavir/ritonavir exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "edema": "swelling caused by excess fluid",
+    "hypertension": "high blood pressure",
+    "pneumonia": "a lung infection",
+    "embolism": "a blockage of a blood vessel by a traveling clot",
+    "infiltrate": "abnormal cells or fluid collected inside tissue"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "hydroxychloroquine",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)",
+        "A multivitamin tablet"
+      ],
+      "correct_index": 0,
+      "explanation": "hydroxychloroquine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "They only matter before hospital admission",
+        "They can be doubled safely without medical advice",
+        "To keep your condition controlled and stop it from getting worse"
+      ],
+      "correct_index": 3,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

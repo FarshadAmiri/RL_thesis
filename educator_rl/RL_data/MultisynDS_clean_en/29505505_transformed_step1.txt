@@ -1,0 +1,54 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 88 years
+- **Gender:** Male
+- **Admission Date:** February 2016
+- **Discharge Date:** [Discharge Date]
+
+**Diagnosis:**
+- Acute exacerbation of chronic heart failure (HF) due to respiratory infection
+- Ischemic cardiomyopathy
+- Essential hypertension
+- Chronic kidney disease (Stage IV)
+
+**Clinical History:**
+The patient was admitted with complaints of dyspnea, cough, expectoration, and edema. His medical history includes multiple myocardial infarctions (acute anteroseptal, inferior, and anterior) occurring 30, 16, and 4 years ago, respectively. A coronary angiography in 2005 revealed triple vessel disease without invasive treatment. Echocardiography in 2013 indicated significant cardiac abnormalities, including left atrial enlargement and reduced left ventricular ejection fraction (LVEF of 35%).
+
+**Initial Examination:**
+- **Blood Pressure:** 170/90 mmHg
+- **Pulse Rate:** 90 beats/min
+- **Physical Exam Findings:** Third heart sound, inspiratory moist rales in bilateral lung fields, bilateral lower limb pitting edema.
+
+**Laboratory Results on Admission:**
+- White Blood Cells: 10,900/μL (78.1% neutrophilia)
+- Hemoglobin: 12.0 g/dL (Hct 38%)
+- Serum Creatinine: 227.6 μmol/L (eGFR 21.3 mL/min/1.73 m²)
+- BUN: 14.73 mmol/L
+- Serum Sodium: 128.8 mmol/L
+- Plasma BNP: 2401 pg/mL
+- Cardiac Troponin I: 0.15 ng/mL
+
+**Diagnostic Imaging:**
+- Chest X-ray: Cardiomegaly and multipatchy consolidations, primarily in the right lower lung field.
+- Echocardiography: Left ventricular dilation, segmental dyskinesia, LVEF of 38%, severe mitral regurgitation.
+
+**Treatment Course:**
+The patient was treated with cardiac resynchronization therapy and defibrillator (CRT-D), along with medications including spironolactone, torasemide, indapamide, clopidogrel, aspirin, bisoprolol, nicorandil, isosorbide 5-mononitrate, amiodarone, and rosuvastatin. Moxifloxacin and digoxin were added for the respiratory infection. 
+
+After 7 days, moxifloxacin was discontinued. The patient required intermittent infusion of torasemide or furosemide to manage volume overload. On day 38, treatment with TLV was initiated, with doses adjusted due to observed hypotension.
+
+**Follow-Up and Outcomes:**
+Upon discharge, the patient's blood pressure and pulse rate stabilized at approximately 125/60 mmHg and 65 beats/min, respectively. Laboratory values showed improvement in renal function, with serum creatinine at 187.0 μmol/L and BUN at 11.91 mmol/L. The patient was advised to continue monitoring and follow-up care for heart failure management.
+
+**Discharge Medications:**
+- [List of medications prescribed at discharge]
+
+**Follow-Up Appointment:**
+- [Date and time of follow-up appointment]
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

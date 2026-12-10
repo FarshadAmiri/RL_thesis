@@ -1,0 +1,45 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 41 years
+- Gender: Male
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Nonischemic cardiomyopathy, cardiogenic shock
+
+**History of Present Illness:**
+The patient, a 41-year-old male with a history of nonischemic cardiomyopathy, presented with worsening heart failure symptoms. Upon evaluation, he was found to have an ejection fraction of 5% to 10% with global hypokinesis. He was transferred to our medical center for advanced management of cardiogenic shock.
+
+**Hospital Course:**
+Despite receiving escalating inotropic support, the patient continued to decompensate, exhibiting progressive hypoxemia and worsening end-organ perfusion. He required intubation and was peripherally cannulated for venoarterial (VA) extracorporeal membrane oxygenation (ECMO). During his time on VA-ECMO, he developed refractory pulmonary edema, necessitating a percutaneous balloon atrial septostomy using a 22-mm × 4-cm Atlas Gold balloon (Bard, Tempe, Ariz). Cardiac catheterization revealed an elevated left atrial pressure of 24 mm Hg, which decreased to 10 mm Hg post-septostomy. Following this intervention, the patient's pulmonary edema resolved, and he was deemed a suitable candidate for left ventricular assist device (LVAD) insertion.
+
+**Surgical Procedure:**
+LVAD insertion was performed in a hybrid operating room. A median upper hemisternotomy was executed in an “L” configuration to the right third intercostal space, followed by pericardial opening. A left anterior minithoracotomy was created, allowing access to the left chest at the fifth intercostal space. The patient underwent successful closure of the atrial septostomy with a 15-mm Amplatzer Septal Occluder (Abbott, St Paul, Minn) via the left femoral vein using an 8-French delivery system under fluoroscopic and transesophageal echocardiographic guidance. During venous access in the left common femoral vein, ECMO flow was briefly reduced to 2 L/min before resuming full flows.
+
+After septostomy closure, VA-ECMO was converted to full cardiopulmonary bypass. A vent was inserted into the left ventricle, and the apical core was resected. A HeartWare HVAD (Medtronic, Minneapolis, Minn) was inserted, with an aortotomy created for the outflow graft, which was appropriately positioned and anastomosed to the ascending aorta. The patient was weaned off cardiopulmonary bypass, and LVAD support was progressively increased without complications. Transesophageal echocardiography confirmed good right ventricular function, LVAD inflow position, and LV decompression.
+
+**Postoperative Course:**
+The patient's postoperative course was uneventful. Transthoracic echocardiography on postoperative day 5 demonstrated appropriate LV unloading and no flow across the atrial septum. A routine computed tomography scan confirmed proper inflow cannula positioning and the septal occluder in place.
+
+**Discharge Instructions:**
+The patient was discharged on postoperative day 14. A follow-up transthoracic echocardiography one month post-discharge showed no flow across the atrial septum. The patient continues to do well at the 6-month follow-up.
+
+**Follow-Up Appointments:**
+- [Follow-up Appointment Date]
+- [Follow-up Appointment Location]
+
+**Medications at Discharge:**
+- [List of medications]
+
+**Recommendations:**
+- Continue monitoring for signs of heart failure.
+- Adhere to medication regimen.
+- Schedule regular follow-up appointments.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

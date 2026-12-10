@@ -1,0 +1,50 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 61 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Referring Physician:**
+- [Referring Physician's Name]
+
+**Diagnosis:**
+- Severe Congestive Heart Failure (CHF)
+- Chronic Kidney Disease (CKD)
+- Anuria
+
+**History of Present Illness:**
+The patient was referred to the cardiology department at Rigshospitalet, a specialized university hospital in Denmark, in 2017 for evaluation of severe CHF. He has a longstanding history of CHF and dilated cardiomyopathy, with a left ventricular ejection fraction of 20%. Approximately six months prior to referral, he underwent an ablation procedure due to recurrent ventricular tachycardia. He was classified as NYHA class III and had experienced multiple hospitalizations related to heart failure over the past few years.
+
+**Clinical Course:**
+The patient presented significant challenges in managing his fluid balance. He was identified as a candidate for a CardioMEMS device, which was successfully implanted in the fall of 2018 without complications. Despite this intervention, his pulmonary artery pressure remained elevated, necessitating the use of various diuretics to manage fluid overload. Unfortunately, the diuretic therapy led to severe adverse effects, including:
+
+- Rapid increase in kidney parameters
+- Hypokalemia
+- Episodes of ventricular tachycardia
+
+Within three months, the patient's condition deteriorated from CHF with diuresis to chronic kidney disease and anuria. Consequently, he initiated a hemodialysis regimen, receiving in-hospital dialysis three times weekly via a central venous catheter.
+
+**Referral to Nephrology:**
+After eight dialysis sessions, the patient was referred to the Department of Nephrology at North Zealand University Hospital, Hillerød, in early 2019. The unique combination of the implanted CardioMEMS device and ongoing hemodialysis allowed for invasive monitoring of pulmonary pressure during dialysis sessions, facilitating comparisons with clinical assessments and bioimpedance analysis.
+
+**Monitoring and Follow-Up:**
+Bioimpedance analysis was conducted using a multifrequency portable whole-body bioimpedance spectroscopy device (Fresenius Medical Care). Intradialytic hypotension was defined as a decrease in systemic blood pressure accompanied by clinical symptoms as assessed by the dialysis nursing staff. Pre-dialytic blood samples were scheduled weekly. The endpoints for the study were set to either complete 10 dialysis sessions, patient death, or withdrawal for other reasons.
+
+**Plan:**
+- Continue hemodialysis three times weekly.
+- Monitor kidney function and electrolytes closely.
+- Regular follow-up with nephrology and cardiology teams.
+- Schedule weekly blood tests pre-dialysis.
+
+**Discharge Instructions:**
+- Adhere to the prescribed dialysis schedule.
+- Monitor for symptoms of hypotension or other complications.
+- Maintain regular follow-up appointments with healthcare providers.
+
+**Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

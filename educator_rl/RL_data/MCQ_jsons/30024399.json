@@ -1,0 +1,95 @@
+{
+  "document_id": "30024399",
+  "source_text_file": "30024399_transformed_step1.txt",
+  "is_clean_subset": false,
+  "safety_profile": {
+    "prescribed_medications": [
+      "milrinone",
+      "propafenone"
+    ],
+    "prescribed_cuis": [
+      "C0128513",
+      "C0033429"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0018801",
+      "C0039231",
+      "C1457887",
+      "C3887504",
+      "C0344418",
+      "C0340483",
+      "C0009566",
+      "C0742758"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take milrinone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take propafenone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
+  ],
+  "jargon_map": {
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+    "ecg": "a painless test that records the heart's electrical rhythm",
+    "tachycardia": "a heart rate that is faster than normal",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "congestive heart failure": "heart failure with fluid building up in the body"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Ibuprofen (an NSAID pain reliever)",
+        "milrinone",
+        "A multivitamin tablet",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "milrinone was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle cannot pump blood as efficiently as the body needs",
+        "The heart muscle is completely missing"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q3",
+      "category": "medication_adherence",
+      "question": "Why is it important to take your prescribed medications every day?",
+      "options": [
+        "They are optional once you feel better",
+        "To keep your condition controlled and stop it from getting worse",
+        "They can be doubled safely without medical advice",
+        "They only matter before hospital admission"
+      ],
+      "correct_index": 1,
+      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Wait at least one year before any check-up",
+        "Attend all scheduled follow-up visits and complete recommended tests"
+      ],
+      "correct_index": 3,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 39 years
+- Gender: Male
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Medical History:**
+The patient presented in 1998 with exertional shortness of breath. He had a history of myocarditis treated in 1989 following an upper respiratory infection, with no specific viral testing conducted at that time. Initial echocardiogram (ECHO) revealed mildly reduced septal movement of the left ventricle. Follow-up ECHO a year later showed normal left ventricular function but noted wall thickness at the upper reference limit. The patient remained asymptomatic for eight years with no family history of heart disease.
+
+**Current Admission:**
+In 1998, the patient reported heart symptoms, prompting an electrocardiogram (ECG) and ECHO. Findings included:
+- Regular sinus rhythm
+- Systolic murmur best heard at the left parasternal region
+- Normal blood pressure
+- ECHO indicated thickened interventricular septum (26 mm) and posterior wall (>16 mm), with outflow obstruction (max flow velocity 2.8 m/s).
+
+Initial treatment with beta-blockers was ineffective, leading to pacemaker implantation in 1999, which improved his condition. However, he experienced multiple pocket infections, resulting in the surgical extraction of the pacemaker system in 2010.
+
+**Subsequent Events:**
+In 2013, the patient was admitted for severe retrosternal chest pain due to a myocardial infarction. Coronary angiography revealed occlusion of the third marginal branch of the circumflex artery. He underwent successful placement of a drug-eluting stent. Risk factors included a history of smoking (ceased post-MI) and slightly elevated cholesterol levels (total cholesterol 6.8 mmol/L, LDL 4.6 mmol/L). 
+
+ECHO findings post-MI showed a hypertrophied left ventricle (septum thickness 27 mm) with moderate systolic dysfunction. The patient experienced episodes of non-sustained ventricular tachycardia, leading to the implantation of an implantable cardioverter defibrillator (ICD). In 2016, he suffered from atrial fibrillation, significantly limiting his physical activity.
+
+**Recent Evaluations:**
+ECHO in 2015 indicated a slightly dilated, asymmetrically hypertrophied left ventricle with severe systolic and diastolic dysfunction. Cardiac catheterization revealed hypokinetic circulation and elevated left ventricular pressures. A myocardial biopsy showed moderate interstitial fibrosis and focal cell hypertrophy. Due to clinical deterioration, the patient underwent heart transplantation.
+
+**Genetic Testing:**
+Next-generation sequencing identified the patient as homozygous for the MYBPC3 variant NM_000256.3:c.2618C>A,p.(Pro873His), classified as likely pathogenic. Cascade genetic screening of family members revealed one brother with the homozygous variant and several relatives as heterozygous carriers, all asymptomatic with normal cardiac evaluations.
+
+**Discharge Medications:**
+- Full-dose beta-blockers
+- Angiotensin-converting enzyme inhibitors
+- Aldosterone antagonists
+
+**Follow-Up:**
+The patient is advised to follow up with cardiology for ongoing management and monitoring post-transplant. Genetic counseling for family members is recommended.
+
+**Physician's Signature:**
+[Physician's Name]
+[Date]

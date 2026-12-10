@@ -1,0 +1,111 @@
+{
+  "document_id": "31912911_2",
+  "source_text_file": "31912911_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "β-blocker",
+      "preventive antiplatelet agent",
+      "statin",
+      "intravenous isosorbide dinitrate",
+      "extra-renal dialysis",
+      "ACE inhibitor",
+      "AZA"
+    ],
+    "prescribed_cuis": [
+      "C0718944",
+      "C0022252",
+      "C0003015",
+      "C2585482"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C3463824",
+      "C0301609",
+      "C4303703",
+      "C0349782",
+      "C0002940",
+      "C0007112",
+      "C0194810",
+      "C1522449",
+      "C0030193",
+      "C0013404",
+      "C0002871",
+      "C0022116",
+      "C3714514",
+      "C0003811",
+      "C1457887",
+      "C0398350",
+      "C0275518"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take β-blocker exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take preventive antiplatelet agent exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
+  ],
+  "jargon_map": {
+    "aneurysm": "a bulging, weakened area of a blood vessel wall",
+    "dyspnea": "shortness of breath",
+    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+    "echocardiography": "an ultrasound scan of the heart (echo)",
+    "congestive heart failure": "heart failure with fluid building up in the body",
+    "anemia": "a lower-than-normal level of red blood cells"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "β-blocker",
+        "A multivitamin tablet",
+        "Cough syrup with codeine",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "β-blocker was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild dry skin",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
+      "options": [
+        "The heart muscle is completely missing",
+        "The heart is being damaged by a parasitic worm",
+        "The heart muscle is diseased and pumps less effectively",
+        "The heart has completely stopped beating"
+      ],
+      "correct_index": 2,
+      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up",
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better"
+      ],
+      "correct_index": 0,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

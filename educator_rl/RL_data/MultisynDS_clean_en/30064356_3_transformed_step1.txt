@@ -1,0 +1,39 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 53 years
+- Gender: Male
+
+**Date of Admission:** [Admission Date]  
+**Date of Discharge:** [Discharge Date]  
+**Attending Physician:** [Physician Name]  
+**Diagnosis:** Severe dyspnea at rest (NYHA IV) secondary to idiopathic dilated cardiomyopathy.
+
+**History of Present Illness:**
+The patient presented to the outpatient clinic with severe dyspnea at rest. His medical history is significant for idiopathic dilated cardiomyopathy, paroxysmal atrial fibrillation, and non-sustained ventricular tachycardia, which were managed with two catheter ablations. In 2015, he underwent coronary angiography and left ventricular endomyocardial biopsy, both of which excluded coronary artery disease and myocarditis, respectively. A cardioverter defibrillator was implanted for primary prophylaxis against sudden cardiac death.
+
+**Past Surgical History:**
+- Mitral valve repair with annuloplasty (1 year ago)
+- Percutaneous patent foramen ovale (PFO) closure
+
+**Recent Hospitalizations:**
+The patient experienced recurrent hospital admissions due to severe decompensation events that did not respond adequately to optimal medical therapy, including valsartan, torasemid, bisoprolol, and eplerenone. In June 2017, a CardioMEMS system was implanted, revealing a left ventricular end-diastolic pressure of 14 mmHg and a cardiac index of 2.4 L/min.
+
+**Current Admission:**
+A week post-discharge, the patient presented again with severe dyspnea and a weight gain of 3 kg, associated with a rise in pulmonary artery pressure (PAP). During this admission, he was treated with Sacubitril-Valsartan and intravenous furosemide, leading to improvements in his systemic pressure profile and volume status. The PAP showed slight improvement during the hospital stay.
+
+**Medications at Discharge:**
+- Sacubitril-Valsartan 49/51 mg twice daily
+- Intravenous furosemide 30 mg twice daily (as needed)
+
+**Clinical Improvement:**
+Since the introduction of ARNI therapy, the patient has shown significant clinical improvement. His ejection fraction increased from 29% to 39%, and NT-pro BNP levels decreased from 76,733 ng/L in July 2017 to 1533 ng/L in November 2017. The patient has avoided further hospitalizations since the initiation of ARNI therapy.
+
+**Follow-Up:**
+The patient is advised to follow up in the outpatient clinic in [insert time frame] for ongoing management of his heart failure and to monitor his response to the current medication regimen.
+
+**Signature:**
+[Physician Name]  
+[Title]  
+[Date]

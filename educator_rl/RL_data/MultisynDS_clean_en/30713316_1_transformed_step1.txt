@@ -1,0 +1,64 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 76 years
+- Gender: Male
+- Medical Record Number: [MRN]
+
+**Admission Date:** [Admission Date]  
+**Discharge Date:** [Discharge Date]  
+
+**Diagnosis:**
+- Congestive Heart Failure secondary to treatment with Carfilzomib (CFZ)
+
+**History:**
+The patient is a 76-year-old male with a significant medical history of hypertension and multiple myeloma (MM) diagnosed 12 years ago. At the age of 65, he underwent peripheral blood stem cell transplantation (PBSCT) following three courses of vincristine-doxorubicin-dexamethasone (VAD) therapy, receiving a total of 216 mg of doxorubicin. Despite this, the patient's disease relapsed, leading to over 20 cycles of chemotherapy. Recently, he was treated with a KRd regimen consisting of carfilzomib (CFZ), lenalidomide, and dexamethasone.
+
+**Clinical Findings:**
+Prior to admission, the patient exhibited:
+- Impaired renal function (creatinine clearance: 27 mL/min)
+- Hypoalbuminemia (albumin: 3.2 g/dL)
+- Increased urine M protein level (806 mg/day)
+- Normal serum calcium level (total calcium: 8.2 mg/dL)
+- Anemia requiring 12 units of red blood cell transfusions in the three months preceding KRd therapy (RBC: 276×10^4/μL; hemoglobin: 8.6 g/dL; ferritin: 1,272 ng/mL)
+
+**Emergency Room Visit:**
+Three months after initiating KRd therapy, the patient presented to the emergency room with complaints of dyspnea and orthopnea. Vital signs upon admission included:
+- Blood Pressure: 210/106 mmHg
+- Pulse Rate: 143 bpm
+- Oxygen Saturation: 96% (with 10 L of oxygen)
+
+Physical examination revealed bilateral coarse crackles and pretibial pitting edema. 
+
+**Diagnostic Imaging:**
+- Chest radiography showed cardiomegaly, pulmonary artery congestion, and bilateral pleural effusion.
+- Echocardiography indicated:
+  - Diffuse left ventricular wall hypokinesis
+  - Left ventricular ejection fraction (LVEF): 39% (Teichholtz method)
+  - Left ventricular end diastolic diameter (LVDd): 64.9 mm
+  - Normal left ventricular wall thickness
+  - Moderate mitral valve regurgitation (MR)
+
+**Laboratory Findings:**
+- Serum N-terminal pro brain natriuretic peptide (NT-proBNP): 12,030 pg/mL (normal <125 pg/mL)
+
+**Treatment and Response:**
+The patient was diagnosed with congestive heart failure, and treatment was initiated. Given the potential association of cardiac manifestations with CFZ, KRd therapy was discontinued, and diuretics were started. 
+
+**Outcome:**
+Within 16 days, the patient's heart failure symptoms resolved completely. Follow-up imaging and laboratory tests showed significant improvement:
+- Chest radiography: cardiothoracic ratio (CTR) improved from 58% to 45.3%
+- Echocardiography: LVEF improved from 39% to 56%, LVDd decreased from 64.9 mm to 50.4 mm, and MR improved from moderate to trivial.
+- NT-proBNP levels decreased to 6,109 pg/mL at discharge and further to 1,250 pg/mL at three months post-discharge.
+
+**Conclusion:**
+The patient's cardiac manifestations were determined to be associated with the administration of CFZ. He is being discharged in stable condition with a follow-up plan for continued monitoring and management of his heart failure.
+
+**Follow-Up:**
+- Schedule follow-up appointment in [time frame] for cardiac evaluation and management of multiple myeloma.
+
+**Physician's Signature:**  
+[Physician's Name]  
+[Date]  
+[Contact Information]

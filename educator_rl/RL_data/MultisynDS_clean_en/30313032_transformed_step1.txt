@@ -1,0 +1,56 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 48 years
+- Gender: Female
+- Height: 155 cm
+- Weight: 48 kg
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Chief Complaint: Sudden onset of dyspnea.
+
+**History of Present Illness:**
+The patient presented to the emergency department with acute respiratory distress following heavy lifting during farm work. She reported orthopnea and a cough producing pink, bubbly sputum. 
+
+**Vital Signs on Admission:**
+- Heart Rate: 103 bpm
+- Blood Pressure: 99/63 mm Hg
+
+**Physical Examination:**
+- Notable findings included a 4/6 systolic murmur at the cardiac apex.
+
+**Diagnostic Workup:**
+- **Electrocardiogram (ECG):** Revealed ST segment depression in leads I, II, aVL, and V3 to V6.
+- **Blood Tests:** No elevation of troponin levels.
+- **Chest X-ray:** Indicated acute pulmonary congestion.
+- **Echocardiogram:** Showed a prolapsed posterior leaflet of the mitral valve with significant regurgitation; ejection fraction (EF) was 68%, and the left ventricle was of normal size.
+
+**Diagnosis:**
+Preliminary diagnosis of acute left heart failure secondary to mitral regurgitation. The patient had no prior history of similar symptoms.
+
+**Intervention:**
+- The patient was scheduled for mitral valve repair surgery. 
+- Routine coronary angiography was performed to rule out coronary artery disease; however, the left main coronary trunk could not be catheterized. Collateral circulation from the right coronary artery (RCA) was observed filling the left coronary system, raising suspicion for left main coronary atresia or complete occlusion.
+- A CT coronary angiography confirmed the absence of the left coronary ostium, with both the left anterior descending (LAD) and left circumflex arteries (LCX) being abnormally small and supplied by collateral vessels from the RCA.
+
+**Surgical Procedure:**
+During surgery, a rupture of the mitral chordae of the posterior leaflet and dysplasia of the papillary muscle were identified. A successful mitral valvuloplasty was performed. Despite concerns regarding the small caliber of the left coronary system, a coronary artery bypass grafting (CABG) was conducted using the left internal mammary artery (LIMA) anastomosed to the proximal LAD. Graft flow was satisfactory, measuring 28 mL/min with a pulsatile index of 1.2. Direct inspection during aortotomy confirmed the absence of the left main coronary artery (LMCA) trunk and left aortic sinus, thus confirming the diagnosis of left main coronary atresia.
+
+**Postoperative Course:**
+The patient had an uneventful recovery and was discharged 7 days post-operation.
+
+**Follow-Up:**
+At the 3-month follow-up visit, the patient underwent routine examinations and CT angiography. Echocardiography indicated normal heart function, and coronary angiography showed a patent LIMA-LAD graft with a small LAD.
+
+**Recommendations:**
+- Continue regular follow-up visits.
+- Monitor cardiac function and symptoms.
+- Adhere to prescribed medications and lifestyle modifications.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

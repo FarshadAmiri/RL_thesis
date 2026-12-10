@@ -1,0 +1,107 @@
+{
+  "document_id": "32330356_2",
+  "source_text_file": "32330356_2_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "hydration",
+      "nasal cannula",
+      "Cyclosporine"
+    ],
+    "prescribed_cuis": [
+      "C4520800",
+      "C0179574",
+      "C0010592"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C1386227",
+      "C0850149",
+      "C0743979",
+      "C0015672",
+      "C0009676",
+      "C0023911",
+      "C1623038",
+      "C0019196",
+      "C0019151",
+      "C0003962",
+      "C0030312",
+      "C0005779",
+      "C4048329",
+      "C0149531",
+      "C5574851",
+      "C0020649",
+      "C2609414",
+      "C1457887",
+      "C0023530",
+      "C0024312"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take hydration exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take nasal cannula exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize Wheezing as an emergency red flag and seek immediate medical attention.",
+    "Patient must follow the recommended diet to support heart recovery.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "fatigue": "unusual tiredness or lack of energy",
+    "ascites": "fluid accumulation in the abdomen",
+    "chest x-ray": "a picture of the chest taken with x-rays",
+    "hypotension": "low blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "hydration",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "hydration was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Wheezing",
+        "Mild dry skin",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty"
+      ],
+      "correct_index": 0,
+      "explanation": "Wheezing can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stop all medicines as soon as you feel better",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 1,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Only visit the emergency department, never a clinic",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Wait at least one year before any check-up"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

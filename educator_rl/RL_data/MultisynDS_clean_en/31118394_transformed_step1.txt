@@ -1,0 +1,53 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 29 years
+- Gender: Female
+- Ethnicity: Japanese
+
+**Admission Details:**
+- Date of Admission: [Admission Date]
+- Date of Discharge: [Discharge Date]
+- Referring Physician: [Referring Physician's Name]
+- Admission Diagnosis: Dilated Cardiomyopathy (DCM)
+
+**History of Present Illness:**
+The patient was referred to our hospital due to a continuous inotropic infusion following three weeks of palpitations, dyspnea, and dizziness. She has no significant past medical history, with a notable family history of DCM; her father passed away at age 43 due to heart failure. There is a suspicion of muscular dystrophy in the family, particularly concerning her father, while her mother and siblings have no known heart disease.
+
+**Clinical Findings:**
+- Vital Signs on Admission: Blood Pressure 97/64 mmHg, Heart Rate 90 bpm (regular rhythm)
+- Physical Examination: Presence of a third heart sound; normal muscle strength in limbs; no atrophy or hypertrophy noted.
+- Neurological Assessment: Normal deep tendon reflexes; no sensory disturbances.
+
+**Investigations:**
+- Chest X-ray: Increased cardiothoracic ratio (66%), no pulmonary congestion or pleural effusion.
+- Electrocardiogram: Ectopic atrial rhythm, high voltage in precordial leads, flat T waves in leads I, II, III, aVL, and aVF.
+- Serum Enzymes: Normal creatinine kinase (CK) at 60 U/L; elevated B-type natriuretic peptide (BNP) at 229 pg/mL.
+- Echocardiography: Markedly enlarged left ventricle (LV end-diastolic diameter 73 mm), severe diffuse LV hypokinesis, ejection fraction (EF) of 15%, normal LV wall thickness (6 mm).
+- Right Ventricular Biopsy: Hypertrophied myocardium with interstitial fibrosis; no signs of inflammation or granuloma.
+- Coronary Angiography: No stenosis in coronary arteries.
+- Whole-body MRI and CT: No evidence of muscle atrophy.
+
+**Diagnosis:**
+Dilated Cardiomyopathy (DCM) based on clinical presentation, family history, and diagnostic findings.
+
+**Treatment Course:**
+- Initial management included a continuous dobutamine infusion, which was tapered and discontinued on the 21st day of hospitalization.
+- Carvedilol was initiated at 0.625 mg and titrated to 1.25 mg. However, the patient exhibited signs of low cardiac output syndrome, leading to a second right heart catheterization (RHC) revealing a low cardiac index (1.68 L/min/m²) and high pulmonary capillary wedge pressure (29 mmHg).
+- Due to the irreversible nature of her cardiac dysfunction and family history, an LVAD was implanted.
+
+**Genetic Testing:**
+Two weeks post-LVAD implantation, genetic testing revealed a deletion of exons 45-48 in the dystrophin gene. Immunostaining of myocardial tissue indicated patchy and discontinuous dystrophin protein patterns, consistent with Becker Muscular Dystrophy (BMD).
+
+**Current Status:**
+As of three months post-surgery, the patient is hemodynamically stable and is awaiting heart transplantation while supported by the LVAD.
+
+**Follow-Up:**
+- Regular follow-up appointments are recommended to monitor cardiac function and prepare for transplantation.
+- Genetic counseling may be beneficial for the patient and family regarding the implications of the identified dystrophin gene mutation.
+
+**Physician's Signature:**
+[Physician's Name]  
+[Title]  
+[Date]

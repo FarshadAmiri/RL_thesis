@@ -1,0 +1,57 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient Name]
+- Age: 36 years
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient presented with persistent fever and cardiovascular instability following a Hymenoptera sting.
+
+**History of Present Illness:**
+The patient, previously healthy, was stung by an unknown Hymenoptera, resulting in local swelling and erythema on the dorsum of her right hand. Within 6 hours, she developed spiking fever despite the sting site becoming unidentifiable. She initially visited a local clinic where she was prescribed oral steroids (prednisolone 20 mg/day) and antibiotics. Three days later, she presented to our emergency department with persistent fever.
+
+**Clinical Findings:**
+Upon triage, the patient exhibited:
+- High temperature: 38.9°C
+- Tachycardia
+- Hypotension (BP: 80/52 mmHg)
+
+**Diagnostic Workup:**
+- Electrocardiography: Atrial fibrillation with rapid ventricular rate (~130 bpm) and diffuse ST elevation.
+- Chest Radiography: Normal cardiothoracic ratio; no infiltrates or congestion.
+- Hemogram: No eosinophilia, leukocytosis, leukopenia, or left shift.
+- Cardiac Markers: CK-MB elevated to 96.0 ng/mL; Troponin-I elevated to 8.0 ng/mL.
+- C-reactive protein: 10.5 mg/L; Procalcitonin: 0.32 ng/mL; NT-proBNP: 20,700 pg/mL.
+- Echocardiography: Global hypokinesia of the left ventricle (EF: 30.6%); no pericardial effusion.
+
+**Interventions:**
+- Emergent cardiac catheterization revealed no coronary artery lesions or vasospasm. Intra-aortic balloon pump was inserted for cardiogenic shock.
+- The patient experienced progressive hypotension, ventricular tachycardia, and subsequent cardiac arrest. Manual CPR was unsuccessful for 25 minutes; PCPS was initiated, restoring spontaneous circulation.
+- Negative results for rapid influenza antigen test, sputum cultures, blood cultures, and respiratory virus serology.
+- On hospital day 2, CK-MB and Troponin-I peaked at >303 ng/mL and >81 ng/mL, respectively. Follow-up echocardiography showed deteriorated left ventricular function and intra-cardiac thrombi.
+- Multi-organ failure developed, leading to continuous venovenous hemodialysis.
+- On day 4, bi-ventricular mechanical support was initiated due to right ventricular dysfunction and loss of electrical activity.
+- Endomyocardial biopsy revealed significant inflammation and myocyte damage.
+- Ventilator management included protective settings, and fiber bronchoscopy was performed to clear airway clots.
+
+**Hospital Course:**
+The patient was transferred to a transplant center and registered for heart transplantation. She experienced complications including massive bleeding, infections, and hyperbilirubinemia, which stabilized after surgical interventions and antibiotics. She underwent 5 courses of therapeutic plasma exchange and received orthotopic heart transplantation on day 49. Pathology showed pancarditis without specific coronary changes. VA ECMO support continued until day 58, with no evidence of rejection on subsequent biopsies.
+
+**Post-Operative Course:**
+The patient experienced septic shock under immunosuppression and underwent exploratory laparoscopy and appendectomy on day 93. Extubation occurred on day 96, and she was discharged on day 101 in stable condition.
+
+**Follow-Up:**
+The patient remains clinically stable at the 3-month follow-up.
+
+**Recommendations:**
+- Continue immunosuppressive therapy as per transplant protocol.
+- Regular follow-up appointments for cardiac function assessment and monitoring for rejection.
+- Education on signs of infection and when to seek medical attention.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

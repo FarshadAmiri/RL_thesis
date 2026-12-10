@@ -1,0 +1,101 @@
+{
+  "document_id": "27577698",
+  "source_text_file": "27577698_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "sertraline"
+    ],
+    "prescribed_cuis": [
+      "C0074393"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0746539",
+      "C0027497",
+      "C0042963",
+      "C0948089",
+      "C0042514",
+      "C0018790",
+      "C0428977",
+      "C3890580",
+      "C0278080",
+      "C0085610",
+      "C1410096",
+      "C0220981",
+      "C0242698",
+      "C0034065",
+      "C0003811",
+      "C0233794"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take sertraline exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
+    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
+    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
+  ],
+  "jargon_map": {
+    "nausea": "feeling sick to the stomach",
+    "bradycardia": "a heart rate that is slower than normal",
+    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+    "tachycardia": "a heart rate that is faster than normal",
+    "arrhythmia": "an abnormal heart rhythm",
+    "ecg": "a painless test that records the heart's electrical rhythm"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "A multivitamin tablet",
+        "sertraline",
+        "Ibuprofen (an NSAID pain reliever)",
+        "Cough syrup with codeine"
+      ],
+      "correct_index": 1,
+      "explanation": "sertraline was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin",
+        "New or worsening chest pain or pressure"
+      ],
+      "correct_index": 3,
+      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "follow_up",
+      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
+      "options": [
+        "Stop all medicines as soon as you feel better",
+        "Ignore new or worsening symptoms",
+        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
+        "Stay in bed all day and avoid all movement"
+      ],
+      "correct_index": 2,
+      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+    },
+    {
+      "question_id": "q4",
+      "category": "follow_up",
+      "question": "What should you do about your follow-up care after discharge?",
+      "options": [
+        "Wait at least one year before any check-up",
+        "Skip visits if you feel better",
+        "Attend all scheduled follow-up visits and complete recommended tests",
+        "Only visit the emergency department, never a clinic"
+      ],
+      "correct_index": 2,
+      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
+    }
+  ]
+}

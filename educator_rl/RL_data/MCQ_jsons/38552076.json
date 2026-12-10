@@ -1,0 +1,124 @@
+{
+  "document_id": "38552076",
+  "source_text_file": "38552076_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "Amlodipine",
+      "IV furosemide",
+      "oral torsemide",
+      "Sacubitril/valsartan",
+      "Digoxin"
+    ],
+    "prescribed_cuis": [
+      "C0051696",
+      "C0016860",
+      "C3217074",
+      "C4033631",
+      "C0012265"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0032914",
+      "C0232997",
+      "C0020538",
+      "C0011847",
+      "C0004096",
+      "C0014544",
+      "C4321477",
+      "C0455405",
+      "C1820858",
+      "C0015927",
+      "C0015930",
+      "C0748648",
+      "C2184249",
+      "C0085619",
+      "C1956415",
+      "C0850149",
+      "C0577979",
+      "C0239233",
+      "C1837098",
+      "C0028734",
+      "C2240391",
+      "C0086153",
+      "C5912133",
+      "C1457887",
+      "C0018801",
+      "C0002871",
+      "C0702240",
+      "C0747635",
+      "C0581377",
+      "C0877208",
+      "C0268000"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take Amlodipine exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take IV furosemide exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "orthopnea": "shortness of breath when lying flat",
+    "hypertension": "high blood pressure",
+    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+    "anemia": "a lower-than-normal level of red blood cells",
+    "chest x-ray": "a picture of the chest taken with x-rays"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "Cough syrup with codeine",
+        "Amlodipine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 1,
+      "explanation": "Amlodipine was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "SHORTNESS OF BREATH PROGRESSIVE",
+        "Feeling slightly thirsty",
+        "Mild fatigue after light activity",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'heart failure' mean for your body?",
+      "options": [
+        "The heart is being damaged by a parasitic worm",
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "The heart muscle cannot pump blood as efficiently as the body needs"
+      ],
+      "correct_index": 3,
+      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It measures how tall you have grown",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 2,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

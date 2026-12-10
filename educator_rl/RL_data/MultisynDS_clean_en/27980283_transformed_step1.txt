@@ -1,0 +1,44 @@
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Patient Name]
+- **Age:** 76 years
+- **Gender:** Female
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+**Clinical Summary:**
+The patient is a 76-year-old female with a history of severe aortic regurgitation (AR), tricuspid regurgitation, and ascending aortic dilatation (51 mm diameter) without concomitant dilatation of the Valsalva sinus. She underwent aortic valve replacement (AVR) with a 21-mm Trifecta valve, tricuspid valve repair using an Edwards MC3 ring, and graft replacement of the ascending aorta.
+
+**Surgical Details:**
+- The Trifecta valve was selected one size smaller and implanted using 12 pairs of everting mattress sutures, which were tied without removing the valve holder to prevent injury to the pericardial leaflets.
+- Postoperatively, echocardiographic evaluation showed no abnormal findings, including paravalvular leakage or significant interprosthetic pressure gradient across the Trifecta valve.
+
+**Postoperative Course:**
+The patient had an uneventful recovery and remained stable for 24 months without signs of heart failure. However, during a routine outpatient follow-up, she presented with dyspnea on exertion. Physical examination revealed a grade 3 diastolic murmur along the upper left sternal border. 
+
+**Investigations:**
+Transthoracic echocardiography (TTE) indicated the development of mild AR with normal left ventricular dimensions. The patient was managed medically with oral diuretics. 
+
+**Acute Heart Failure:**
+Two months later, the patient experienced sudden acute heart failure. TTE findings showed severe AR with cusp prolapse and significant mitral regurgitation due to mitral annular dilatation from acute left ventricular volume overload. Despite optimal medical management and respiratory support, pulmonary edema persisted.
+
+**Surgical Intervention:**
+The patient underwent re-do AVR with a porcine bioprosthesis and mitral annuloplasty with a rigid band via second sternotomy. Intraoperative findings included:
+- A cusp tear near the commissure of the right coronary cusp of the Trifecta valve, with no calcification.
+- Circumferential fibrous pannus ingrowth on the inflow side of the valve within the annular suture line, extending 2–4 mm onto the cusp base.
+- Normal thickness of all three cusps and no pannus ingrowth on the outflow surface.
+
+**Histopathological Findings:**
+Microscopic examination revealed loss of collagen fibers at the tear site, with no evidence of infection or acute inflammatory reactions in any of the cusps.
+
+**Postoperative Recovery:**
+The postoperative course was uneventful, with rapid improvement in lung congestion.
+
+**Follow-Up:**
+The patient is advised to follow up in the outpatient clinic for ongoing management and monitoring of her cardiac status.
+
+**Physician's Signature:**
+[Physician Name]  
+[Title]  
+[Date]

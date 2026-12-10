@@ -1,0 +1,101 @@
+{
+  "document_id": "35317957",
+  "source_text_file": "35317957_transformed_step1.txt",
+  "is_clean_subset": true,
+  "safety_profile": {
+    "prescribed_medications": [
+      "tocilizumab",
+      "dexamethasone",
+      "remdesivir",
+      "Enoxaparin"
+    ],
+    "prescribed_cuis": [
+      "C1609165",
+      "C0011777",
+      "C4726677",
+      "C0206460"
+    ],
+    "contraindicated_cuis": [],
+    "diagnoses_cuis": [
+      "C0003467",
+      "C0020538",
+      "C3805211",
+      "C3714514",
+      "C0007189",
+      "C0949766",
+      "C0009566",
+      "C5574851",
+      "C2887484",
+      "C5442561",
+      "C0087086",
+      "C0242184",
+      "C0398353"
+    ]
+  },
+  "educational_checkpoints": [
+    "Patient must understand how and when to take tocilizumab exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must understand how and when to take dexamethasone exactly as prescribed, and must not stop it without medical advice.",
+    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
+    "Patient must know daily weight monitoring is required to catch fluid retention early.",
+    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
+  ],
+  "jargon_map": {
+    "dyspnea": "shortness of breath",
+    "hypertension": "high blood pressure",
+    "hypotension": "low blood pressure"
+  },
+  "comprehension_mcqs": [
+    {
+      "question_id": "q1",
+      "category": "medication_adherence",
+      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
+      "options": [
+        "tocilizumab",
+        "Cough syrup with codeine",
+        "A multivitamin tablet",
+        "Ibuprofen (an NSAID pain reliever)"
+      ],
+      "correct_index": 0,
+      "explanation": "tocilizumab was prescribed for you at discharge; the other options were not prescribed for you."
+    },
+    {
+      "question_id": "q2",
+      "category": "red_flags",
+      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
+      "options": [
+        "Sudden or worsening shortness of breath",
+        "Mild fatigue after light activity",
+        "Feeling slightly thirsty",
+        "Mild dry skin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
+    },
+    {
+      "question_id": "q3",
+      "category": "disease_understanding",
+      "question": "What does your diagnosis of 'hypertension' mean for your body?",
+      "options": [
+        "The heart has completely stopped beating",
+        "The heart muscle is completely missing",
+        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
+        "The heart is being damaged by a parasitic worm"
+      ],
+      "correct_index": 2,
+      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
+    },
+    {
+      "question_id": "q4",
+      "category": "lifestyle",
+      "question": "Why is daily weight monitoring important for you?",
+      "options": [
+        "It shows how much muscle you gained overnight",
+        "It helps catch fluid retention early, before symptoms get severe",
+        "It measures how tall you have grown",
+        "It replaces the need for any blood tests"
+      ],
+      "correct_index": 1,
+      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
+    }
+  ]
+}

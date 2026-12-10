@@ -1,0 +1,74 @@
+**Discharge Summary**
+
+**Patient Information:**
+- Name: [Patient's Name]
+- Age: 4 months
+- Gender: Female
+- Admission Date: [Admission Date]
+- Discharge Date: [Discharge Date]
+
+**Chief Complaint:**
+The patient was referred to the emergency unit with a two-week history of cough, fever, and fast breathing.
+
+**History of Present Illness:**
+The infant was diagnosed with community-acquired pneumonia based on chest X-ray findings after visiting several local health institutions. A murmur detected by the primary physician raised suspicion for heart disease, leading to a transthoracic echocardiogram that revealed dilated cardiomyopathy. Following the initiation of treatment for pneumonia and cardiac failure at a private hospital, the patient was referred to our institution.
+
+**Past Medical History:**
+- Interrupted feeding noted, but no perspiration.
+- Fully vaccinated for age.
+- Exclusively breastfed.
+- Birth history: Born to a 28-year-old Para-II mother via caesarean section for breech presentation. The mother has a history of losing her first-born at three months due to pneumonia.
+
+**Family History:**
+The mother reported limited sun exposure over the past five years due to living conditions and veiling practices.
+
+**Examination Findings:**
+- Signs of respiratory distress despite normal lung auscultation.
+- Weak but palpable arterial pulses.
+- Distended neck veins.
+- Apical beat at the 5th intercostal space, lateral to the mid-clavicular line.
+- Heart sounds: S1 and S2 present with no P2 accentuation; Grade III/VI pan systolic murmur best heard at the apex radiating to the left axilla; S3 gallop noted.
+- Hepatomegaly: Liver palpated 5cm below the right costal margin.
+- Bilateral pedal edema.
+
+**Vital Signs and Anthropometric Measurements:**
+(Refer to Table 1 for details)
+
+**Hospital Course:**
+Upon admission, treatment for pneumonia and congestive heart failure was re-initiated with:
+- Furosemide 1mg/kg IV every 12 hours
+- Captopril 2mg orally every 12 hours
+- Digoxin 0.0625mg orally once daily
+- Ceftriaxone 260mg IV every 12 hours
+
+On the second day, the infant experienced convulsions characterized by tonic-clonic movements and upward eye movement. Differential diagnoses included symptomatic seizure secondary to meningitis or electrolyte imbalance. Blood samples were sent for analysis, and antibiotic therapy was adjusted to cover for meningitis.
+
+The infant subsequently experienced repeated cardio-respiratory arrests and was transferred to the pediatric ICU for mechanical ventilation. Imaging studies revealed:
+- Chest X-ray: Gross cardiomegaly with right upper lobe opacity and increased pulmonary vascularity.
+- Wrist X-ray: Normal.
+- Electrocardiogram: Sinus rhythm, rate of 166 bpm, PR interval of 60 ms, QTc of 465 ms, R/S progression less than 1.
+
+Maternal serum vitamin D level was found to be 10.4 ng/mL, indicating deficiency. The infant was treated for hypocalcemia and hypomagnesemia with:
+- Calcium gluconate 10% 7ml in 15ml D/W every six hours
+- Magnesium sulfate 0.7ml in 70ml N/S every eight hours
+- Vitamin D 600,000 IU IM stat
+
+After 12 days of treatment, serum electrolyte levels normalized. A follow-up echocardiogram showed significant improvement in left ventricular ejection fraction (LV EF) from 37% at admission to 56% at discharge.
+
+**Discharge Condition:**
+The patient was discharged after three weeks of hospitalization with instructions for cardiologic follow-up.
+
+**Follow-Up:**
+Subsequent echocardiographic evaluation indicated an LV ejection fraction above 60%, with resolution of mitral regurgitation. No seizures or neurological deficits were observed during the first six months of follow-up.
+
+**Consent:**
+Written informed consent was obtained from the parents for the publication of this case report. The Research and Promotion Committee (DRPC) of the Department of Pediatrics and Child Health was notified regarding the publication.
+
+**Recommendations:**
+- Continue regular cardiologic follow-up.
+- Monitor for any signs of respiratory distress or neurological changes.
+
+**Prepared by:**
+[Your Name]
+[Your Title]
+[Date]
