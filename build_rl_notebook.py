@@ -168,6 +168,9 @@ MAX_EPISODES = 20                               # project rule: 20-unit smoke be
 SAVE_EVERY_STEPS = 50                           # episodes between checkpoints ...
 SAVE_EVERY_MINUTES = 25                         # ... and the wall-clock backstop, whichever fires first
 RESUME = True                                   # continue from the newest adapter when one exists
+PREVIOUS_RUN_CHECKPOINT = ""                    # next session: the mounted previous output, e.g.
+                                                # "/kaggle/input/rl-educator-ckpt". "" = the default mount
+                                                # /kaggle/input/rl-educator-previous-checkpoint
 WANDB_PROJECT = "NoteAid-RL-Educator"           # disabled without WANDB_API_KEY, or on a mock patient
 WANDB_FORCE = False                             # True logs even a mock run; keep False so smoke runs stay local"""),
 ]

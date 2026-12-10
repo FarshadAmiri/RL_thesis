@@ -73,6 +73,10 @@ def fit(cfg, episodes, model, tok, wb=None, start_step: int = 0):
     # episode index the newest checkpoint recorded, so no second truncation happens here.
     info = train(cfg, episodes, model, tok, on_log=log, epochs=1, start_step=start_step,
                  save_every_minutes=cfg.save_every_minutes)
+    if not info:
+        print('nothing trained: every episode in this window sits below the checkpoint\'s next episode '
+              'index, so the window is already finished. Raise END_EPISODE_INDEX (or START_EPISODE_INDEX) '
+              'in cell 2 to open new documents; a resumed run still skips the trained ones.')
     moved = sum(1 for s in info if not s.get("skipped"))
     print('\nepisodes that moved weights: %d of %d | skipped = zero-variance groups or OOM recoveries'
           % (moved, len(info)))
@@ -144,9 +148,10 @@ def finish(cfg, info, episodes, model, tok):
     print('reward:', {k: sample['reward'][k] for k in ('total', 'outcome', 'readability', 'length', 'safety',
                                                        'hallucination', 'safety_unmeasured')})
     print('To resume after this session ends: output/checkpoints/checkpoint_step_<n> carries the adapter, '
-          'optimizer_state.pt and training_state.json (the next episode index). Upload it as a Kaggle '
-          'dataset, mount it at previous_run_checkpoint and rerun - get_latest_checkpoint picks the highest '
-          'step, build_policy restores the adapters, and train() restores the optimiser and starts at that '
+          'optimizer_state.pt and training_state.json (the next episode index). Save Version (or download) '
+          'the output, make it a Kaggle dataset, Add Input next session, and point PREVIOUS_RUN_CHECKPOINT '
+          '(cell 2) at the mounted folder - get_latest_checkpoint finds the newest checkpoint inside it, '
+          'build_policy restores the adapters, and train() restores the optimiser and starts at that '
           'document. output/final_adapter holds the same three files for the step the run ended on, so '
           'mounting it resumes after the last episode trained rather than repeating it; exported_adapter is '
           'weights only.')

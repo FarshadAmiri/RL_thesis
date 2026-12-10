@@ -9,13 +9,14 @@ from __future__ import annotations
 
 import json
 import random
+from pathlib import Path
 
 from .config import ALLOWED_WRITE_ROOT, Config, PKG_ROOT
 from .data import (dataset_report, gold_is_parenteral, load_episodes, load_kg_contraindications,
                    slice_episodes, write_manifest)
 from .patient import PROVIDERS, health_check, make_patient
 from .rewards import drug_lexicon, trajectory_reward
-from .train import get_latest_checkpoint, model_support
+from .train import get_latest_checkpoint, model_support, step_of_checkpoint
 
 # cell 2 constant -> Config field. Keeping the table here is what makes the cell a parameter sheet: adding a
 # knob means one line in both places, and a typo in either is a NameError at B.1 rather than a silent default.
@@ -43,6 +44,7 @@ CONFIG_KEYS = [
     ("HALLUCINATION_FLOOR", "hallucination_floor"),
     ("MAX_EPISODES", "max_episodes"), ("SAVE_EVERY_STEPS", "save_every_steps"),
     ("SAVE_EVERY_MINUTES", "save_every_minutes"), ("RESUME", "resume"),
+    ("PREVIOUS_RUN_CHECKPOINT", "previous_run_checkpoint"),
     ("WANDB_PROJECT", "wandb_project"), ("WANDB_FORCE", "wandb_force"),
 ]
 
@@ -54,6 +56,9 @@ def build(namespace) -> Config:
         raise NameError("cell 2 does not define %s - run the configuration cell before B.1"
                         % ", ".join(missing))
     kw = {field: namespace[name] for name, field in CONFIG_KEYS}
+    # An empty string means "use the default Kaggle mount"; Path("") would resolve to the cwd and win nothing.
+    if not kw.get("previous_run_checkpoint"):
+        kw.pop("previous_run_checkpoint")
     kw["lora_target_modules"] = tuple(kw["lora_target_modules"])
     return Config(**kw)
 
@@ -161,7 +166,34 @@ def report(cfg: Config) -> None:
         print('FIX: empty drug lexicon - DRUG_CLASS_INSTANCES and the KG drug labels both came up empty, so '
               'R_hallucination is pinned at 0.0. Check that KGs/ mounted with the dataset (see the kg line).')
     print('secrets       ', {n: SECRET_STATUS.get(n, "missing") for n in SECRET_NAMES})
-    print('writes allowed', str(ALLOWED_WRITE_ROOT), '| resume', cfg.resume, '->', get_latest_checkpoint(cfg))
+    found = get_latest_checkpoint(cfg)
+    print('writes allowed', str(ALLOWED_WRITE_ROOT))
+    if not cfg.resume:
+        print('resume        RESUME=False - any checkpoint is ignored; this run starts at the window start')
+    elif found is None:
+        print('resume        fresh run: no checkpoint at %s or in %s - starts at the first episode of the '
+              'window (next session: save the output as a dataset and set PREVIOUS_RUN_CHECKPOINT in cell 2)'
+              % (cfg.previous_run_checkpoint, cfg.checkpoint_dir))
+    else:
+        meta = {}
+        try:
+            state_file = Path(found) / 'training_state.json'
+            if state_file.is_file():
+                meta = json.loads(state_file.read_text(encoding='utf-8'))
+        except Exception as exc:                                  # noqa: BLE001 - a torn file is no state
+            meta = {'error': type(exc).__name__}
+        opt = (Path(found) / 'optimizer_state.pt').is_file()
+        nxt = meta.get('episode_index')
+        if nxt is None:
+            print('resume        continue from %s - adapter only (no readable training_state.json): the '
+                  'weights resume, but the episode loop restarts at the window start' % found)
+        else:
+            print('resume        continue from %s - step %s, next episode index %s, %s'
+                  % (found, meta.get('step', step_of_checkpoint(found)), nxt,
+                     'optimiser + scheduler restore' if opt else 'weights only, the optimiser restarts'))
+        if meta.get('max_turns') and meta.get('max_turns') != cfg.max_turns:
+            print('note          that checkpoint ran MAX_TURNS=%s, this run is %s - a resumed window is fine, '
+                  'but the curve now spans two settings' % (meta['max_turns'], cfg.max_turns))
     try:                                                     # needs the hub; an offline dry run loses these lines
         sup = model_support(cfg.educator_model_id)
         print('checkpoint    ', sup['model_type'], sup['architectures'], '| transformers', sup['transformers'],

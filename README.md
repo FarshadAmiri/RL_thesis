@@ -63,8 +63,11 @@ Logging is append-only and survives a killed session: `output/logs/rl_metrics_lo
 `output/logs/episodes_history.jsonl` (one record per trajectory: the dialogue, the MCQ items with the patient's
 answer beside the gold, and every reward term itemised). Checkpoints fire on **both** cadences — every
 `save_every_steps` episodes and every `save_every_minutes` minutes — and each one carries the LoRA adapter plus
-`optimizer_state.pt` and `training_state.json` (the next `sequential_id`), so mounting it at
-`previous_run_checkpoint` resumes mid-epoch instead of restarting.
+`optimizer_state.pt` and `training_state.json` (the next `sequential_id`), so mounting it and pointing cell 2's
+`PREVIOUS_RUN_CHECKPOINT` at the mount resumes mid-window instead of restarting — the mounted adapter outranks
+any checkpoint in this session's `output/`, and an empty value means the default mount
+`/kaggle/input/rl-educator-previous-checkpoint`. B.1 prints the resume point it found (or says it starts fresh),
+and B.7 prints `resumed_from`, `start_step` and whether the optimiser state came back.
 
 ---
 

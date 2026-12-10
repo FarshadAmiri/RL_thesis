@@ -741,6 +741,13 @@ def main():
     touch(rc.previous_run_checkpoint / "adapter_model.safetensors")
     check("a mounted previous adapter outranks this session's checkpoints",
           get_latest_checkpoint(rc) == rc.previous_run_checkpoint, str(rc.previous_run_checkpoint))
+    rc.previous_run_checkpoint = cfg.out_dir / "ck_mount2"
+    nested9 = rc.previous_run_checkpoint / "RL_thesis" / "output" / "checkpoints" / "checkpoint_step_9"
+    touch(nested9 / "adapter_model.safetensors")
+    touch(rc.previous_run_checkpoint / "RL_thesis" / "output" / "checkpoints" / "checkpoint_step_4"
+          / "adapter_model.safetensors")
+    check("a dataset that keeps output/'s folder tree resumes from its highest step",
+          get_latest_checkpoint(rc) == nested9, str(nested9))
     from educator_rl.train import build_policy
     src_bp = inspect.getsource(build_policy)
     check("resume path loads the adapter with is_trainable=True (continues, does not freeze)",
@@ -1024,6 +1031,28 @@ def main():
     check("gated educator without HF_TOKEN says secret plus licence, not a bare 401",
           "FIX:" in out_gated and "HF_TOKEN" in out_gated and "licence" in out_gated,
           [l for l in out_gated.splitlines() if l.startswith("FIX")][:1])
+    # B.1 is the cell that answers "does this run continue or start over?", so each of the three states
+    # gets its own sentence rather than only a path after "->".
+    out_off = report_out({"resume": False})
+    check("B.1 states that RESUME=False starts over even when a checkpoint exists",
+          "RESUME=False" in out_off and "ignored" in out_off,
+          [l for l in out_off.splitlines() if l.startswith("resume")][:1])
+    empty_dir = cfg.out_dir / "ck_empty"
+    touch(empty_dir / "placeholder.txt")
+    out_fresh = report_out({"resume": True, "previous_run_checkpoint": empty_dir, "checkpoint_dir": empty_dir})
+    check("B.1 says a run with nothing mounted starts fresh and names the next-session step",
+          "fresh run" in out_fresh and "PREVIOUS_RUN_CHECKPOINT" in out_fresh,
+          [l for l in out_fresh.splitlines() if l.startswith("resume")][:1])
+    mount_dir = cfg.out_dir / "ck_b1"
+    touch(mount_dir / "adapter_model.safetensors")
+    touch(mount_dir / "optimizer_state.pt")
+    touch(mount_dir / "training_state.json", json.dumps({"step": 7, "episode_index": 3}))
+    out_resumed = report_out({"resume": True, "previous_run_checkpoint": mount_dir,
+                             "checkpoint_dir": empty_dir})
+    check("B.1 states the resume it will perform: step, next episode index, optimiser state",
+          "continue from" in out_resumed and "step 7" in out_resumed
+          and "next episode index 3" in out_resumed and "optimiser + scheduler restore" in out_resumed,
+          [l for l in out_resumed.splitlines() if l.startswith("resume")][:1])
     try:
         preflight.build({"EDUCATOR_MODEL_ID": "google/medgemma-2-E4B-it"})
         _missing = ""
@@ -1185,6 +1214,14 @@ def main():
           and any("preflight.build(globals())" in cells[i] for i in code_idx),
           "table %d entries" % len(preflight.CONFIG_KEYS))
     d = Config()
+    _pf_ns = {n: getattr(d, f) for n, f in pairs.items()}
+    _pf_ns["PREVIOUS_RUN_CHECKPOINT"] = ""
+    check("cell 2 can point resume at the mounted dataset, and '' keeps the default mount",
+          "PREVIOUS_RUN_CHECKPOINT = " in cell2
+          and pairs.get("PREVIOUS_RUN_CHECKPOINT") == "previous_run_checkpoint"
+          and preflight.build(_pf_ns).previous_run_checkpoint
+          == Path("/kaggle/input/rl-educator-previous-checkpoint"),
+          "empty -> default mount")
     check("Config defaults are the V2 spec values",
           (d.num_generations, d.max_turns, d.learning_rate, d.beta_kl, d.clip_epsilon, d.lora_r, d.lora_alpha,
            d.gradient_accumulation_steps, d.max_prompt_len, d.max_completion_len, d.save_every_steps,

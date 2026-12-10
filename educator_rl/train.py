@@ -23,8 +23,14 @@ from .rollout import run_group
 def get_latest_checkpoint(cfg):
     """Where to resume from, or None for a fresh run. Mounted input wins over this session's checkpoints."""
     mounted = Path(cfg.previous_run_checkpoint) if cfg.previous_run_checkpoint else None
-    if mounted and mounted.is_dir() and any(mounted.glob("adapter_model*")):
-        return mounted
+    if mounted and mounted.is_dir():
+        if any(mounted.glob("adapter_model*")):
+            return mounted
+        # A dataset built from output/ keeps its folder tree, so the checkpoint sits below the mount root.
+        # Highest step first, same rule as the working-dir scan below.
+        nested = [p.parent for p in mounted.rglob("adapter_model*")]
+        if nested:
+            return max(nested, key=lambda p: (step_of_checkpoint(p), p.stat().st_mtime))
     cdir = Path(cfg.checkpoint_dir)
     if not cdir.is_dir():
         return None
