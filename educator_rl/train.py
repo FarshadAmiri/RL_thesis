@@ -46,7 +46,9 @@ def step_of_checkpoint(path) -> int:
 
 
 # Checkpoints whose architecture this runtime cannot build yet, and the first transformers release that can.
-MIN_TRANSFORMERS = {"gemma4": "5.5"}
+# The table lives in config.py because the local patient loader needs it too; re-exported here so the existing
+# `train.MIN_TRANSFORMERS` references keep working.
+from .config import MIN_TRANSFORMERS        # noqa: E402  (kept adjacent to its use in _load_hint)
 
 
 def model_support(model_id: str, token: str = None) -> dict:
@@ -119,8 +121,10 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
     mid = model_id or cfg.educator_model_id
-    device = "cuda" if (cfg.device == "auto" and torch.cuda.is_available()) else cfg.device or "cpu"
-    dtype = torch.bfloat16 if (cfg.bf16 and device == "cuda") else torch.float32
+    # Resolved to one explicit card: "cuda" plus device_map="auto" is how a quantised educator spreads across
+    # both T4s and displaces the patient, which is the failure this whole layout exists to avoid.
+    device = cfg.educator_device
+    dtype = torch.bfloat16 if (cfg.bf16 and device.startswith("cuda")) else torch.float32
     kw = {"token": os.environ["HF_TOKEN"]} if os.environ.get("HF_TOKEN") else {}  # gated: gemma, medgemma, llama
     try:
         tok = AutoTokenizer.from_pretrained(mid, **kw)
@@ -129,13 +133,13 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     try:
-        if getattr(cfg, "load_4bit", False) and device == "cuda":
+        if getattr(cfg, "load_4bit", False) and device.startswith("cuda"):
             from transformers import BitsAndBytesConfig
             base = AutoModelForCausalLM.from_pretrained(
                 mid, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype,
                                                             bnb_4bit_use_double_quant=True,
                                                             bnb_4bit_quant_type="nf4"),
-                device_map="auto", **kw)
+                device_map={"": device}, **kw)
         else:
             base = AutoModelForCausalLM.from_pretrained(mid, torch_dtype=dtype, **kw).to(device)
     except Exception as exc:                                       # noqa: BLE001 - HF raises many types
@@ -169,9 +173,11 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     info = {"device": device, "dtype": str(dtype), "lora": wrapped, "resumed_from": resumed,
             "start_step": step_of_checkpoint(ckpt),
             "quantized": getattr(base, "quantization_method", None)}
-    if device == "cuda":
-        free, total = torch.cuda.mem_get_info()
+    if device.startswith("cuda"):
+        idx = int(device.split(":")[1]) if ":" in device else torch.cuda.current_device()
+        free, total = torch.cuda.mem_get_info(idx)
         info["vram_gb"], info["vram_free_gb"] = round(total / 1e9, 1), round(free / 1e9, 1)
+        info["device_index"] = idx
     return base, tok, info
 
 
@@ -264,46 +270,201 @@ def _mean_component(members, key):
     return round(sum(vals) / max(1, len(vals)), 4)
 
 
-def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: int = 0,
-          log_dialogues: bool = True):
-    """Episode loop with memory hygiene, periodic checkpoints and CSV/JSONL logging.
+def build_scheduler(cfg, optimizer, total_steps: int = 0):
+    """constant | linear | cosine over the run's optimiser steps, with optional warmup.
 
-    `on_log(step_dict)` receives one dict per episode. Steps are numbered continuously through the epochs, and
+    A LambdaLR is returned even for "constant" so the checkpoint always contains a scheduler state dict: a
+    resumed run then continues the decay curve it was on instead of silently restarting it at full lr.
+    """
+    import math
+    import torch
+    warm = max(0, int(cfg.warmup_steps or 0))
+    horizon = max(1, int(total_steps or 1))
+
+    def factor(step: int) -> float:
+        if warm and step < warm:
+            return (step + 1) / float(warm)
+        done = (step - warm) / float(horizon) if cfg.lr_scheduler != "constant" else 0.0
+        p = min(1.0, max(0.0, done))
+        if cfg.lr_scheduler == "linear":
+            return 1.0 - p
+        if cfg.lr_scheduler == "cosine":
+            return 0.5 * (1.0 + math.cos(math.pi * p))
+        return 1.0
+
+    return torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda=factor)
+
+
+def state_path(ckpt) -> Path:
+    return Path(ckpt) / "optimizer_state.pt"
+
+
+def meta_path(ckpt) -> Path:
+    return Path(ckpt) / "training_state.json"
+
+
+def save_run(cfg, model, tok, step: int, optimizer=None, scheduler=None, extra: dict = None,
+             name: str = None) -> str:
+    """Adapter + optimizer + scheduler + position, written to one directory `get_latest_checkpoint` finds.
+
+    An adapter alone resumes the weights and nothing else: the run restarts Adam's moments, the schedule jumps
+    back to full learning rate, and the episode loop starts again from document 0. The position is stored as the
+    `sequential_id` of the next episode to train, which is stable across runs because the corpus order is.
+    """
+    import torch
+    out = save_adapter(cfg, model, tok, name=name or ("checkpoints/checkpoint_step_%d" % step))
+    meta = {"step": int(step), "saved_at": round(time.time(), 3),
+            "timestamp": time.strftime("%Y-%m-%d %H:%M:%S")}
+    meta.update(extra or {})
+    try:
+        if optimizer is not None:
+            torch.save({"optimizer": optimizer.state_dict(),
+                        "scheduler": scheduler.state_dict() if scheduler is not None else None,
+                        "meta": meta}, state_path(out))
+        meta_path(out).write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    except Exception as exc:                                       # noqa: BLE001 - the adapter is still usable
+        print("[ckpt] adapter written at %s but the optimiser state failed: %s" % (out, exc))
+    return out
+
+
+def load_run_state(cfg, ckpt, optimizer=None, scheduler=None) -> dict:
+    """Restore optimiser and scheduler into the given objects; returns the recorded position.
+
+    {} when the checkpoint predates this function (adapter-only), which is a weights resume, not a run resume -
+    the caller says so out loud rather than pretending the episode index came back.
+    """
+    import torch
+    p = state_path(ckpt)
+    if ckpt is None or not Path(p).is_file():
+        return {}
+    try:
+        blob = torch.load(p, map_location="cpu", weights_only=False)
+    except Exception as exc:                                       # noqa: BLE001 - a torn file is no file
+        print("[resume] optimizer_state.pt unreadable (%s): resuming weights only" % type(exc).__name__)
+        return {}
+    meta = dict(blob.get("meta") or {})
+    if optimizer is not None and blob.get("optimizer"):
+        try:
+            optimizer.load_state_dict(blob["optimizer"])
+            meta["optimizer_restored"] = True
+        except Exception as exc:                                   # noqa: BLE001 - shape mismatch is worth naming
+            meta["optimizer_restored"] = False
+            meta["optimizer_error"] = "%s: %s" % (type(exc).__name__, str(exc)[:160])
+    if scheduler is not None and blob.get("scheduler"):
+        try:
+            scheduler.load_state_dict(blob["scheduler"])
+            meta["scheduler_restored"] = True
+        except Exception:                                          # noqa: BLE001 - a changed schedule restarts
+            meta["scheduler_restored"] = False
+    return meta
+
+
+def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: int = 0,
+          log_dialogues: bool = True, resume_state: dict = None, save_every_minutes: float = None):
+    """Episode loop with memory hygiene, two save triggers, and CSV + JSONL logging.
+
+    `on_log(step_dict)` receives one dict per episode. Steps are numbered continuously through the epochs and
     `start_step` continues a resumed run's numbering so the CSV joins cleanly to the previous session's rows.
+
+    `resume_state` is what `load_run_state` returned: it carries `episode_index` and `epoch`, so a run that died
+    at document 412 starts at document 412 rather than at document 0 with a warm optimiser.
     """
     import torch
     from .monitor import log_step
     optimizer = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad],
                                   lr=cfg.learning_rate)
-    info = []
+    horizon = max(1, len(episodes) * max(1, epochs) // max(1, cfg.gradient_accumulation_steps))
+    scheduler = build_scheduler(cfg, optimizer, total_steps=horizon)
+    if resume_state is None:
+        # `resume_state=None` means "work it out from cfg.resume"; an explicit {} is a fresh optimiser on purpose.
+        # The adapter itself was already restored inside build_policy - this is the other half of the resume.
+        ck = get_latest_checkpoint(cfg) if cfg.resume else None
+        resume_state = load_run_state(cfg, ck, optimizer, scheduler) if ck else {}
+    resume_state = dict(resume_state or {})
+    start_epoch = int(resume_state.get("epoch") or 0)
+    want = resume_state.get("episode_index")
+    skip_below = int(want) if want is not None else None
+    cadence = float(cfg.save_every_minutes if save_every_minutes is None else save_every_minutes) * 60.0
+    info, last_save, saved_at = [], time.time(), None
     step = start_step
-    for epoch in range(epochs):
+    for epoch in range(start_epoch, max(1, epochs)):
         for ep in episodes:
+            if skip_below is not None and epoch == start_epoch and ep.sequential_id < skip_below:
+                continue
             t0 = time.time()
             members = run_group(model, tok, ep, cfg)
             compute_old_logps(model, tok, members, cfg)
-            stats = {"epoch": epoch, "step": step, "summary_id": ep.summary_id, "started": t0}
-            stats.update(update_from_group(model, tok, members, cfg, optimizer, stats))
+            stats = {"epoch": epoch, "step": step, "summary_id": ep.summary_id,
+                     "sequential_id": ep.sequential_id, "started": t0}
+            try:
+                stats.update(update_from_group(model, tok, members, cfg, optimizer, stats))
+            except torch.cuda.OutOfMemoryError as exc:
+                # The update is the peak of the step: dropping the accumulated gradients costs one episode of
+                # signal, which is cheaper than losing the session and its checkpoint to an unretried crash.
+                optimizer.zero_grad(set_to_none=True)
+                if torch.cuda.is_available():
+                    torch.cuda.empty_cache()
+                stats.update({"skipped": True, "oom": "%s" % str(exc)[:200]})
+            # The schedule advances with the optimiser, not with the calendar: a skipped group moved no weights,
+            # and stepping the scheduler there both warns (torch wants a step first) and burns decay budget.
+            if not stats.get("skipped"):
+                scheduler.step()
+            stats["lr"] = optimizer.param_groups[0]["lr"]
             stats["rewards"] = [m["reward"]["total"] for m in members]
             stats["mean_reward"] = sum(stats["rewards"]) / max(1, len(stats["rewards"]))
-            for key in ("outcome", "readability", "length", "safety", "coverage", "fkgl", "words_per_turn"):
+            for key in ("outcome", "readability", "read_band", "length", "safety", "hallucination", "process",
+                        "coverage", "jargon", "fkgl", "words_per_turn"):
                 stats[key] = _mean_component(members, key)
+            stats["weights"] = cfg.reward_weights()
+            # Averaging is linear, so weighting the group means gives the same contributions as averaging the
+            # per-member contributions - and keeps R_total == sum(R_*) true in an ablation run, where the raw
+            # columns still show what a switched-off term would have charged.
+            stats["contributions"] = {"outcome": stats["weights"]["outcome"] * stats["outcome"],
+                                      "readability": stats["readability"],
+                                      "length": stats["weights"]["length"] * stats["length"],
+                                      "safety": stats["weights"]["safety"] * stats["safety"],
+                                      "hallucination": stats["weights"]["hallucination"] * stats["hallucination"],
+                                      "process": stats["weights"]["process"] * stats["process"]}
             # Which FKGL implementation produced the grade is a label, not a number - report the one used.
             stats["fkgl_engine"] = members[0]["reward"].get("fkgl_engine", "")
             stats["turns"] = sum(m["turns_taken"] for m in members) / max(1, len(members))
+            stats["trajectory_ids"] = [m["trajectory_id"] for m in members]
             stats["breaches"] = sum(len(m["reward"]["breaches"]) for m in members)
+            stats["hallu_concepts"] = sum(len(m["reward"].get("hallu_concepts") or []) for m in members)
+            # A zero on an unmeasurable term is not a pass, so the group says which of its two guards were live.
+            stats["safety_unmeasured"] = int(bool(members) and all(
+                m["reward"].get("safety_unmeasured") for m in members))
+            stats["hallucination_unmeasured"] = int(bool(members) and all(
+                m["reward"].get("hallucination_unmeasured") for m in members))
             stats["proxy"] = bool(members[0]["reward"].get("proxy_outcome"))
             stats["seconds"] = round(time.time() - t0, 2)
-            log_step(cfg, stats, [m for m in members] if log_dialogues else None)
+            log_step(cfg, stats, [m for m in members] if log_dialogues else None, episode=ep)
             info.append(stats)
             if on_log:
                 on_log(stats)
-            if cfg.save_every_steps and (step + 1) % cfg.save_every_steps == 0:
-                stats["checkpoint"] = save_checkpoint(cfg, model, tok, step=step + 1)
             step += 1
+            due_count = bool(cfg.save_every_steps) and step % cfg.save_every_steps == 0
+            due_clock = cadence > 0 and (time.time() - last_save) >= cadence
+            if due_count or due_clock:
+                saved_at = save_run(cfg, model, tok, step=step, optimizer=optimizer, scheduler=scheduler,
+                                    extra={"episode_index": ep.sequential_id + 1, "epoch": epoch,
+                                           "trigger": "episodes" if due_count else "minutes",
+                                           "max_turns": cfg.max_turns, "num_generations": cfg.num_generations})
+                stats["checkpoint"] = saved_at
+                last_save = time.time()
             del members
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
+    if info:
+        # `final_adapter` is a resume point like any other: the index is the episode after the last one that
+        # trained, so mounting it and reruning finishes the window instead of repeating it.
+        last_seq = info[-1].get("sequential_id")
+        saved_at = save_run(cfg, model, tok, step=step, optimizer=optimizer, scheduler=scheduler,
+                            extra={"episode_index": (int(last_seq) + 1) if last_seq is not None else None,
+                                   "epoch": max(0, epochs - 1), "trigger": "end of run",
+                                   "max_turns": cfg.max_turns, "num_generations": cfg.num_generations},
+                            name="final_adapter")
+        info[-1]["checkpoint"] = saved_at
     return info
 
 
@@ -323,9 +484,9 @@ def save_adapter(cfg, model, tok, name: str = "final_adapter") -> str:
     return str(out)
 
 
-def save_checkpoint(cfg, model, tok, step: int) -> str:
-    """`<out_dir>/checkpoints/checkpoint_step_<n>`, which is where get_latest_checkpoint looks."""
-    return save_adapter(cfg, model, tok, name="checkpoints/checkpoint_step_%d" % step)
+def save_checkpoint(cfg, model, tok, step: int, optimizer=None, scheduler=None, extra: dict = None) -> str:
+    """`<out_dir>/checkpoints/checkpoint_step_<n>` - the same directory `save_run` writes during the loop."""
+    return save_run(cfg, model, tok, step=step, optimizer=optimizer, scheduler=scheduler, extra=extra)
 
 
 def write_metrics(cfg, info, path: str = "grpo_metrics.json") -> str:
@@ -341,12 +502,26 @@ def summarise(info) -> dict:
         return {}
     run = [s for s in info if not s.get("skipped")]
     n_all = max(1, len(info))
-    return {"episodes": len(info), "steps": len(run),
-            "skipped_zero_variance": len(info) - len(run),
-            "mean_reward": sum(s.get("mean_reward", 0) for s in run) / max(1, len(run)),
-            "mean_outcome": sum(s.get("outcome", 0) for s in run) / max(1, len(run)),
-            "mean_fkgl": sum(s.get("fkgl", 0) for s in run) / max(1, len(run)),
-            "total_breaches": sum(s.get("breaches", 0) for s in info),
-            "mean_kl": sum(s.get("kl", 0) for s in run) / max(1, len(run)),
-            "proxy_rows": sum(1 for s in info if s.get("proxy")),
-            "skip_rate": round(1 - len(run) / n_all, 3)}
+    n = max(1, len(run))
+
+    def avg(key):
+        return sum(s.get(key, 0) or 0 for s in run) / n
+
+    weights = next((s.get("weights") for s in info if s.get("weights")), {})
+    terms = ("outcome", "readability", "length", "safety", "hallucination", "process")
+    out = {"episodes": len(info), "steps": len(run),
+           "skipped_zero_variance": len(info) - len(run),
+           "mean_reward": avg("mean_reward"), "mean_outcome": avg("outcome"),
+           "mean_fkgl": avg("fkgl"), "mean_hallucination": avg("hallucination"),
+           "total_hallu_concepts": sum(s.get("hallu_concepts", 0) for s in info),
+           "total_breaches": sum(s.get("breaches", 0) for s in info),
+           "rows_safety_unmeasured": sum(1 for s in info if s.get("safety_unmeasured")),
+           "mean_kl": avg("kl"),
+           "proxy_rows": sum(1 for s in info if s.get("proxy")),
+           "skip_rate": round(1 - len(run) / n_all, 3)}
+    # An ablation run has to report what the switched-off terms would have cost, or the comparison between two
+    # runs is unfalsifiable: `reward_terms` are the unweighted per-term means, `ablated_terms` names the zeros.
+    out["reward_weights"] = weights
+    out["reward_terms"] = {k: round(avg(k), 4) for k in terms}
+    out["ablated_terms"] = sorted(k for k, w in weights.items() if w == 0)
+    return out

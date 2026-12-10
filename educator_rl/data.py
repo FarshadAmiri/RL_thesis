@@ -28,7 +28,7 @@ import json
 import re
 from pathlib import Path
 
-from .config import Episode
+from .config import Episode, assert_writable
 
 SECTION_RE = re.compile(r"^\*\*\s*([A-Za-z][A-Za-z /&'-]{2,48}?)\s*:?\s*\*\*\s*$", re.M)
 TTL_EDGE_RE = re.compile(r"^ns2:(C\d{7})\s+ns1:(\w+)\s+ns2:(C\d{7})\s*\.", re.M)
@@ -137,6 +137,27 @@ def _read_local_json(cfg, name):
     return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else None
 
 
+def _excluded_edges(kg_dir: Path) -> set:
+    """The contraindication edges the p3 precision guards removed, from whichever copy is present.
+
+    Two shapes, in this order: `KGs/contraindication_exclusions.json` (the {edge: reason} map, shipped beside the
+    graphs so a Kaggle session that mounts only rl-data still drops them), then the full
+    `pruning_results/pruning_audit_details.json` in the p3 tree. Losing this list is not cosmetic: it re-admits
+    C4284232 "Medications" -> C0018801 "Heart failure", and that edge matches the sentence "continue to take your
+    medications" as a drug recommendation, so every clean HF note would pay the safety penalty for good advice.
+    """
+    side = kg_dir / "contraindication_exclusions.json"
+    if side.is_file():
+        raw = json.loads(side.read_text(encoding="utf-8"))
+        return set(raw) if isinstance(raw, list) else set(raw or {})
+    audit = kg_dir.parent / "pruning_results" / "pruning_audit_details.json"
+    if not audit.is_file():
+        return set()
+    guards = (json.loads(audit.read_text(encoding="utf-8")).get("settings") or {}) \
+        .get("precision_guards") or {}
+    return set(guards.get("excluded_contraindication_edges") or {})
+
+
 def load_kg_contraindications(cfg) -> tuple:
     """(edges, labels, exclusions). edges = [(drug_cui, cond_cui)] restricted to contraindicatedIn.
 
@@ -144,14 +165,9 @@ def load_kg_contraindications(cfg) -> tuple:
     KG audit disagree with each other on nothing: those five edges were dropped because their source wording
     is not a prohibition (or is a generic drug bucket).
     """
-    excluded = set()
-    audit = Path(cfg.kg_dir).parent / "pruning_results" / "pruning_audit_details.json"
-    if audit.is_file():
-        guards = (json.loads(audit.read_text(encoding="utf-8")).get("settings") or {}) \
-            .get("precision_guards") or {}
-        excluded = set(guards.get("excluded_contraindication_edges") or {})
-    edges, labels = set(), {}
     kg_dir = Path(cfg.kg_dir)
+    excluded = _excluded_edges(kg_dir)
+    edges, labels = set(), {}
     if not kg_dir.is_dir():
         return [], labels, excluded
     for ttl in sorted(kg_dir.glob("*.ttl")):
@@ -217,7 +233,9 @@ def read_mcq_file(path: Path) -> dict:
     sp = doc.get("safety_profile") or {}
     return {"questions": questions, "options": options, "gold": gold, "categories": cats,
             "prescribed": [str(x) for x in (sp.get("prescribed_medications") or [])],
+            "prescribed_cuis": [str(x) for x in (sp.get("prescribed_cuis") or [])],
             "contraindicated_cuis": [str(x) for x in (sp.get("contraindicated_cuis") or [])],
+            "diagnoses_cuis": [str(x) for x in (sp.get("diagnoses_cuis") or [])],
             "checkpoints": [str(x) for x in (doc.get("educational_checkpoints") or [])],
             "jargon_map": {str(k): str(v) for k, v in (doc.get("jargon_map") or {}).items()},
             "is_clean": bool(doc.get("is_clean_subset", True))}
@@ -250,17 +268,23 @@ def coverage_topics(text: str) -> list:
     return out
 
 
-def _episode_from_doc(cfg, did, text, mcq, edges, labels, index):
+def _episode_from_doc(cfg, did, text, mcq, edges, labels):
     """One Episode from summary text + (optional) MCQ document."""
     age, gender = parse_demographics(text)
-    literacy = ("Low", "Medium", "High")[index % 3]
     blocked = blocked_drugs(text, edges, labels)
     if mcq:
         questions, options, gold = mcq["questions"], mcq["options"], list(mcq["gold"])
         contra = mcq["contraindicated_cuis"]
+        record = sorted(set(mcq["prescribed_cuis"]) | set(contra) | set(mcq["diagnoses_cuis"]))
     else:
         questions, options, gold = proxy_questions(text), [], []
-        contra = []
+        contra, record = [], []
+    # A drug the KG joins as blocked for this note is safety's jurisdiction, not the hallucination term's: the
+    # educator naming it has already cost -1.0, and charging twice would hide which rule actually fired.
+    record = sorted(set(record) | {str(b.get("drug_cui")) for b in (blocked or []) if b.get("drug_cui")})
+    # Health literacy is deliberately NOT a variable here: every patient is played at a fixed 6th-8th-grade
+    # reading level, so the FKGL band and the comprehension score measure the educator rather than a random
+    # draw from three persona buckets. (The old `index % 3` assignment also made the persona depend on load order.)
     return Episode(
         summary_id=did, raw_text=text,
         mcq_questions=questions,
@@ -269,10 +293,11 @@ def _episode_from_doc(cfg, did, text, mcq, edges, labels, index):
         mcq_categories=(mcq or {}).get("categories", []),
         checkpoints=(mcq or {}).get("checkpoints", []),
         jargon_map=(mcq or {}).get("jargon_map", {}),
-        patient_profile={"health_literacy": literacy, "emotional_state": "anxious",
-                         "age": age, "gender": gender, "document_id": did},
+        patient_profile={"age": age, "gender": gender, "document_id": did},
         kg_contraindications=list(blocked or []),
         prescribed_drugs=list((mcq or {}).get("prescribed", [])),
+        record_cuis=list(record),
+        contraindicated_cuis=list(contra),
         key_topics=coverage_topics(text),
         mcq_is_proxy=not bool(mcq),
         has_safety_profile=bool(contra) or bool(blocked),
@@ -284,6 +309,10 @@ def load_episodes(cfg, limit: int = None, use_clean_filter: bool = None) -> list
 
     Order of precedence: hand-written `data/clean_summaries.json` (full control), then the rl-data dataset
     folder, then the raw MultiSynDS tree. The first two give real MCQs; the last is flagged `mcq_is_proxy`.
+
+    `sequential_id` is the position in the FULL eligible corpus and is assigned before `limit` is applied, so
+    id 412 names the same document in a 20-episode smoke run and a 975-episode scale run alike - which is what
+    makes a resume by episode index and a START/END window refer to the same thing twice.
     """
     if use_clean_filter is not None:
         cfg.use_clean_filter = bool(use_clean_filter)
@@ -295,26 +324,67 @@ def load_episodes(cfg, limit: int = None, use_clean_filter: bool = None) -> list
     if custom:
         items = custom.items() if isinstance(custom, dict) else \
             [(d.get("summary_id") or d.get("document_id"), d) for d in custom]
-        for i, (did, val) in enumerate(items):
+        for idx, (did, val) in enumerate(items):
             text = val.get("raw_text") if isinstance(val, dict) else val
             if not str(text).strip():
                 continue
-            eps.append(_episode_from_doc(cfg, str(did), str(text), None, edges, labels, i))
+            ep = _episode_from_doc(cfg, str(did), str(text), None, edges, labels)
+            ep.sequential_id, ep.source_file = idx, "clean_summaries.json#%d" % idx
+            eps.append(ep)
             if limit and len(eps) >= limit:
                 return eps
         return eps
 
-    for i, (did, path) in enumerate(list_summaries(cfg)):
+    for idx, (did, path) in enumerate(list_summaries(cfg)):
+        if limit and idx >= limit:
+            break
         text = read_summary(path)
         if not text:
             continue
         mcq = read_mcq_file(mcq_dir / ("%s.json" % did)) if mcq_dir.is_dir() else None
         if mcq and not mcq["questions"]:
             mcq = None
-        eps.append(_episode_from_doc(cfg, did, text, mcq, edges, labels, i))
-        if limit and len(eps) >= limit:
-            break
+        ep = _episode_from_doc(cfg, did, text, mcq, edges, labels)
+        ep.sequential_id, ep.source_file = idx, path.name
+        eps.append(ep)
     return eps
+
+
+def slice_episodes(cfg, episodes: list) -> list:
+    """The run's window over the corpus: [START_EPISODE_INDEX, END_EPISODE_INDEX), else capped by MAX_EPISODES.
+
+    An explicit END wins over MAX_EPISODES: naming a range is the intent, and silently training the first 20 of
+    a requested 0-975 window is the kind of substitution this project keeps a log of rather than performs.
+    """
+    lo, hi = cfg.episode_window
+    out = [e for e in episodes if e.sequential_id >= (lo or 0) and (hi is None or e.sequential_id < hi)]
+    if cfg.max_episodes and hi is None:
+        out = out[:cfg.max_episodes]
+    return out
+
+
+def build_manifest(episodes: list) -> list:
+    """One row per corpus episode: the id, the document it came from, and how much signal it can carry.
+
+    `safety_unmeasured` and `record_cuis` are here because both bound what a reward of 0 means: an episode with no
+    blocked drug and no CUI list produced a zero the policy did not earn, and a checkpoint that cannot say which
+    documents its ids referred to is not resumable in the sense that matters.
+    """
+    return [{"sequential_id": e.sequential_id, "doc_id": e.summary_id, "source_file": e.source_file,
+             "questions": len(e.mcq_questions or []), "proxy_mcq": bool(e.mcq_is_proxy),
+             "safety_profile": bool(e.has_safety_profile), "blocked_drugs": len(e.kg_contraindications or []),
+             "safety_unmeasured": not bool(e.kg_contraindications or e.contraindicated_cuis),
+             "record_cuis": len(e.record_cuis or []),
+             "age": (e.patient_profile or {}).get("age"), "gender": (e.patient_profile or {}).get("gender")}
+            for e in episodes]
+
+
+def write_manifest(cfg, episodes: list, name: str = "corpus_manifest.json") -> Path:
+    """Persist the index map beside the logs, so a checkpoint says which documents those ids were."""
+    rows = build_manifest(episodes)
+    out = assert_writable(Path(cfg.log_dir) / name)
+    out.write_text(json.dumps(rows, indent=1), encoding="utf-8")
+    return out
 
 
 def dataset_report(cfg) -> dict:
@@ -324,14 +394,21 @@ def dataset_report(cfg) -> dict:
     ids_s = {p.name.replace("_transformed_step1.txt", "")
              for p in sum_dir.glob("*_transformed_step1.txt")} if sum_dir.is_dir() else set()
     clean, dirty, with_contra, sus = clean_ids(cfg), 0, 0, 0
+    with_record, name_cui_skew = 0, 0
     if ids_m:
         for did in ids_m:
             doc = read_mcq_file(mcq_dir / ("%s.json" % did))
             dirty += not doc["is_clean"]
             with_contra += bool(doc["contraindicated_cuis"])
             sus += suspicious_gold(doc)
+            # The two prescribed lists are parallel in the schema but not in the data: measured over the shipped
+            # corpus, 320 of 1000 files have different lengths and 132 names map to more than one CUI. Nothing may
+            # zip them, so the report says so every run instead of leaving it to the next reader to discover.
+            with_record += bool(doc["prescribed_cuis"] or doc["diagnoses_cuis"])
+            name_cui_skew += len(doc["prescribed"]) != len(doc["prescribed_cuis"])
     return {"summaries": len(ids_s), "mcq_files": len(ids_m), "joined": len(ids_s & ids_m),
             "mcq_without_summary": sorted(ids_m - ids_s)[:5], "summary_without_mcq": sorted(ids_s - ids_m)[:5],
             "p3_clean_ids": len(clean), "joined_and_p3_clean": (len(ids_s & ids_m & clean) or None) if clean else None,
             "dataset_flagged_dirty": dirty, "files_with_contraindicated_cuis": with_contra,
+            "files_with_record_cuis": with_record, "prescribed_name_cui_length_mismatch": name_cui_skew,
             "suspicious_gold_questions": sus}

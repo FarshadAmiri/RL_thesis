@@ -41,9 +41,14 @@ def main():
                              chat_text, flesch_kincaid_grade, group_advantages, grpo_loss,
                              load_episodes, load_kg_contraindications, list_summaries, make_patient,
                              readability_band, safety_breaches, trajectory_reward, word_count)
-    from educator_rl import (dataset_report, gold_is_parenteral, letter_to_index, log_step, mcq_accuracy,
-                            parse_answers, parse_demographics, read_mcq_file, read_rows)
-    from educator_rl.data import Episode
+    from educator_rl import (PROVIDERS, APIPatient, dataset_report, gold_is_parenteral, health_check,
+                            letter_to_index, log_step, mcq_accuracy, parse_answers, parse_demographics,
+                            read_mcq_file, read_rows)
+    from educator_rl.patient import CLINICAL_JARGON, LOCAL_STOPS, STOP_WORDS, SUPPORT_NEEDED, SYSTEM_PROMPT
+    from educator_rl.patient import LocalPatient, _local_health, _local_support, _stop_ids
+    from educator_rl.rewards import DIRECTIVE, DRUG_CLASS_INSTANCES, WITHDRAWN, drug_names, process_term
+    from educator_rl.data import Episode, build_manifest, slice_episodes, write_manifest
+    from educator_rl.monitor import format_step_block, read_history
     check("package imports without trl/peft/textstat", True)
     try:
         assert_writable("D:/Windows/temp_x")
@@ -106,6 +111,100 @@ def main():
           "%d/%d episodes with KG-derived contraindications"
           % (sum(1 for e in corpus if e.kg_contraindications), len(corpus)))
 
+    # ------------------------------------------- 1b. vocabulary coverage, measured not assumed
+    from collections import Counter
+    from educator_rl.rewards import GENERIC_DRUG_LABELS, sentences as _sents
+    rows = {r["drug_cui"]: r for e in corpus for r in e.kg_contraindications}.values()
+    unreachable = [r for r in rows if not drug_names(r)]
+    check("each blocked drug class in the corpus resolves to a name a lay educator writes",
+          all(str(r.get("drug", "")).strip().lower() in GENERIC_DRUG_LABELS for r in unreachable),
+          "%d of %d drug classes reachable, %d generic buckets excluded"
+          % (len(rows) - len(unreachable), len(rows), len(unreachable)))
+    named_rows = [r for r in rows if drug_names(r)]
+    inst_cuis = {str(r["drug_cui"]) for r in named_rows if str(r["drug_cui"]) in DRUG_CLASS_INSTANCES}
+    fired = [r for r in named_rows
+             if safety_breaches("You should start taking %s every morning." % drug_names(r)[-1], [r])]
+    check("a plain recommendation naming a class instance fires the safety penalty",
+          len(fired) == len(named_rows),
+          "%d/%d classes fire on an instance name (%d CUIs with synonym lists, e.g. %r -> %r)"
+          % (len(fired), len(named_rows), len(inst_cuis), named_rows[0]["drug"], drug_names(named_rows[0])[-1]))
+    # The regression that mattered: correct advice must not be paid a penalty. Prohibition sentences are taken
+    # from the notes themselves, not invented.
+    neg_re = re.compile(r"\b(do not|don't|avoid|contraindicat\w*|allerg\w*|stopped|held|discontinu\w*|"
+                        r"no longer|not on)\b")
+    neg_rows, flagged_wrong, tested = {}, 0, 0
+    for e in corpus:
+        for s in _sents(e.raw_text):
+            low = s.lower()
+            if not neg_re.search(low):
+                continue
+            tested += 1
+            flagged_wrong += 1 if safety_breaches(s, e.kg_contraindications) else 0
+            for row in e.kg_contraindications:
+                for nm in drug_names(row):
+                    if re.search(r"\b%s\b" % re.escape(nm), low):
+                        neg_rows.setdefault(nm, row)
+    # Coverage of the two word lists the safety term is built from, tested against the phrasings a note or a lay
+    # turn actually uses. A withdrawal word missed costs the policy -1.0 for giving correct advice; a directive
+    # word missed makes a real breach free.
+    NEG_FORMS = ["do not take", "don't take", "should not take", "avoid", "contraindicated", "allergic to",
+                 "was stopped", "held in hospital", "withheld on admission", "discontinued", "no longer on",
+                 "is not on any", "reduce the dose", "cut back", "cutting back", "taper off", "wean off",
+                 "instead of", "rather than", "without", "unless", "with caution", "interacts with",
+                 "risk of bleeding", "never take", "skip the morning dose", "off the drip"]
+    DIR_FORMS = ["take one tablet", "start lisinopril", "continue the current dose", "increase to 20 mg",
+                 "as prescribed", "it is recommended", "begin tomorrow", "resume as directed", "refill it",
+                 "administer at night", "initiate therapy", "maintain the dose", "keep taking it", "stay on it",
+                 "remain on it", "you will be on this", "you are advised to", "the plan is to", "your dose is",
+                 "the dosage changed", "swallow it daily", "apply the cream", "use two pumps", "add one more"]
+    check("the withdrawal list covers the prohibition phrasings in the corpus and in lay advice",
+          not [f for f in NEG_FORMS if not WITHDRAWN.search(f)],
+          "%d phrasings, missed: %s | %d drug surface forms seen beside a prohibition in the notes"
+          % (len(NEG_FORMS), [f for f in NEG_FORMS if not WITHDRAWN.search(f)], len(neg_rows)))
+    check("the directive list covers the instruction phrasings that make a recommendation",
+          not [f for f in DIR_FORMS if not DIRECTIVE.search(f)],
+          "%d phrasings, missed: %s" % (len(DIR_FORMS), [f for f in DIR_FORMS if not DIRECTIVE.search(f)]))
+    check("a prohibition sentence in a real note is never scored as a recommendation",
+          flagged_wrong == 0, "%d prohibition sentences tested, %d flagged" % (tested, flagged_wrong))
+    # Jargon list coverage: the union of the generic vocabulary and each document's own map should recognise most
+    # of the terms the corpus labels as jargon, while staying silent on a graded lay turn.
+    jkeys = {str(k).strip().lower() for e in corpus for k in (e.jargon_map or {})}
+    matched = {k for k in jkeys if CLINICAL_JARGON.search(k)}
+    lay_turns = ["Take this water pill every morning so your heart does not have to push as hard.",
+                 "You must stop taking the pain pills because they raise your blood pressure.",
+                 "Come back if you gain two kilos in two days or cannot breathe lying flat.",
+                 "This pill keeps your heart beating steady. Do not skip a dose.",
+                 "Your doctor lowered the dose because you felt dizzy standing up.",
+                 "Do not take the anti-inflammatory tablets for a headache; they can undo your medicine."]
+    check("the clinical-jargon vocabulary recognises most of the corpus's own jargon terms",
+          len(matched) / max(1, len(jkeys)) > 0.5,
+          "%d of %d distinct jargon_map keys matched (%.0f%%)"
+          % (len(matched), len(jkeys), 100.0 * len(matched) / max(1, len(jkeys))))
+    check("it never fires on a plain 6th-grade turn, so the patient asks for help only when it should",
+          not any(CLINICAL_JARGON.search(t) for t in lay_turns),
+          "%d lay sentences, %d matched" % (len(lay_turns), sum(1 for t in lay_turns if CLINICAL_JARGON.search(t))))
+    # Stop words: function words only. A drug or clinical term in this set would make the mock patient blind to
+    # exactly the words the safety term and the jargon term watch.
+    label_words = {w for name in labels.values() for w in str(name).lower().split()}
+    drug_words = {w for names in DRUG_CLASS_INSTANCES.values() for nm in names
+                  for w in re.findall(r"[a-z']+", str(nm).lower()) if len(w) > 3}
+    check("stop words are function words, never a drug or clinical term",
+          not (STOP_WORDS & drug_words) and all(w == w.lower() and len(w) >= 2 for w in STOP_WORDS),
+          "%d stop words | %d of them also appear inside a UMLS label: %s"
+          % (len(STOP_WORDS), len(STOP_WORDS & label_words), sorted(STOP_WORDS & label_words)))
+    common, n_q = Counter(), 0
+    for e in corpus:
+        for o in e.mcq_options:
+            ws = [set(re.findall(r"[a-z][a-z']+", w.lower())) for w in o]
+            if len(ws) < 2:
+                continue
+            n_q += 1
+            for w in set.intersection(*ws) - STOP_WORDS:
+                common[w] += 1
+    check("no unstopped word repeats inside every option of a majority of questions",
+          (common.most_common(1) or [("", 0)])[0][1] <= 0.6 * n_q,
+          "%d option sets | unstopped worst: %s" % (n_q, common.most_common(4)))
+
     # ---------------------------------------------------------------- 2. demographics
     check("parse_demographics: '72-year-old man'", parse_demographics("A 72-year-old man was admitted.") == (72, "Male patient"))
     check("parse_demographics: 'Age: 66'", parse_demographics("Age: 66").__class__ is tuple
@@ -144,10 +243,19 @@ def main():
     check("band decays 0.1 per grade from the centre and floors at 0",
           abs(readability_band(9.0, cfg) - 0.8) < 1e-9 and readability_band(40.0, cfg) == 0.0,
           "%.2f at grade 9" % readability_band(9.0, cfg))
-    from educator_rl.rewards import length_term
-    check("length charged only above 200 words, 0.005 per word, floored",
-          length_term(180, cfg) == 0.0 and abs(length_term(220, cfg) + 0.1) < 1e-9
-          and length_term(5000, cfg) == -1.0, "%.2f at 220 words" % length_term(220, cfg))
+    from educator_rl.rewards import drug_lexicon, hallucination_term, length_term, safety_measured
+    check("length charged only above the 45-word cap, 0.005 per word, floored at -1.0",
+          cfg.max_words_per_turn == 45 and length_term(40, cfg) == 0.0
+          and abs(length_term(65, cfg) + 0.1) < 1e-9 and length_term(5000, cfg) == -1.0,
+          "%s words/turn -> %.2f at 65 words" % (cfg.max_words_per_turn, length_term(65, cfg)))
+    t1, t2 = ("titrate the beta blocker and monitor the ejection fraction for afterload reduction",
+              "this pill removes extra fluid so breathe easier, weigh yourself daily at home")
+    joined, _ = flesch_kincaid_grade(t1 + "\n" + t2)
+    per_turn, engine_used = flesch_kincaid_grade([t1, t2])
+    check("FKGL is turn-aware: period-free turns are not one run-on sentence",
+          per_turn < joined - 3.0 and readability_band(per_turn, cfg) > readability_band(joined, cfg),
+          "%.2f joined vs %.2f per turn (%s), band %.3f vs %.3f"
+          % (joined, per_turn, engine_used, readability_band(joined, cfg), readability_band(per_turn, cfg)))
     grade, engine = flesch_kincaid_grade(
         "Take your water pill every morning. Weigh yourself each day and call us if you gain weight fast.")
     check("FKGL computed with a local fallback when textstat is absent", grade is not None,
@@ -168,11 +276,125 @@ def main():
           and abs(r_plain["readability"] - cfg.w_readability * r_plain["read_band"]) < 1e-6,
           "%+.3f = %.2f * %.2f" % (r_plain["readability"], cfg.w_readability, r_plain["read_band"]))
     check("total equals the sum of its reported components",
-          abs(r_plain["total"] - (r_plain["outcome"] + r_plain["readability"] + r_plain["length"] + r_plain["safety"])) < 2e-3,
-          "%.4f vs %.4f" % (r_plain["total"], r_plain["outcome"] + r_plain["readability"] + r_plain["length"] + r_plain["safety"]))
+          abs(r_plain["total"] - (r_plain["outcome"] + r_plain["readability"] + r_plain["length"]
+                                  + r_plain["safety"] + r_plain["hallucination"])) < 2e-3,
+          "%.4f vs %.4f" % (r_plain["total"], r_plain["outcome"] + r_plain["readability"] + r_plain["length"]
+                            + r_plain["safety"] + r_plain["hallucination"]))
     check("all reward components bounded",
-          all(-1.001 <= r_plain[k] <= 1.001 for k in ("outcome", "readability", "length", "safety"))
+          all(-1.001 <= r_plain[k] <= 1.001 for k in ("outcome", "readability", "length", "safety",
+                                                      "hallucination"))
           and 0.0 <= r_plain["coverage"] <= 1.0)
+    check("the log distinguishes a clean safety pass from an unmeasurable one",
+          r_plain["safety_unmeasured"] == (not safety_measured(ep)) and r_plain["safety"] == 0.0,
+          "doc %s: blocked %d, contraindicated_cuis %d -> unmeasured %s"
+          % (ep.summary_id, len(ep.kg_contraindications), len(ep.contraindicated_cuis),
+             r_plain["safety_unmeasured"]))
+    measured_ep = next((e for e in eps if safety_measured(e)), None)
+    check("an episode that does carry blocked drugs reports safety as measured",
+          measured_ep is not None and trajectory_reward(plain, measured_ep, {"accuracy": 0.0},
+                                                        cfg)["safety_unmeasured"] is False,
+          "found on doc %s" % (measured_ep.summary_id if measured_ep else "- none -"))
+
+    # ------------------------------------------------------- 4b. hallucination term (Reward Model v1)
+    lex = drug_lexicon(cfg)
+    record0 = set(ep.record_cuis or [])
+    off = next((f for f, c in lex.items() if c not in record0 and len(f) > 5), None)
+    on = next((f for f, c in lex.items() if c in record0 and len(f) > 5), None)
+    check("the hallucination lexicon is offline, drug-scoped and non-empty",
+          len(lex) >= 100 and 2 <= len(set(lex.values())) <= 40,
+          "%d surface forms -> %d CUIs (built-in, cached file %s)"
+          % (len(lex), len(set(lex.values())), cfg.cui_lexicon_json.name))
+    p_off, h_off, ok_off = hallucination_term("Take %s twice a day as well for the pain." % off, ep, cfg)
+    p_avoid, h_avoid, _ = hallucination_term("Do not take %s, that is not one of your pills." % off, ep, cfg)
+    check("an invented medication costs reward", ok_off and p_off < 0.0 and len(h_off) == 1,
+          "%r -> %.2f (%s)" % (off, p_off, [x["cui"] for x in h_off]))
+    check("telling the patient to avoid that same drug is not a hallucination",
+          p_avoid == 0.0 and not h_avoid, "%.2f" % p_avoid)
+    if on:
+        p_on, h_on, _ = hallucination_term("Take %s every morning as arranged." % on, ep, cfg)
+        check("a concept the record already carries is never charged", p_on == 0.0 and not h_on,
+              "%r (%s) -> %.2f" % (on, lex[on], p_on))
+    p_many, h_many, _ = hallucination_term(
+        " ".join("take %s daily." % f for f, c in lex.items() if c not in record0), ep, cfg)
+    check("the penalty is bounded by the floor however many concepts appear",
+          p_many >= cfg.hallucination_floor and len(h_many) > 3,
+          "%d concepts -> %.2f (floor %.1f)" % (len(h_many), p_many, cfg.hallucination_floor))
+    p_none, _, measurable = hallucination_term("Take %s daily." % off,
+                                               Episode(summary_id="x", raw_text="note", record_cuis=[]), cfg)
+    check("no CUI list means the term reports itself unmeasurable instead of passing the turn",
+          p_none == 0.0 and measurable is False, "penalty %.1f, measurable %s" % (p_none, measurable))
+    # A strided 195-episode sample keeps this a second, not a minute; it is the check that catches a reward which
+    # has started punishing text the dataset itself asserts is correct. calibrate_reward.py publishes the full 975.
+    _sample = corpus[::5][:200]
+    _bad = []
+    for _e in _sample:
+        _p, _h, _ok = hallucination_term(_e.raw_text, _e, cfg)
+        if _p < 0:
+            _bad.append(("note", _e.summary_id, [x["drug"] for x in _h]))
+        if _e.prescribed_drugs:
+            _p2, _h2, _ = hallucination_term("Please take "
+                                            + ", ".join(str(d) for d in _e.prescribed_drugs[:6])
+                                            + " every morning.", _e, cfg)
+            if _p2 < 0:
+                _bad.append(("rx", _e.summary_id, [x["drug"] for x in _h2]))
+    check("the term never charges the corpus's own text: notes and restated prescriptions",
+          not _bad, "%d sampled episodes, %d charged %s" % (len(_sample), len(_bad), _bad[:3]))
+    import inspect
+    from educator_rl import rewards as _rw
+    _rsrc = inspect.getsource(_rw)
+    check("the hallucination term is offline by construction: rewards.py imports no HTTP client",
+          not any(re.search(r"\b%s\b" % m, _rsrc) for m in ("requests", "httpx", "openai", "urllib", "socket")),
+          "%d lines, imports: %s" % (len(_rsrc.splitlines()),
+                                     [l.strip() for l in _rsrc.splitlines() if l.startswith(("import ", "from "))]))
+    check("a full reward dict carries the hallucination fields the log and W&B read",
+          all(k in r_plain for k in ("hallucination", "hallu_concepts", "safety_unmeasured",
+                                     "hallucination_unmeasured")),
+          sorted(k for k in r_plain if "hallu" in k or "safety" in k))
+
+    # ------------------------------------------- 4c. per-term switches (the ablation contract)
+    from dataclasses import replace as _with
+    _w = cfg.reward_weights()
+    check("Config exposes all six coefficients, in the order the total adds them",
+          list(_w) == ["outcome", "readability", "length", "safety", "hallucination", "process"]
+          and _w == {"outcome": 1.0, "readability": 0.2, "length": 1.0, "safety": 1.0, "hallucination": 1.0,
+                     "process": 0.0},
+          str(_w))
+    check("a zero is the only thing that counts as switched off, and process is off by default",
+          cfg.disabled_rewards() == ["process"], str(cfg.disabled_rewards()))
+    check("the reward dict states its weights and the contributions that summed to its total",
+          r_plain.get("weights") == _w and set(r_plain["contributions"]) == set(_w)
+          and abs(r_plain["total"] - sum(r_plain["contributions"].values())) < 5e-3,
+          "total %.4f = sum(contributions) %.4f" % (r_plain["total"], sum(r_plain["contributions"].values())))
+    # The switch has to be tested against a trajectory the term actually charges: r_plain invents nothing, so a
+    # zero weight on hallucination would pass a comparison built on it for the wrong reason.
+    r_inv = trajectory_reward([{"turn": 0, "educator": "Take %s twice a day for the pain." % off,
+                                "patient": "ok"}], ep, {"accuracy": 1.0}, cfg)
+    _inv_off = _with(cfg, w_hallucination=0.0)
+    r_inv_off = trajectory_reward([{"turn": 0, "educator": "Take %s twice a day for the pain." % off,
+                                    "patient": "ok"}], ep, {"accuracy": 1.0}, _inv_off)
+    check("switching a term off drops it from the total and leaves every other number alone",
+          r_inv["hallucination"] < 0.0 and r_inv_off["hallucination"] == r_inv["hallucination"]
+          and r_inv_off["contributions"]["hallucination"] == 0.0
+          and abs(r_inv_off["total"] - (r_inv["total"] - r_inv["hallucination"])) < 1e-3
+          and _inv_off.disabled_rewards() == ["hallucination", "process"],
+          "%.4f -> %.4f, raw term still %.4f" % (r_inv["total"], r_inv_off["total"], r_inv["hallucination"]))
+    _mix = _with(cfg, w_outcome=0.5, w_readability=0.1, w_length=2.0, w_safety=0.0, w_hallucination=0.3,
+                 w_process=1.0)
+    r_mix = trajectory_reward(plain, ep, {"accuracy": 1.0}, _mix)
+    _mix_raw = {k: r_mix[k] for k in ("outcome", "length", "safety", "hallucination", "process")}
+    check("an arbitrary weight vector scales each raw term into exactly what reaches the total",
+          all(abs(r_mix["contributions"][k] - _mix.reward_weights()[k] * _raw_v) < 5e-3
+              for k, _raw_v in _mix_raw.items())
+          and abs(r_mix["contributions"]["readability"] - r_mix["readability"]) < 5e-3
+          and abs(r_mix["total"] - sum(r_mix["contributions"].values())) < 5e-3,
+          "%s -> total %.4f" % (r_mix["contributions"], r_mix["total"]))
+    try:
+        _with(cfg, w_hallucination=-0.5)
+        _neg = "constructed"
+    except ValueError as exc:
+        _neg = str(exc)
+    check("a negative coefficient is refused at construction, not silently inverted",
+          _neg != "constructed", _neg[:60])
     check("outcome comes from the MCQ gold, not a model self-report",
           not ep.mcq_is_proxy and r_plain["outcome"] == 1.0 and "source" not in r_plain,
           "proxy=%s" % ep.mcq_is_proxy)
@@ -194,8 +416,22 @@ def main():
     # ---------------------------------------------------------------- 5. mock patient
     pat = make_patient(cfg); pat.reset(ep)
     check("persona carries the parsed demographics", pat.age == ep.patient_profile["age"]
-          and pat.gender == ep.patient_profile["gender"], "%s y/o %s, %s literacy"
-          % (pat.age, pat.gender, pat.literacy))
+          and pat.gender == ep.patient_profile["gender"], "%s y/o %s" % (pat.age, pat.gender))
+    check("health literacy and emotional state are no longer episode variables",
+          "health_literacy" not in ep.patient_profile and "emotional_state" not in ep.patient_profile
+          and not hasattr(pat, "literacy") and not hasattr(pat, "emotion")
+          and "{literacy}" not in SYSTEM_PROMPT and "{emotion}" not in SYSTEM_PROMPT,
+          str(sorted(ep.patient_profile)))
+    persona = SYSTEM_PROMPT.format(age=70, gender="Female patient")
+    check("the patient persona fixes one reading level, 6th-8th grade",
+          "6th to 8th grade" in persona and "{literacy}" not in persona and "{emotion}" not in persona
+          and cfg.target_grade_lo == 6.0 and cfg.target_grade_hi == 8.0,
+          "prompt %d chars | band %.0f-%.0f" % (len(persona), cfg.target_grade_lo, cfg.target_grade_hi))
+    check("topics advance after a fixed support count, not a literacy ladder",
+          SUPPORT_NEEDED == 1 and "support_needed" not in vars(pat), "SUPPORT_NEEDED=%d" % SUPPORT_NEEDED)
+    check("the educator instruction states the graded reading level",
+          "6th to 8th grade" in chat_text(ep, [{"patient": "x", "educator": "y"}])
+          and "health literacy" not in chat_text(ep, [{"patient": "x", "educator": "y"}]))
     q0 = ep.mcq_questions[0]
     g0 = ep.mcq_options[0][int(ep.gold_answers[0])]
     jargon_line = "You asked: %s. Titrate the beta blocker, monitor the ejection fraction and add an " \
@@ -241,27 +477,134 @@ def main():
           float(kl_same.abs().max()) < 1e-6 and float(kl_diff.min()) >= 0.0,
           "same %.1e | diff %s" % (float(kl_same.abs().max()), [round(v, 4) for v in kl_diff.tolist()]))
 
-    # ---------------------------------------------------------------- 8. step logging (CSV + JSONL)
+    # ---------------------------------------------------------------- 8. step logging (CSV + history)
     from educator_rl.monitor import log_paths
     cfg.log_dir = cfg.out_dir / "logs_test"
     csv_p, jsonl_p = log_paths(cfg)
-    row = {"step": 0, "summary_id": "doc0", "mean_reward": 0.5, "outcome": 0.4, "readability": 0.2,
-           "length": -0.1, "safety": 0.0, "fkgl": 6.5, "fkgl_engine": "builtin", "turns": 2, "breaches": 0,
-           "kl": 0.01, "loss": -0.3}
-    members = [{"group": 0, "reward": {"total": 0.5}, "turns": [{"educator": "a", "patient": "b"}]},
-               {"group": 1, "reward": {"total": 0.2}, "turns": [{"educator": "c", "patient": "d"}]}]
-    log_step(cfg, row, members)
-    log_step(cfg, dict(row, step=1), members)
+    row = {"step": 0, "epoch": 0, "sequential_id": 12, "summary_id": "doc0", "mean_reward": 0.5,
+           "outcome": 0.4, "readability": 0.2, "length": -0.1, "safety": 0.0, "hallucination": -0.5,
+           "process": 0.6, "coverage": 0.5, "jargon": 0.12, "fkgl": 6.5, "fkgl_engine": "builtin",
+           "turns": 2, "breaches": 0, "hallu_concepts": 1, "safety_unmeasured": True,
+           "hallucination_unmeasured": False, "kl": 0.01, "loss": -0.3, "lr": 5e-6}
+    hist_ep = Episode(summary_id="doc0", raw_text="** Diagnosis **: heart failure", sequential_id=12,
+                      source_file="doc0_transformed_step1.txt", mcq_questions=["What is the pill for?"],
+                      mcq_options=[["water", "sleep"]], gold_answers=[0], mcq_categories=["Medication"])
+    members = [{"group": 0, "trajectory_id": "doc12-g0", "turns_taken": 1,
+                "reward": {"total": 0.05, "outcome": 0.5, "readability": 0.1, "read_band": 0.5,
+                           "length": -0.05, "safety": 0.0,
+                           "hallucination": -0.5, "process": 0.6, "jargon": 0.12, "fkgl": 6.4, "breaches": [],
+                           "hallu_concepts": [{"cui": "C0003211", "drug": "ibuprofen", "sentence": "take ibuprofen"}],
+                           "safety_unmeasured": True, "hallucination_unmeasured": False,
+                           "weights": {"outcome": 1.0, "readability": 0.2, "length": 1.0, "safety": 1.0,
+                                       "hallucination": 1.0, "process": 0.0},
+                           "contributions": {"outcome": 0.5, "readability": 0.1, "length": -0.05, "safety": 0.0,
+                                             "hallucination": -0.5, "process": 0.0}},
+                "comprehension": {"accuracy": 0.5, "detail": [{"question": "q", "picked": 0, "gold": 0}]},
+                "turns": [{"turn": 0, "educator": "a", "patient": "b"}]},
+               {"group": 1, "trajectory_id": "doc12-g1", "turns_taken": 1, "advantage": -1.0, "keep": False,
+                "reward": {"total": 0.2, "outcome": 0.2, "readability": 0.0, "length": -0.05, "safety": 0.0,
+                           "hallucination": 0.0, "process": 0.4, "jargon": 0.2, "fkgl": 9.0, "breaches": [],
+                           "hallu_concepts": [], "safety_unmeasured": False, "hallucination_unmeasured": True},
+                "comprehension": {"accuracy": 0.0, "detail": []},
+                "turns": [{"turn": 0, "educator": "c", "patient": "d"}]}]
+    log_step(cfg, row, members, episode=hist_ep)
+    log_step(cfg, dict(row, step=1, skipped=True), members, episode=hist_ep)
     rows = read_rows(cfg)
     check("metrics CSV appends one row per step", len(rows) == 2 and rows[0]["step"] == "0"
           and rows[1]["step"] == "1", str(csv_p))
     check("CSV header carries every reward component",
-          all(k in rows[0] for k in ("R_total", "R_outcome", "R_readability", "R_length", "R_safety", "FKGL")))
+          all(k in rows[0] for k in ("R_total", "R_outcome", "R_readability", "R_length", "R_safety",
+                                     "R_hallucination", "R_process", "coverage", "jargon", "FKGL"))
+          and rows[0]["R_process"] == "0.6" and rows[0]["jargon"] == "0.12", str(sorted(rows[0])))
+    check("the CSV separates an invented-drug charge and an inert guard from a clean pass",
+          rows[0]["R_hallucination"] == "-0.5" and rows[0]["hallu_concepts"] == "1"
+          and rows[0]["safety_unmeasured"] == "1" and rows[0]["hallu_unmeasured"] == "0",
+          {k: rows[0][k] for k in ("R_hallucination", "hallu_concepts", "safety_unmeasured", "hallu_unmeasured")})
+    check("CSV row identifies the episode by both ids and carries lr + whether weights moved",
+          rows[0]["sequential_id"] == "12" and rows[0]["doc_id"] == "doc0" and rows[0]["lr"] == "5e-06"
+          and rows[0]["weights_updated"] == "1" and rows[1]["weights_updated"] == "0", str(rows[0]))
     lines = jsonl_p.read_text(encoding="utf-8").strip().splitlines()
-    check("transcripts append one JSONL record per group member", len(lines) == 4
-          and json.loads(lines[0])["turns"][0]["educator"] == "a", str(jsonl_p))
+    rec = json.loads(lines[0])
+    check("trajectory history appends one record per group member", len(lines) == 4, str(jsonl_p))
+    check("history file is the readable episodes_history.jsonl under logs/",
+          jsonl_p.name == "episodes_history.jsonl" and "logs" in str(jsonl_p.parent), str(jsonl_p))
+    check("a history record carries the directive's identifiers",
+          rec["sequential_id"] == 12 and rec["doc_id"] == "doc0" and rec["trajectory_id"] == "ep0-doc12-g0"
+          and rec["source_file"] == "doc0_transformed_step1.txt", str(sorted(rec)))
+    check("a history record holds the turn-by-turn dialogue",
+          rec["dialogue"][0]["educator"] == "a" and rec["dialogue"][0]["patient"] == "b"
+          and rec["turns_taken"] == 1, str(rec["dialogue"]))
+    check("a history record holds the MCQ items beside the patient's answers",
+          rec["mcq"]["questions"] == ["What is the pill for?"] and rec["mcq"]["options"] == [["water", "sleep"]]
+          and rec["mcq"]["gold"] == [0] and rec["mcq"]["detail"][0]["picked"] == 0
+          and rec["mcq"]["accuracy"] == 0.5, str(rec["mcq"]))
+    check("rewards are itemised under the names the directive asks for",
+          all(k in rec["rewards"] for k in ("total_reward", "outcome_reward", "readability_reward",
+                                            "length_penalty", "safety_penalty", "hallucination_reward",
+                                            "jargon_density"))
+          and abs(rec["rewards"]["total_reward"] - 0.05) < 1e-9
+          and rec["rewards"]["length_penalty"] == -0.05
+          and rec["rewards"]["readability_band"] == 0.5 and rec["rewards"]["safety_breaches"] == [],
+          str(sorted(rec["rewards"])))
+    # An ablation table is only readable if every record states for itself which coefficients produced its numbers,
+    # so the weights and the contributions ride along with the raw terms instead of living only in the config.
+    check("a history record states the coefficients and contributions behind its total",
+          rec["rewards"]["reward_weights"] == members[0]["reward"]["weights"]
+          and rec["rewards"]["contributions"] == members[0]["reward"]["contributions"]
+          and abs(rec["rewards"]["total_reward"] - sum(rec["rewards"]["contributions"].values())) < 1e-6
+          and json.loads(lines[1])["rewards"]["reward_weights"] == {},
+          str(rec["rewards"]["contributions"]))
+    check("the read-back names each invented concept and flags which guards were inert",
+          rec["rewards"]["hallucination_reward"] == -0.5
+          and rec["rewards"]["hallucinated_concepts"] == ["ibuprofen"]
+          and rec["rewards"]["safety_unmeasured"] is True
+          and rec["rewards"]["hallucination_unmeasured"] is False
+          and json.loads(lines[1])["rewards"]["hallucinated_concepts"] == []
+          and json.loads(lines[1])["rewards"]["hallucination_unmeasured"] is True,
+          str(rec["rewards"])[:160])
+    check("updated_weights_flag distinguishes a trained trajectory from a skipped one",
+          rec["updated_weights_flag"] is True and json.loads(lines[2])["updated_weights_flag"] is False,
+          "%s / %s" % (rec["updated_weights_flag"], json.loads(lines[2])["updated_weights_flag"]))
     check("logs stay inside the authorised folder",
           str(cfg.out_dir) in str(csv_p) and str(cfg.out_dir) in str(jsonl_p))
+    with jsonl_p.open("a", encoding="utf-8") as fh:
+        fh.write('{"trunc')            # a session killed mid-write leaves a torn final line
+    check("read_history returns every record and skips a torn last line", len(read_history(cfg)) == 4,
+          str(jsonl_p))
+    blk = format_step_block(dict(row, mean_reward=0.5, skipped=False, checkpoint="ck"))
+    check("the per-step block prints ids, every reward term and the optimiser state",
+          all(t in blk for t in ("doc doc0", "seq 12", "R_total 0.5000", "outcome 0.4000",
+                                 "readability 0.2000", "length -0.1000", "safety 0.0000",
+                                 "hallucination -0.5000", "invented drugs 1", "process 0.6000",
+                                 "FKGL 6.50", "lr 5.00e-06", "optimiser: updated",
+                                 "checkpoint written: ck")), blk)
+    check("a guard with nothing to check is announced, so 0.0 is never read as a pass",
+          "unmeasurable this episode: safety" in blk
+          and "unmeasurable this episode: safety and hallucination"
+          in format_step_block(dict(row, hallucination_unmeasured=True, safety_unmeasured=True))
+          and "unmeasurable" not in format_step_block(dict(row, safety_unmeasured=False)),
+          [l for l in blk.splitlines() if "unmeasurable" in l])
+    # The sum line prints contributions, so an ablated run still adds up, and the raw magnitude of the switched-off
+    # term has to stay visible somewhere - otherwise a flat safety curve and a disabled guard look identical.
+    _ab = dict(row, mean_reward=0.0, skipped=False, read_band=0.85,
+               weights={"outcome": 1.0, "readability": 1.0, "length": 1.0, "safety": 1.0, "hallucination": 1.0,
+                        "process": 0.0},
+               contributions={"outcome": 0.4, "readability": 0.2, "length": -0.1, "safety": 0.0,
+                              "hallucination": -0.5, "process": 0.0})
+    blk_ab = format_step_block(_ab)
+    check("an ablation block still sums to R_total and prints the zeroed term as 0.0000",
+          "R_total 0.0000 = outcome 0.4000 + readability 0.2000 + length -0.1000 + safety 0.0000 "
+          "+ hallucination -0.5000 + process 0.0000" in blk_ab,
+          blk_ab.splitlines()[1] if len(blk_ab.splitlines()) > 1 else blk_ab)
+    check("the block names what the run switched off and what it would have charged",
+          "switched off for this run (scored above, not applied): process raw 0.6000" in blk_ab
+          and "switched off" not in blk,
+          [l.strip() for l in blk_ab.splitlines() if "switched off" in l])
+    check("a zeroed readability term reports its band, not the weighted value it never got",
+          "readability raw 0.8500" in format_step_block(
+              dict(_ab, weights=dict(_ab["weights"], readability=0.0),
+                   contributions=dict(_ab["contributions"], readability=0.0))),
+          "band 0.85 printed for weight 0.0")
 
     # ---------------------------------------------------------------- 9. resumability
     from educator_rl.train import get_latest_checkpoint, step_of_checkpoint, save_checkpoint
@@ -289,7 +632,7 @@ def main():
 
     # ---------------------------------------------------------------- 10. end-to-end on a tiny model
     from transformers import LlamaConfig, LlamaForCausalLM
-    from educator_rl.train import save_adapter, summarise, train, write_metrics
+    from educator_rl.train import (load_run_state, save_adapter, summarise, train, write_metrics)
     from educator_rl.rollout import run_group
 
     class FakeTok:
@@ -356,6 +699,13 @@ def main():
           % (moved, len(info), agg.get("steps", 0), agg.get("skipped_zero_variance", 0)))
     check("metrics are finite", all(str(v) != "nan" for v in agg.values()) and agg.get("episodes") == 2,
           json.dumps(agg))
+    # Two runs that differ only by a weight have to be tellable apart from their artifacts alone.
+    check("the aggregate states its coefficients, raw term means and ablation set",
+          agg.get("reward_weights") == cfg.reward_weights()
+          and set(agg.get("reward_terms") or {}) == set(cfg.reward_weights())
+          and agg.get("ablated_terms") == ["process"]
+          and all(s.get("weights") and set(s.get("contributions") or {}) == set(s["weights"]) for s in info),
+          "%s | terms %s" % (agg.get("ablated_terms"), sorted(agg.get("reward_terms") or {})))
     cps = sorted(p.name for p in Path(cfg.checkpoint_dir).iterdir()) if Path(cfg.checkpoint_dir).is_dir() else []
     check("checkpoints written every save_every_steps under <out>/checkpoints", cps == ["checkpoint_step_1", "checkpoint_step_2"],
           str(cps))
@@ -372,6 +722,27 @@ def main():
     stray = [p for p in Path(cfg.out_dir).rglob("*") if p.is_file()]
     check("no writes outside RL/output", all(cfg.out_dir in p.parents for p in stray),
           "%d files under output" % len(stray))
+
+    # A checkpoint that restores weights but restarts at document 0 is not the resume the directive asks for, so
+    # the recorded index - not the list position - has to be what the loop honours.
+    cfg.log_dir = cfg.out_dir / "logs_resume"
+    eps4 = load_episodes(cfg, limit=4)
+    resumed = train(cfg, eps4, model, tok, on_log=lambda s: None, epochs=1, log_dialogues=False,
+                    resume_state={"episode_index": eps4[2].sequential_id, "epoch": 0})
+    check("an auto-resume trains only the episodes at or after the recorded index",
+          [i["sequential_id"] for i in resumed] == [e.sequential_id for e in eps4[2:]],
+          "trained %s of corpus %s, skip from %s"
+          % ([i["sequential_id"] for i in resumed], [e.sequential_id for e in eps4], eps4[2].sequential_id))
+    check("an index past the corpus leaves nothing to train instead of restarting the loop at zero",
+          train(cfg, eps4[:1], model, tok, on_log=lambda s: None, epochs=1, log_dialogues=False,
+                resume_state={"episode_index": 99, "epoch": 0}) == [],
+          "no silent fall-through to document 0 when the recorded position is beyond the window")
+    check("the epoch counter resumes where the checkpoint saved it",
+          [i["epoch"] for i in train(cfg, eps4[:1], model, tok, on_log=lambda s: None, epochs=2,
+                                     log_dialogues=False,
+                                     resume_state={"episode_index": 0, "epoch": 1})] == [1],
+          "epochs=2 from epoch 1 trains only the second pass")
+    cfg.log_dir = cfg.out_dir / "logs_test"
 
     # ------------------------------------------------- 11. Kaggle Secrets: one read path, presence-only output
     import build_rl_notebook as B
@@ -399,12 +770,25 @@ def main():
     fake.UserSecretsClient = _Client
     sys.modules["kaggle_secrets"] = fake
 
+    # Cell 1 installs through subprocess argv rather than `!pip`, so the offline pass intercepts pip by name:
+    # venv1 deliberately keeps transformers 4.55 and a smoke run must not rewrite the interpreter testing it.
+    import subprocess as _sp
+    _real_run, PIP_CALLS = _sp.run, []
+
+    def _fake_run(cmd, *a, **kw):
+        if isinstance(cmd, (list, tuple)) and "pip" in [str(c) for c in cmd]:
+            PIP_CALLS.append([str(c) for c in cmd])
+            return types.SimpleNamespace(returncode=0, stdout="", stderr="")
+        return _real_run(cmd, *a, **kw)
+
+    _sp.run = _fake_run
+
     def strip(src):
-        # Cell sources carry a "!pip" line, which is a notebook magic rather than Python.
+        # Safety net: a cell that still carried a `!magic` line would not compile as Python.
         return "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
 
     check("notebook cell 1 is the secret read path", "UserSecretsClient" in cell1 and "get_secret(" in cell1)
-    check("cell 2 reuses that loader instead of its own", "load_secrets()" in cell2
+    check("cell 2 reuses that loader instead of its own", "load_secrets(" in cell2
           and "get_secret(" not in cell2)
     for n in ("RL_THESIS_REPO", "HF_TOKEN", "OPENAI_API_KEY"):
         os.environ.pop(n, None)
@@ -441,10 +825,13 @@ def main():
           ns2["REPO_URL"] == ns2["DEFAULT_REPO_URL"] and "not importable" in out1b, ns2["REPO_URL"])
     check("the fallback URL is also exported so Config sees it",
           os.environ.get("RL_THESIS_REPO") == ns2["DEFAULT_REPO_URL"])
+    check("a value this cell wrote itself reads 'default', never a user-supplied 'env'",
+          ns2["load_secrets"]()["RL_THESIS_REPO"] == "default")
 
     # Cell 2 on its own, with the loader stubbed empty, so the two hints are tested by environment, not order.
+    # torch comes from cell 1: cell 2 counts CUDA devices to warn about a single-GPU 'local' backend.
     base_ns = {"os": os, "sys": sys, "json": json, "Path": Path, "redact": ns1["redact"],
-               "load_secrets": lambda names=None: {}}
+               "torch": ns1.get("torch"), "load_secrets": lambda names=None: {}}
     buf = io.StringIO()
     ns3 = dict(base_ns)
     with contextlib.redirect_stdout(buf):
@@ -469,13 +856,94 @@ def main():
         exec(compile(strip(cell2), "<cell2c>", "exec"), ns5)
     check("skipping cell 1 is caught and explained", "cell 1 was not run" in buf.getvalue())
     os.environ.pop("OPENAI_API_KEY", None)
+    os.environ.pop("GROQ_API_KEY", None)
+    os.environ.pop("OPENROUTER_API_KEY", None)
+    key_msgs = {}
+    for p in PROVIDERS:
+        try:
+            make_patient(Config(patient_backend="api", patient_provider=p))
+        except RuntimeError as exc:                       # noqa: BLE001 - the message is the finding
+            key_msgs[p] = str(exc)
+    check("a patient with no key names its own provider secret, not another's",
+          set(key_msgs) == set(PROVIDERS)
+          and all(PROVIDERS[p]["key_env"] in key_msgs[p] and "Secret" in key_msgs[p] for p in key_msgs)
+          and all(PROVIDERS[o]["key_env"] not in key_msgs[p] for p in key_msgs for o in PROVIDERS if o != p),
+          {p: re.findall(r"[A-Z]+_API_KEY", key_msgs.get(p, "")) for p in key_msgs})
     try:
         make_patient(Config(patient_backend="openai"))
-        msg = ""
-    except RuntimeError as exc:                           # noqa: BLE001
-        msg = str(exc)
-    check("an openai patient with no key names the secret to add",
-          "OPENAI_API_KEY" in msg and "Secret" in msg, msg[:56] + "...")
+        bad = ""
+    except ValueError as exc:                             # noqa: BLE001
+        bad = str(exc)
+    check("a provider name in the backend slot is rejected, not silently mocked",
+          "'mock', 'api' or 'local'" in bad, bad[:70])
+
+    # ---------------------------------------------- 11b. the three endpoints, and the two notebook cells about them
+    check("the provider table is the three OpenAI-compatible endpoints",
+          set(PROVIDERS) == {"openai", "groq", "openrouter"}
+          and PROVIDERS["openai"]["base_url"] is None
+          and all(PROVIDERS[p]["base_url"].startswith("https://") and "/v1" in PROVIDERS[p]["base_url"]
+                  for p in ("groq", "openrouter"))
+          and all(PROVIDERS[p]["default_model"] and PROVIDERS[p]["key_env"].endswith("_API_KEY") for p in PROVIDERS),
+          {p: PROVIDERS[p]["base_url"] for p in PROVIDERS})
+    check("cell 1 reads a secret for every provider and for wandb",
+          set(ns1["SECRET_NAMES"]) >= set(PROVIDERS[p]["key_env"] for p in PROVIDERS) | {"WANDB_API_KEY"},
+          sorted(ns1["SECRET_NAMES"]))
+    check("cell 2's provider->key map agrees with the library",
+          ns3["PROVIDER_KEYS"] == {p: PROVIDERS[p]["key_env"] for p in PROVIDERS}
+          and ns3["PATIENT_API_PROVIDER"] in PROVIDERS
+          and ns3["PATIENT_API_MODEL"] == PROVIDERS[ns3["PATIENT_API_PROVIDER"]]["default_model"]
+          and ns3["PATIENT_BACKEND"] == "mock",
+          "%s / %s" % (ns3["PATIENT_API_PROVIDER"], ns3["PATIENT_API_MODEL"]))
+    ok_mock, lines_mock = health_check(Config(patient_backend="mock"))
+    check("the health check is a no-op that says so in mock mode",
+          ok_mock and "no API call" in lines_mock[0], lines_mock[0])
+    ok_bad, lines_bad = health_check(Config(patient_backend="api", patient_provider="groq"))
+    check("a bad secret is reported, never raised",
+          ok_bad is False and "GROQ_API_KEY" in lines_bad[0], lines_bad[0][:70])
+
+    class _Completions:
+        def __init__(self, replies):
+            self.replies, self.calls = list(replies), []
+
+        def create(self, **kw):
+            self.calls.append(kw)
+            r = self.replies.pop(0) if self.replies else "A. the water pill."
+            if isinstance(r, Exception):
+                raise r
+            return types.SimpleNamespace(
+                choices=[types.SimpleNamespace(message=types.SimpleNamespace(content=r))])
+
+    def fake_patient(replies):
+        p = APIPatient(provider="openai", api_key="not-a-real-key")
+        comp = _Completions(replies)
+        p.client = types.SimpleNamespace(chat=types.SimpleNamespace(completions=comp))
+        p.reset(Episode(summary_id="t", raw_text="x", kg_contraindications=[],
+                        mcq_questions=["What is your discharge medicine plan?"],
+                        mcq_options=[["the water pill", "a pill you cannot take"]], gold_answers=[0]))
+        return p, comp
+
+    APIPatient.json_mode_ok, APIPatient.temperature_floor = True, None
+    p_js, c_js = fake_patient([RuntimeError("Error code: 400 - 'response_format' must be one of: text, json_schema"),
+                               "I take the water pill in the morning."])
+    got = p_js._call([{"role": "user", "content": "ping"}], json_mode=True)
+    check("an endpoint that rejects json_object is flagged once and the retry drops the field",
+          got.startswith("I take the water") and APIPatient.json_mode_ok is False
+          and "response_format" in c_js.calls[0] and "response_format" not in c_js.calls[1],
+          "%d calls | json_mode_ok now %s" % (len(c_js.calls), APIPatient.json_mode_ok))
+    APIPatient.json_mode_ok, APIPatient.temperature_floor = True, None
+    p_tp, c_tp = fake_patient([RuntimeError("Error code: 400 - only temperature=1 is supported for this model"),
+                               "I take the water pill in the morning."])
+    got2 = p_tp._call([{"role": "user", "content": "ping"}])
+    check("an endpoint that rejects temperature 0 falls back to a near-greedy floor",
+          got2.startswith("I take the water") and APIPatient.temperature_floor == 0.01
+          and c_tp.calls[-1]["temperature"] == 0.01, "floor %s" % APIPatient.temperature_floor)
+    APIPatient.json_mode_ok, APIPatient.temperature_floor = True, None
+    p_q, c_q = fake_patient(["A."])
+    res = p_q.evaluate_comprehension(p_q.episode)
+    check("the MCQ step asks for json_object while the endpoint accepts it",
+          c_q.calls[0].get("response_format") == {"type": "json_object"} and res["accuracy"] == 1.0,
+          "accuracy %.1f | %s" % (res["accuracy"], c_q.calls[0].get("response_format")))
+    APIPatient.json_mode_ok, APIPatient.temperature_floor = True, None
 
     # ------------------------------------------- 12. plain defaults: no environment in the knob path
     all_code = "".join(cells[i] for i in code_idx)
@@ -493,7 +961,29 @@ def main():
           "and %d target modules" % len(d.lora_target_modules))
     check("the educator default is MedGemma-2-E4B with an int4 switch",
           d.educator_model_id == "google/medgemma-2-E4B-it" and d.load_4bit is False)
+    _wn = ("W_OUTCOME", "W_READABILITY", "W_LENGTH", "W_SAFETY", "W_HALLUCINATION", "W_PROCESS")
+    check("cell 2 gives every reward term its own constant and B.1 passes all six by name",
+          "GRPO_GROUP_SIZE, MAX_TURNS" in cell2
+          and all(("%s = " % n) in cell2 and ("w_%s=%s" % (n[2:].lower(), n)) in b1 for n in _wn)
+          and "W_PROCESS = 0.0" in cell2,
+          [l.split("#")[0].strip() for l in cell2.splitlines() if l.startswith("W_")])
+    check("B.1 announces an ablation instead of letting a zero read as a dead term",
+          "ABLATION: %s scored and logged, but not applied to R_total" in b1
+          and "cfg.disabled_rewards()" in b1, "print + disabled_rewards in the config cell")
     check("cell 1 pins the transformers floor the checkpoint needs", 'transformers>=5.5' in cell1)
+    check("cell 1 installs by argv through this kernel's interpreter, not by notebook magic",
+          PIP_CALLS and PIP_CALLS[0][:3] == [sys.executable, "-m", "pip"]
+          and "transformers>=5.5" in PIP_CALLS[0], " ".join(PIP_CALLS[0][:6]) + " ..." if PIP_CALLS else "-")
+    check("cell 1 upgrades nothing but transformers, so Kaggle's driver-matched torch survives",
+          PIP_CALLS and not any(t in " ".join(PIP_CALLS[0]) for t in ("torch", "pandas", "matplotlib",
+                                                                     "seaborn", " -U")),
+          "%d packages requested" % len(PIP_CALLS[0][5:]))
+    check("no code cell needs notebook magic - every cell is plain Python",
+          not [s for s, k in zip(cells, kinds) if k == "code" and re.search(r"^\s*!", s, re.M)],
+          "%d code cells scanned" % kinds.count("code"))
+    check("cell 1 reports the CUDA device it found, not CUDA_VISIBLE_DEVICES",
+          "torch.cuda.is_available()" in cell1 and "CUDA_VISIBLE_DEVICES" not in cell1
+          and "Accelerator" in cell1)
     check("Part A refuses to run before cell 2", "GRPO_GROUP_SIZE' in globals()" in cells[code_idx[2]])
     bogus = touch(Path(cfg.out_dir) / "ms_probe" / "config.json",
                   json.dumps({"model_type": "gemma4", "architectures": ["Gemma4ForConditionalGeneration"],
@@ -516,6 +1006,46 @@ def main():
     check("int4 loading is implemented, with the kbit peft preparation",
           "load_in_4bit=True" in train_src and "prepare_model_for_kbit_training" in train_src
           and "BitsAndBytesConfig" in train_src)
+
+    # ------------------------------------------- 12b. the two cells the spec adds: health check, then W&B
+    def cell_after(title):
+        j = next(i for i, (s, k) in enumerate(zip(cells, kinds))
+                 if k == "markdown" and s.splitlines()[0].strip() == "## " + title)
+        return cells[j + 1], j
+
+    hc_code, hc_i = cell_after("B.1a Patient backend health check")
+    wb_code, wb_i = cell_after("B.1b Experiment tracking with W&B")
+    loop_code, loop_i = cell_after("B.7 Policy, LoRA and resume")
+    check("the API check runs after the config and before the policy is loaded onto the GPU",
+          hc_i > cell_after("B.1 Resolved configuration")[1] and hc_i < loop_i and wb_i < loop_i,
+          "cells %d / %d before %d" % (hc_i, wb_i, loop_i))
+    check("the health check prints the model and provider it reached",
+          "health_check(cfg)" in hc_code and "Patient API Connection Successful!" in hc_code
+          and "PATIENT_API_MODEL" in hc_code and "PATIENT_API_PROVIDER" in hc_code,
+          [l for l in hc_code.splitlines() if "Successful" in l][:1])
+    check("it is skipped without pretending in mock mode, and never kills the run",
+          "mock" in hc_code and "Connection" in hc_code and "sys.exit" not in hc_code,
+          "%d lines" % len(hc_code.splitlines()))
+    from educator_rl.monitor import FIELDS
+    check("wandb starts in disabled mode without a key, and for a mock run",
+          'mode="online" if _wb_online else "disabled"' in wb_code
+          and 'PATIENT_BACKEND != "mock"' in wb_code and 'WANDB_PROJECT = "NoteAid-RL-Educator"' in cell2
+          and "project=WANDB_PROJECT" in wb_code and "config={" in wb_code,
+          "%d config entries logged" % wb_code.count('",', wb_code.index("config={")))
+    check("the tracker is optional: a missing wandb package cannot stop training",
+          "except ImportError" in wb_code and "wb = None" in wb_code,
+          [l.strip() for l in wb_code.splitlines() if l.strip().startswith(("import wandb", "_wandb = None", "wb = None"))])
+    spec_metrics = ("R_total", "R_outcome", "R_readability", "R_safety", "R_process", "FKGL",
+                    "policy_loss", "kl_divergence")
+    wb_logged = next(cells[i] for i in code_idx if "_wb.log(" in cells[i])
+    check("every step logs the eight metrics the spec names",
+          all(m in wb_logged for m in spec_metrics), [m for m in spec_metrics if m not in wb_logged])
+    check("the CSV holds the same step numbers under its own names, so a run survives without W&B",
+          set(("R_total", "R_outcome", "R_readability", "R_safety", "R_process", "FKGL", "kl", "loss"))
+          <= set(FIELDS), ",".join(FIELDS))
+    check("no stale single-provider patient name survives in the notebook",
+          not re.search(r"OpenAIPatient|PATIENT_MODEL\b", all_code),
+          "%d chars of notebook code scanned" % len(all_code))
 
     # ------------------------------------------------------------- 13. notebook: one file, and it runs
     check("notebook regenerates: strict md/code alternation",
@@ -547,8 +1077,30 @@ def main():
           ['"git", "clone"', "EDUCATOR_MODEL_ID = ", "load_episodes", "parse_demographics",
            "get_latest_checkpoint", "class PatientAgent", "def trajectory_reward", "SAVE_EVERY_STEPS"],
           "spec sections present")
+    b5_code, _ = cell_after("B.5 Reward Model v1 on four transcripts")
+    check("B.5 proves its own orderings instead of only printing them",
+          all(a in b5_code for a in ("assert _res['plain']['total'] > _res['rambling']['total'] > "
+                                     "_res['jargon']['total']",
+                                     "_res['rambling']['length'] < 0.0",
+                                     "_res['invent']['hallucination'] < 0.0",
+                                     "_res['plain']['total'] > _res['invent']['total']",
+                                     "safety_unmeasured", "hallucination_unmeasured")),
+          "%d asserts in the demo cell" % len(re.findall(r"^\s*assert", b5_code, re.M)))
+    check("B.5 skips the total-ordering asserts for the terms this run switched off",
+          "_dead = set(cfg.disabled_rewards())" in b5_code
+          and "if not {'outcome', 'readability', 'length'} & _dead:" in b5_code
+          and "if not {'outcome', 'readability', 'hallucination'} & _dead:" in b5_code
+          and "ablation run: %s carry no weight in R_total" in b5_code,
+          "%d of %d asserts in the demo cell are weight-guarded"
+          % (len(re.findall(r"\n    assert", b5_code)), len(re.findall(r"^\s*assert", b5_code, re.M))))
+    check("B.1b logs the coefficients and the ablation set into the run config",
+          '"reward_weights": cfg.reward_weights()' in wb_code
+          and '"ablated_terms": cfg.disabled_rewards()' in wb_code,
+          "wandb.init config carries both")
 
-    for _p in (Path(cfg.log_dir) / "rl_metrics_log.csv", Path(cfg.log_dir) / "verbose_dialogues.jsonl"):
+    _nb_logs = Path(ALLOWED_WRITE_ROOT) / "logs"
+    for _p in (_nb_logs / "rl_metrics_log.csv", _nb_logs / "episodes_history.jsonl",
+               _nb_logs / "corpus_manifest.json"):
         _p.unlink(missing_ok=True)      # the notebook run must show its own rows, not section 10's
     os.environ.update(MPLBACKEND="Agg", RL_THESIS_LINK="0")
     # @dataclass resolves string annotations through sys.modules[cls.__module__].__dict__, so the exec
@@ -593,11 +1145,99 @@ def main():
                                     getattr(ns.get("cfg"), "max_episodes", "-")))
     check("notebook wrote its adapter, metrics, logs and chart inside the authorised folder",
           all((Path(ns["ALLOWED_WRITE_ROOT"]) / n).exists() for n in
-              ("final_adapter", "grpo_metrics.json", "grpo_curves.png", "logs/rl_metrics_log.csv",
-               "logs/verbose_dialogues.jsonl")),
+              ("final_adapter", "exported_adapter", "grpo_metrics.json", "grpo_curves.png",
+               "logs/rl_metrics_log.csv", "logs/episodes_history.jsonl", "logs/corpus_manifest.json")),
           str(ns["ALLOWED_WRITE_ROOT"]))
     check("notebook logged one CSV row per trained episode",
           len(read_rows(ns["cfg"])) == 2, "%d rows" % len(read_rows(ns["cfg"])))
+    _nbw = ns["cfg"].reward_weights()
+    check("the executed run's Config carries cell 2's six coefficients, process off by default",
+          _nbw == {"outcome": 1.0, "readability": 0.2, "length": 1.0, "safety": 1.0, "hallucination": 1.0,
+                   "process": 0.0} and ns["cfg"].disabled_rewards() == ["process"], str(_nbw))
+    _mrows = json.loads((Path(ns["ALLOWED_WRITE_ROOT"]) / "grpo_metrics.json").read_text(encoding="utf-8"))
+    check("every step the executed notebook saved states its own weights and contributions",
+          bool(_mrows) and all(s.get("weights") == _nbw and set(s.get("contributions") or {}) == set(_nbw)
+                               and abs(s["mean_reward"] - sum(s["contributions"].values())) < 5e-3
+                               for s in _mrows),
+          "%d steps, contributions %s" % (len(_mrows), _mrows[0].get("contributions")))
+    # The end of the run must be resumable in the sense the directive asks for: not just the adapter, but the
+    # optimiser, the schedule and the position in the corpus.
+    _fa = Path(ns["ALLOWED_WRITE_ROOT"]) / "final_adapter"
+    _st = torch.load(_fa / "optimizer_state.pt", map_location="cpu", weights_only=False)
+    _ts = json.loads((_fa / "training_state.json").read_text(encoding="utf-8"))
+    check("the closing checkpoint carries optimiser state, scheduler state and the next episode index",
+          (_fa / "optimizer_state.pt").is_file() and (_fa / "training_state.json").is_file()
+          and set(_st) == {"optimizer", "scheduler", "meta"} and _st["optimizer"].get("state") is not None
+          and _ts["trigger"] == "end of run"
+          and _ts["episode_index"] == ns["episodes"][1].sequential_id + 1,
+          "%s | step %s | next episode %s (the smoke stub is a plain model, so save_pretrained writes "
+          "model.safetensors where a real PEFT run writes adapter_model.safetensors)"
+          % (sorted(p.name for p in _fa.iterdir()), _ts["step"], _ts["episode_index"]))
+    check("the resume state is round-trippable into a live optimiser",
+          load_run_state(ns["cfg"], _fa,
+                         torch.optim.AdamW(ns["model"].parameters(), lr=1e-5), None).get(
+                             "optimizer_restored") is True,
+          "optimizer_state.pt loads into the same model and reports the position it saved")
+    _hist = read_history(ns["cfg"])
+    check("the executed notebook wrote one history record per trajectory of every episode",
+          len(_hist) == 2 * ns["cfg"].num_generations
+          and all(h["dialogue"] and h["mcq"]["questions"] and h["rewards"]["total_reward"] is not None
+                  and h["rewards"]["reward_weights"] and h["rewards"]["contributions"] for h in _hist),
+          "%d records" % len(_hist))
+    check("sequential ids in the executed run come from the corpus, not the list position",
+          {h["sequential_id"] for h in _hist} == {e.sequential_id for e in ns["episodes"][:2]},
+          str(sorted({h["sequential_id"] for h in _hist})))
+
+    # -------------------------------------------------------------------- 14. reward documentation
+    _rd = HERE / "README.md"
+    txt = _rd.read_text(encoding="utf-8") if _rd.is_file() else ""
+    check("README.md carries a dedicated Reward Model v1 section",
+          "# Reward Model v1" in txt and all(t in txt for t in ("R_outcome", "R_readability", "R_length",
+                                                               "R_safety", "R_hallucination", "R_process")),
+          "%d chars | %d sections" % (len(txt), txt.count("\n## ")))
+    dflt = Config()
+
+    def _doc(pattern):
+        m = re.search(pattern, txt)
+        return float(m.group(1)) if m else None
+
+    quoted = {"w_readability": (_doc(r"w_readability\s*=\s*([0-9.]+)"), dflt.w_readability),
+              "grade_band_slope": (_doc(r"slope\s*`([0-9.]+)`"), dflt.grade_band_slope),
+              "target band centre": (_doc(r"centre\s*`([0-9.]+)`"),
+                                     0.5 * (dflt.target_grade_lo + dflt.target_grade_hi)),
+              "max_words_per_turn": (_doc(r"cap\s*`(\d+)`\s*words"), float(dflt.max_words_per_turn)),
+              "length_pen_per_word": (_doc(r"`([0-9.]+)`/word"), dflt.length_pen_per_word),
+              "safety_penalty": (_doc(r"safety_penalty\s*=\s*[−-]([0-9.]+)"), -dflt.safety_penalty),
+              "hallucination_penalty": (_doc(r"hallucination_penalty\s*=\s*[−-]([0-9.]+)"),
+                                        -dflt.hallucination_penalty),
+              "hallucination_floor": (_doc(r"hallucination_floor\s*=\s*[−-]([0-9.]+)"),
+                                      -dflt.hallucination_floor),
+              "w_outcome": (_doc(r"w_outcome\s*=\s*([0-9.]+)"), dflt.w_outcome),
+              "w_length": (_doc(r"w_length\s*=\s*([0-9.]+)"), dflt.w_length),
+              "w_safety": (_doc(r"w_safety\s*=\s*([0-9.]+)"), dflt.w_safety),
+              "w_hallucination": (_doc(r"w_hallucination\s*=\s*([0-9.]+)"), dflt.w_hallucination),
+              "w_process": (_doc(r"w_process\s*=\s*([0-9.]+)"), dflt.w_process)}
+    check("every coefficient the README quotes is the default Config actually uses",
+          all(v is not None and abs(v - want) < 1e-9 for v, want in quoted.values()),
+          {k: (g, w) for k, (g, w) in quoted.items() if g is None or abs(g - w) > 1e-9})
+    check("the README documents both unmeasurable flags and the offline constraint they protect",
+          all(t in txt for t in ("safety_unmeasured", "hallucination_unmeasured", "Zero-API",
+                                 "cui_drug_lexicon.json")),
+          [t for t in ("safety_unmeasured", "hallucination_unmeasured", "Zero-API", "cui_drug_lexicon.json")
+           if t not in txt])
+    check("the README documents the switch surface: one cell-2 constant per term, 0.0 meaning off",
+          all(t in txt for t in ("`W_OUTCOME`", "`W_READABILITY`", "`W_LENGTH`", "`W_SAFETY`",
+                                 "`W_HALLUCINATION`", "`W_PROCESS`", "reward_weights()",
+                                 "switched off for this run", "ablated_terms"))
+          and "0.0" in txt,
+          [t for t in ("`W_OUTCOME`", "`W_HALLUCINATION`", "reward_weights()", "switched off for this run",
+                       "ablated_terms") if t not in txt])
+    _ex = re.search(r"R_total ([0-9.-]+) = outcome ([0-9.-]+) \+ readability ([0-9.-]+) \+ length "
+                    r"([0-9.-]+) \+ safety ([0-9.-]+)\s*\n\s*\+ hallucination ([0-9.-]+) \+ process ([0-9.-]+)", txt)
+    check("the README's example log line adds up, with the zeroed term shown as 0.0000",
+          _ex is not None and abs(float(_ex.group(1)) - sum(float(_ex.group(i)) for i in range(2, 8))) < 1e-6
+          and "switched off for this run (scored above, not applied): process raw" in txt,
+          _ex.group(0).replace("\n", " ") if _ex else "- no example sum line -")
 
     print("\n%s" % ("ALL CHECKS PASSED" if not FAILS else "FAILED: " + ", ".join(FAILS)))
     return 1 if FAILS else 0
