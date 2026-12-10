@@ -373,6 +373,10 @@ def policy_report(model, cfg: Config, info: dict) -> None:
     trainable = [p for p in model.parameters() if p.requires_grad]
     print('trainable params: %.2fM of %.2fM' % (sum(p.numel() for p in trainable) / 1e6,
                                                  sum(p.numel() for p in model.parameters()) / 1e6))
+    if info.get('lora_modules'):
+        print('lora targets  %d modules%s' % (info['lora_modules'],
+              ' (inner linear of %s wrappers)' % ', '.join(info['lora_wrappers'])
+              if info.get('lora_wrappers') else ''))
     print('step numbering continues from', info['start_step'])
     if torch.cuda.is_available():
         # Where the educator actually landed, measured after the load rather than asserted from the config:

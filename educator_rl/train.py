@@ -151,6 +151,37 @@ def _kbit_fallback(base):
         p.requires_grad_(False)
 
 
+def _lora_target_keys(model, leaf_names):
+    """Full module keys peft can wrap for `leaf_names`, reaching inside architecture wrappers.
+
+    Transformers 5.20's Gemma 4 names its projections q_proj/... but the module carrying that name is a
+    `Gemma4ClippableLinear` (a wrapper with a `.linear` child). peft's LoRA only injects into nn.Linear, so the
+    wrapper itself is rejected; the weight-bearing child is the module to adapt, and the wrapper's forward
+    still calls it. Returns (keys, wrapper class names, leaf names that matched nothing).
+    """
+    import torch
+    names = set(leaf_names)
+    keys, wrappers, seen = [], [], {n: 0 for n in names}
+    for path, mod in model.named_modules():
+        leaf = path.rsplit(".", 1)[-1]
+        if leaf not in names:
+            continue
+        if isinstance(mod, torch.nn.Linear):
+            keys.append(path)
+            seen[leaf] += 1
+            continue
+        inner = getattr(mod, "linear", None)
+        inner_name = "linear" if isinstance(inner, torch.nn.Linear) else None
+        if inner_name is None:
+            kids = [(n, m) for n, m in mod.named_children() if isinstance(m, torch.nn.Linear)]
+            inner_name = kids[0][0] if len(kids) == 1 else None
+        if inner_name:
+            keys.append(path + "." + inner_name)
+            wrappers.append(type(mod).__name__)
+            seen[leaf] += 1
+    return keys, wrappers, [n for n, c in seen.items() if not c]
+
+
 def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool = None):
     """Load the educator. bf16 on CUDA, fp32 on CPU; LoRA only when peft is installed.
 
@@ -191,7 +222,7 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     base.config.pad_token_id = tok.pad_token_id
     want_resume = cfg.resume if resume is None else resume
     ckpt = get_latest_checkpoint(cfg) if want_resume else None
-    wrapped, resumed, prep = False, None, None
+    wrapped, resumed, prep, lora_modules, lora_wrappers = False, None, None, 0, []
     if use_lora:
         try:
             from peft import LoraConfig, PeftModel, TaskType, get_peft_model
@@ -225,9 +256,30 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
                 base = PeftModel.from_pretrained(base, str(ckpt), is_trainable=True)
                 resumed = str(ckpt)
             else:
-                base = get_peft_model(base, LoraConfig(
-                    r=cfg.lora_r, lora_alpha=cfg.lora_alpha, lora_dropout=cfg.lora_dropout,
-                    target_modules=list(cfg.lora_target_modules), bias="none", task_type=TaskType.CAUSAL_LM))
+                # Exact module keys, not leaf names: on Gemma 4 the module named q_proj is a clipping wrapper
+                # and peft refuses to replace it, so the key points at the wrapper's inner linear instead.
+                targets, wrappers, unmatched = _lora_target_keys(base, cfg.lora_target_modules)
+                if not targets:                       # nothing matched: let peft report the bad leaf names
+                    targets = list(cfg.lora_target_modules)
+                try:
+                    base = get_peft_model(base, LoraConfig(
+                        r=cfg.lora_r, lora_alpha=cfg.lora_alpha, lora_dropout=cfg.lora_dropout,
+                        target_modules=targets, bias="none", task_type=TaskType.CAUSAL_LM))
+                except ValueError as exc:                               # noqa: BLE001 - one readable FIX
+                    raise RuntimeError(
+                        "peft could not inject LoRA into %s: %s. The architecture wraps its projections in a "
+                        "module class this peft does not adapt; use an educator with plain nn.Linear "
+                        "projections, or pin a peft release that supports the wrapper."
+                        % (mid, str(exc).splitlines()[0])) from exc
+                lora_modules = len(targets)
+                lora_wrappers = sorted(set(wrappers))
+                if lora_wrappers:
+                    print("[policy] %s wraps its projections in %s; LoRA targets %d modules and reaches "
+                          "inside the wrappers to their linear child"
+                          % (mid, ", ".join(lora_wrappers), lora_modules))
+                if unmatched:
+                    print("FIX: LORA_TARGET_MODULES names %s, but no module with that name was found - those "
+                          "layers stay frozen." % ", ".join(unmatched))
             wrapped = True
         except ImportError:
             print("[policy] peft not installed - training the full weights instead")
@@ -236,6 +288,7 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     base.train()
     info = {"device": device, "dtype": str(dtype), "lora": wrapped, "resumed_from": resumed,
             "start_step": step_of_checkpoint(ckpt),
+            "lora_modules": lora_modules, "lora_wrappers": lora_wrappers,
             "quantized": getattr(base, "quantization_method", None), "kbit_prep": prep}
     if device.startswith("cuda"):
         idx = int(device.split(":")[1]) if ":" in device else torch.cuda.current_device()
@@ -296,6 +349,7 @@ def update_from_group(model, tok, members, cfg, optimizer, scaler_stats: dict) -
         return {"skipped": True}
     optimizer.zero_grad(set_to_none=True)
     micro, totals = 0, {"loss": 0.0, "kl": 0.0, "clip_frac": 0.0, "n": 0}
+    grad_checked = False
     for inner in range(cfg.inner_epochs):
         for m in usable:
             for r in m["records"]:
@@ -310,6 +364,17 @@ def update_from_group(model, tok, members, cfg, optimizer, scaler_stats: dict) -
                 loss, st = grpo_loss(logp_new, logp_old, logp_ref, m["advantage"],
                                      cfg.clip_epsilon, cfg.beta_kl)
                 (loss / max(1, cfg.gradient_accumulation_steps)).backward()
+                if not grad_checked:
+                    # An adapter that is not on the forward path trains nothing and logs a flat curve; name
+                    # that on the first update instead of spending the session on it.
+                    if not any(p.grad is not None and float(p.grad.abs().sum()) > 0
+                               for p in model.parameters() if p.requires_grad):
+                        raise RuntimeError(
+                            "no trainable parameter received a gradient on the first update: the adapted "
+                            "modules are not on the forward path (an architecture wrapper may read the "
+                            "weight directly instead of calling the module). Switch to an educator whose "
+                            "projections peft can adapt, or set LOAD_4BIT=False / a different peft release.")
+                    grad_checked = True
                 micro += 1
                 totals["loss"] += float(loss.detach())
                 totals["kl"] += st["kl"]

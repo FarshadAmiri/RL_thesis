@@ -1282,6 +1282,38 @@ def main():
           "load_in_4bit=True" in train_src and "prepare_model_for_kbit_training" in train_src
           and "BitsAndBytesConfig" in train_src)
 
+    # Gemma 4 (transformers 5.20) puts a .linear inside a Gemma4ClippableLinear named q_proj; peft only
+    # injects into nn.Linear, so the target key has to point at the inner child. Fake both shapes offline.
+    import torch.nn as nn
+
+    class _ClipLinear(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.linear = nn.Linear(4, 4, bias=False)
+
+        def forward(self, x):
+            return self.linear(x).clamp(-1.0, 1.0)
+
+    class _FakeBase(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.q_proj = _ClipLinear()
+            self.k_proj = nn.Linear(4, 4, bias=False)
+            self.other = nn.Linear(4, 4, bias=False)
+
+    from educator_rl.train import _lora_target_keys, build_policy
+    _keys, _wraps, _miss = _lora_target_keys(_FakeBase(), ["q_proj", "k_proj", "nope"])
+    check("LoRA target keys reach inside Gemma4ClippableLinear-style wrappers",
+          _keys == ["q_proj.linear", "k_proj"] and _wraps == ["_ClipLinear"] and _miss == ["nope"],
+          _keys and "%s | %s | missing %s" % (_keys, _wraps, _miss))
+    check("build_policy resolves target keys before peft injects, and names a failed wrapper",
+          "_lora_target_keys(base, cfg.lora_target_modules)" in inspect.getsource(build_policy)
+          and "target_modules=targets" in inspect.getsource(build_policy)
+          and "could not inject LoRA" in inspect.getsource(build_policy))
+    from educator_rl.train import update_from_group
+    check("an adapter that is not on the forward path fails the first update by name",
+          "received a gradient on the first update" in inspect.getsource(update_from_group))
+
     # ------------------------------------------- 12b. the two cells the spec adds: health check, then W&B
     def cell_after(title):
         j = next(i for i, (s, k) in enumerate(zip(cells, kinds))
