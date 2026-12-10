@@ -10,14 +10,38 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from pathlib import Path
 
-# PKG_ROOT is this package's parent when imported, or the working directory when the source is inlined into a
-# notebook cell (a cell has no __file__). On Kaggle that cwd is /kaggle/working.
-PKG_ROOT = (Path(__file__).resolve().parent.parent if "__file__" in globals() else Path.cwd())
+# --- root resolution -----------------------------------------------------------
+# A notebook cell has no `__file__`, so the package's home is wherever the kernel sits. On Kaggle that cwd is
+# /kaggle/working, and cell 1 clones this project *into* it, so the checkout - with output/, RL_data/ and the
+# checkpoints inside - is the subfolder. Resolving to the clone keeps read and write on one tree: a run that
+# clones into RL_thesis must not then log beside it. The name is matched case-folded because Kaggle's own
+# repository attach capitalises the folder (RL_Thesis) while `git clone` writes the name from the URL (RL_thesis),
+# and the two spellings must not become two roots.
+REPO_DIR_NAME = "rl_thesis"
+
+
+def repo_checkout():
+    """The project root for inlined source: the RL_thesis checkout under the cwd, else the cwd itself."""
+    cwd = Path.cwd()
+    try:
+        children = sorted(cwd.iterdir(), key=lambda p: p.name.lower())
+    except OSError:
+        return cwd
+    for child in children:
+        if child.is_dir() and child.name.lower() == REPO_DIR_NAME and ((child / ".git").exists()
+                                                                      or (child / "RL_data").is_dir()):
+            return child
+    return cwd
+
+
+PKG_ROOT = (Path(__file__).resolve().parent.parent if "__file__" in globals() else repo_checkout())
 CODE_QODER = PKG_ROOT.parent                                # code_Qoder
 
 # --- write guard ---------------------------------------------------------------
-# The standing rule for this project: this agent writes only inside code_Qoder/RL/output. Matching folders by
-# name is how a previous harness climbed into another agent's tree, so every write goes through assert_writable.
+# The standing rule for this project: everything a run produces lands in the output/ folder of this checkout -
+# code_Qoder/RL/output on a laptop, /kaggle/working/RL_thesis/output on Kaggle, because that is the folder the
+# clone cell created and the one holding RL_data. Matching folders by name is how a previous harness climbed into
+# another agent's tree, so every write goes through assert_writable.
 ALLOWED_WRITE_ROOT = (PKG_ROOT / "output").resolve()
 
 
@@ -37,8 +61,8 @@ def _first_existing(*cands):
 
 
 def _data_dir():
-    """rl-data: the Kaggle dataset mount, the RL_thesis clone, or the local checkout - whichever has the MCQs."""
-    for c in ("/kaggle/input/rl-data", "./RL_thesis/RL_data", PKG_ROOT / "RL_data"):
+    """rl-data: the Kaggle dataset mount if attached, else the RL_data folder travelling with this checkout."""
+    for c in ("/kaggle/input/rl-data", PKG_ROOT / "RL_data"):
         if (Path(c) / "MCQ_jsons").is_dir():
             return Path(c)
     return Path("/kaggle/input/rl-data")
@@ -205,6 +229,10 @@ class Config:
         self.checkpoint_dir = assert_writable(self.out_dir / "checkpoints")
         self.log_dir = assert_writable(self.out_dir / "logs")
         self.out_dir = assert_writable(self.out_dir)
+        # Create the tree here rather than at the first write: the notebook's earliest write is B.2's manifest,
+        # long before any log_step, and on a fresh /kaggle/working none of these directories exist yet.
+        for _d in (self.out_dir, self.checkpoint_dir, self.log_dir):
+            _d.mkdir(parents=True, exist_ok=True)
         if self.num_generations < 2:
             raise ValueError("GRPO needs num_generations >= 2 to form a group")
         if self.target_grade_lo > self.target_grade_hi:

@@ -145,9 +145,11 @@ secret in `SECRET_NAMES` into `os.environ` once, up front, so that later code - 
 name to that list; nothing else needs to change. Only presence is ever printed, never a value, and the clone URL
 is redacted so a future `https://user:token@` private URL cannot leak into the saved notebook output.
 
-The clone is convenience, not a dependency: the repo carries `educator_rl/` and `RL_data/`, but this notebook
-defines its own copy of every module in Part A and only reads the data folder from the clone. Set
-`RL_THESIS_LINK=0` in the environment to skip it (that is how the offline smoke pass avoids the network).
+The clone is convenience, not a dependency, but it *is* the working tree when it exists: `config.repo_checkout()`
+resolves the project root to the `RL_thesis` folder under the kernel's cwd, so `RL_data/` is read from inside it
+and `output/` - logs, checkpoints, adapters, curves - is written there too. One root, so a run never clones into
+one folder and logs beside it. Set `RL_THESIS_LINK=0` in the environment to skip the clone (that is how the offline
+smoke pass avoids the network); the root then stays the cwd and everything resolves there instead.
 
 Deliberate deviations from the V2 spec, each with a reason:
 
@@ -256,7 +258,7 @@ print("HF_TOKEN is the one that blocks a run: the default educator is gated, so 
       "OPENROUTER_API_KEY), and none is needed while PATIENT_BACKEND = 'mock'. WANDB_API_KEY is optional: "
       "without it the run logs to the CSV and JSONL only.")
 
-# --- optional link to the RL_thesis repo (data + prior art live there; this notebook does not need them) -----
+# --- the RL_thesis checkout (this is the working tree: RL_data lives inside it, so output/ does too) ---------
 REPO_URL = os.environ.get("RL_THESIS_REPO") or DEFAULT_REPO_URL
 os.environ.setdefault("RL_THESIS_REPO", REPO_URL)
 REPO_DIR = "./RL_thesis"
@@ -273,6 +275,10 @@ if LINK_REPO:
     sys.path.append(str(Path(REPO_DIR).resolve()))
 else:
     print("repo link skipped (RL_THESIS_LINK=0) - the notebook is self-contained.")
+# `config.repo_checkout()` picks up this same folder as PKG_ROOT, so RL_data is read from inside the clone and
+# output/ is written there too. Without that, a Kaggle session clones into RL_thesis and then logs beside it.
+print("working root:", str(Path(REPO_DIR).resolve()) if Path(REPO_DIR).is_dir() else str(Path.cwd()),
+      "(B.1 prints the resolved output/, logs/ and checkpoints/ trees)")
 print('python', sys.version.split()[0], '| torch', torch.__version__,
       '| cuda', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'UNAVAILABLE')
 if not torch.cuda.is_available():
@@ -452,6 +458,8 @@ print('G / turns / lr', cfg.num_generations, cfg.max_turns, cfg.learning_rate, '
 print('schedule      ', cfg.lr_scheduler, '| warmup', cfg.warmup_steps, '| saves every', cfg.save_every_steps,
       'episodes or', cfg.save_every_minutes, 'minutes')
 print('episodes      ', 'window', cfg.episode_window, '| cap', cfg.max_episodes, '| smoke rule: 20 first')
+print('paths         root', PKG_ROOT, '| writes', cfg.out_dir, '| logs', cfg.log_dir, '| ckpts',
+      cfg.checkpoint_dir)
 print('rl-data       ', str(cfg.rl_data_dir), '| summaries', cfg.summaries_dir.is_dir(), '| mcqs',
       cfg.mcq_dir.is_dir(), '| clean filter', cfg.use_clean_filter,
       '| clean ids file', cfg.clean_ids_json.is_file())
@@ -561,8 +569,10 @@ else:
                              "python": sys.version.split()[0], "torch": torch.__version__,
                              "transformers": transformers.__version__},
                      name=os.environ.get("WANDB_RUN_NAME") or None, dir=str(ALLOWED_WRITE_ROOT),
-                     reinit=True, mode="online" if _wb_online else "disabled")
-    print("wandb mode:", wb.mode, "| project:", WANDB_PROJECT,
+                     reinit="return_previous", mode="online" if _wb_online else "disabled")
+    # A Run has no public `.mode` attribute - the resolved mode lives on Run.settings, which reads correctly for
+    # the disabled branch too, so the cell prints what actually happened instead of raising after init succeeded.
+    print("wandb mode:", getattr(getattr(wb, "settings", None), "mode", "unknown"), "| project:", WANDB_PROJECT,
           "| key:", "present" if _wb_key else "absent -> disabled (the CSV and JSONL logs are unaffected)")"""),
     ("B.2 Dataset join and corpus", """
 Measure the dataset before training on it, rather than trusting its name: how many summaries and MCQ files are

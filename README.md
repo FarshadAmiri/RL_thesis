@@ -9,7 +9,7 @@ safety, hallucination.
 RL/
 ├── rl_educator_grpo_training.ipynb   the Kaggle notebook (generated — do not hand-edit)
 ├── build_rl_notebook.py              the generator: inlines educator_rl/*.py into the notebook cells
-├── smoke.py                          193 offline checks over the real corpus; run this before any scaling run
+├── smoke.py                          203 offline checks over the real corpus; run this before any scaling run
 ├── calibrate_reward.py               re-derives the corpus-wide hallucination calibration table below
 ├── educator_rl/                      config · data · patient · rewards · grpo · rollout · train · monitor
 ├── RL_data/                          MCQ_jsons/ · MultisynDS_clean_en/ · KGs/ · pruning_results/
@@ -36,6 +36,14 @@ Three patient backends, one interface (`educator_rl.patient.make_patient`):
 | `mock` | nothing | CPU — deterministic, the default for smoke tests |
 | `api` | one provider key | remote — any OpenAI-compatible endpoint, `response_format={"type":"json_object"}` with a JSON-retry fallback |
 | `local` | a second GPU | `cuda:1` — the educator stays untouched on `cuda:0`; chat template, stop tokens and the thinking switch are read from the checkpoint's own tokenizer config |
+
+One root per run. A notebook cell has no `__file__`, so `config.repo_checkout()` resolves the project root to the
+`RL_thesis` clone under the kernel's cwd — `/kaggle/working/RL_thesis` — and everything hangs off that single
+folder: `RL_data/` is read from it and `output/{logs,checkpoints,...}` is written into it. The name is matched
+case-folded because Kaggle's repository-attach spells the folder `RL_Thesis` while `git clone` writes `RL_thesis`;
+two spellings must not become two roots. With `RL_THESIS_LINK=0`, or when the clone never happens, the root is the
+cwd, and `Config` creates the tree it needs at construction — the first write of a run (B.2's manifest) happens
+long before any logging call.
 
 Logging is append-only and survives a killed session: `output/logs/rl_metrics_log.csv` (one row per episode) and
 `output/logs/episodes_history.jsonl` (one record per trajectory: the dialogue, the MCQ items with the patient's

@@ -383,6 +383,7 @@ def write_manifest(cfg, episodes: list, name: str = "corpus_manifest.json") -> P
     """Persist the index map beside the logs, so a checkpoint says which documents those ids were."""
     rows = build_manifest(episodes)
     out = assert_writable(Path(cfg.log_dir) / name)
+    out.parent.mkdir(parents=True, exist_ok=True)            # log_dir can be pointed somewhere new after Config
     out.write_text(json.dumps(rows, indent=1), encoding="utf-8")
     return out
 

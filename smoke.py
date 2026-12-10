@@ -7,6 +7,8 @@ Exit code 0 means every check passed. This is the pre-flight the project rules r
 from __future__ import annotations
 
 import ast
+import builtins
+import inspect
 import json
 import os
 import re
@@ -35,6 +37,75 @@ def touch(path, text="x"):
     return path
 
 
+def _bind(target, out):
+    if isinstance(target, ast.Name):
+        out.add(target.id)
+    elif isinstance(target, (ast.Tuple, ast.List)):
+        for e in target.elts:
+            _bind(e, out)
+    elif isinstance(target, ast.Starred):
+        _bind(target.value, out)
+
+
+def _declared(node, out):
+    """Every name `node` binds: defs and their parameters, imports, assignments, loop and with targets,
+    comprehension targets, `except ... as`, walrus, and global/nonlocal declarations."""
+    for n in ast.walk(node):
+        if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+            out.add(n.name)
+            args = getattr(n, "args", None)
+            if args:
+                for a in args.args + args.kwonlyargs + args.posonlyargs:
+                    out.add(a.arg)
+                if args.vararg:
+                    out.add(args.vararg.arg)
+                if args.kwarg:
+                    out.add(args.kwarg.arg)
+        elif isinstance(n, ast.Assign):
+            for t in n.targets:
+                _bind(t, out)
+        elif isinstance(n, (ast.AugAssign, ast.AnnAssign, ast.NamedExpr)):
+            _bind(n.target, out)
+        elif isinstance(n, (ast.For, ast.AsyncFor, ast.comprehension)):
+            _bind(n.target, out)
+        elif isinstance(n, (ast.With, ast.AsyncWith)):
+            for m in n.items:
+                if m.optional_vars:
+                    _bind(m.optional_vars, out)
+        elif isinstance(n, ast.ExceptHandler) and n.name:
+            out.add(n.name)
+        elif isinstance(n, ast.arg):
+            out.add(n.arg)
+        elif isinstance(n, (ast.Global, ast.Nonlocal)):
+            out.update(n.names)
+        elif isinstance(n, (ast.Import, ast.ImportFrom)):
+            for a in n.names:
+                out.add((a.asname or a.name).split(".")[0])
+    return out
+
+
+def undef_names(path):
+    """Names a function reads that neither its own scope nor the module nor builtins ever define.
+
+    A rename that leaves one old name behind in a body is invisible to `ast.parse`, to an import, and to every
+    code path the suite does not execute - `LocalPatient.__init__` reached for a `load_in` that the signature had
+    already renamed to `quant`, and only a Kaggle run with PATIENT_BACKEND = "local" met it. Construction-time
+    validation is now tested, but a typo further down the body would still be silent, so the whole package is
+    swept here instead.
+    """
+    tree = ast.parse(Path(path).read_text(encoding="utf-8"))
+    known = set(dir(builtins))
+    for node in tree.body:
+        _declared(node, known)
+    hits = []
+    for fn in [n for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]:
+        local = _declared(fn, set())
+        for n in ast.walk(fn):
+            if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load) and n.id not in local and n.id not in known:
+                hits.append("%s:%d %s() reads undefined %r" % (Path(path).name, n.lineno, fn.name, n.id))
+    return sorted(hits)
+
+
 def main():
     # ---------------------------------------------------------------- 0. import + write guard
     from educator_rl import (ALLOWED_WRITE_ROOT, Config, MockPatient, assert_writable, blocked_drugs,
@@ -49,6 +120,9 @@ def main():
     from educator_rl.rewards import DIRECTIVE, DRUG_CLASS_INSTANCES, WITHDRAWN, drug_names, process_term
     from educator_rl.data import Episode, build_manifest, slice_episodes, write_manifest
     from educator_rl.monitor import format_step_block, read_history
+    import educator_rl.config as _cfg_mod
+    from educator_rl.config import repo_checkout
+    _csrc = inspect.getsource(_cfg_mod)
     check("package imports without trl/peft/textstat", True)
     try:
         assert_writable("D:/Windows/temp_x")
@@ -64,6 +138,49 @@ def main():
         shutil.rmtree(scratch)                      # smoke artifacts only; nothing here is a real run
     cfg = Config()
     cfg.patient_backend = "mock"
+    # On Kaggle the first write of the run is B.2's manifest, and a fresh /kaggle/working has no output tree yet -
+    # the FileNotFoundError was a directory that nothing had created, not a path that pointed at the wrong place.
+    _fresh = Path(ALLOWED_WRITE_ROOT) / "_fresh_out"
+    shutil.rmtree(_fresh, ignore_errors=True)
+    _fc = Config(out_dir=_fresh)
+    check("Config creates out/, checkpoints/ and logs/ where nothing existed yet",
+          all(d.is_dir() for d in (_fc.out_dir, _fc.checkpoint_dir, _fc.log_dir))
+          and _fc.log_dir.parent == _fc.out_dir, str(_fc.log_dir))
+    check("the first notebook write works on a bare tree, with no log_step having run",
+          write_manifest(_fc, [Episode(summary_id="a", raw_text="x", sequential_id=3)]).is_file(),
+          "corpus_manifest.json lands in a logs/ folder Config just made")
+    shutil.rmtree(_fresh, ignore_errors=True)
+    # Cell 1 clones into the kernel's cwd, so the checkout - not /kaggle/working - is the tree the run belongs to.
+    # Kaggle's repository-attach spells it RL_Thesis and `git clone` spells it RL_thesis; both must resolve to one
+    # root, or the notebook reads data from the clone and writes logs beside it.
+    _probe = Path(ALLOWED_WRITE_ROOT) / "_rootprobe"
+    shutil.rmtree(_probe, ignore_errors=True)
+    (_probe / "RL_Thesis" / "RL_data").mkdir(parents=True)
+    (_probe / "rl_thesis_empty").mkdir()
+    _here = Path.cwd()
+    os.chdir(_probe)
+    try:
+        _root = repo_checkout()
+    finally:
+        os.chdir(_here)
+    check("the inlined root is the clone, whichever spelling Kaggle gave the folder",
+          _root.name.lower() == "rl_thesis" and _root.parent == _probe.resolve(), str(_root))
+    _probe2 = _probe / "solo"
+    _probe2.mkdir()
+    (_probe2 / "rl_thesis").mkdir()                        # a directory of that name that is not a checkout
+    os.chdir(_probe2)
+    try:
+        _root2 = repo_checkout()
+    finally:
+        os.chdir(_here)
+    check("an empty folder of that name is not mistaken for the checkout", _root2 == _probe2.resolve(), str(_root2))
+    check("data and writes hang off that single root: no second cwd-relative RL_thesis path survives",
+          re.search(r'PKG_ROOT = .*else repo_checkout\(\)', _csrc) is not None
+          and 'ALLOWED_WRITE_ROOT = (PKG_ROOT / "output").resolve()' in _csrc
+          and '"/kaggle/input/rl-data", PKG_ROOT / "RL_data"' in _csrc
+          and "./RL_thesis" not in _csrc,
+          "PKG_ROOT -> output/, RL_data; the clone appears once, as the root")
+    shutil.rmtree(_probe, ignore_errors=True)
 
     # ---------------------------------------------------------------- 1. real dataset contract
     files = list_summaries(cfg)
@@ -339,7 +456,6 @@ def main():
                 _bad.append(("rx", _e.summary_id, [x["drug"] for x in _h2]))
     check("the term never charges the corpus's own text: notes and restated prescriptions",
           not _bad, "%d sampled episodes, %d charged %s" % (len(_sample), len(_bad), _bad[:3]))
-    import inspect
     from educator_rl import rewards as _rw
     _rsrc = inspect.getsource(_rw)
     check("the hallucination term is offline by construction: rewards.py imports no HTTP client",
@@ -623,7 +739,6 @@ def main():
     touch(rc.previous_run_checkpoint / "adapter_model.safetensors")
     check("a mounted previous adapter outranks this session's checkpoints",
           get_latest_checkpoint(rc) == rc.previous_run_checkpoint, str(rc.previous_run_checkpoint))
-    import inspect
     from educator_rl.train import build_policy
     src_bp = inspect.getsource(build_policy)
     check("resume path loads the adapter with is_trainable=True (continues, does not freeze)",
@@ -876,6 +991,21 @@ def main():
         bad = str(exc)
     check("a provider name in the backend slot is rejected, not silently mocked",
           "'mock', 'api' or 'local'" in bad, bad[:70])
+    # The constructor's own validation must run before it reaches CUDA: a Kaggle 'local' run that names a bad
+    # quant used to die on an undefined name instead, which reads as a broken backend rather than a typo in cell 2.
+    def _raises(fn):
+        try:
+            fn()
+            return ""
+        except Exception as exc:                          # noqa: BLE001 - the message is the finding
+            return "%s: %s" % (type(exc).__name__, exc)
+    quant_msg = _raises(lambda: LocalPatient(model_id="Qwen/Qwen3.5-9B", device="cpu", quant="int8bit"))
+    check("a bad patient_local_quant is rejected by name, not by an undefined variable",
+          "patient_local_quant" in quant_msg and "int8bit" in quant_msg and "NameError" not in quant_msg,
+          quant_msg[:90])
+    plumbed = _raises(lambda: make_patient(Config(patient_backend="local", patient_local_quant="int8bit")))
+    check("make_patient carries cfg.patient_local_quant into the local constructor",
+          "patient_local_quant" in plumbed and "NameError" not in plumbed, plumbed[:90])
 
     # ---------------------------------------------- 11b. the three endpoints, and the two notebook cells about them
     check("the provider table is the three OpenAI-compatible endpoints",
@@ -1035,6 +1165,43 @@ def main():
     check("the tracker is optional: a missing wandb package cannot stop training",
           "except ImportError" in wb_code and "wb = None" in wb_code,
           [l.strip() for l in wb_code.splitlines() if l.strip().startswith(("import wandb", "_wandb = None", "wb = None"))])
+
+    # wandb >= 0.28 hands back a Run that has no `.mode` attribute, so a cell reading wb.mode dies *after*
+    # wandb.init succeeded - the run exists in the cloud and the notebook stops. Exec the cell against a stub
+    # shaped like that Run instead of trusting the attribute name.
+    class _FakeRun:                                        # deliberately mode-less
+        settings = types.SimpleNamespace(mode="disabled")
+
+    _prev_wb = sys.modules.get("wandb", None)
+    _fake_wb = types.ModuleType("wandb")
+    _wb_inits = []
+    _fake_wb.init = lambda **kw: (_wb_inits.append(kw), _FakeRun())[1]
+    sys.modules["wandb"] = _fake_wb
+    import torch as _torch
+    import transformers as _transformers
+    _wbns = dict(os=os, sys=sys, torch=_torch, transformers=_transformers, cfg=cfg, Path=Path,
+                 ALLOWED_WRITE_ROOT=ALLOWED_WRITE_ROOT, EDUCATOR_MODEL_ID="m", LOAD_4BIT=False,
+                 PATIENT_BACKEND="mock", PATIENT_API_PROVIDER="openai", PATIENT_API_MODEL="gpt-4o-mini",
+                 PATIENT_TEMPERATURE=0.0, GRPO_GROUP_SIZE=4, MAX_TURNS=5, LEARNING_RATE=5e-6, KL_BETA=0.04,
+                 CLIP_EPSILON=0.2, GRADIENT_ACCUMULATION_STEPS=4, LORA_R=16, LORA_ALPHA=32, MAX_EPISODES=20,
+                 USE_CLEAN_FILTER=True, RESUME=True, WANDB_PROJECT="NoteAid-RL-Educator", WANDB_FORCE=False)
+    os.environ.pop("WANDB_API_KEY", None)
+    _wb_err = None
+    try:
+        exec(compile(wb_code, "<wbcell>", "exec"), _wbns)
+    except Exception as exc:                                  # noqa: BLE001
+        _wb_err = "%s: %s" % (type(exc).__name__, exc)
+    finally:
+        if _prev_wb is None:
+            sys.modules.pop("wandb", None)
+        else:
+            sys.modules["wandb"] = _prev_wb
+    check("B.1b survives a wandb Run that has no .mode attribute, which is what 0.28 ships",
+          _wb_err is None and _wb_inits and _wb_inits[0]["mode"] == "disabled"
+          and _wb_inits[0]["reinit"] == "return_previous"
+          and _wb_inits[0]["config"]["ablated_terms"] == cfg.disabled_rewards(),
+          _wb_err or "init(mode=%s, reinit=%s), config has the reward weights"
+          % (_wb_inits[0]["mode"], _wb_inits[0]["reinit"]))
     spec_metrics = ("R_total", "R_outcome", "R_readability", "R_safety", "R_process", "FKGL",
                     "policy_loss", "kl_divergence")
     wb_logged = next(cells[i] for i in code_idx if "_wb.log(" in cells[i])
@@ -1238,6 +1405,20 @@ def main():
           _ex is not None and abs(float(_ex.group(1)) - sum(float(_ex.group(i)) for i in range(2, 8))) < 1e-6
           and "switched off for this run (scored above, not applied): process raw" in txt,
           _ex.group(0).replace("\n", " ") if _ex else "- no example sum line -")
+
+    # ------------------------------------------------- 15. no name a function reads is left undefined
+    swept = sorted(p.name for p in (HERE / "educator_rl").glob("*.py"))
+    found = {p.name: undef_names(p) for p in sorted((HERE / "educator_rl").glob("*.py"))}
+    check("every module body reads only names its own scope, the module, or builtins define",
+          not any(found.values()), {k: v for k, v in found.items() if v} or swept)
+    _mut = (HERE / "output" / "_undef_probe.py")
+    _mut.write_text((HERE / "educator_rl" / "patient.py").read_text(encoding="utf-8").replace(
+        'self.quant = (quant or "int4").lower()',
+        'self.quant = (load_in or quant or "int4").lower()'), encoding="utf-8")
+    _caught = undef_names(_mut)
+    check("the sweep is the one that would have caught the Kaggle NameError, on a copy of the real file",
+          any("'load_in'" in h and "__init__" in h for h in _caught), _caught[:1] or "- not caught -")
+    _mut.unlink()
 
     print("\n%s" % ("ALL CHECKS PASSED" if not FAILS else "FAILED: " + ", ".join(FAILS)))
     return 1 if FAILS else 0

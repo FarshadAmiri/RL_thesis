@@ -653,7 +653,7 @@ class LocalPatient(APIPatient):
 
         self.provider = "local"
         self.model = model_id
-        self.quant = (load_in or quant or "int4").lower()
+        self.quant = (quant or "int4").lower()
         if self.quant not in ("int4", "int8", "none"):
             raise ValueError("patient_local_quant must be 'int4', 'int8' or 'none', got %r" % self.quant)
         self.temperature = temperature
