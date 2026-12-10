@@ -1,0 +1,1 @@
+{"model_type": "gemma4", "architectures": ["Gemma4ForConditionalGeneration"], "transformers_version": "5.5.0"}

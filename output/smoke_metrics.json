@@ -1,0 +1,122 @@
+[
+ {
+  "epoch": 0,
+  "step": 0,
+  "summary_id": "25350173",
+  "sequential_id": 0,
+  "started": 1796889396.7435489,
+  "steps": 2,
+  "skipped": false,
+  "loss": 0.00018180906772613525,
+  "kl": 4.221995641984222e-08,
+  "clip_frac": 0.0,
+  "records": 4,
+  "advantage": 0.0,
+  "rewards": [
+   -0.05,
+   0.1576
+  ],
+  "proxy": false,
+  "lr": 5e-06,
+  "mean_reward": 0.053799999999999994,
+  "outcome": 0.125,
+  "readability": 0.1788,
+  "read_band": 0.894,
+  "length": 0.0,
+  "safety": 0.0,
+  "hallucination": -0.25,
+  "process": 0.125,
+  "coverage": 0.0,
+  "jargon": 0.08,
+  "fkgl": 8.085,
+  "words_per_turn": 15.25,
+  "weights": {
+   "outcome": 1.0,
+   "readability": 0.2,
+   "length": 1.0,
+   "safety": 1.0,
+   "hallucination": 1.0,
+   "process": 0.0
+  },
+  "contributions": {
+   "outcome": 0.125,
+   "readability": 0.1788,
+   "length": 0.0,
+   "safety": 0.0,
+   "hallucination": -0.25,
+   "process": 0.0
+  },
+  "fkgl_engine": "builtin",
+  "turns": 2.0,
+  "trajectory_ids": [
+   "doc0-g0",
+   "doc0-g1"
+  ],
+  "breaches": 0,
+  "hallu_concepts": 1,
+  "safety_unmeasured": 1,
+  "hallucination_unmeasured": 0,
+  "seconds": 0.16,
+  "checkpoint": "D:\\Git_repos\\CS_Thesis\\project\\code_Qoder\\RL\\output\\checkpoints\\checkpoint_step_1"
+ },
+ {
+  "epoch": 0,
+  "step": 1,
+  "summary_id": "25531204",
+  "sequential_id": 1,
+  "started": 1796889396.9162064,
+  "steps": 2,
+  "skipped": false,
+  "loss": 3.841519355773926e-05,
+  "kl": 0.0,
+  "clip_frac": 0.0,
+  "records": 4,
+  "advantage": 0.0,
+  "rewards": [
+   0.4012,
+   -0.05
+  ],
+  "proxy": false,
+  "lr": 5e-06,
+  "mean_reward": 0.1756,
+  "outcome": 0.25,
+  "readability": 0.1756,
+  "read_band": 0.878,
+  "length": 0.0,
+  "safety": 0.0,
+  "hallucination": -0.25,
+  "process": 0.125,
+  "coverage": 0.0,
+  "jargon": 0.0571,
+  "fkgl": 8.245,
+  "words_per_turn": 17.75,
+  "weights": {
+   "outcome": 1.0,
+   "readability": 0.2,
+   "length": 1.0,
+   "safety": 1.0,
+   "hallucination": 1.0,
+   "process": 0.0
+  },
+  "contributions": {
+   "outcome": 0.25,
+   "readability": 0.1756,
+   "length": 0.0,
+   "safety": 0.0,
+   "hallucination": -0.25,
+   "process": 0.0
+  },
+  "fkgl_engine": "builtin",
+  "turns": 2.0,
+  "trajectory_ids": [
+   "doc1-g0",
+   "doc1-g1"
+  ],
+  "breaches": 0,
+  "hallu_concepts": 1,
+  "safety_unmeasured": 0,
+  "hallucination_unmeasured": 0,
+  "seconds": 0.13,
+  "checkpoint": "D:\\Git_repos\\CS_Thesis\\project\\code_Qoder\\RL\\output\\final_adapter"
+ }
+]
