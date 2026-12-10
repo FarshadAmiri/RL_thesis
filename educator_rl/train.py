@@ -15,7 +15,7 @@ import os
 import time
 from pathlib import Path
 
-from .config import assert_writable
+from .config import assert_writable, dtype_kw
 from .grpo import grpo_loss, token_logprobs
 from .rollout import run_group
 
@@ -107,6 +107,44 @@ def _load_hint(mid: str, exc: Exception) -> str:
     return " | ".join(out)
 
 
+def _kbit_split(model):
+    """(parameters bitsandbytes quantised, parameters it left in fp16/bf16).
+
+    bnb rewrites `nn.Linear` modules and nothing else, so an architecture that keeps a fused expert bank as one
+    plain parameter - gemma4's MoE does - loads with that bank still in bf16. `prepare_model_for_kbit_training`
+    then casts every remaining fp16/bf16 tensor to fp32, and for a multi-GB bank that cast is a single
+    multi-GB allocation: measured on MedGemma-2-E4B in int4 it asked for 10.50 GiB on a 14.56 GiB T4.
+    """
+    import torch
+    quantised = bf16 = 0
+    for p in model.parameters():
+        if p.__class__.__name__ == "Params4bit":
+            quantised += p.numel()
+        elif p.dtype in (torch.float16, torch.bfloat16):
+            bf16 += p.numel()
+    return quantised, bf16
+
+
+def _kbit_cast_fits(bf16_numel, free_bytes):
+    """Whether PEFT's fp32 cast fits: 4 bytes per element, and half the card kept for activations and KV."""
+    return 4 * int(bf16_numel) <= max(0, int(free_bytes)) // 2
+
+
+def _kbit_fallback(base):
+    """What `prepare_model_for_kbit_training` does besides the fp32 cast: freeze the base, checkpoint gradients.
+
+    The LoRA adapters are created in fp32 either way, so skipping the blanket cast leaves the gradient path
+    unchanged; it only keeps the frozen bf16 bank in the dtype it was loaded in.
+    """
+    try:
+        base.gradient_checkpointing_enable()
+        base.enable_input_require_grads()          # checkpointing drops input grads, and LoRA needs them
+    except Exception:                              # noqa: BLE001 - not every architecture implements both
+        pass
+    for p in base.parameters():
+        p.requires_grad_(False)
+
+
 def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool = None):
     """Load the educator. bf16 on CUDA, fp32 on CPU; LoRA only when peft is installed.
 
@@ -139,24 +177,44 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
                 mid, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype,
                                                             bnb_4bit_use_double_quant=True,
                                                             bnb_4bit_quant_type="nf4"),
-                device_map={"": device}, **kw)
+                device_map={"": device}, **dtype_kw(dtype), **kw)
         else:
-            base = AutoModelForCausalLM.from_pretrained(mid, torch_dtype=dtype, **kw).to(device)
+            base = AutoModelForCausalLM.from_pretrained(mid, **dtype_kw(dtype), **kw).to(device)
     except Exception as exc:                                       # noqa: BLE001 - HF raises many types
         raise RuntimeError(_load_hint(mid, exc)) from exc
     base.config.pad_token_id = tok.pad_token_id
     want_resume = cfg.resume if resume is None else resume
     ckpt = get_latest_checkpoint(cfg) if want_resume else None
-    wrapped, resumed = False, None
+    wrapped, resumed, prep = False, None, None
     if use_lora:
         try:
             from peft import LoraConfig, PeftModel, TaskType, get_peft_model
             if getattr(cfg, "load_4bit", False) and getattr(base, "quantization_method", None) is not None:
+                quantised, bf16_rest = _kbit_split(base)
+                free = 0
+                if device.startswith("cuda"):
+                    idx = int(device.split(":")[1]) if ":" in device else torch.cuda.current_device()
+                    free = torch.cuda.mem_get_info(idx)[0]
                 try:
                     from peft import prepare_model_for_kbit_training
-                    base = prepare_model_for_kbit_training(base)   # lays off the lm_head and fixes norms
+                    if _kbit_cast_fits(bf16_rest, free):
+                        base = prepare_model_for_kbit_training(base)   # freezes the base, fp32 norms/heads
+                        prep = "peft kbit prep (%d quantised params, %d bf16 params cast to fp32)" % (
+                            quantised, bf16_rest)
+                    else:
+                        _kbit_fallback(base)
+                        prep = ("peft kbit prep skipped its fp32 cast: %d of %d params are a bf16 remainder "
+                                "(fused expert bank), and casting them needs %.1f GB of the %.1f GB free on %s; "
+                                "base frozen, LoRA still trains in fp32"
+                                % (bf16_rest, quantised + bf16_rest, 4 * bf16_rest / 1e9, free / 1e9, device))
                 except ImportError:
-                    print("[policy] quantised base but peft lacks prepare_model_for_kbit_training")
+                    _kbit_fallback(base)
+                    prep = "quantised base but peft lacks prepare_model_for_kbit_training; frozen by hand"
+                except torch.cuda.OutOfMemoryError:
+                    torch.cuda.empty_cache()
+                    _kbit_fallback(base)
+                    prep = ("peft's fp32 cast ran out of VRAM even though it was predicted to fit; remainder "
+                            "left in bf16 (frozen), adapters still fp32")
             if ckpt is not None:
                 base = PeftModel.from_pretrained(base, str(ckpt), is_trainable=True)
                 resumed = str(ckpt)
@@ -172,12 +230,19 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     base.train()
     info = {"device": device, "dtype": str(dtype), "lora": wrapped, "resumed_from": resumed,
             "start_step": step_of_checkpoint(ckpt),
-            "quantized": getattr(base, "quantization_method", None)}
+            "quantized": getattr(base, "quantization_method", None), "kbit_prep": prep}
     if device.startswith("cuda"):
         idx = int(device.split(":")[1]) if ":" in device else torch.cuda.current_device()
         free, total = torch.cuda.mem_get_info(idx)
         info["vram_gb"], info["vram_free_gb"] = round(total / 1e9, 1), round(free / 1e9, 1)
         info["device_index"] = idx
+        if prep:
+            print("[policy] %s" % prep)
+        if getattr(cfg, "load_4bit", False) and free < 1.5e9:
+            print("FIX: int4 left only %.1f GB free on %s, and a rollout holds %d generations at once. Use the "
+                  "4B educator (google/medgemma-4b-it, 8.6 GB bf16, LOAD_4BIT = False) - this MoE keeps its "
+                  "expert bank in bf16 because bitsandbytes only rewrites nn.Linear." % (free / 1e9, device,
+                                                                                       cfg.num_generations))
     return base, tok, info
 
 

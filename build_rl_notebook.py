@@ -108,9 +108,10 @@ preflight which turns `ModuleNotFoundError: Could not import module 'Gemma4Confi
 is `gemma4`, supported from transformers 5.5.0 onward, and 8.0 B parameters is ~16 GB - more than a T4 gives
 you, which is what `LOAD_4BIT` is for.
 
-`build_policy` loads the educator in bf16 on CUDA (or int4 when `LOAD_4BIT` is set, with
-`prepare_model_for_kbit_training`) and wraps it in LoRA (`r=16, alpha=32, dropout=0.05`, the seven
-attention/MLP projections the spec lists). **Resumability**: `get_latest_checkpoint` prefers a mounted previous
+`build_policy` loads the educator on CUDA - int4 with `prepare_model_for_kbit_training` when `LOAD_4BIT` is set
+(which is the default: 15.99 GB of bf16 does not fit the card), bf16 when it is cleared - and wraps it in LoRA
+(`r=16, alpha=32, dropout=0.05`, the seven attention/MLP projections the spec lists).
+**Resumability**: `get_latest_checkpoint` prefers a mounted previous
 adapter and otherwise the newest `checkpoints/checkpoint_step_*`, loads it with `is_trainable=True`, and reports
 the step it continues from - so a capped Kaggle session extends the run instead of restarting it.
 
@@ -123,7 +124,8 @@ CELLS = [
     ("# NoteAid Educator Agent - multi-turn GRPO training (Kaggle T4 / P100 / L4)", """
 Self-contained: every function is defined in this notebook, so uploading the single `.ipynb` to Kaggle is
 enough. Trains an **Educator** (default `google/medgemma-2-E4B-it` - `model_type gemma4`, so it needs
-transformers >= 5.5, the `HF_TOKEN` secret and either a 24 GB L4 or `LOAD_4BIT = True`; swaps to
+transformers >= 5.5, the `HF_TOKEN` secret and int4 weights (`LOAD_4BIT = True`, the default, because 15.99 GB of
+bf16 will not fit a 16 GB T4); swaps to
 `google/medgemma-4b-it` or ungated `qwen/Qwen2.5-3B-Instruct` in cell 2) to explain cardiology discharge
 summaries to a simulated **Patient**, with GRPO + LoRA, against the `farshadamiri/rl-data` MCQ dataset.
 
@@ -255,7 +257,8 @@ print("never print a secret; if a name above reads 'missing', add it under Input
 print("HF_TOKEN is the one that blocks a run: the default educator is gated, so the token must exist as a secret "
       "AND the licence must be accepted on huggingface.co with the same account. Of the patient keys, only the "
       "provider chosen in cell 2 is used (openai -> OPENAI_API_KEY, groq -> GROQ_API_KEY, openrouter -> "
-      "OPENROUTER_API_KEY), and none is needed while PATIENT_BACKEND = 'mock'. WANDB_API_KEY is optional: "
+      "OPENROUTER_API_KEY), and none is needed for the default 'local' backend - the patient is a checkpoint on "
+      "the second card - nor for 'mock'. WANDB_API_KEY is optional: "
       "without it the run logs to the CSV and JSONL only.")
 
 # --- the RL_thesis checkout (this is the working tree: RL_data lives inside it, so output/ does too) ---------
@@ -298,7 +301,7 @@ SDK read them from there; cell 1 loaded them, and this cell only re-checks the t
 actually break a run.""", """
 # --- 1. EDUCATOR ----------------------------------------------------------------
 EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"     # gated, model_type gemma4. 8.0B STORED params = 15.99 GB
-LOAD_4BIT = False                               # "E4B" is ~4B active per token; all experts still load, so a
+LOAD_4BIT = True                                # "E4B" is ~4B active per token; all experts still load, so a
                                                 # 16 GB T4 needs int4 (~4.6 GB) - active params cut compute, not VRAM
 EDUCATOR_DEVICE = "auto"                        # -> cuda:0. Never bare "cuda": an unindexed device lets a
                                                 # quantised load spread across both GPUs and onto the patient's
@@ -306,7 +309,7 @@ EDUCATOR_DEVICE = "auto"                        # -> cuda:0. Never bare "cuda": 
 # EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"   # ungated: no licence step, loads on transformers 4.x
 
 # --- 2. PATIENT SIMULATOR -------------------------------------------------------
-PATIENT_BACKEND = "mock"                        # mock | api (cloud) | local (a second GPU runs the patient)
+PATIENT_BACKEND = "local"                       # mock | api (cloud) | local (a second GPU runs the patient)
 PATIENT_API_PROVIDER = "openai"                 # api only: openai | groq | openrouter (A.3 PROVIDERS)
 PATIENT_API_MODEL = "gpt-4o-mini"               # openai: gpt-4o-mini - groq: llama-3.3-70b-versatile,
                                                 # llama3-8b-8192 - openrouter: meta-llama/llama-3.3-70b-instruct
@@ -503,8 +506,8 @@ try:                                            # needs the hub; an offline dry 
         print('FIX: cell 1 installs transformers>=%s, then Restart -> Run All - an imported transformers cannot be '
               'hot-swapped in a live kernel.' % (sup['needs_upgrade'] or 'latest'))
     elif on_gpu and not cfg.load_4bit and sup['weights_gb_bf16'] * 1.05 > total_gb:
-        print('FIX: %.1f GB of bf16 weights will not fit %.1f GB of VRAM. Set LOAD_4BIT = True in cell 2 (the '
-              'LoRA adapters still train in bf16) or use a smaller educator.'
+        print('FIX: %.1f GB of bf16 weights will not fit %.1f GB of VRAM, and LOAD_4BIT was cleared in cell 2. '
+              'Set it back to True (the default; the LoRA adapters still train in bf16) or use a smaller educator.'
               % (sup['weights_gb_bf16'], total_gb))
 except Exception as exc:                        # noqa: BLE001 - no token or no network is a reporting gap, not a bug
     print('checkpoint    ', 'not queried (%s)' % type(exc).__name__)

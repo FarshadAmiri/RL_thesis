@@ -137,6 +137,8 @@ def main():
     if scratch.exists():
         shutil.rmtree(scratch)                      # smoke artifacts only; nothing here is a real run
     cfg = Config()
+    # The shipped default is now "local" - a patient checkpoint on a second GPU - and this suite runs on CPU with
+    # no weights downloaded, so every trajectory here is built against the offline learner on purpose.
     cfg.patient_backend = "mock"
     # On Kaggle the first write of the run is B.2's manifest, and a fresh /kaggle/working has no output tree yet -
     # the FileNotFoundError was a directory that nothing had created, not a path that pointed at the wrong place.
@@ -745,6 +747,35 @@ def main():
           "resume" in inspect.signature(build_policy).parameters
           and "is_trainable=True" in src_bp and "PeftModel.from_pretrained" in src_bp)
 
+    # ------------------------------------------- 9b. the int4 upcast that OOM'd MedGemma-2-E4B on a 14.6 GB T4
+    from educator_rl.train import _kbit_cast_fits, _kbit_fallback, _kbit_split
+    import torch as _t
+
+    P4 = type("Params4bit", (_t.nn.Parameter,), {})     # bnb's 4-bit parameter class, by the name PEFT checks
+    stub = _t.nn.Module()
+    stub.q = P4(_t.zeros(4))
+    stub.b16 = _t.nn.Parameter(_t.zeros(6, dtype=_t.bfloat16))
+    stub.f16 = _t.nn.Parameter(_t.zeros(2, dtype=_t.float16))
+    stub.f32 = _t.nn.Parameter(_t.zeros(9, dtype=_t.float32))
+    check("the kbit split counts quantised, fp16 and bf16 parameters and ignores fp32",
+          _kbit_split(stub) == (4, 8), _kbit_split(stub))
+    check("PEFT's fp32 cast is predicted not to fit for the measured 10.50 GiB request, and to fit with room",
+          _kbit_cast_fits(2_819_000_000, 7_000_000_000) is False
+          and _kbit_cast_fits(2_819_000_000, 30_000_000_000) is True
+          and _kbit_cast_fits(0, 0) is True,
+          "2.82e9 bf16 params: 11.3 GB needed, 3.5 GB free of 7 GB -> %s"
+          % _kbit_cast_fits(2_819_000_000, 7_000_000_000))
+    stub.b16.requires_grad_(True)
+    _kbit_fallback(stub)                                # a module with no gradient_checkpointing_enable
+    check("the fallback freezes every base parameter without needing architecture-specific methods",
+          not any(p.requires_grad for p in stub.parameters()))
+    check("build_policy measures before casting, and a surprise OOM falls back instead of ending the run",
+          "_kbit_cast_fits(bf16_rest, free)" in src_bp
+          and "except torch.cuda.OutOfMemoryError" in src_bp and "_kbit_fallback(base)" in src_bp
+          and '"kbit_prep": prep' in src_bp,
+          [t for t in ("_kbit_cast_fits(bf16_rest, free)", "except torch.cuda.OutOfMemoryError",
+                       "_kbit_fallback(base)", '"kbit_prep": prep') if t not in src_bp])
+
     # ---------------------------------------------------------------- 10. end-to-end on a tiny model
     from transformers import LlamaConfig, LlamaForCausalLM
     from educator_rl.train import (load_run_state, save_adapter, summarise, train, write_metrics)
@@ -951,10 +982,21 @@ def main():
     ns3 = dict(base_ns)
     with contextlib.redirect_stdout(buf):
         exec(compile(strip(cell2).replace('EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"',
-                                          'EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"'), "<cell2>", "exec"),
+                                          'EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"')
+                     .replace('PATIENT_BACKEND = "local"', 'PATIENT_BACKEND = "mock"'), "<cell2>", "exec"),
              ns3)
     out2 = buf.getvalue()
-    check("ungated educator + mock patient triggers no secret hint", "FIX:" not in out2, out2.strip()[-52:])
+    check("ungated educator + a keyless patient triggers no secret hint", "FIX:" not in out2, out2.strip()[-52:])
+    # The shipped default is the second-GPU patient, so on this box cell 2 must say so instead of failing at B.8.
+    _cards = ns1["torch"].cuda.device_count() if ns1.get("torch") and ns1["torch"].cuda.is_available() else 0
+    ns_local = dict(base_ns)
+    buf_local = io.StringIO()
+    with contextlib.redirect_stdout(buf_local):
+        exec(compile(strip(cell2), "<cell2local>", "exec"), ns_local)
+    _card_hint = [l for l in buf_local.getvalue().splitlines() if "two cards" in l]
+    check("the default 'local' patient states its card requirement where the machine cannot meet it",
+          bool(_card_hint) if _cards < 2 else not _card_hint,
+          "sees %d card(s): %s" % (_cards, (_card_hint[0][:78] + "...") if _card_hint else "no hint"))
     os.environ.pop("HF_TOKEN", None)
     buf = io.StringIO()
     ns4 = dict(base_ns)
@@ -1007,6 +1049,50 @@ def main():
     check("make_patient carries cfg.patient_local_quant into the local constructor",
           "patient_local_quant" in plumbed and "NameError" not in plumbed, plumbed[:90])
 
+    # transformers 5 renamed the dtype kwarg and forwards template kwargs flat; one load line, three dialects
+    import transformers as _tf
+    from educator_rl.config import dtype_kw
+    _major = int(_tf.__version__.split(".")[0])
+    check("the weight-dtype kwarg follows the installed transformers (5 renamed torch_dtype -> dtype)",
+          dtype_kw("bf16") == ({"dtype": "bf16"} if _major >= 5 else {"torch_dtype": "bf16"}),
+          "transformers %s -> %s" % (_tf.__version__, dtype_kw("bf16")))
+    from types import SimpleNamespace as _SNS
+
+    class _TokFlat:
+        chat_template = ""
+
+        def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=True, **kw):
+            if kw.get("enable_thinking") is False:
+                return "FLAT-DISABLED"                # what a template that reads the flat kwarg renders
+            return "PLAIN"
+    _f1 = _SNS(tokenizer=_TokFlat(), thinking="disable")
+    _got1 = LocalPatient._render(_f1, [{"role": "user", "content": "hi"}])
+    check("thinking is disabled through the flat kwarg - the spelling transformers 5 forwards to the template",
+          _got1 == "FLAT-DISABLED" and _f1.thinking == "disable", _got1)
+
+    class _TokNested:
+        chat_template = ""
+
+        def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=True, **kw):
+            if "enable_thinking" in kw:
+                raise TypeError("unexpected keyword argument 'enable_thinking'")
+            return "NESTED-DISABLED" if kw.get("chat_template_kwargs") == {"enable_thinking": False} else "PLAIN"
+    _f2 = _SNS(tokenizer=_TokNested(), thinking="disable")
+    _got2 = LocalPatient._render(_f2, [{"role": "user", "content": "hi"}])
+    check("a tokenizer that rejects the flat spelling still gets the 4.4x-era nested dict",
+          _got2 == "NESTED-DISABLED" and _f2.thinking == "disable", _got2)
+
+    class _TokIgnore:
+        chat_template = ""
+
+        def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=True, **kw):
+            return "PLAIN"                            # accepts the kwarg and silently ignores it
+    _f3 = _SNS(tokenizer=_TokIgnore(), thinking="disable")
+    _got3 = LocalPatient._render(_f3, [{"role": "user", "content": "hi"}])
+    check("a template that ignores the switch still renders - the health probe is what reports the preamble",
+          _got3 == "PLAIN" and _f3.thinking == "disable"
+          and "reasoning preamble" in inspect.getsource(_local_health), _f3.thinking)
+
     # ---------------------------------------------- 11b. the three endpoints, and the two notebook cells about them
     check("the provider table is the three OpenAI-compatible endpoints",
           set(PROVIDERS) == {"openai", "groq", "openrouter"}
@@ -1022,8 +1108,17 @@ def main():
           ns3["PROVIDER_KEYS"] == {p: PROVIDERS[p]["key_env"] for p in PROVIDERS}
           and ns3["PATIENT_API_PROVIDER"] in PROVIDERS
           and ns3["PATIENT_API_MODEL"] == PROVIDERS[ns3["PATIENT_API_PROVIDER"]]["default_model"]
-          and ns3["PATIENT_BACKEND"] == "mock",
-          "%s / %s" % (ns3["PATIENT_API_PROVIDER"], ns3["PATIENT_API_MODEL"]))
+          and ns_local["PATIENT_BACKEND"] == "local",
+          "%s / %s / backend %s" % (ns_local["PATIENT_API_PROVIDER"], ns_local["PATIENT_API_MODEL"],
+                                     ns_local["PATIENT_BACKEND"]))
+    check("cell 2's shipped values are the Config defaults, so the docs and a bare Config agree",
+          ns_local["PATIENT_BACKEND"] == Config().patient_backend
+          and ns_local["LOAD_4BIT"] == Config().load_4bit
+          and ns_local["EDUCATOR_MODEL_ID"] == Config().educator_model_id
+          and ns_local["PATIENT_LOCAL_MODEL"] == Config().patient_local_model
+          and ns_local["PATIENT_LOCAL_QUANT"] == Config().patient_local_quant
+          and ns_local["PATIENT_DEVICE"] == Config().patient_device,
+          "backend %s / int4 %s" % (Config().patient_backend, Config().load_4bit))
     ok_mock, lines_mock = health_check(Config(patient_backend="mock"))
     check("the health check is a no-op that says so in mock mode",
           ok_mock and "no API call" in lines_mock[0], lines_mock[0])
@@ -1089,8 +1184,10 @@ def main():
            d.gradient_accumulation_steps, d.max_prompt_len, d.max_completion_len, d.save_every_steps,
            d.max_episodes) == (4, 5, 5e-6, 0.04, 0.2, 16, 32, 4, 1024, 256, 50, 20),
           "and %d target modules" % len(d.lora_target_modules))
-    check("the educator default is MedGemma-2-E4B with an int4 switch",
-          d.educator_model_id == "google/medgemma-2-E4B-it" and d.load_4bit is False)
+    check("the educator defaults are MedGemma-2-E4B loaded in int4, and the patient runs locally",
+          d.educator_model_id == "google/medgemma-2-E4B-it" and d.load_4bit is True
+          and d.patient_backend == "local" and d.patient_local_quant == "int4" and d.patient_device == "cuda:1",
+          "%s / 4bit %s / %s" % (d.educator_model_id, d.load_4bit, d.patient_backend))
     _wn = ("W_OUTCOME", "W_READABILITY", "W_LENGTH", "W_SAFETY", "W_HALLUCINATION", "W_PROCESS")
     check("cell 2 gives every reward term its own constant and B.1 passes all six by name",
           "GRPO_GROUP_SIZE, MAX_TURNS" in cell2
@@ -1180,8 +1277,8 @@ def main():
     import torch as _torch
     import transformers as _transformers
     _wbns = dict(os=os, sys=sys, torch=_torch, transformers=_transformers, cfg=cfg, Path=Path,
-                 ALLOWED_WRITE_ROOT=ALLOWED_WRITE_ROOT, EDUCATOR_MODEL_ID="m", LOAD_4BIT=False,
-                 PATIENT_BACKEND="mock", PATIENT_API_PROVIDER="openai", PATIENT_API_MODEL="gpt-4o-mini",
+                 ALLOWED_WRITE_ROOT=ALLOWED_WRITE_ROOT, EDUCATOR_MODEL_ID="m", LOAD_4BIT=True,
+                 PATIENT_BACKEND="local", PATIENT_API_PROVIDER="openai", PATIENT_API_MODEL="gpt-4o-mini",
                  PATIENT_TEMPERATURE=0.0, GRPO_GROUP_SIZE=4, MAX_TURNS=5, LEARNING_RATE=5e-6, KL_BETA=0.04,
                  CLIP_EPSILON=0.2, GRADIENT_ACCUMULATION_STEPS=4, LORA_R=16, LORA_ALPHA=32, MAX_EPISODES=20,
                  USE_CLEAN_FILTER=True, RESUME=True, WANDB_PROJECT="NoteAid-RL-Educator", WANDB_FORCE=False)
@@ -1278,6 +1375,10 @@ def main():
     SMALL = {"GRPO_GROUP_SIZE": 2, "MAX_TURNS": 2, "MAX_EPISODES": 2, "MAX_PROMPT_LEN": 160,
              "MAX_COMPLETION_LEN": 12, "GRADIENT_ACCUMULATION_STEPS": 2, "SAVE_EVERY_STEPS": 1,
              "RESUME": False}
+    # The shipped default patient is a checkpoint on a second GPU. A CPU dry run cannot load it, so the executed
+    # notebook switches the one knob a user switches for the same reason - this is the `local` path's contract
+    # being exercised by the other checks (constructor validation, the card-count hint), not skipped here.
+    OFFLINE = {"PATIENT_BACKEND": "mock"}
     # Cell 2 holds plain constants and B.1 hands them to Config by name, so the dry run is made cheap by
     # overwriting those names immediately after cell 2 - the same wiring a real run uses, at smoke size.
     cfg.out_dir.mkdir(parents=True, exist_ok=True)
@@ -1287,7 +1388,7 @@ def main():
             continue
         body = "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
         if "GRPO_GROUP_SIZE, MAX_TURNS" in body:
-            body += "\n" + "\n".join("%s = %r" % (k, v) for k, v in SMALL.items()) + "\n"
+            body += "\n" + "\n".join("%s = %r" % (k, v) for k, v in list(SMALL.items()) + list(OFFLINE.items())) + "\n"
         if "def load_episodes(" in body:                 # cap the corpus read to keep the dry run seconds
             body += ("\n_real_load_episodes = load_episodes\n"
                      "def load_episodes(cfg, limit=None, **kw):\n"

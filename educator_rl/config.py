@@ -52,6 +52,20 @@ def assert_writable(path) -> Path:
     return p
 
 
+def dtype_kw(dtype) -> dict:
+    """The `from_pretrained` weight-dtype argument under the name this transformers answers to.
+
+    transformers 5 renamed `torch_dtype` to `dtype` and warns on the old spelling on every load; 4.x only knows
+    the old one. Choosing the name from the installed major version keeps both quiet without pinning either.
+    """
+    try:
+        import transformers
+        major = int(str(transformers.__version__).split(".")[0])
+    except Exception:                                          # noqa: BLE001 - no transformers means no load
+        major = 4
+    return {"dtype": dtype} if major >= 5 else {"torch_dtype": dtype}
+
+
 def _first_existing(*cands):
     """First path that exists, else the first candidate (so an error message names the intended location)."""
     for c in cands:
@@ -115,11 +129,12 @@ MIN_TRANSFORMERS = {"gemma4": "5.5", "qwen3_5": "4.57"}
 class Config:
     # --- models ---------------------------------------------------------------
     educator_model_id: str = "google/medgemma-2-E4B-it"   # gated; needs HF_TOKEN and transformers >= 5.5
-    load_4bit: bool = False                    # int4 base weights, so an 8B educator fits a 16 GB T4
-    # "mock" is the offline deterministic learner. "api" drives any OpenAI-compatible endpoint, and
-    # patient_provider picks which one (see educator_rl.patient.PROVIDERS for the base URL and key name).
-    # "local" loads an instruct checkpoint onto `patient_device` with the educator left alone on the other GPU.
-    patient_backend: str = "mock"                        # mock | api | local
+    load_4bit: bool = True                       # int4 base weights, so an 8B educator fits a 16 GB T4
+    # "local" is the default the notebook ships with: a second GPU serves the patient from an instruct
+    # checkpoint, which needs no provider key and no per-turn billing. "mock" is the offline deterministic learner
+    # the CPU suite runs on, and "api" drives any OpenAI-compatible endpoint (patient_provider picks which one -
+    # see educator_rl.patient.PROVIDERS for the base URL and key name).
+    patient_backend: str = "local"                       # mock | api | local
     patient_provider: str = "openai"                     # openai | groq | openrouter
     patient_model: str = "gpt-4o-mini"
     # Qwen3.5-9B is `qwen3_5`: a conditional-generation (vision+text) architecture that needs transformers >= 4.57

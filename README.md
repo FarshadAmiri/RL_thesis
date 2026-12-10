@@ -9,7 +9,7 @@ safety, hallucination.
 RL/
 ├── rl_educator_grpo_training.ipynb   the Kaggle notebook (generated — do not hand-edit)
 ├── build_rl_notebook.py              the generator: inlines educator_rl/*.py into the notebook cells
-├── smoke.py                          203 offline checks over the real corpus; run this before any scaling run
+├── smoke.py                          213 offline checks over the real corpus; run this before any scaling run
 ├── calibrate_reward.py               re-derives the corpus-wide hallucination calibration table below
 ├── educator_rl/                      config · data · patient · rewards · grpo · rollout · train · monitor
 ├── RL_data/                          MCQ_jsons/ · MultisynDS_clean_en/ · KGs/ · pruning_results/
@@ -25,17 +25,20 @@ python smoke.py                 # full offline suite, CPU, no GPU/model download
 
 On Kaggle: upload `RL_data/` as a dataset (mounted at `/kaggle/input/rl-data`), add the secrets
 (`HF_TOKEN` for the gated educator; `OPENAI_API_KEY`/`GROQ_API_KEY`/`OPENROUTER_API_KEY` only for the matching
-`PATIENT_BACKEND = "api"` provider; `WANDB_API_KEY` optional), then **Run All**. With no key the run still works:
-the patient falls back to the offline `mock` learner and Weights & Biases starts in `disabled` mode, so every
-metric still lands in the local CSV and JSONL.
+`PATIENT_BACKEND = "api"` provider; `WANDB_API_KEY` optional), then **Run All**. The shipped defaults are
+`LOAD_4BIT = True` and `PATIENT_BACKEND = "local"`: an int4 educator on `cuda:0` and a Qwen patient checkpoint on
+`cuda:1`, which is why cell 1 tells you to attach **T4 x2** before running and cell 2 prints a fix if it sees only
+one card. No provider key is needed for that pairing, and none for `mock` either — switch
+`PATIENT_BACKEND = "mock"` for a single-card or keyless dry run. Without `WANDB_API_KEY` Weights & Biases starts in
+`disabled` mode, so every metric still lands in the local CSV and JSONL.
 
 Three patient backends, one interface (`educator_rl.patient.make_patient`):
 
 | `PATIENT_BACKEND` | needs | runs on |
 |---|---|---|
-| `mock` | nothing | CPU — deterministic, the default for smoke tests |
+| `local` *(default)* | a second GPU | `cuda:1` — the educator stays untouched on `cuda:0`; chat template, stop tokens and the thinking switch are read from the checkpoint's own tokenizer config |
 | `api` | one provider key | remote — any OpenAI-compatible endpoint, `response_format={"type":"json_object"}` with a JSON-retry fallback |
-| `local` | a second GPU | `cuda:1` — the educator stays untouched on `cuda:0`; chat template, stop tokens and the thinking switch are read from the checkpoint's own tokenizer config |
+| `mock` | nothing | CPU — deterministic, what `smoke.py` runs the whole suite on |
 
 One root per run. A notebook cell has no `__file__`, so `config.repo_checkout()` resolves the project root to the
 `RL_thesis` clone under the kernel's cwd — `/kaggle/working/RL_thesis` — and everything hangs off that single
@@ -277,6 +280,28 @@ CSV `R_*` columns are the raw per-term means, which is what makes a disabled gua
 `invented drugs` names how many CUIs `R_hallucination` charged (the JSONL record lists them with the sentence).
 A `skipped` step means the GRPO group had zero reward variance — the trajectory is still logged and trained-adjacent
 metrics are marked, because a group of four identical scores carries no gradient.
+
+## What int4 actually quantises
+
+`bitsandbytes` rewrites `nn.Linear` modules and nothing else. Gemma 4 is a mixture-of-experts model that keeps a
+fused expert bank as one plain bf16 parameter, so `load_4bit=True` loads that bank at full width and quantises only
+the attention/dense linears. Measured on MedGemma-2-E4B (2026-12-10, T4 x2): the model loaded and then
+`peft.prepare_model_for_kbit_training` asked for **10.50 GiB** in a single `param.data.to(torch.float32)` — the
+bank's fp32 cast — against 3.16 GiB free on a 14.56 GiB card, and the run died inside PEFT rather than at the load.
+
+`build_policy` now measures the split first (`_kbit_split`: quantised vs bf16 remainder) and the free VRAM, and
+calls PEFT's fp32 cast only when `4 bytes x remainder` fits in half the free card. Otherwise it freezes the base
+and skips the cast — the LoRA adapters are created in fp32 either way, so the gradient path is unchanged — and says
+so in the `[policy]` line and in `pinfo["kbit_prep"]`. A cast that OOMs despite the prediction falls back instead
+of ending the run. After wrapping, fewer than 1.5 GB free prints the fix that fits a 16 GB T4: the 4B educator
+(`google/medgemma-4b-it`, 8.6 GB bf16, `LOAD_4BIT = False`).
+
+Two transformers-5 spellings are handled in the same load lines: `dtype` replaces `torch_dtype` (the old name
+warns on every load; `config.dtype_kw` picks by installed major version), and the local patient passes
+`enable_thinking=False` **flat** to `apply_chat_template` — 5 forwards extra kwargs straight to the template, and
+the 4.4x-era `chat_template_kwargs={...}` dict reaches it as an unused variable, which is how a Qwen patient ends
+up writing a "Thinking Process:" preamble the 90-token turn never finishes. The old nested spelling stays as a
+fallback, and the health probe warns when a reply opens with a reasoning preamble anyway.
 
 ## Optimiser (unchanged from v0)
 

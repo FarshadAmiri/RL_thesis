@@ -1,9 +1,10 @@
-"""Patient agent: an offline deterministic mock, and the live patient behind any OpenAI-compatible API.
+"""Patient agent: an offline deterministic mock, the live patient behind any OpenAI-compatible API, and a local
+checkpoint on the second GPU (the backend `Config` ships with).
 
-Why a mock is the default and not a stub: GRPO compares G rollouts of the *same* prompt. If the patient is
+Why a mock exists at all, and is not a stub: GRPO compares G rollouts of the *same* prompt. If the patient is
 stochastic (the V2 spec's temperature 0.7), the group members talk to different patients and A_i measures
-patient luck as much as teaching skill. The mock removes that confound; the live backend runs at the configured
-temperature (0.0 by default) and caches by transcript hash, which is the closest a live API gets.
+patient luck as much as teaching skill. The mock removes that confound; every live backend - API or local - runs at
+the configured temperature (0.0 by default) and caches by transcript hash, which is the closest a live patient gets.
 
 Both backends play the same persona: an N-year-old patient of the summary's gender, reading at a **fixed
 6th-8th-grade level** - everyday words, no clinical background, and information asymmetry (the patient holds the
@@ -562,6 +563,7 @@ def _load_local_model(model_id: str, quant: str, device, dtype, kw: dict) -> tup
     import torch
     import transformers
     from transformers import BitsAndBytesConfig
+    from .config import dtype_kw
 
     bnb = None
     if quant == "int4":
@@ -575,9 +577,9 @@ def _load_local_model(model_id: str, quant: str, device, dtype, kw: dict) -> tup
         if cls is None:
             continue
         try:
-            m = cls.from_pretrained(model_id, quantization_config=bnb, torch_dtype=dtype,
+            m = cls.from_pretrained(model_id, quantization_config=bnb, **dtype_kw(dtype),
                                     device_map={"": str(device)}, **kw) if bnb else \
-                cls.from_pretrained(model_id, torch_dtype=dtype, **kw).to(device)
+                cls.from_pretrained(model_id, **dtype_kw(dtype), **kw).to(device)
         except Exception as exc:                                   # noqa: BLE001 - try the next class
             last = exc
             continue
@@ -708,11 +710,18 @@ class LocalPatient(APIPatient):
         """
         tpl = self.tokenizer.apply_chat_template
         if self.thinking == "disable":
-            try:
-                return tpl(messages, tokenize=False, add_generation_prompt=True,
-                           chat_template_kwargs={"enable_thinking": False})
-            except TypeError:
-                self.thinking = "disable_unsupported"
+            # transformers 5 forwards extra kwargs straight into the template; 4.4x-era code nested them in a
+            # `chat_template_kwargs` dict, and a nested dict reaches the template as an unused variable - the
+            # model then writes a reasoning preamble the patient never finishes. Current spelling first.
+            for _render in (lambda: tpl(messages, tokenize=False, add_generation_prompt=True,
+                                        enable_thinking=False),
+                            lambda: tpl(messages, tokenize=False, add_generation_prompt=True,
+                                        chat_template_kwargs={"enable_thinking": False})):
+                try:
+                    return _render()
+                except TypeError:
+                    continue
+            self.thinking = "disable_unsupported"
         try:
             return tpl(messages, tokenize=False, add_generation_prompt=True)
         except Exception:                                           # noqa: BLE001 - a bare tokenizer has none
@@ -860,6 +869,11 @@ def _local_health(cfg) -> tuple:
         reply = p._call([{"role": "system", "content": "Reply with exactly the word ok."},
                          {"role": "user", "content": "ping"}], max_tokens=8)
         lines.append("generation: %r from %d prompt tokens" % ((reply or "empty")[:40], p.last_prompt_tokens))
+        if p.thinking.startswith("disable") and "thinking" in (reply or "").lower()[:60]:
+            lines.append("WARN: that probe asked for one word and got a reasoning preamble, so this template did "
+                         "not honour enable_thinking=False. A patient turn caps at %d tokens, so a preamble eats "
+                         "the answer - switch to a text-only instruct checkpoint if B.8's transcripts open with "
+                         "'Thinking'." % p.max_new_tokens)
     except Exception as exc:                                    # noqa: BLE001
         return False, lines + ["generation failed: %s: %s" % (type(exc).__name__, str(exc)[:300])]
     for i in range(max(n, 0)):
