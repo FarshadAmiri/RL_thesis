@@ -130,21 +130,92 @@ def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_f
             "dialogue": patient.transcript(), "turns_taken": len(turns)}
 
 
+def _pad_batch(tokenizer, prompts):
+    """Left-pad tokenised prompts into one [B, L] tensor plus its attention mask and per-row lengths."""
+    import torch
+    encs = [tokenizer(p, return_tensors="pt", add_special_tokens=False) for p in prompts]
+    lens = [int(e["input_ids"].shape[1]) for e in encs]
+    pad = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id
+    ids = torch.full((len(encs), max(lens)), pad, dtype=torch.long)
+    attn = torch.zeros((len(encs), max(lens)), dtype=torch.long)
+    for i, e in enumerate(encs):
+        ids[i, -lens[i]:] = e["input_ids"][0]
+        attn[i, -lens[i]:] = 1
+    return ids, attn, lens, max(lens)
+
+
+def _sample_batch(policy, tokenizer, prompts, cfg):
+    """One batched sample across the group; per-row truncation on CUDA OOM mirrors generate_turn."""
+    import torch
+    device = getattr(policy, "device", "cpu")
+    ids, attn, lens, width = _pad_batch(tokenizer, prompts)
+    ids, attn = ids.to(device), attn.to(device)
+
+    def _sample(new_tokens):
+        with torch.no_grad():
+            return policy.generate(
+                input_ids=ids, attention_mask=attn, max_new_tokens=new_tokens, do_sample=True,
+                temperature=max(0.01, cfg.temperature), top_p=cfg.top_p,
+                pad_token_id=tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id,
+                eos_token_id=tokenizer.eos_token_id)
+
+    try:
+        out = _sample(cfg.max_completion_len)
+    except torch.cuda.OutOfMemoryError:
+        torch.cuda.empty_cache()
+        keep = max(64, cfg.max_prompt_len // 2)
+        ids, attn, width = ids[:, -keep:], attn[:, -keep:], min(width, keep)
+        out = _sample(max(32, cfg.max_completion_len // 2))
+    return [tokenizer.decode(out[i, width:], skip_special_tokens=True).strip() for i in range(len(prompts))]
+
+
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
-    """G rollouts of the same episode -> members with a shared group-relative advantage."""
+    """G rollouts of one episode, turn-synchronised so each educator turn is a single batched sample."""
+    import torch
     from .grpo import group_advantages
-    seq, members = getattr(episode, "sequential_id", "?"), []
-    for g in range(cfg.num_generations):
-        # A rollout is minutes of silent generation on a T4; one line before and after each is the only
-        # progress signal until the episode's block prints. The turn loop and the patient stay quiet.
-        print("[rollout] doc %s · %d/%d starting" % (seq, g + 1, cfg.num_generations), flush=True)
-        t0 = time.time()
-        m = run_rollout(policy, tokenizer, episode, cfg, g, patient_factory)
-        members.append(m)
-        print("[rollout] doc %s · %d/%d done: %d turns, %d words, R_total %.3f, %.0fs"
-              % (seq, g + 1, cfg.num_generations, m["turns_taken"],
-                 sum(len(t["educator"].split()) for t in m["turns"]),
-                 m["reward"]["total"], time.time() - t0), flush=True)
+    seq, G = getattr(episode, "sequential_id", "?"), cfg.num_generations
+    patients = [patient_factory() if patient_factory else make_patient(cfg) for _ in range(G)]
+    for p in patients:
+        p.reset(episode)
+    turns, records, comps = [[] for _ in range(G)], [[] for _ in range(G)], [None] * G
+    active, t0 = list(range(G)), time.time()
+    # Gradient checkpointing drops the KV cache in training mode (and transformers says so on every forward);
+    # sampling needs no graph, so eval() keeps the cache and train() comes back for the update.
+    was_training = getattr(policy, "training", False)
+    if was_training:
+        policy.eval()
+    try:
+        for turn in range(cfg.max_turns):
+            if not active:
+                break
+            print("[rollout] doc %s · turn %d/%d · %d active" % (seq, turn + 1, cfg.max_turns, len(active)),
+                  flush=True)
+            prompts = [chat_text(episode, turns[i]) for i in active]
+            texts = _sample_batch(policy, tokenizer, prompts, cfg)
+            nxt = []
+            for i, text, prompt in zip(active, texts, prompts):
+                obs = patients[i].step(text)
+                turns[i].append({"turn": turn, "educator": text, "patient": obs["text"]})
+                records[i].append(_encode_pair(tokenizer, prompt, text, cfg) | {"turn": turn, "group": i})
+                if not obs.get("done"):
+                    nxt.append(i)
+            active = nxt
+    finally:
+        if was_training:
+            policy.train()
+    for i in range(G):
+        comps[i] = patients[i].evaluate_comprehension(episode)
+    members = [{"summary_id": episode.summary_id, "sequential_id": seq, "group": i,
+                "trajectory_id": "doc%s-g%d" % (seq, i), "turns": turns[i], "records": records[i],
+                "reward": trajectory_reward(turns[i], episode, comps[i], cfg),
+                "comprehension": comps[i], "dialogue": patients[i].transcript(),
+                "turns_taken": len(turns[i])} for i in range(G)]
+    elapsed = time.time() - t0
+    for m in members:
+        print("[rollout] doc %s · %d/%d done: %d turns, %d words, R_total %.3f"
+              % (seq, m["group"] + 1, G, m["turns_taken"],
+                 sum(len(t["educator"].split()) for t in m["turns"]), m["reward"]["total"]), flush=True)
+    print("[rollout] doc %s · group done in %.0fs" % (seq, elapsed), flush=True)
     advs, keep = group_advantages([m["reward"]["total"] for m in members],
                                  cfg.adv_eps, cfg.skip_zero_variance_groups)
     for m, a in zip(members, advs):

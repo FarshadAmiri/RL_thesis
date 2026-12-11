@@ -193,6 +193,43 @@ def _lora_target_keys(model, leaf_names):
     return keys, wrappers, [n for n, c in seen.items() if not c]
 
 
+def _policy_classes():
+    """Auto classes to try, in order. MedGemma checkpoints ship a vision tower and are registered as
+    image-text-to-text, which AutoModelForCausalLM refuses; the fallback loads the same weights text-only."""
+    from transformers import AutoModelForCausalLM
+    classes = [AutoModelForCausalLM]
+    try:
+        from transformers import AutoModelForImageTextToText
+        classes.append(AutoModelForImageTextToText)
+    except ImportError:
+        pass
+    return classes
+
+
+def _load_policy_base(mid, cfg, dtype, device, kw):
+    quant = None
+    if getattr(cfg, "load_4bit", False) and device.startswith("cuda"):
+        from transformers import BitsAndBytesConfig
+        quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype,
+                                   bnb_4bit_use_double_quant=True, bnb_4bit_quant_type="nf4")
+    last = None
+    for cls in _policy_classes():
+        try:
+            if quant is not None:
+                m = cls.from_pretrained(mid, quantization_config=quant, device_map={"": device},
+                                        **dtype_kw(dtype), **kw)
+            else:
+                m = cls.from_pretrained(mid, **dtype_kw(dtype), **kw).to(device)
+        except (ValueError, KeyError) as exc:       # this auto class does not accept the config; try the next
+            last = exc
+            continue
+        if cls.__name__ != "AutoModelForCausalLM":
+            print("[policy] %s is registered as %s; loaded through %s and used text-only"
+                  % (mid, ", ".join(getattr(m.config, "architectures", []) or [cls.__name__]), cls.__name__))
+        return m
+    raise last or RuntimeError("no AutoModel class accepted %s" % mid)
+
+
 def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool = None):
     """Load the educator. bf16 on CUDA, fp32 on CPU; LoRA only when peft is installed.
 
@@ -204,7 +241,7 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     """
     import torch
     from pathlib import Path
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoTokenizer
 
     mid = model_id or cfg.educator_model_id
     # Resolved to one explicit card: "cuda" plus device_map="auto" is how a quantised educator spreads across
@@ -219,15 +256,7 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     try:
-        if getattr(cfg, "load_4bit", False) and device.startswith("cuda"):
-            from transformers import BitsAndBytesConfig
-            base = AutoModelForCausalLM.from_pretrained(
-                mid, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=dtype,
-                                                            bnb_4bit_use_double_quant=True,
-                                                            bnb_4bit_quant_type="nf4"),
-                device_map={"": device}, **dtype_kw(dtype), **kw)
-        else:
-            base = AutoModelForCausalLM.from_pretrained(mid, **dtype_kw(dtype), **kw).to(device)
+        base = _load_policy_base(mid, cfg, dtype, device, kw)
     except Exception as exc:                                       # noqa: BLE001 - HF raises many types
         raise RuntimeError(_load_hint(mid, exc)) from exc
     base.config.pad_token_id = tok.pad_token_id
@@ -355,6 +384,21 @@ def compute_old_logps(model, tok, members, cfg):
     finally:
         if was_training:
             model.train()
+
+
+def _truncate_prompts(members, keep_prompt: int) -> None:
+    """Drop the oldest prompt tokens on every record; completion tokens are never touched.
+
+    Used only on the OOM retry, so a too-long context costs a shorter prompt instead of the whole group's
+    gradient. The caller recomputes logp_old afterwards, otherwise the ratio compares two contexts.
+    """
+    for m in members:
+        for r in m["records"]:
+            c = int(sum(r["completion_mask"]))
+            keep_p = min(len(r["completion_mask"]) - c, max(64, int(keep_prompt)))
+            r["input_ids"] = r["input_ids"][-(keep_p + c):]
+            r["attention_mask"] = r["attention_mask"][-(keep_p + c):]
+            r["completion_mask"] = [0] * keep_p + [1] * c
 
 
 def update_from_group(model, tok, members, cfg, optimizer, scaler_stats: dict) -> dict:
@@ -551,15 +595,26 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             compute_old_logps(model, tok, members, cfg)
             stats = {"epoch": epoch, "step": step, "summary_id": ep.summary_id,
                      "sequential_id": ep.sequential_id, "started": t0}
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()          # the generation KV cache and the old-logp logits are done
             try:
                 stats.update(update_from_group(model, tok, members, cfg, optimizer, stats))
             except torch.cuda.OutOfMemoryError as exc:
-                # The update is the peak of the step: dropping the accumulated gradients costs one episode of
-                # signal, which is cheaper than losing the session and its checkpoint to an unretried crash.
+                # The update is the peak of the step. One retry on a shorter prompt salvages the episode's
+                # gradient; only a second failure skips it, which is cheaper than losing the session.
                 optimizer.zero_grad(set_to_none=True)
                 if torch.cuda.is_available():
                     torch.cuda.empty_cache()
-                stats.update({"skipped": True, "oom": "%s" % str(exc)[:200]})
+                _truncate_prompts(members, 512)
+                try:
+                    compute_old_logps(model, tok, members, cfg)
+                    stats.update(update_from_group(model, tok, members, cfg, optimizer, stats))
+                    stats["oom_retry"] = "retried with the last 512 prompt tokens (%s)" % str(exc)[:120]
+                except torch.cuda.OutOfMemoryError as exc2:
+                    optimizer.zero_grad(set_to_none=True)
+                    if torch.cuda.is_available():
+                        torch.cuda.empty_cache()
+                    stats.update({"skipped": True, "oom": "%s" % str(exc2)[:200]})
             # The schedule advances with the optimiser, not with the calendar: a skipped group moved no weights,
             # and stepping the scheduler there both warns (torch wants a step first) and burns decay budget.
             if not stats.get("skipped"):

@@ -25,7 +25,7 @@ CELLS = [
     ("# NoteAid Educator Agent - multi-turn GRPO training (Kaggle T4 / P100 / L4)", """
 A thin driver, not a copy of the library: cell 1 clones `FarshadAmiri/RL_thesis` and imports `educator_rl`
 from it, so the logic lives in files you can edit, lint and test - this notebook only sets parameters and
-prints feedback. Trains an **Educator** (default `google/medgemma-2-E4B-it`, int4) to explain cardiology
+prints feedback. Trains an **Educator** (default `google/medgemma-1.5-4b-it`, int4) to explain cardiology
 discharge summaries to a simulated **Patient** with GRPO + LoRA, against `farshadamiri/rl-data`.
 
 Where things live:
@@ -55,9 +55,9 @@ import os, sys, subprocess
 from pathlib import Path
 
 # --- dependencies ------------------------------------------------------------------------------
-# transformers>=5.5 is a hard floor for the default educator: google/medgemma-2-E4B-it declares
-# model_type "gemma4", and no transformers before 5.5 ships a Gemma4Config. Upgrading is not enough on its own -
-# if transformers was already imported in this kernel, use Restart -> Run All.
+# transformers>=5.5 clears the floor for every educator in cell 2: google/medgemma-1.5-4b-it is model_type
+# "gemma3" (needs 4.50), and the google/medgemma-2-E4B-it alternative declares "gemma4" (needs 5.5). Upgrading is
+# not enough on its own - if transformers was already imported in this kernel, use Restart -> Run All.
 # Only transformers carries a version floor. torch/pandas/matplotlib/seaborn come with the Kaggle image and
 # stay at its build versions: pip -U torch can pull a build whose CUDA does not match the node's driver.
 PIP_SPECS = ["transformers>=5.5", "peft", "bitsandbytes", "accelerate", "sentencepiece", "textstat",
@@ -109,12 +109,13 @@ them to `Config` **by name**, so a typo or a deleted knob fails at construction 
 on a default. Re-run B.1 after any change here: it prints the resolved plan and the FIX for anything this
 machine cannot satisfy.""", """
 # --- 1. EDUCATOR ----------------------------------------------------------------
-EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"     # gated, model_type gemma4. 8.0B STORED params = 15.99 GB
-LOAD_4BIT = True                                # "E4B" is ~4B active per token; all experts still load, so a
-                                                # 16 GB T4 needs int4 (~4.6 GB) - active params cut compute, not VRAM
+EDUCATOR_MODEL_ID = "google/medgemma-1.5-4b-it"  # gated, model_type gemma3, 4B dense. int4 ~2.5 GB on one T4
+LOAD_4BIT = True                                # int4 keeps the whole card free for the update's logits
 EDUCATOR_DEVICE = "auto"                        # -> cuda:0. Never bare "cuda": an unindexed device lets a
                                                 # quantised load spread across both GPUs and onto the patient's
-# EDUCATOR_MODEL_ID = "google/medgemma-4b-it"   # 4.3B stored = 8.60 GB, fits bf16 on a T4; model_type gemma3
+# EDUCATOR_MODEL_ID = "google/medgemma-2-E4B-it"          # older default: 8.0B STORED params = 15.99 GB, and a
+#                                                          # bf16 remainder bnb cannot quantise; needs transformers>=5.5
+# EDUCATOR_MODEL_ID = "google/medgemma-4b-it"   # v1 4B, 8.60 GB bf16; model_type gemma3
 # EDUCATOR_MODEL_ID = "qwen/Qwen2.5-3B-Instruct"   # ungated: no licence step, loads on transformers 4.x
 
 # --- 2. PATIENT SIMULATOR -------------------------------------------------------

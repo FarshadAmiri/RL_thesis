@@ -851,6 +851,39 @@ def main():
           lpv.numel() == int(msk.sum().item()), "%d log-probs for %d completion tokens"
           % (lpv.numel(), int(msk.sum().item())))
 
+    class _KeepModel(torch.nn.Module):
+        """Records the logits window token_logprobs asks for; zeros are enough to see the request."""
+        def __init__(self):
+            super().__init__()
+            self.w = torch.nn.Parameter(torch.zeros(1))
+            self.seen = []
+
+        def forward(self, input_ids=None, attention_mask=None, **kw):
+            k = kw.get("logits_to_keep", kw.get("num_logits_to_keep"))
+            self.seen.append(None if k is None else int(k))
+            n = int(k) if k is not None else int(input_ids.shape[1])
+            return types.SimpleNamespace(logits=self.w.view(1, 1, 1).expand(1, n, 130))
+
+    km = _KeepModel()
+    lp_keep = token_logprobs(km, ids, torch.ones_like(ids), msk)
+    check("token_logprobs asks for the completion window only - the prompt's [T, vocab] logits are never built",
+          km.seen == [int(msk.sum().item()) + 1] and lp_keep.numel() == int(msk.sum().item()),
+          "keep=%s for %d completion tokens" % (km.seen, int(msk.sum().item())))
+
+    from educator_rl.train import _truncate_prompts
+    cut = [{"records": [dict(r) for r in grp[0]["records"]]}]
+    comp_before = [int(sum(r["completion_mask"])) for r in cut[0]["records"]]
+    prompt_before = [len(r["input_ids"]) - c for r, c in zip(cut[0]["records"], comp_before)]
+    _truncate_prompts(cut, 8)
+    check("the OOM retry shortens prompts, never the completion tokens the gradient is taken on",
+          [int(sum(r["completion_mask"])) for r in cut[0]["records"]] == comp_before
+          and all(len(r["input_ids"]) == len(r["completion_mask"]) == len(r["attention_mask"])
+                  == min(p, 64) + c
+                  for r, p, c in zip(cut[0]["records"], prompt_before, comp_before)),
+          "completions %s kept | prompts %s -> %s"
+          % (comp_before, prompt_before, [len(r["input_ids"]) - c
+                                          for r, c in zip(cut[0]["records"], comp_before)]))
+
     info = train(cfg, load_episodes(cfg, limit=2), model, tok, on_log=lambda s: None)
     agg = summarise(info)
     moved = sum(1 for n, p in model.named_parameters()
@@ -1245,8 +1278,8 @@ def main():
            d.gradient_accumulation_steps, d.max_prompt_len, d.max_completion_len, d.save_every_steps,
            d.max_episodes) == (4, 5, 5e-6, 0.04, 0.2, 16, 32, 4, 1024, 256, 50, 20),
           "and %d target modules" % len(d.lora_target_modules))
-    check("the educator defaults are MedGemma-2-E4B loaded in int4, and the patient runs locally",
-          d.educator_model_id == "google/medgemma-2-E4B-it" and d.load_4bit is True
+    check("the educator defaults to MedGemma-1.5-4B in int4, and the patient runs locally",
+          d.educator_model_id == "google/medgemma-1.5-4b-it" and d.load_4bit is True
           and d.patient_backend == "local" and d.patient_local_quant == "int4" and d.patient_device == "cuda:1",
           "%s / 4bit %s / %s" % (d.educator_model_id, d.load_4bit, d.patient_backend))
     _wn = ("W_OUTCOME", "W_READABILITY", "W_LENGTH", "W_SAFETY", "W_HALLUCINATION", "W_PROCESS")

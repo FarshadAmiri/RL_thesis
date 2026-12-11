@@ -122,14 +122,17 @@ def _cui_lexicon_json():
 # Checkpoints whose architecture the installed transformers cannot build yet, and the first release that can.
 # Kept here because both the educator loader (train.py) and the local patient (patient.py) need it, and neither
 # should import the other to get the answer.
-MIN_TRANSFORMERS = {"gemma4": "5.5", "qwen3_5": "4.57"}
+MIN_TRANSFORMERS = {"gemma4": "5.5", "gemma3": "4.50", "qwen3_5": "4.57"}
 
 
 @dataclass
 class Config:
     # --- models ---------------------------------------------------------------
-    educator_model_id: str = "google/medgemma-2-E4B-it"   # gated; needs HF_TOKEN and transformers >= 5.5
-    load_4bit: bool = True                       # int4 base weights, so an 8B educator fits a 16 GB T4
+    # 1.5-4b is Gemma 3 dense 4B (model_type gemma3, transformers >= 4.50): int4 weights plus a bf16 remainder
+    # bnb cannot touch both fit one T4 with room for the GRPO update's logits, and decode is ~2-3x the E4B's.
+    # google/medgemma-2-E4B-it stays a drop-in alternative on transformers >= 5.5.
+    educator_model_id: str = "google/medgemma-1.5-4b-it"   # gated; needs HF_TOKEN
+    load_4bit: bool = True                       # int4 base weights (~2.5 GB); the update is what needs the headroom
     # "local" is the default the notebook ships with: a second GPU serves the patient from an instruct
     # checkpoint, which needs no provider key and no per-turn billing. "mock" is the offline deterministic learner
     # the CPU suite runs on, and "api" drives any OpenAI-compatible endpoint (patient_provider picks which one -

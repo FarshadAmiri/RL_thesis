@@ -1,6 +1,6 @@
 # NoteAid RL Educator — GRPO training for a discharge-summary teaching agent
 
-A policy model (`google/medgemma-2-E4B-it` by default) learns to explain a patient's own discharge summary in
+A policy model (`google/medgemma-1.5-4b-it` by default) learns to explain a patient's own discharge summary in
 plain language, using **multi-turn GRPO with LoRA** against a simulated patient. The learning signal is a graded
 comprehension test the patient takes *after* the dialogue, plus four constraint terms — readability, length,
 safety, hallucination.
@@ -9,7 +9,7 @@ safety, hallucination.
 RL/
 ├── rl_educator_grpo_training.ipynb   the Kaggle notebook (generated — do not hand-edit)
 ├── build_rl_notebook.py              the generator: holds cell sources only, no library code
-├── smoke.py                          216 offline checks over the real corpus; run this before any scaling run
+├── smoke.py                          227 offline checks over the real corpus; run this before any scaling run
 ├── calibrate_reward.py               re-derives the corpus-wide hallucination calibration table below
 ├── educator_rl/                      config · data · patient · rewards · grpo · rollout · train · monitor
 │                                     + boot (clone/secrets banner) · preflight (B.1-B.7 feedback) · report (B.1b, B.8-B.9)
@@ -68,6 +68,93 @@ answer beside the gold, and every reward term itemised). Checkpoints fire on **b
 any checkpoint in this session's `output/`, and an empty value means the default mount
 `/kaggle/input/rl-educator-previous-checkpoint`. B.1 prints the resume point it found (or says it starts fresh),
 and B.7 prints `resumed_from`, `start_step` and whether the optimiser state came back.
+
+---
+
+# Training-run hardening v2 — OOM and speed (2026-12-11)
+
+This section records one change package, what broke, what was changed and why. It is written to be read
+without the chat history: every claim below comes from the measured Kaggle T4x2 runs of the previous version.
+
+## What the previous version did
+
+The educator was `google/medgemma-2-E4B-it` in int4 on `cuda:0` (the patient ran on `cuda:1`). Two measured
+facts shaped the failure:
+
+- **The update ran out of memory.** The card held 14.01 of 14.56 GiB, and the GRPO update's backward pass
+  failed to allocate 882 MiB more. The cause was not the model weights but `grpo.token_logprobs`: it asked the
+  model for logits over the *whole* input (`[T, vocab]`, about 1280 positions by 262k vocabulary entries) and
+  then built an fp32 `log_softmax` of that block — once for the old policy, once for the new policy, once for
+  the reference policy, for every record. The gradient only needs the completion tokens; the prompt rows were
+  pure waste, and they were the allocation that failed.
+- **Dialogue was very slow.** One 5-turn rollout took 352 s (about 2.4 tokens/s of decode). Part of that is the
+  T4 itself, but two avoidable parts made it worse: generation ran while the policy was in training mode, and
+  gradient checkpointing forces transformers to drop the KV cache, so every sampled token re-read the whole
+  prompt; and each group member was generated in its own `generate` call.
+
+`google/medgemma-2-E4B-it` is a dense model (the Gemma 4 E4B design: about 8B stored parameters including
+per-layer embeddings), not an MoE. bitsandbytes quantises only `nn.Linear`, so those per-layer embeddings stay
+bf16 and keep the card nearly full before the update even starts. That is why this model, although it "fits",
+left no room for training.
+
+## What changed, and why it does not cost quality
+
+1. **Completion-only logits** — `educator_rl/grpo.py` (`_last_logits`, `token_logprobs`). The model is now
+   asked for only the last `completion + 1` logit rows (via `logits_to_keep` / `num_logits_to_keep`, with a
+   shape-checked fallback for transformers builds that do not accept the argument). The softmax still runs over
+   the full vocabulary row, so the returned log-probabilities are numerically the same as before; only the
+   prompt rows — which were never used — are no longer materialised. Memory per forward drops from
+   `O(prompt + completion)` to `O(completion)`.
+
+2. **Memory hygiene and one OOM retry** — `educator_rl/train.py`. `torch.cuda.empty_cache()` runs after
+   generation and before the update. If the update still raises CUDA OOM: gradients are zeroed, every record's
+   prompt is shortened to its last 512 tokens, the old log-probs are recomputed (so the importance ratio never
+   compares two different contexts), and the update is retried once. **Completion tokens are never cut** —
+   `_truncate_prompts` rewrites only the prompt part of the masks. If the retry also OOMs, that one group is
+   skipped with the CUDA message stored in `stats["oom"]`; the run continues. A shorter prompt only alters what
+   the policy condition on, and only in this fallback path; the normal path keeps the full context.
+
+3. **One batched sample per turn for the whole group** — `educator_rl/rollout.py` (`_pad_batch`,
+   `_sample_batch`, rewritten `run_group`). All group members advance turn-synchronously: one `generate` call
+   serves every member that is still talking, members that finish drop out, and prompts are left-padded by hand
+   (no tokenizer padding API needed). This changes how many sequences ride on one call, not how any token is
+   sampled, so each trajectory keeps the same distribution. Turn-by-turn progress lines
+   (`[rollout] doc … · turn x/y · n active`) and a per-group timing line make a slow or stuck rollout visible
+   immediately instead of after ten silent minutes.
+
+4. **Generation in eval mode with the KV cache on** — the policy is switched to `eval()` for sampling and back
+   to `train()` for the update (gradient checkpointing otherwise disables the cache and makes decode many times
+   slower). This was already in the previous revision; it is listed here because it is part of the same
+   measured speed-up.
+
+5. **Default educator: `google/medgemma-1.5-4b-it`** — `educator_rl/config.py` and cell 2 of the notebook.
+   It is the Gemma 3 dense 4B checkpoint: int4 weights are about 2.5 GB and there is no bnb-resistant
+   remainder of the E4B kind, so a whole T4 has room for the update. `MIN_TRANSFORMERS` gains
+   `"gemma3": "4.50"`. Because MedGemma checkpoints ship a vision tower and are registered as image-text-to-text,
+   `build_policy` now tries `AutoModelForCausalLM` and falls back to `AutoModelForImageTextToText`, feeding it
+   text-only inputs. `google/medgemma-2-E4B-it` remains a commented alternative in cell 2.
+
+Untouched on purpose, because each one directly shapes behaviour: the turn budget (5), the per-turn completion
+budget (256 tokens), the patient's dialogue budget (90 tokens), the group size (4) and every reward weight.
+The patient's MCQ answers already use their own, larger budget, so the comprehension score is unaffected.
+
+## Verification
+
+- `python build_rl_notebook.py` → notebook regenerated (28 cells, every code cell parses).
+- `python smoke.py` → **227/227 green**, including two new checks: `token_logprobs` requests only the
+  completion window, and `_truncate_prompts` preserves every completion token; plus the updated default-model
+  check. The suite still executes the generated notebook top-to-bottom against a stubbed policy.
+
+## Before the next Kaggle run
+
+- Push these files to `FarshadAmiri/RL_thesis`: `educator_rl/{grpo,rollout,train,config}.py`,
+  `build_rl_notebook.py`, `rl_educator_grpo_training.ipynb`, `smoke.py`, `README.md`.
+- The base model changed, so a checkpoint produced with the E4B educator cannot be resumed onto the 4B one.
+  Leave `PREVIOUS_RUN_CHECKPOINT` empty (or `RESUME = False`) for this run; an E4B adapter in `output/` should be
+  moved aside.
+- Expect in the logs: one `[rollout] doc … · turn x/y · n active` line per turn, per-member `done` lines with
+  turns/words/reward, the `group done in Ns` line, and no `CUDA OOM recovery` line from the update. If the
+  fallback ever fires, `stats["oom_retry"]` says so in the metrics.
 
 ---
 
