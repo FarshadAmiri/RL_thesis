@@ -135,6 +135,42 @@ def probe(cfg, model, tok, ep):
     write_json(cfg.out_dir / "gpu_probe.json", stats)
 
 
+def check_patient(cfg):
+    """Run the same memory and exam path as training, with aligned, synthetic questions."""
+    from educator_rl.config import Episode
+    from educator_rl.episode import EpisodeRunner
+    from educator_rl.patient import make_patient
+    from educator_rl.rollout import _local_turn, _local_exam
+
+    cases = [
+        ("Call your doctor if you have a fever.", "When should you call your doctor?",
+         ["If I have a fever", "Before breakfast", "After a walk", "On Monday"], "warning"),
+        ("Take your medicine with breakfast.", "When should you take your medicine?",
+         ["With breakfast", "At bedtime", "After lunch", "Before dinner"], "medicine"),
+        ("Rest at home today.", "What should you do today?",
+         ["Rest at home", "Run outside", "Go to work", "Go shopping"], "home"),
+        ("Visit your doctor next week.", "When is your visit?",
+         ["Next week", "Tomorrow", "Next year", "In a month"], "followup"),
+    ]
+    runners = []
+    for i, (message, question, options, category) in enumerate(cases):
+        ep = Episode(summary_id=f"control_{i}", raw_text=message, seed=cfg.seed,
+                     mcq_questions=[question], mcq_options=[options], mcq_categories=[category], gold_answers=[0])
+        patient = make_patient(cfg)
+        patient.memory_debug = []
+        runners.append(EpisodeRunner(ep, patient, cfg))
+    path = cfg.out_dir / "patient_check.json"
+    try:
+        _local_turn(runners, [case[0] for case in cases], cfg)
+        _local_exam(runners, cfg)
+    finally:
+        rows = [{"message": case[0], "memory_raw": r.patient.memory_debug, "memory": r.memory.all_items(),
+                 "exam": r.exam, "score": r.reward["S"] if r.reward else None}
+                for case, r in zip(cases, runners)]
+        write_json(path, {"effective_batch": cfg.patient_micro_batch, "cases": rows})
+    print("[patient_check]", [row["score"] for row in rows], flush=True)
+
+
 def benchmark_patient(cfg, episode):
     from educator_rl.episode import EpisodeRunner
     from educator_rl.patient import make_patient
@@ -252,7 +288,7 @@ def evaluate(cfg, model, tok, episodes, label):
 
 def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train", precision="auto",
         backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1):
-    if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "evaluate", "test"):
+    if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "patient_check", "evaluate", "test"):
         raise ValueError("Check mode and note counts.")
     if previous:
         previous = Path(previous).resolve()
@@ -270,6 +306,11 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         cfg.rollout_micro_batch = micro_batch
     if batch_notes is not None:
         cfg.batch_notes = batch_notes
+    if mode == "patient_check":
+        if backend != "local" or previous:
+            raise ValueError("Set PATIENT_BACKEND='local' and PREVIOUS=None.")
+        check_patient(cfg)
+        return cfg.out_dir
     if mode not in ("probe", "benchmark") and backend == "api":
         key_name = "METIS_API_KEY" if cfg.patient_provider == "metis" else "OPENAI_API_KEY"
         if not os.getenv(key_name):
@@ -350,7 +391,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=["probe", "benchmark", "train", "evaluate", "test"])
+    parser.add_argument("mode", choices=["probe", "benchmark", "patient_check", "train", "evaluate", "test"])
     parser.add_argument("--micro-batch", type=int, choices=[1, 2, 4])
     parser.add_argument("--patient-micro-batch", type=int, choices=[1, 2, 4], default=1)
     parser.add_argument("--batch-notes", type=int, choices=[1, 4, 8])
