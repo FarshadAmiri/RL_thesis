@@ -602,6 +602,8 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
             replies = self.generate_batch([prompts[i] for i in pending], self.temp_memorize, limit,
                                           self.seed, prefix='{"items":[')
             for i, raw in zip(pending, replies):
+                if hasattr(inputs[i][0], "memory_debug"):
+                    inputs[i][0].memory_debug.append(raw)
                 results[i] = inputs[i][0]._memory_result(raw)
                 if results[i] is None:
                     print(f"[patient] Invalid memory JSON, row={i}, chars={len(raw)}, limit={limit}", flush=True)
