@@ -243,13 +243,28 @@ class _PatientPromptMixin:
     def memorize(self, statements: str, memory) -> dict:
         prompt = memorize_prompt(self.age, self.gender, render_memory_text(memory), statements,
                                  getattr(self, "item_max_words", 8))
-        raw = self._record(self._generate([{"role": "user", "content": prompt}],
-                                          temperature=float(getattr(self, "temp_memorize", 0.0)),
-                                          max_tokens=180, seed=self.seed, json_mode=True))
-        decoded = _extract_json(raw)
-        if not isinstance(decoded, dict) or not isinstance(decoded.get("items"), list):
-            raise ValueError("Invalid patient memory JSON.")
-        return parse_memorize(raw, getattr(self, "item_max_words", 8))
+        local = getattr(self, "provider", None) == "local"
+        limits = (384, 512) if local else (180,)
+        for attempt, limit in enumerate(limits, start=1):
+            if attempt > 1:
+                prompt += (
+                    '\nReturn one complete JSON object. Use short phrases and no Markdown. '
+                    'Use double quotes and JSON null. Example structure: '
+                    '{"items":[{"category":"home","text":"rest at home","update_of":null}],'
+                    '"not_understood":[]}. The example is format only. Use only the nurse’s statements.'
+                )
+            options = {"prefix": '{"items":['} if local else {}
+            raw = self._record(self._generate([{"role": "user", "content": prompt}],
+                                              temperature=float(getattr(self, "temp_memorize", 0.0)),
+                                              max_tokens=limit, seed=self.seed, json_mode=True, **options))
+            decoded = _extract_json(raw)
+            if isinstance(decoded, dict) and isinstance(decoded.get("items"), list):
+                return parse_memorize(raw, getattr(self, "item_max_words", 8))
+            if local:
+                print(f"[patient] Invalid memory JSON, attempt {attempt}/{len(limits)}, "
+                      f"chars={len(raw)}, limit={limit}, doc={getattr(self.episode, 'summary_id', '?')}",
+                      flush=True)
+        raise ValueError("Invalid patient memory JSON. No reward was assigned for this dialogue.")
 
     def dialogue(self, memory, not_understood=None, overwhelmed: bool = False, questions=None) -> str:
         prompt = dialogue_prompt(self.age, self.gender, render_memory_text(memory), not_understood,
@@ -565,13 +580,17 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
                 text = text[:i]
         return text.strip()
 
-    def _generate(self, messages, temperature: float, max_tokens: int, seed, json_mode: bool = False) -> str:
+    def _generate(self, messages, temperature: float, max_tokens: int, seed, json_mode: bool = False,
+                  prefix: str = "") -> str:
         import torch
-        blob = json.dumps({"m": messages, "t": temperature, "n": max_tokens, "s": seed}, sort_keys=True)
+        blob = json.dumps({"m": messages, "t": temperature, "n": max_tokens, "s": seed, "prefix": prefix}, sort_keys=True)
         key = hashlib.sha256(blob.encode("utf-8")).hexdigest()
         if key in self.cache:
             return self.cache[key]
         prompt = self._render(messages)
+        # Local generate() has no API response_format. Start the assistant's JSON
+        # object explicitly so Qwen continues the requested structure.
+        prompt += prefix
         ids = self.tokenizer(prompt, return_tensors="pt", add_special_tokens=False)["input_ids"]
         if ids.shape[1] > self.max_prompt_tokens:
             ids = ids[:, -self.max_prompt_tokens:]
@@ -600,6 +619,8 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
                                    % (self.device, self.last_prompt_tokens, gen_kw["max_new_tokens"])) from exc
         new = out[0][ids.shape[1]:] if out.dim() == 2 else out.sequences[0][ids.shape[1]:]
         text = self._cut_at_stop(self.tokenizer.decode(new, skip_special_tokens=True))
+        if prefix and not re.match(r'^\s*\{\s*"items"\s*:', text):
+            text = prefix + text
         self.cache[key] = text
         return text
 

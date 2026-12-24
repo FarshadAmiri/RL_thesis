@@ -120,6 +120,16 @@ def probe(cfg, model, tok, ep):
     stats = {"doc_id": ep.summary_id, "prompt_tokens": len(pids), "generated_tokens": len(ids),
              "decode_seconds": round(decode_seconds, 2), "peak_vram_gib": round(torch.cuda.max_memory_allocated()/2**30, 2),
              "loss": result["loss"], "reply": reply}
+    if cfg.patient_backend == "local":
+        from educator_rl.memory import Memory
+        from educator_rl.patient import make_patient
+        from educator_rl.sentences import declarative_text
+        patient = make_patient(cfg)
+        patient.reset(ep)
+        statements = declarative_text(reply) or "Please call your doctor if you have a fever."
+        result = patient.memorize(statements, Memory(capacity=cfg.memory_capacity))
+        stats["patient_memory_items"] = len(result["items"])
+        print(f"Local patient memory JSON passed: {stats['patient_memory_items']} items", flush=True)
     print("GPU probe passed", stats)
     write_json(cfg.out_dir / "gpu_probe.json", stats)
 
@@ -127,6 +137,7 @@ def probe(cfg, model, tok, ep):
 def evaluate(cfg, model, tok, episodes, label):
     rows = []
     for ep in episodes:
+        print(f"[{label}] {len(rows) + 1}/{len(episodes)} doc={ep.summary_id}", flush=True)
         sample = run_rollout(model, tok, ep, cfg, greedy=True)
         sample.pop("records")
         rows.append(sample)
