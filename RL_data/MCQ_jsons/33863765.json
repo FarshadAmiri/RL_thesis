@@ -1,100 +1,133 @@
 {
-  "document_id": "33863765",
-  "source_text_file": "33863765_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous furosemide",
-      "intravenous amiodarone"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C0002598"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C3714552",
-      "C0015672",
-      "C0029456",
-      "C0002892",
-      "C0158288",
-      "C1457887",
-      "C1261287",
-      "C0036980",
-      "C6063726",
-      "C0004238",
-      "C0039239",
-      "C0806140",
-      "C0812409"
-    ]
+ "document_id": "33863765",
+ "schema": "p5-direct-v5",
+ "split": "test",
+ "summary_sha256": "e852b2234d1b3551f20a7bdeb098407e889813f5ab001b00f56115ad81f52f39",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "33863765_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Worsening shortness of breath and fatigue",
+    "Routine check-up for prostate cancer",
+    "Severe back pain from spinal stenosis",
+    "Elective surgery for aortic valve replacement"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take intravenous amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "dyspnea": "shortness of breath",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "troponin": "a blood test that detects heart muscle injury",
-    "stenosis": "narrowing of a heart valve or blood vessel"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Coamoxiclav",
+    "Furosemide",
+    "Amiodarone",
+    "Aspirin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "intravenous furosemide",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The upper heart chambers beat in an irregular, often rapid way",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Eating only canned and processed foods",
-        "Adding extra salt to improve taste",
-        "Replacing water with salty sports drinks"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection",
+    "Improvement in exercise tolerance",
+    "Changes in blood pressure and renal function"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In one month",
+    "In three months",
+    "In two weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your eTAVI procedure?",
+   "category": "home",
+   "options": [
+    "No change in heart function",
+    "Improvement in left ventricular ejection fraction",
+    "Need for further surgery",
+    "Development of new symptoms"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What lifestyle change should you maintain after discharge?",
+   "category": "home",
+   "options": [
+    "Increase alcohol intake",
+    "Continue living independently",
+    "Stop all medications",
+    "Avoid all physical activity"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous furosemide",
+   "intravenous amiodarone"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "dyspnea": "shortness of breath",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "troponin": "a blood test that detects heart muscle injury",
+  "stenosis": "narrowing of a heart valve or blood vessel"
+ }
 }

@@ -1,91 +1,121 @@
 {
-  "document_id": "32187886",
-  "source_text_file": "32187886_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "EBV latent membrane protein"
-    ],
-    "prescribed_cuis": [
-      "C1334346"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0008031",
-      "C0015967",
-      "C0016059",
-      "C3671051",
-      "C0014644"
-    ]
+ "document_id": "32187886",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "6ad3e6d994a68aa96172b639e3ee9e541855efc2f9a32009aa5b56525e0adbb5",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32187886_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What specific medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Beta-blockers",
+    "Angiotensin-converting enzyme inhibitors",
+    "Calcium channel blockers",
+    "Anticoagulants"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take EBV latent membrane protein exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "troponin": "a blood test that detects heart muscle injury",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "edema": "swelling caused by excess fluid",
-    "myocarditis": "inflammation of the heart muscle"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain and fever",
+    "High blood pressure",
+    "Diabetes management",
+    "Routine check-up"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "EBV latent membrane protein",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "EBV latent membrane protein was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is inflamed (swollen and irritated), often after an infection",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for after discharge that would require immediate attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe chest pain or worsening dyspnoea",
+    "Mild headache",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your follow-up appointment scheduled for ongoing assessment of cardiac function?",
+   "category": "followup",
+   "options": [
+    "In two weeks",
+    "In one month",
+    "In three months",
+    "In six months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific activity or restriction should you follow at home?",
+   "category": "home",
+   "options": [
+    "Increase physical activity immediately",
+    "Avoid heavy lifting and strenuous exercise",
+    "Stop all medications",
+    "Eat a high-sodium diet"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "EBV latent membrane protein"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "troponin": "a blood test that detects heart muscle injury",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "edema": "swelling caused by excess fluid",
+  "myocarditis": "inflammation of the heart muscle"
+ }
 }

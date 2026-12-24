@@ -1,90 +1,120 @@
 {
-  "document_id": "33407125",
-  "source_text_file": "33407125_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "operation"
-    ],
-    "prescribed_cuis": [
-      "C3241922"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0009566",
-      "C0851638",
-      "C0007165",
-      "C0456260",
-      "C3805917",
-      "C0158634",
-      "C0424575"
-    ]
+ "document_id": "33407125",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "12bf2e4bd64b2efe97b9eab4507881bc2c89eb67c021718a03070b3262627932",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33407125_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Heart failure symptoms worsened",
+    "Routine check-up",
+    "Minor surgery",
+    "Chest pain relief"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take operation exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "shunt": "an abnormal connection allowing blood to flow where it should not",
-    "venous return": "the amount of blood flowing back to the heart"
+  {
+   "question": "What should you do for follow-up care after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the transplant team",
+    "See a general practitioner",
+    "Schedule a dental appointment",
+    "Attend a physical therapy session"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "operation",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "operation was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What specific condition was confirmed during your surgery?",
+   "category": "cause",
+   "options": [
+    "Coronary artery disease",
+    "Partial anomalous pulmonary venous return",
+    "Heart valve disease",
+    "Atrial fibrillation"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one important symptom you should monitor after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath",
+    "Headaches",
+    "Fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one activity you should avoid after your heart transplant?",
+   "category": "home",
+   "options": [
+    "Heavy lifting",
+    "Walking",
+    "Swimming",
+    "Light stretching"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "operation"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "shunt": "an abnormal connection allowing blood to flow where it should not",
+  "venous return": "the amount of blood flowing back to the heart"
+ }
 }

@@ -1,94 +1,121 @@
 {
-  "document_id": "30101823_3",
-  "source_text_file": "30101823_3_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "HVAD",
-      "HVAD support",
-      "inotropic"
-    ],
-    "prescribed_cuis": [
-      "C0304509"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0344616",
-      "C0037221",
-      "C0018817",
-      "C0018818",
-      "C1956257",
-      "C0020542",
-      "C0264716",
-      "C0036980",
-      "C0009566",
-      "C0948008"
-    ]
+ "document_id": "30101823_3",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "40eaf9eb64fba1d98b939b5666319fc550e6ae22e567e9de3a49b0155699919b",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30101823_3_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 0,
+     "cause": 4,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute on chronic heart failure with cardiogenic shock",
+    "Pulmonary hypertension",
+    "Atrial septal defect",
+    "Ventricular septal defect"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take HVAD exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take HVAD support exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "hypertension": "high blood pressure",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "stenosis": "narrowing of a heart valve or blood vessel"
+  {
+   "question": "What device was implanted to support your heart function?",
+   "category": "cause",
+   "options": [
+    "Intra-aortic balloon pump",
+    "HVAD",
+    "Pacemaker",
+    "Defibrillator"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "HVAD",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "HVAD was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you continue to monitor after discharge?",
+   "category": "followup",
+   "options": [
+    "Your blood pressure only",
+    "Your heart function and underlying conditions",
+    "Your weight only",
+    "Your exercise routine"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How long did you have the HVAD device before your passing?",
+   "category": "cause",
+   "options": [
+    "2 years",
+    "3 years",
+    "4 years",
+    "5 years"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the outcome of your surgery?",
+   "category": "cause",
+   "options": [
+    "Successful heart transplantation",
+    "No complications",
+    "Support for 4 years without device-related complications",
+    "Immediate recovery"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 0,
+   "cause": 4,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "HVAD",
+   "HVAD support",
+   "inotropic"
   ]
+ },
+ "jargon_map": {
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "hypertension": "high blood pressure",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "stenosis": "narrowing of a heart valve or blood vessel"
+ }
 }

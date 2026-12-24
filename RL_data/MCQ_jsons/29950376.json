@@ -1,95 +1,121 @@
 {
-  "document_id": "29950376",
-  "source_text_file": "29950376_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "high-dose intravenous furosemide"
-    ],
-    "prescribed_cuis": [
-      "C0016860"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2732951",
-      "C0020542",
-      "C0035439",
-      "C0424551",
-      "C5442479",
-      "C0018801",
-      "C0476273",
-      "C0745830",
-      "C0004238",
-      "C0267071"
-    ]
+ "document_id": "29950376",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "4db510edf49e3f190a79e32cfaaf98dcb295de7f18dfae64412c4145d1204a6d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "29950376_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 1,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What should you do daily after discharge regarding your weight?",
+   "category": "home",
+   "options": [
+    "Monitor it weekly",
+    "Monitor it daily",
+    "Report it monthly",
+    "Ignore it"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take high-dose intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "cardiomegaly": "an enlarged heart",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Worsening shortness of breath",
+    "Increased exercise tolerance",
+    "Routine check-up",
+    "Medication adjustment"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "high-dose intravenous furosemide",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "high-dose intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Eating only canned and processed foods",
-        "Reducing salt (sodium) in your meals",
-        "Adding extra salt to improve taste",
-        "Replacing water with salty sports drinks"
-      ],
-      "correct_index": 1,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonology",
+    "Cardiology",
+    "Endocrinology",
+    "Rheumatology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary change should you maintain after leaving the hospital?",
+   "category": "home",
+   "options": [
+    "High-sodium diet",
+    "Low-sodium diet",
+    "High-protein diet",
+    "Low-carb diet"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of heart failure",
+    "Improved exercise tolerance",
+    "Decreased weight"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 1,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "high-dose intravenous furosemide"
   ]
+ },
+ "jargon_map": {
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "cardiomegaly": "an enlarged heart",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+ }
 }

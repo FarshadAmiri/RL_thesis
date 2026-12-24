@@ -1,91 +1,119 @@
 {
-  "document_id": "35920785",
-  "source_text_file": "35920785_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2004489",
-      "C0265701",
-      "C0003811",
-      "C0476273",
-      "C0161816",
-      "C0026267",
-      "C0018801",
-      "C0344720",
-      "C0015207",
-      "C0585104",
-      "C0036974"
-    ]
+ "document_id": "35920785",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "a8357caefa1ab48b6203acfebf7160edd5f350ed65395e4a061ce903a834c056",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35920785_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of respiratory distress or cardiac complications",
+    "Signs of infection at the surgical site",
+    "Signs of high blood pressure",
+    "Signs of digestive issues"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "dyspnea": "shortness of breath",
-    "arrhythmia": "an abnormal heart rhythm",
-    "pneumonia": "a lung infection"
+  {
+   "question": "Which type of follow-up appointments should you continue after discharge?",
+   "category": "followup",
+   "options": [
+    "Oncology and nephrology",
+    "Cardiology and pulmonology",
+    "Endocrinology and gastroenterology",
+    "Orthopedics and dermatology"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Severe pneumonia",
+    "Prolapsed mitral valve with severe regurgitation",
+    "Diaphragm eventration",
+    "Cardiac arrhythmia"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What surgical procedure was performed to address diaphragm eventration?",
+   "category": "cause",
+   "options": [
+    "Mitral valve repair",
+    "Diaphragm plication",
+    "Pulmonary vein cryoablation",
+    "Tricuspid valve annuloplasty"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What improvement was noted in your pulmonary function tests after surgery?",
+   "category": "home",
+   "options": [
+    "Forced expiratory flow-volume increased to 58%",
+    "Vital capacity decreased to 20%",
+    "Forced expiratory flow-volume decreased to 32%",
+    "Vital capacity remained at 33%"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "dyspnea": "shortness of breath",
+  "arrhythmia": "an abnormal heart rhythm",
+  "pneumonia": "a lung infection"
+ }
 }

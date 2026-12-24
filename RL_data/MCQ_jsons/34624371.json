@@ -1,104 +1,127 @@
 {
-  "document_id": "34624371",
-  "source_text_file": "34624371_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "phentolamine",
-      "dexamethasone",
-      "norepinephrine",
-      "furosemide",
-      "cedilanid",
-      "morphine",
-      "continuous intravenous dopamine"
-    ],
-    "prescribed_cuis": [
-      "C0031448",
-      "C0011777",
-      "C0028351",
-      "C0016860",
-      "C0108916",
-      "C0026549",
-      "C0013030"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2137080",
-      "C1306063",
-      "C0031511",
-      "C0034063",
-      "C0018801",
-      "C0027819",
-      "C0685819"
-    ]
+ "document_id": "34624371",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "c502c97e7411f1b4f21464fed1a504cfd1e6be080a3901efdc1fb1bfdfea7201",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34624371_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Right-sided neck mass",
+    "Respiratory distress",
+    "Appendicitis"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take phentolamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dexamethasone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "tachycardia": "a heart rate that is faster than normal",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "Which team should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pediatric cardiology team",
+    "Pediatric oncology team",
+    "Pediatric surgery team",
+    "Pediatric emergency team"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "phentolamine"
-      ],
-      "correct_index": 3,
-      "explanation": "phentolamine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What condition was confirmed after the examination of the neck mass?",
+   "category": "cause",
+   "options": [
+    "Lymphoma",
+    "Neuroblastoma",
+    "Thyroid cancer",
+    "Cystic fibrosis"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection or fever",
+    "Weight gain",
+    "Skin rashes"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What medication was administered to help stabilize your blood pressure during surgery?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Phentolamine",
+    "Ibuprofen",
+    "Amoxicillin"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "phentolamine",
+   "dexamethasone",
+   "norepinephrine",
+   "furosemide",
+   "cedilanid",
+   "morphine",
+   "continuous intravenous dopamine"
   ]
+ },
+ "jargon_map": {
+  "tachycardia": "a heart rate that is faster than normal",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "edema": "swelling caused by excess fluid"
+ }
 }

@@ -1,93 +1,132 @@
 {
-  "document_id": "38241553_2",
-  "source_text_file": "38241553_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "anti-histone antibody"
-    ],
-    "prescribed_cuis": [
-      "C0369360"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0008031",
-      "C0155626",
-      "C1956415",
-      "C0085619",
-      "C0241898",
-      "C5959873",
-      "C5395246",
-      "C0027651"
-    ]
+ "document_id": "38241553_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "563e6b657474e35e9e7500138f073504e65a6ba2f9939fdd08a04ed4e5a4145f",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38241553_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain and shortness of breath",
+    "Severe headache",
+    "High blood pressure",
+    "Diabetes management"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take anti-histone antibody exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "stenosis": "narrowing of a heart valve or blood vessel"
+  {
+   "question": "What medication will you be taking at home for your condition?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Prednisone",
+    "Ibuprofen",
+    "Metformin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "anti-histone antibody"
-      ],
-      "correct_index": 3,
-      "explanation": "anti-histone antibody was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "New or worsening chest pain or pressure",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience increased shortness of breath?",
+   "category": "warning",
+   "options": [
+    "Ignore it and rest",
+    "Call your doctor or seek medical attention",
+    "Take more medication than prescribed",
+    "Wait until your next appointment"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you follow up with your primary care physician?",
+   "category": "followup",
+   "options": [
+    "Only if symptoms worsen",
+    "At the next scheduled appointment",
+    "As needed for ongoing management",
+    "In six months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What improvement did you report at the time of discharge?",
+   "category": "cause",
+   "options": [
+    "No change in symptoms",
+    "Slight improvement in symptoms of chest pain and shortness of breath",
+    "Worsening of symptoms",
+    "Complete resolution of symptoms"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What long-term medication is included in your discharge plan?",
+   "category": "medicine",
+   "options": [
+    "Folic acid",
+    "Antibiotics",
+    "Statins",
+    "Beta-blockers"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "anti-histone antibody"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "stenosis": "narrowing of a heart valve or blood vessel"
+ }
 }

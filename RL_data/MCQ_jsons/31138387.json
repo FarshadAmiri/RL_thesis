@@ -1,100 +1,134 @@
 {
-  "document_id": "31138387",
-  "source_text_file": "31138387_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "beta blockers",
-      "spironolactone",
-      "Sacubitril-Valsartan"
-    ],
-    "prescribed_cuis": [
-      "C0001645",
-      "C0037982",
-      "C4033631"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0264490",
-      "C0581377",
-      "C1956346",
-      "C1135194",
-      "C2585653",
-      "C0018794",
-      "C5942144",
-      "C5240564",
-      "C4083070",
-      "C0034063",
-      "C3163633"
-    ]
+ "document_id": "31138387",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "65233a7eac4b6e39bf1b32dab57cab7443076f37579e6e4d3245ec233e8d4872",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31138387_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute respiratory failure due to decompensated heart failure",
+    "Chronic obstructive pulmonary disease",
+    "Pneumonia",
+    "Heart attack"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take beta blockers exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "nt-pro-bnp": "a blood test similar to BNP that reflects heart strain",
-    "edema": "swelling caused by excess fluid",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers"
+  {
+   "question": "What should you continue to monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure",
+    "CPAP therapy",
+    "Blood sugar levels",
+    "Weight"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "beta blockers",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "beta blockers was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with for sleep apnea management?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Pulmonologist",
+    "Sleep medicine specialist",
+    "Endocrinologist"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What significant treatment did you receive during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Intravenous diuresis",
+    "Antibiotics",
+    "Steroids",
+    "Oxygen therapy"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is the advised action if you experience increased periodic breathing while using CPAP?",
+   "category": "warning",
+   "options": [
+    "Stop using CPAP immediately",
+    "Contact your healthcare provider",
+    "Increase the CPAP pressure",
+    "Use CPAP only during the day"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the average nightly use of CPAP therapy you achieved?",
+   "category": "home",
+   "options": [
+    "2 hours",
+    "4.5 hours",
+    "6 hours",
+    "8 hours"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "beta blockers",
+   "spironolactone",
+   "Sacubitril-Valsartan"
   ]
+ },
+ "jargon_map": {
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "nt-pro-bnp": "a blood test similar to BNP that reflects heart strain",
+  "edema": "swelling caused by excess fluid",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers"
+ }
 }

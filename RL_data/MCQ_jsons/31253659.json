@@ -1,109 +1,125 @@
 {
-  "document_id": "31253659",
-  "source_text_file": "31253659_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "oral prednisolone",
-      "Milrinone",
-      "warfarin",
-      "prednisolone",
-      "hydroxyurea"
-    ],
-    "prescribed_cuis": [
-      "C0358513",
-      "C0128513",
-      "C0043031",
-      "C0032950",
-      "C0020402"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0685095",
-      "C0745091",
-      "C0015672",
-      "C0004096",
-      "C0042109",
-      "C3262233",
-      "C0019079",
-      "C0013404",
-      "C0003862",
-      "C1820858",
-      "C6104512",
-      "C0014457",
-      "C3714636",
-      "C5395247",
-      "C3838995",
-      "C0018801"
-    ]
+ "document_id": "31253659",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "a1ec6ee60b6c1de549c9e125361ef981dfba1be35ba260e79fa0c0fbea118ed6",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31253659_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking daily after discharge?",
+   "category": "medicine",
+   "options": [
+    "Warfarin 5 mg",
+    "Prednisolone 20 mg",
+    "Hydrocortisone 10 mg",
+    "Milrinone 1 g"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take oral prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Milrinone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "dyspnea": "shortness of breath",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypertension": "high blood pressure",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs"
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Biventricular failure",
+    "Eosinophilia diagnosis",
+    "Mitral valve repair"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "oral prednisolone",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "oral prednisolone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you have your next follow-up echocardiogram?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two months",
+    "In three months",
+    "In six months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you be aware of that may require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath",
+    "Mild headache",
+    "Fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one of the activities you should monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Daily exercise routine",
+    "Eosinophil levels",
+    "Dietary restrictions",
+    "Fluid intake"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "oral prednisolone",
+   "Milrinone",
+   "warfarin",
+   "prednisolone",
+   "hydroxyurea"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "dyspnea": "shortness of breath",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypertension": "high blood pressure",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs"
+ }
 }

@@ -1,98 +1,134 @@
 {
-  "document_id": "31092738",
-  "source_text_file": "31092738_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Intravenous milrinone",
-      "dobutamine",
-      "human atrial natriuretic peptide"
-    ],
-    "prescribed_cuis": [
-      "C0128513",
-      "C0012963"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0004238",
-      "C0020538",
-      "C0151603",
-      "C0151636",
-      "C0344911",
-      "C0020621",
-      "C0016059",
-      "C0878544",
-      "C0079027"
-    ]
+ "document_id": "31092738",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d3d941c76f127c6c15a9b0b5b1ca5d6809689dad242c361bfd7bcb6108a9d517",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31092738_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Persistent heart failure",
+    "Acute respiratory distress",
+    "Chronic kidney disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Intravenous milrinone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "hypertension": "high blood pressure",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "hypokalemia": "a lower-than-normal level of potassium in the blood"
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Blood pressure and electrolyte levels",
+    "Weight and diet",
+    "Heart rate and temperature"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "Intravenous milrinone"
-      ],
-      "correct_index": 3,
-      "explanation": "Intravenous milrinone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonology",
+    "Endocrinology",
+    "Gastroenterology",
+    "Dermatology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your surgery?",
+   "category": "cause",
+   "options": [
+    "Improved heart function",
+    "Increased blood pressure",
+    "Worsened kidney function",
+    "No change in symptoms"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Shortness of breath",
+    "Mild fatigue"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is your new ejection fraction after surgery?",
+   "category": "cause",
+   "options": [
+    "20%",
+    "36%",
+    "67%",
+    "50%"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Intravenous milrinone",
+   "dobutamine",
+   "human atrial natriuretic peptide"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "hypertension": "high blood pressure",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "hypokalemia": "a lower-than-normal level of potassium in the blood"
+ }
 }

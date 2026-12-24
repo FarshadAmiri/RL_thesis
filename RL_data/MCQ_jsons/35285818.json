@@ -1,116 +1,139 @@
 {
-  "document_id": "35285818",
-  "source_text_file": "35285818_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Warfarin",
-      "Aspirin",
-      "Candesartan",
-      "Propafenone",
-      "Dapagliflozin",
-      "spironolactone",
-      "intravenous glucose",
-      "normal saline"
-    ],
-    "prescribed_cuis": [
-      "C0043031",
-      "C0004057",
-      "C0717550",
-      "C0033429",
-      "C2353951",
-      "C0037982",
-      "C3220060",
-      "C0445115"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0231807",
-      "C0745966",
-      "C0026268",
-      "C0189842",
-      "C0037052",
-      "C2585653",
-      "C1561643",
-      "C0441767",
-      "C0007785",
-      "C0003873",
-      "C1504431",
-      "C0011991",
-      "C0020615",
-      "C0231221",
-      "C0220981",
-      "C5395033",
-      "C0009566"
-    ]
+ "document_id": "35285818",
+ "schema": "p5-direct-v5",
+ "split": "val",
+ "summary_sha256": "87bc34d596c23d19e4614a6f25c97fd7e0b1a49f82cae47431a058e2fb91821b",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "35285818_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe aortic valve stenosis",
+    "Chronic kidney disease",
+    "Dyspnea on exertion and lower leg edema",
+    "Rheumatoid arthritis"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "chronic kidney disease": "long-term reduced kidney function",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
-    "pci": "a balloon or stent procedure to open narrowed heart arteries"
+  {
+   "question": "Which medication was started for heart failure management?",
+   "category": "medicine",
+   "options": [
+    "Warfarin 2 mg daily",
+    "Dapagliflozin 10 mg daily",
+    "Aspirin 100 mg every other day",
+    "Candesartan 4 mg daily"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Warfarin",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "Warfarin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The upper heart chambers beat in an irregular, often rapid way",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you follow up with your cardiologist?",
+   "category": "followup",
+   "options": [
+    "Within one week of discharge",
+    "Within two weeks of discharge",
+    "Within one month of discharge",
+    "Only if symptoms worsen"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection",
+    "Changes in blood pressure",
+    "Increased energy levels"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the TAVR procedure?",
+   "category": "cause",
+   "options": [
+    "It was performed without complications",
+    "It was postponed due to complications",
+    "It resulted in severe bleeding",
+    "It was unsuccessful"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the patient's condition at discharge?",
+   "category": "home",
+   "options": [
+    "Stable and asymptomatic",
+    "Experiencing severe pain",
+    "In need of further surgery",
+    "Unable to resume normal activities"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Warfarin",
+   "Aspirin",
+   "Candesartan",
+   "Propafenone",
+   "Dapagliflozin",
+   "spironolactone",
+   "intravenous glucose",
+   "normal saline"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "chronic kidney disease": "long-term reduced kidney function",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+  "pci": "a balloon or stent procedure to open narrowed heart arteries"
+ }
 }

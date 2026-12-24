@@ -1,77 +1,108 @@
 {
-  "document_id": "31256507_1",
-  "source_text_file": "31256507_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0028754",
-      "C0520679",
-      "C0746108",
-      "C2586056",
-      "C0004238",
-      "C0020542",
-      "C2960127",
-      "C0009488",
-      "C0520863",
-      "C0009566"
-    ]
-  },
-  "educational_checkpoints": [
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "hypertension": "high blood pressure",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
-  },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+ "document_id": "31256507_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d145be28f66d430b68148b3d70cd1be1ed43e8f3916bf92c06b5c5f4bb040b51",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31256507_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
     },
-    {
-      "question_id": "q2",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Frequent exacerbations of heart failure",
+    "Severe hypertension",
+    "Obstructive sleep apnoea",
+    "Pulmonary hypertension"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do to manage your heart condition after discharge?",
+   "category": "home",
+   "options": [
+    "Monitor your weight daily",
+    "Increase your physical activity immediately",
+    "Stop all medications",
+    "Avoid all salt intake"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What type of follow-up appointments should you have?",
+   "category": "followup",
+   "options": [
+    "Regular appointments to monitor heart function",
+    "Monthly appointments for weight loss",
+    "Weekly appointments for sleep studies",
+    "Annual appointments for lung function tests"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is an important symptom to monitor after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Frequent headaches",
+    "Nausea after meals",
+    "Dry skin"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 4,
+  "accepted": 4,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "hypertension": "high blood pressure",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

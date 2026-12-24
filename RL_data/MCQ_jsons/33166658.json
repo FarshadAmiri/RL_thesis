@@ -1,102 +1,123 @@
 {
-  "document_id": "33166658",
-  "source_text_file": "33166658_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Spironolactone",
-      "Lorazepam",
-      "Levothyroxine",
-      "Aspirin"
-    ],
-    "prescribed_cuis": [
-      "C0037982",
-      "C0024002",
-      "C0040165",
-      "C0004057"
-    ],
-    "contraindicated_cuis": [
-      "C0003364"
-    ],
-    "diagnoses_cuis": [
-      "C2960127",
-      "C0520863",
-      "C5421625",
-      "C0020542",
-      "C0011570",
-      "C0003467",
-      "C0035439",
-      "C0700502",
-      "C0018801",
-      "C3839346"
-    ]
+ "document_id": "33166658",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "3c37b0ba76e61ce7170204f8c3e819b554979a6df91f7f63f36cb7034263400d",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "33166658_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main condition you were diagnosed with during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Chronic Kidney Disease",
+    "Heart Failure with Preserved Ejection Fraction",
+    "Pulmonary Hypertension",
+    "Rheumatic Heart Disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Lorazepam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "hypertension": "high blood pressure",
-    "hypothyroidism": "an underactive thyroid gland",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "Which medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin 81 mg",
+    "Metoprolol 50 mg",
+    "Lisinopril 10 mg",
+    "Furosemide 20 mg"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Spironolactone",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Spironolactone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Replacing water with salty sports drinks",
-        "Reducing salt (sodium) in your meals",
-        "Adding extra salt to improve taste",
-        "Eating only canned and processed foods"
-      ],
-      "correct_index": 1,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased energy levels",
+    "Changes in symptoms or laboratory values",
+    "Weight gain of more than 5 pounds",
+    "Improvement in exercise tolerance"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two weeks",
+    "In three months",
+    "In six weeks"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is one of the comorbidities you have that needs ongoing management?",
+   "category": "home",
+   "options": [
+    "Diabetes",
+    "Depression/Anxiety",
+    "Asthma",
+    "Chronic Obstructive Pulmonary Disease"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Spironolactone",
+   "Lorazepam",
+   "Levothyroxine",
+   "Aspirin"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "hypertension": "high blood pressure",
+  "hypothyroidism": "an underactive thyroid gland",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

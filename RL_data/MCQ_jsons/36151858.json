@@ -1,107 +1,125 @@
 {
-  "document_id": "36151858",
-  "source_text_file": "36151858_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "diuretics",
-      "mineralocorticoid antagonists",
-      "SGLT2 inhibitors",
-      "Clopidogrel",
-      "Aspirin"
-    ],
-    "prescribed_cuis": [
-      "C0012798",
-      "C1579268",
-      "C3273807",
-      "C0070166",
-      "C0004057"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020538",
-      "C2919802",
-      "C0020443",
-      "C0028754",
-      "C1561643",
-      "C0004238",
-      "C0574066",
-      "C0742754",
-      "C5686720",
-      "C1457887",
-      "C2958200",
-      "C0018801",
-      "C2960127",
-      "C0010054"
-    ]
+ "document_id": "36151858",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "1bdfe9394c2b346961152b9e69e503a4149b1a7a887227e23fa696e6225fde4d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36151858_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take for 6 months after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Clopidogrel",
+    "Bumetanide",
+    "Spironolactone"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take mineralocorticoid antagonists exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must follow the recommended diet to support heart recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "chronic kidney disease": "long-term reduced kidney function",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
-    "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
-    "dyspnea": "shortness of breath"
+  {
+   "question": "What should you do with the neuromodulation device after discharge?",
+   "category": "home",
+   "options": [
+    "Use it for at least 4 hours daily",
+    "Use it for at least 8 hours daily",
+    "Use it only when feeling symptoms",
+    "Do not use it at all"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "diuretics"
-      ],
-      "correct_index": 3,
-      "explanation": "diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should you monitor and report after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Headaches",
+    "Nausea",
+    "Fatigue"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Heart failure with preserved ejection fraction",
+    "Chronic kidney disease",
+    "Atrial fibrillation",
+    "Type 2 diabetes mellitus"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology clinic",
+    "Endocrinology clinic",
+    "Nephrology clinic",
+    "Pulmonology clinic"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "diuretics",
+   "mineralocorticoid antagonists",
+   "SGLT2 inhibitors",
+   "Clopidogrel",
+   "Aspirin"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "chronic kidney disease": "long-term reduced kidney function",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+  "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
+  "dyspnea": "shortness of breath"
+ }
 }

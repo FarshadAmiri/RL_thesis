@@ -1,106 +1,123 @@
 {
-  "document_id": "33305170",
-  "source_text_file": "33305170_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "ACE inhibitors",
-      "steroids",
-      "antioxidants"
-    ],
-    "prescribed_cuis": [
-      "C0003015",
-      "C0038317",
-      "C0003402"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018802",
-      "C4086268",
-      "C0220912",
-      "C1457887",
-      "C0231807",
-      "C0039231",
-      "C0018801",
-      "C0917713",
-      "C0015264",
-      "C0151955",
-      "C0013404",
-      "C0598463",
-      "C1882083",
-      "C1287720",
-      "C1414083",
-      "C3839346",
-      "C3163633"
-    ]
+ "document_id": "33305170",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "7b63b09968778adbfef2fc17b68ff9800d8f725210b621adb6185c5036bb5a4f",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33305170_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Delapril 45 mg/day",
+    "Sacubitril/valsartan 24/26 mg b.i.d.",
+    "Deflazacort",
+    "Vitamin C, E, and Coenzyme Q10"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take ACE inhibitors exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take steroids exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "congestive heart failure": "heart failure with fluid building up in the body",
-    "tachycardia": "a heart rate that is faster than normal",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Infection",
+    "Congestive heart failure exacerbation",
+    "Cardiac arrest",
+    "Muscle symptoms"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "ACE inhibitors",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "ACE inhibitors was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Dyspnea on exertion",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When is your follow-up evaluation scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two months",
+    "In three months",
+    "In four months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe chest pain",
+    "Improved exercise tolerance",
+    "Mild fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Daily weight",
+    "Caloric intake",
+    "Fluid intake",
+    "Exercise frequency"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "ACE inhibitors",
+   "steroids",
+   "antioxidants"
   ]
+ },
+ "jargon_map": {
+  "congestive heart failure": "heart failure with fluid building up in the body",
+  "tachycardia": "a heart rate that is faster than normal",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

@@ -1,115 +1,122 @@
 {
-  "document_id": "35170450_2",
-  "source_text_file": "35170450_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Metoprolol",
-      "Rosuvastatin"
-    ],
-    "prescribed_cuis": [
-      "C0025859",
-      "C0965129"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0024796",
-      "C0003486",
-      "C5395209",
-      "C0685095",
-      "C0007785",
-      "C0149871",
-      "C0743327",
-      "C0010200",
-      "C0013404",
-      "C0030252",
-      "C1956415",
-      "C0085619",
-      "C0577979",
-      "C0013581",
-      "C0027092",
-      "C1457887",
-      "C0231835",
-      "C5980175",
-      "C0340643",
-      "C0020649",
-      "C0948008",
-      "C0018821",
-      "C0392477",
-      "C0042282",
-      "C0023309",
-      "C0344711",
-      "C0002940",
-      "C1961050"
-    ]
+ "document_id": "35170450_2",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "db9192200d30ef9c0640078ffffac5446795bf15cc2e47b8871fc1c24503bad6",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35170450_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine 10 mg OD",
+    "Metoprolol 25 mg OD",
+    "Lisinopril 5 mg OD",
+    "Warfarin 5 mg OD"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Metoprolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Rosuvastatin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize DYSPNEA ON EXERTION PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "hypertension": "high blood pressure",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute respiratory failure",
+    "Severe aortic regurgitation",
+    "Chronic kidney disease",
+    "Diabetes mellitus"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Metoprolol",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Metoprolol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "DYSPNEA ON EXERTION PROGRESSIVE",
-        "Mild dry skin"
-      ],
-      "correct_index": 2,
-      "explanation": "DYSPNEA ON EXERTION PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist team should you follow up with for your heart condition?",
+   "category": "followup",
+   "options": [
+    "Endocrinology team",
+    "Cardiology team",
+    "Pulmonology team",
+    "Hematology team"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased shortness of breath",
+    "Occasional palpitations",
+    "Slight cough"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure",
+    "Your weight",
+    "Your vision",
+    "Your diet"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Metoprolol",
+   "Rosuvastatin"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "hypertension": "high blood pressure",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

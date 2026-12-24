@@ -1,105 +1,124 @@
 {
-  "document_id": "37470537",
-  "source_text_file": "37470537_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "epinephrine",
-      "dobutamine",
-      "norepinephrine",
-      "vasopressin"
-    ],
-    "prescribed_cuis": [
-      "C0014563",
-      "C0012963",
-      "C0028351",
-      "C0042413"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0232493",
-      "C0027497",
-      "C0037369",
-      "C0277786",
-      "C0020649",
-      "C0428977",
-      "C4255010",
-      "C0018790",
-      "C0085616",
-      "C1328380",
-      "C5424789",
-      "C2945695",
-      "C1283169",
-      "C0036974"
-    ]
+ "document_id": "37470537",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "183b61f371257c648c892302272923991974951258efb60931d60724e56cc992",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37470537_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe epigastric pain and nausea",
+    "High blood pressure",
+    "Chronic obstructive pulmonary disease",
+    "Diabetes management"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take epinephrine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "nausea": "feeling sick to the stomach",
-    "hypotension": "low blood pressure",
-    "bradycardia": "a heart rate that is slower than normal",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What should you do if you experience signs of limb ischemia after discharge?",
+   "category": "warning",
+   "options": [
+    "Call your doctor immediately",
+    "Take more medication",
+    "Rest and monitor your symptoms",
+    "Increase your physical activity"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "epinephrine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "epinephrine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonology",
+    "Cardiology",
+    "Endocrinology",
+    "Gastroenterology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one of the medications you were on during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Dobutamine",
+    "Metformin",
+    "Lisinopril"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you avoid during your recovery?",
+   "category": "home",
+   "options": [
+    "Walking short distances",
+    "Heavy lifting",
+    "Taking prescribed medications",
+    "Attending follow-up appointments"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "epinephrine",
+   "dobutamine",
+   "norepinephrine",
+   "vasopressin"
   ]
+ },
+ "jargon_map": {
+  "nausea": "feeling sick to the stomach",
+  "hypotension": "low blood pressure",
+  "bradycardia": "a heart rate that is slower than normal",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

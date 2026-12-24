@@ -1,93 +1,130 @@
 {
-  "document_id": "33527538",
-  "source_text_file": "33527538_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "adjuvant accelerated partial breast irradiation",
-      "aromatase inhibitor"
-    ],
-    "prescribed_cuis": [
-      "C0593802"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0036980",
-      "C1522446",
-      "C0920425",
-      "C0041657",
-      "C0678222",
-      "C1457887",
-      "C1412014",
-      "C0750197",
-      "C0036974",
-      "C3714514"
-    ]
+ "document_id": "33527538",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "9b6b1469a88f21b6de87b9bff4557ed44d7a077532a18a84279c68f40da7f385",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33527538_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 2,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Invasive ductal carcinoma",
+    "Cardiogenic shock due to end-stage heart failure",
+    "Sustained ventricular tachycardia",
+    "Breast cancer treatment complications"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take adjuvant accelerated partial breast irradiation exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take aromatase inhibitor exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "tachycardia": "a heart rate that is faster than normal",
-    "defibrillator": "a device that delivers an electric shock to stop dangerous rhythms"
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aromatase inhibitor",
+    "Beta-blocker",
+    "Antibiotic",
+    "Diuretic"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "adjuvant accelerated partial breast irradiation",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "adjuvant accelerated partial breast irradiation was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which team should you follow up with for breast cancer management?",
+   "category": "followup",
+   "options": [
+    "Heart transplant team",
+    "Oncology team",
+    "Cardiology team",
+    "Primary care physician"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you report to your healthcare provider after discharge?",
+   "category": "warning",
+   "options": [
+    "New symptoms related to cardiac function",
+    "Changes in appetite",
+    "Increased physical activity",
+    "Weight gain"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What type of therapy did you receive after your lumpectomy?",
+   "category": "cause",
+   "options": [
+    "Chemotherapy",
+    "Radiation therapy",
+    "Hormone therapy",
+    "Immunotherapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the next step in your heart transplant evaluation?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up with the heart transplant team",
+    "Surgery for breast cancer",
+    "Start chemotherapy",
+    "No further evaluations needed"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 2,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "adjuvant accelerated partial breast irradiation",
+   "aromatase inhibitor"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "tachycardia": "a heart rate that is faster than normal",
+  "defibrillator": "a device that delivers an electric shock to stop dangerous rhythms"
+ }
 }

@@ -1,97 +1,124 @@
 {
-  "document_id": "32807103",
-  "source_text_file": "32807103_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Amplatzer ductal occluder (10/12 mm)",
-      "5-F H1 catheter",
-      "8F sheath",
-      "delivery of the occluder"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0008031",
-      "C0018801",
-      "C0007222",
-      "C3263723",
-      "C0344422",
-      "C0162770",
-      "C1546635",
-      "C3279654",
-      "C0003855",
-      "C1261287"
-    ]
+ "document_id": "32807103",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "55cc7dc0d200842098eef96a39318d8e8477d41ea26b8cd1c7a6e27e6aed6a4f",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32807103_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Heart failure",
+    "Respiratory distress",
+    "Cardiovascular surgery"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Amplatzer ductal occluder (10/12 mm) exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take 5-F H1 catheter exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "cardiomegaly": "an enlarged heart",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What specific follow-up is advised after your discharge?",
+   "category": "followup",
+   "options": [
+    "Return for follow-up in one month",
+    "Return for follow-up in two weeks",
+    "Return for follow-up in three months",
+    "Return for follow-up in six weeks"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Amplatzer ductal occluder (10/12 mm)",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "Amplatzer ductal occluder (10/12 mm) was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience symptoms again after discharge?",
+   "category": "warning",
+   "options": [
+    "Wait for your scheduled follow-up",
+    "Call your physician immediately",
+    "Take over-the-counter medication",
+    "Visit the emergency room only if necessary"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What significant treatment did you undergo during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Coronary artery bypass surgery",
+    "Transcatheter occlusion of a fistula",
+    "Placement of a pacemaker",
+    "Heart valve replacement"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What improvement was noted in your symptoms at the follow-up?",
+   "category": "home",
+   "options": [
+    "No change in symptoms",
+    "Significant improvement in symptoms",
+    "Worsening of symptoms",
+    "Symptoms remained the same"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Amplatzer ductal occluder (10/12 mm)",
+   "5-F H1 catheter",
+   "8F sheath",
+   "delivery of the occluder"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "cardiomegaly": "an enlarged heart",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

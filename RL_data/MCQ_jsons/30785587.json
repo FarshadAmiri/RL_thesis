@@ -1,113 +1,121 @@
 {
-  "document_id": "30785587",
-  "source_text_file": "30785587_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antihypertensive"
-    ],
-    "prescribed_cuis": [
-      "C0003364"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020538",
-      "C0729233",
-      "C0018801",
-      "C0337671",
-      "C0030193",
-      "C0013404",
-      "C0038990",
-      "C0042963",
-      "C1836653",
-      "C0231807",
-      "C0085619",
-      "C0028961",
-      "C0036974",
-      "C5678618",
-      "C0036980",
-      "C0242973",
-      "C5195049",
-      "C0021308",
-      "C0018802",
-      "C0340643",
-      "C0017382",
-      "C0003486",
-      "C0013604",
-      "C0920035",
-      "C0002871",
-      "C0242073",
-      "C0349412",
-      "C0741008",
-      "C3714514"
-    ]
+ "document_id": "30785587",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "b0d33dd96c7544e4c9ce1afac6a715a7042b157143a81fb08e36b41cc4d124c1",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30785587_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Worsening heart failure",
+    "Thoracic aortic dissection",
+    "Elevated blood pressure"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antihypertensive exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "edema": "swelling caused by excess fluid",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "What medication should you continue taking at home for your condition?",
+   "category": "medicine",
+   "options": [
+    "Antihypertensive medication",
+    "Antibiotics",
+    "Pain relievers",
+    "Blood thinners"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "antihypertensive"
-      ],
-      "correct_index": 3,
-      "explanation": "antihypertensive was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath"
-      ],
-      "correct_index": 3,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased chest pain",
+    "Slight fatigue",
+    "Occasional cough"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology clinic",
+    "Pulmonary clinic",
+    "General practice clinic",
+    "Endocrinology clinic"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What activity should you monitor closely at home?",
+   "category": "home",
+   "options": [
+    "Your blood pressure",
+    "Your weight",
+    "Your diet",
+    "Your exercise routine"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antihypertensive"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "edema": "swelling caused by excess fluid",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

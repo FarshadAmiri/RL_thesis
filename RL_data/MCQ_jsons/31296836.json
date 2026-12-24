@@ -1,115 +1,131 @@
 {
-  "document_id": "31296836",
-  "source_text_file": "31296836_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "torasemide",
-      "spironolactone",
-      "metoprolol",
-      "losartan",
-      "disopyramide",
-      "Torasemide",
-      "Spironolactone",
-      "Metoprolol",
-      "Losartan",
-      "Disopyramide",
-      "Tolvaptan"
-    ],
-    "prescribed_cuis": [
-      "C0076840",
-      "C0037982",
-      "C0025859",
-      "C0126174",
-      "C0012702",
-      "C1176308"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0581377",
-      "C4551472",
-      "C5395033",
-      "C0013404",
-      "C0264716",
-      "C5927899",
-      "C4284232",
-      "C1609524",
-      "C0007194",
-      "C0003507",
-      "C0020564",
-      "C0242073",
-      "C0747635",
-      "C0700148",
-      "C0013687"
-    ]
+ "document_id": "31296836",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "517c858c939e2ca69e200e4509a3f1da4b04ba9a29f0a75c77a381780abf7f54",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31296836_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe Aortic Stenosis",
+    "Acute Decompensated Heart Failure",
+    "Chronic Heart Failure",
+    "Pulmonary Congestion"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take torasemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "hypertrophy": "thickening of the heart muscle",
-    "chest radiograph": "a chest x-ray picture",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  {
+   "question": "What medication were you prescribed to take at home to help manage your heart condition?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine",
+    "Torasemide",
+    "Digoxin",
+    "Warfarin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "torasemide",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "torasemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Replacing water with salty sports drinks",
-        "Adding extra salt to improve taste",
-        "Eating only canned and processed foods"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you do if you experience persistent dyspnea after discharge?",
+   "category": "warning",
+   "options": [
+    "Increase your medication dose",
+    "Contact your healthcare provider",
+    "Stop taking your medications",
+    "Wait for a week to see if it improves"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the follow-up plan after your discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "See your primary care physician",
+    "Return to the hospital for surgery",
+    "No follow-up is needed"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What change was made to your spironolactone dosage during your hospital stay?",
+   "category": "home",
+   "options": [
+    "Increased from 25 to 50 mg/day",
+    "Increased from 50 to 100 mg/day",
+    "Decreased from 100 to 50 mg/day",
+    "No change was made"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "torasemide",
+   "spironolactone",
+   "metoprolol",
+   "losartan",
+   "disopyramide",
+   "Torasemide",
+   "Spironolactone",
+   "Metoprolol",
+   "Losartan",
+   "Disopyramide",
+   "Tolvaptan"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "hypertrophy": "thickening of the heart muscle",
+  "chest radiograph": "a chest x-ray picture",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+ }
 }

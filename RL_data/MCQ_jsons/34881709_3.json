@@ -1,92 +1,121 @@
 {
-  "document_id": "34881709_3",
-  "source_text_file": "34881709_3_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Teflon patch"
-    ],
-    "prescribed_cuis": [
-      "C5968173"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C5447914",
-      "C0231221",
-      "C5393825",
-      "C0018801",
-      "C0010210",
-      "C0031039",
-      "C1510412"
-    ]
+ "document_id": "34881709_3",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "a113d59592ca442ed2f10483ee99afece6ada2972a3e0725e47262412eccefd3",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34881709_3_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe mitral regurgitation",
+    "Shortness of breath",
+    "Coronary artery disease",
+    "Heart failure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Teflon patch exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "regurgitation": "leaking (backward flow) through a heart valve"
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Symptoms of heart failure",
+    "Increased appetite",
+    "Skin rashes",
+    "Headaches"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Teflon patch"
-      ],
-      "correct_index": 3,
-      "explanation": "Teflon patch was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary clinic",
+    "Cardiology clinic",
+    "General practice clinic",
+    "Surgery clinic"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one of the medications you need to adhere to after discharge?",
+   "category": "medicine",
+   "options": [
+    "Blood pressure medication",
+    "Cholesterol medication",
+    "Anticoagulant medication",
+    "Diabetes medication"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What lifestyle change is recommended for you after discharge?",
+   "category": "home",
+   "options": [
+    "Increase physical activity",
+    "Start a new diet",
+    "Smoking cessation",
+    "Limit water intake"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Teflon patch"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "regurgitation": "leaking (backward flow) through a heart valve"
+ }
 }

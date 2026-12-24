@@ -1,88 +1,129 @@
 {
-  "document_id": "29899452_2",
-  "source_text_file": "29899452_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "BYL719"
-    ],
-    "prescribed_cuis": [
-      "C2986399"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0039082",
-      "C0009566",
-      "C0036439",
-      "C2047645",
-      "C0158570",
-      "C0024221",
-      "C0879626",
-      "C4706889"
-    ]
+ "document_id": "29899452_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "1ed1a65a19957fc9acb9b0132864b60b6939eaa4ead2edfacbd21d3c266c3df4",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "29899452_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "BYL719 at 50 mg per day",
+    "BYL719 at 100 mg per day",
+    "BYL719 at 25 mg per day",
+    "BYL719 at 75 mg per day"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take BYL719 exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "mri": "a scan that uses magnets to take detailed pictures of the heart",
-    "hypertrophy": "thickening of the heart muscle",
-    "metabolic fixation in the thymus, back muscles, and left leg muscles": "a medical term used in your summary - ask your care team to explain it"
+  {
+   "question": "What significant improvement was noted after six months of treatment?",
+   "category": "cause",
+   "options": [
+    "Scoliosis was reversed",
+    "Increased abdominal circumference",
+    "Increased left leg volume",
+    "New vascular malformations developed"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "BYL719"
-      ],
-      "correct_index": 3,
-      "explanation": "BYL719 was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Ignore new or worsening symptoms",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Hypertrophic back muscles",
+    "PROS/CLOVES syndrome",
+    "Cystic lymphangioma",
+    "Scoliosis"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for while continuing treatment with BYL719?",
+   "category": "warning",
+   "options": [
+    "Increased energy levels",
+    "Potential side effects",
+    "Weight gain",
+    "Improved appetite"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the recommended follow-up for your treatment?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up appointments",
+    "A single follow-up appointment in one month",
+    "No follow-up needed",
+    "Follow-up only if symptoms worsen"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "How much did your abdominal circumference reduce after 12 months of treatment?",
+   "category": "home",
+   "options": [
+    "14%",
+    "24%",
+    "10%",
+    "20%"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "BYL719"
   ]
+ },
+ "jargon_map": {
+  "mri": "a scan that uses magnets to take detailed pictures of the heart",
+  "hypertrophy": "thickening of the heart muscle",
+  "metabolic fixation in the thymus, back muscles, and left leg muscles": "a medical term used in your summary - ask your care team to explain it"
+ }
 }

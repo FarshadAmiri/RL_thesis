@@ -1,90 +1,120 @@
 {
-  "document_id": "35967976",
-  "source_text_file": "35967976_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "total intracardiac metastasis resection"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1332592",
-      "C0231806",
-      "C0085619",
-      "C0028778",
-      "C0011071",
-      "C2939420",
-      "C0865570",
-      "C1710082"
-    ]
+ "document_id": "35967976",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "306f515891cf491e781d205910b000a3ebd0f264e06e72de1665dd2b2f332399",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35967976_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe mitral valve obstruction",
+    "Progressive dyspnea and dry cough",
+    "Metastatic spread of tumors",
+    "Cardiac arrest"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take total intracardiac metastasis resection exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "orthopnea": "shortness of breath when lying flat",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "dyspnea": "shortness of breath",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "mri": "a scan that uses magnets to take detailed pictures of the heart"
+  {
+   "question": "What should you do for follow-up care after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the oncology clinic",
+    "See a cardiologist",
+    "Schedule a follow-up with a pulmonologist",
+    "Return to the emergency department"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "total intracardiac metastasis resection",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "total intracardiac metastasis resection was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Dyspnea, progressive",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Ignore new or worsening symptoms",
-        "Stop all medicines as soon as you feel better",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 2,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What specific symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased fatigue",
+    "Worsening dyspnea",
+    "Dry cough",
+    "Mild chest pain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your surgery?",
+   "category": "cause",
+   "options": [
+    "Complete tumor removal with no residual tumor",
+    "Partial tumor removal with complications",
+    "No surgery was performed",
+    "Tumor removal but with recurrence"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What activity should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure",
+    "Your oxygen saturation levels",
+    "Your weight",
+    "Your diet"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "total intracardiac metastasis resection"
   ]
+ },
+ "jargon_map": {
+  "orthopnea": "shortness of breath when lying flat",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "dyspnea": "shortness of breath",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "mri": "a scan that uses magnets to take detailed pictures of the heart"
+ }
 }

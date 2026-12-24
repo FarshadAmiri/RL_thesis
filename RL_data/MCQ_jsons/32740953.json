@@ -1,97 +1,131 @@
 {
-  "document_id": "32740953",
-  "source_text_file": "32740953_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "unfractionated heparin",
-      "continuous intravenous heparin"
-    ],
-    "prescribed_cuis": [
-      "C2825026",
-      "C0019134"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C2887484",
-      "C0948008",
-      "C0013922",
-      "C0007165",
-      "C0018801",
-      "C1145670",
-      "C2921485",
-      "C0235527",
-      "C0016522",
-      "C0018944",
-      "C2609414"
-    ]
+ "document_id": "32740953",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "66bce9c0e0d59ecd37ab4d0c341e45d2c78a89e39aa46eed873425d8e8c6abc1",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32740953_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute kidney injury",
+    "COVID-19 infection",
+    "Right heart failure",
+    "Dyspnoea"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take unfractionated heparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take continuous intravenous heparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "embolism": "a blockage of a blood vessel by a traveling clot",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What specific follow-up care should you schedule after discharge?",
+   "category": "followup",
+   "options": [
+    "An appointment with a cardiologist",
+    "A visit to the rehabilitation services",
+    "A consultation with a neurologist",
+    "A check-up with a pulmonologist"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "unfractionated heparin",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "unfractionated heparin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you continue to do after discharge to aid your recovery?",
+   "category": "home",
+   "options": [
+    "Take anticoagulants as prescribed",
+    "Engage in physical rehabilitation",
+    "Monitor your blood pressure daily",
+    "Limit your fluid intake"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you be particularly cautious about after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Headaches",
+    "Nausea",
+    "Fatigue"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What treatment was performed to address your right heart failure?",
+   "category": "cause",
+   "options": [
+    "Pulmonary embolectomy",
+    "Coronary artery bypass surgery",
+    "Lung transplant",
+    "Cardiac catheterization"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What medication were you anticoagulated with during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Warfarin",
+    "Aspirin",
+    "Unfractionated heparin",
+    "Rivaroxaban"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "unfractionated heparin",
+   "continuous intravenous heparin"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "embolism": "a blockage of a blood vessel by a traveling clot",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

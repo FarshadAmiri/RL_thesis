@@ -1,108 +1,135 @@
 {
-  "document_id": "37051632_1",
-  "source_text_file": "37051632_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "piperacillin/tazobactam",
-      "norepinephrine",
-      "vasopressin",
-      "oral thiamine supplementation"
-    ],
-    "prescribed_cuis": [
-      "C0250480",
-      "C0028351",
-      "C0042413",
-      "C3661612"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0748648",
-      "C3714552",
-      "C0020538",
-      "C0001956",
-      "C0018820",
-      "C0424742",
-      "C1714886",
-      "C0752266",
-      "C3665783",
-      "C1836805",
-      "C4505323",
-      "C2042175",
-      "C0039239",
-      "C3163633",
-      "C2609414",
-      "C4022789",
-      "C4039171"
-    ]
+ "document_id": "37051632_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "2064a263cd009382b5ce093f895b6d18516603c22ca564bcbf52ee9919e12a85",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37051632_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Piperacillin/tazobactam",
+    "Thiamine",
+    "Norepinephrine",
+    "Vasopressin"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take piperacillin/tazobactam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take norepinephrine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "tachycardia": "a heart rate that is faster than normal",
-    "hypotension": "low blood pressure",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "pulmonary congestion": "fluid accumulation in the lungs"
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Acute kidney injury",
+    "High-output heart failure",
+    "Severe metabolic acidosis",
+    "Alcohol use disorder"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "piperacillin/tazobactam",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "piperacillin/tazobactam was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "SHORTNESS OF BREATH PROGRESSIVE",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you schedule a follow-up appointment with your primary care physician?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In three weeks",
+    "In four weeks"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure only",
+    "Renal function and liver enzymes",
+    "Weight only",
+    "Heart rate only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What lifestyle change is encouraged after your discharge?",
+   "category": "home",
+   "options": [
+    "Increase carbohydrate intake",
+    "Abstain from alcohol",
+    "Start a high-protein diet",
+    "Engage in regular binge drinking"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the thiamine treatment during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "It worsened your condition",
+    "It resolved lactic acidosis",
+    "It caused further kidney damage",
+    "It had no effect"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "piperacillin/tazobactam",
+   "norepinephrine",
+   "vasopressin",
+   "oral thiamine supplementation"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "tachycardia": "a heart rate that is faster than normal",
+  "hypotension": "low blood pressure",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "pulmonary congestion": "fluid accumulation in the lungs"
+ }
 }

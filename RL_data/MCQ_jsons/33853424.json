@@ -1,104 +1,124 @@
 {
-  "document_id": "33853424",
-  "source_text_file": "33853424_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Ceftriaxone",
-      "Intravenous diuretics",
-      "methimazole",
-      "prednisone"
-    ],
-    "prescribed_cuis": [
-      "C0007561",
-      "C0012798",
-      "C0025644",
-      "C0032952"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0011991",
-      "C2882275",
-      "C1956346",
-      "C2919802",
-      "C1561643",
-      "C0004238",
-      "C5400891",
-      "C0032285",
-      "C0018801",
-      "C0020550",
-      "C1262477",
-      "C0015672",
-      "C3163633"
-    ]
+ "document_id": "33853424",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "4b1a620b38ebd96aba938ac593c9c9dc36fc1ffa6309213514468b8bdd87071f",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33853424_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take daily at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Levothyroxine 20 mg",
+    "Methimazole 20 mg",
+    "Prednisone 10 mg",
+    "Ceftriaxone 500 mg"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Ceftriaxone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Intravenous diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "chronic kidney disease": "long-term reduced kidney function",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "troponin": "a blood test that detects heart muscle injury"
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Shortness of breath and diarrhea",
+    "Elevated thyroid levels",
+    "Coronary artery disease",
+    "Chronic kidney disease"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Ceftriaxone",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Ceftriaxone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Endocrinologist",
+    "Pulmonologist",
+    "Gastroenterologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Worsening shortness of breath",
+    "Mild fatigue"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What should you continue to monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Thyroid function tests",
+    "Blood pressure readings",
+    "Weight changes"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Ceftriaxone",
+   "Intravenous diuretics",
+   "methimazole",
+   "prednisone"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "chronic kidney disease": "long-term reduced kidney function",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "troponin": "a blood test that detects heart muscle injury"
+ }
 }

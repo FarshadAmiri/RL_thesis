@@ -1,0 +1,36 @@
+episode:
+  turns: 5
+  word_budget: 60
+memory:
+  capacity: 3
+  p_base: 0.1
+  p_step: 0.1
+  p_max: 0.5
+  item_max_words: 8
+reward:
+  wrong_penalty: -0.5
+  length_coef: 0.3
+  unsafe_reward: -1.0
+  weights: {warning: 3, medicine: 3, cause: 2, followup: 2, home: 1}
+patient:
+  workers: 2
+  provider: metis
+  model: gpt-4o-mini
+  temp: {memorize: 0.0, dialogue: 0.5, exam: 0.0}
+tutor:
+  model: google/medgemma-4b-it
+  max_new_tokens: 112
+  temperature: 1.0
+  top_p: 1.0
+grpo:
+  group_size: 4
+  batch_notes: 1
+  rollout_micro_batch: 1
+  learning_rate: 0.00001
+  kl_beta: 0.02
+  clip_eps: 0.2
+  skip_group_if_range_below: 0.02
+  lora_r: 8
+  lora_alpha: 16
+  save_every_notes: 5
+seed: 1234

@@ -1,106 +1,134 @@
 {
-  "document_id": "33970894",
-  "source_text_file": "33970894_transformed_step1.txt",
-  "is_clean_subset": false,
-  "safety_profile": {
-    "prescribed_medications": [
-      "beta-blockers",
-      "diuretics",
-      "apixaban"
-    ],
-    "prescribed_cuis": [
-      "C0001645",
-      "C0012798",
-      "C1831808"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1142306",
-      "C1277187",
-      "C0018801",
-      "C0020538",
-      "C0020473",
-      "C0011847",
-      "C0748648",
-      "C0237314",
-      "C0085619",
-      "C1956415",
-      "C0231221",
-      "C0001645",
-      "C1831808",
-      "C1457887",
-      "C0004238",
-      "C0748243",
-      "C3163633"
-    ]
+ "document_id": "33970894",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "8394f21917b5ffbb8ef476ff5b161001b0f6e60d24e3cb0befcb22cfcbc0cbd2",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33970894_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Apixaban",
+    "Lisinopril",
+    "Metformin"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take beta-blockers exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypertension": "high blood pressure",
-    "orthopnea": "shortness of breath when lying flat",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Acute kidney injury",
+    "Atrial fibrillation with rapid ventricular response",
+    "Pneumonia",
+    "Diabetes complications"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "beta-blockers",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "beta-blockers was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "SHORTNESS OF BREATH PROGRESSIVE",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Recurrence of symptoms",
+    "Weight gain",
+    "Improved sleep"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you follow up at the outpatient cardiology clinic?",
+   "category": "followup",
+   "options": [
+    "Every week",
+    "Every month",
+    "Every three months",
+    "Every six months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the cardioversion performed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "It caused a heart attack",
+    "It restored sinus rhythm",
+    "It increased your heart rate",
+    "It had no effect"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific activity should you avoid after discharge?",
+   "category": "home",
+   "options": [
+    "Walking for exercise",
+    "Heavy lifting",
+    "Taking medications",
+    "Eating a low-sodium diet"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "beta-blockers",
+   "diuretics",
+   "apixaban"
   ]
+ },
+ "jargon_map": {
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypertension": "high blood pressure",
+  "orthopnea": "shortness of breath when lying flat",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

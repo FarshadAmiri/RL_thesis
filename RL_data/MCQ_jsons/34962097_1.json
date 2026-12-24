@@ -1,97 +1,121 @@
 {
-  "document_id": "34962097_1",
-  "source_text_file": "34962097_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "amiodarone"
-    ],
-    "prescribed_cuis": [
-      "C0002598"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0007194",
-      "C2700378",
-      "C0750197",
-      "C0042510",
-      "C1963849",
-      "C0581377",
-      "C0242073",
-      "C0429877",
-      "C0428640",
-      "C2711941",
-      "C5441781",
-      "C0232164",
-      "C0003811",
-      "C1609524"
-    ]
+ "document_id": "34962097_1",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "3bc280a765afc4b68a656997d72ab52165c06713724a5fe59a386608290617c0",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "34962097_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Hypertrophic Cardiomyopathy with arrhythmias",
+    "High blood pressure",
+    "Diabetes management"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "hypotension": "low blood pressure",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "tachycardia": "a heart rate that is faster than normal",
-    "arrhythmia": "an abnormal heart rhythm"
+  {
+   "question": "What medication was started to manage your arrhythmia?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone",
+    "Landiolol",
+    "Furosemide",
+    "Vasodilators"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "amiodarone",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "amiodarone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of arrhythmia or heart failure",
+    "Skin rashes",
+    "Headaches"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you follow up with the cardiology clinic?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In one week",
+    "In three months",
+    "In two weeks"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the outcome of the transcatheter VT ablation procedure?",
+   "category": "home",
+   "options": [
+    "It was unsuccessful",
+    "It improved your arrhythmia",
+    "It caused more complications",
+    "It was not performed"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "amiodarone"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "hypotension": "low blood pressure",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "tachycardia": "a heart rate that is faster than normal",
+  "arrhythmia": "an abnormal heart rhythm"
+ }
 }

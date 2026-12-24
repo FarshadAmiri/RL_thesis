@@ -1,92 +1,132 @@
 {
-  "document_id": "30170386",
-  "source_text_file": "30170386_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "corticosteroids"
-    ],
-    "prescribed_cuis": [
-      "C3540725"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0036202",
-      "C0018801",
-      "C0004245",
-      "C1532338",
-      "C4255010",
-      "C1457887",
-      "C4081854"
-    ]
+ "document_id": "30170386",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "87f7d9ac0bc77bf78e620624487988e4c48b0bcb87e9edebf019a8d9ddc2debf",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30170386_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Heart failure with AV block",
+    "Cutaneous sarcoidosis",
+    "Coronary artery stenosis",
+    "Hypokinesis of the heart walls"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take corticosteroids exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "stenosis": "narrowing of a heart valve or blood vessel",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+  {
+   "question": "What medication were you treated with during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Antibiotics",
+    "Corticosteroids",
+    "Beta-blockers",
+    "ACE inhibitors"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "corticosteroids"
-      ],
-      "correct_index": 3,
-      "explanation": "corticosteroids was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What improvement did you experience from the treatment?",
+   "category": "cause",
+   "options": [
+    "No further cardiac events",
+    "Complete resolution of heart failure",
+    "Reduction in coronary artery stenosis",
+    "Elimination of all symptoms"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which type of doctor should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "A dermatologist",
+    "A cardiologist",
+    "An endocrinologist",
+    "A neurologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What condition should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased heart rate",
+    "Skin rashes",
+    "Shortness of breath",
+    "Headaches"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is one of the activities you should continue to manage your health?",
+   "category": "home",
+   "options": [
+    "Increase physical activity",
+    "Monitor your blood pressure",
+    "Stop all medications",
+    "Avoid all physical activity"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "corticosteroids"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "stenosis": "narrowing of a heart valve or blood vessel",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+ }
 }

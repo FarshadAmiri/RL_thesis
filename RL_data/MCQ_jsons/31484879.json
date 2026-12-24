@@ -1,102 +1,125 @@
 {
-  "document_id": "31484879",
-  "source_text_file": "31484879_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Tacrolimus",
-      "mycophenolate mofetil",
-      "prednisolone",
-      "Esomeprazole",
-      "cilostazol"
-    ],
-    "prescribed_cuis": [
-      "C0085149",
-      "C0209368",
-      "C0032950",
-      "C0937846",
-      "C0055729"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C6104766",
-      "C0349782",
-      "C0752304",
-      "C2711755",
-      "C0018799",
-      "C0700148",
-      "C1608421",
-      "C3242309",
-      "C0205251"
-    ]
+ "document_id": "31484879",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d7d538eac914fff623b8003a0ff70536e9c5f188bdc023e5e7caec12d5cd0b95",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31484879_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge to help maintain your heart rate?",
+   "category": "medicine",
+   "options": [
+    "Esomeprazole",
+    "Cilostazol",
+    "Tacrolimus",
+    "Mycophenolate mofetil"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Tacrolimus exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take mycophenolate mofetil exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "a continuous-flow left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "shortness of breath": "difficulty breathing",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "cardiomegaly": "an enlarged heart",
-    "congestion": "buildup of fluid in body tissues or organs",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute cellular rejection",
+    "Advanced heart failure due to ischemic cardiomyopathy",
+    "Low cardiac output",
+    "Cardiomegaly"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Tacrolimus",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "Tacrolimus was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild dry skin"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge that would require you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased heart rate",
+    "Persistent general fatigue",
+    "Shortness of breath",
+    "All of the above"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled after discharge?",
+   "category": "followup",
+   "options": [
+    "In two weeks",
+    "In three months",
+    "In four months",
+    "In six months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the outcome of your heart transplant regarding your heart function?",
+   "category": "cause",
+   "options": [
+    "Improved ejection fraction",
+    "Increased cardiac index",
+    "Decreased BNP levels",
+    "All of the above"
+   ],
+   "correct_index": 3
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Tacrolimus",
+   "mycophenolate mofetil",
+   "prednisolone",
+   "Esomeprazole",
+   "cilostazol"
   ]
+ },
+ "jargon_map": {
+  "a continuous-flow left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "shortness of breath": "difficulty breathing",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "cardiomegaly": "an enlarged heart",
+  "congestion": "buildup of fluid in body tissues or organs",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

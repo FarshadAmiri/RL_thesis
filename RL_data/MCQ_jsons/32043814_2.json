@@ -1,91 +1,132 @@
 {
-  "document_id": "32043814_2",
-  "source_text_file": "32043814_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "oral anticoagulants"
-    ],
-    "prescribed_cuis": [
-      "C0354604"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013922",
-      "C0013404",
-      "C0030193",
-      "C0354604",
-      "C0264700",
-      "C0155626"
-    ]
+ "document_id": "32043814_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "1bc3ad34c18febaa4faea90e9df147da4da83237eba0a67a58ed220139a87019",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32043814_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 2,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain and shortness of breath",
+    "High blood pressure",
+    "Heart failure",
+    "Pulmonary embolism"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take oral anticoagulants exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "embolism": "a blockage of a blood vessel by a traveling clot",
-    "dyspnea": "shortness of breath",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "troponin": "a blood test that detects heart muscle injury",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "What specific medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Low-dose dobutamine",
+    "Oral anticoagulants",
+    "Impella CP",
+    "Aspirin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "oral anticoagulants",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "oral anticoagulants was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased heart rate",
+    "Weight gain",
+    "Shortness of breath or chest pain",
+    "Blood pressure changes"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "Which type of follow-up service should you continue with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary rehabilitation",
+    "Cardiology and rehabilitation services",
+    "General practitioner visits",
+    "Physical therapy only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What significant procedure was performed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Coronary artery bypass grafting",
+    "Surgical VSD pericardial patch repair",
+    "Heart valve replacement",
+    "Angioplasty"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you expect to have your next follow-up appointment?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In one year"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 2,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "oral anticoagulants"
   ]
+ },
+ "jargon_map": {
+  "embolism": "a blockage of a blood vessel by a traveling clot",
+  "dyspnea": "shortness of breath",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "troponin": "a blood test that detects heart muscle injury",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

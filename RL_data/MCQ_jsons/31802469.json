@@ -1,115 +1,127 @@
 {
-  "document_id": "31802469",
-  "source_text_file": "31802469_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "L-carnitine",
-      "red blood cells",
-      "continuous intravenous glucose infusion",
-      "insulin supplementation",
-      "fluids",
-      "electrolytes",
-      "Insulin"
-    ],
-    "prescribed_cuis": [
-      "C0087163",
-      "C0014792",
-      "C0005889",
-      "C0013832",
-      "C0021641"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020676",
-      "C0085207",
-      "C0231221",
-      "C6097226",
-      "C0027497",
-      "C0042963",
-      "C0018801",
-      "C0002871",
-      "C0746556",
-      "C0028773",
-      "C0338656",
-      "C3248383",
-      "C0003467",
-      "C0085083",
-      "C5940810",
-      "C0001122",
-      "C0342579",
-      "C0339916",
-      "C2909141",
-      "C0023976"
-    ]
+ "document_id": "31802469",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "1c0c899c2b277b1899ca558a3759d8dcb12501cca006f28cbd34c2eb240c99bc",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31802469_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home for your condition?",
+   "category": "medicine",
+   "options": [
+    "Insulin",
+    "L-carnitine",
+    "Cefuroxime",
+    "Ammonia scavengers"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take L-carnitine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take red blood cells exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypothyroidism": "an underactive thyroid gland",
-    "nausea": "feeling sick to the stomach",
-    "tachycardia": "a heart rate that is faster than normal",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "anemia": "a lower-than-normal level of red blood cells",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Vomiting and heart failure symptoms",
+    "Mild dizziness"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "L-carnitine",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "L-carnitine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Eating only canned and processed foods",
-        "Adding extra salt to improve taste",
-        "Replacing water with salty sports drinks"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with for ongoing management of your metabolic condition?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Endocrinologist",
+    "Metabolic disorders specialist",
+    "Obstetrician"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What dietary management should you continue at home?",
+   "category": "home",
+   "options": [
+    "High-protein diet",
+    "High-sodium, high-carbohydrate, protein-poor diet",
+    "Low-carbohydrate diet",
+    "Standard diet without restrictions"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Upper respiratory tract infection",
+    "Bacterial vaginal infection",
+    "Metabolic decompensation due to pregnancy",
+    "Gestational diabetes management"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "L-carnitine",
+   "red blood cells",
+   "continuous intravenous glucose infusion",
+   "insulin supplementation",
+   "fluids",
+   "electrolytes",
+   "Insulin"
   ]
+ },
+ "jargon_map": {
+  "hypothyroidism": "an underactive thyroid gland",
+  "nausea": "feeling sick to the stomach",
+  "tachycardia": "a heart rate that is faster than normal",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "anemia": "a lower-than-normal level of red blood cells",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

@@ -1,104 +1,126 @@
 {
-  "document_id": "35475805",
-  "source_text_file": "35475805_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Oral α-keto acid",
-      "Cinacalcet",
-      "Recombinant human erythropoietin",
-      "sacubitril/valsartan",
-      "Sacubitril/valsartan",
-      "Regular HD sessions"
-    ],
-    "prescribed_cuis": [
-      "C0064327",
-      "C1337242",
-      "C0376541",
-      "C4033631"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0152451",
-      "C0020538",
-      "C0311194",
-      "C0231835",
-      "C0232164",
-      "C0040808",
-      "C2729006",
-      "C0003855",
-      "C5395246",
-      "C0520863"
-    ]
+ "document_id": "35475805",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "7c361d24d8e39349d5cbe72884c634abde9d0790bbb469a43dd492185bdf8f95",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "35475805_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe cardiac dysfunction",
+    "Chronic glomerulonephritis",
+    "Hypertension management",
+    "Increased dialysis frequency"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Oral α-keto acid exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Cinacalcet exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize SHORTNESS OF BREATH PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypertension": "high blood pressure",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "orthopnea": "shortness of breath when lying flat",
-    "syncope": "fainting or passing out",
-    "regurgitation": "leaking (backward flow) through a heart valve"
+  {
+   "question": "What medication should you take twice daily after discharge?",
+   "category": "medicine",
+   "options": [
+    "Cinacalcet 25 mg",
+    "Sacubitril/valsartan 24/26 mg",
+    "Oral α-keto acid 2520 mg",
+    "Recombinant human erythropoietin 4000 units"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Oral α-keto acid"
-      ],
-      "correct_index": 3,
-      "explanation": "Oral α-keto acid was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "SHORTNESS OF BREATH PROGRESSIVE"
-      ],
-      "correct_index": 3,
-      "explanation": "SHORTNESS OF BREATH PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "How often should you have dialysis sessions at home?",
+   "category": "home",
+   "options": [
+    "Once a week",
+    "Twice a week",
+    "Three times a week",
+    "Four times a week"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What blood pressure reading should you watch for as a warning sign?",
+   "category": "warning",
+   "options": [
+    "120/80 mm Hg",
+    "90/60 mm Hg",
+    "100/70 mm Hg",
+    "80/50 mm Hg"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In one week"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Oral α-keto acid",
+   "Cinacalcet",
+   "Recombinant human erythropoietin",
+   "sacubitril/valsartan",
+   "Sacubitril/valsartan",
+   "Regular HD sessions"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypertension": "high blood pressure",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "orthopnea": "shortness of breath when lying flat",
+  "syncope": "fainting or passing out",
+  "regurgitation": "leaking (backward flow) through a heart valve"
+ }
 }

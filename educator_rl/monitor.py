@@ -1,18 +1,9 @@
-"""Step logging: one CSV row per episode for the curves, one JSONL record per trajectory for the read-back.
+"""Step logging: one CSV row per episode, one JSONL record per trajectory.
 
-The V2 spec rewrote a single `verbose_dialogues.json` on every step (read whole file, append, write whole
-file). A Kaggle session that dies mid-write loses the entire transcript history, and the cost grows with the
-run, so this writes append-only JSONL instead and keeps the CSV append that part of the spec got right.
+    rl_metrics_log.csv      one row per episode (S, E, R, safety breaches, per-category S, memory stats, ...)
+    episodes_history.jsonl  one self-contained record per trajectory: dialogue, memory trace, exam, itemised S/E/R
 
-Two files, two jobs:
-
-    rl_metrics_log.csv    one row per episode, numeric, for pandas and the curves
-    episodes_history.jsonl  one row per (episode, group member): the dialogue, the MCQ items with the patient's
-                            answer and the gold beside it, and every reward term itemised
-
-The history record is the artifact a reviewer reads without running anything, so its keys are the ones the
-architecture directive names (`sequential_id`, `trajectory_id`, `total_reward`, `updated_weights_flag`) rather
-than the shorter internal names `trajectory_reward` returns. `itemise` is the single mapping between them.
+Both files are append-only so a killed Kaggle session keeps everything written before it died.
 """
 from __future__ import annotations
 
@@ -23,12 +14,16 @@ from pathlib import Path
 
 from .config import assert_writable
 
-FIELDS = ["timestamp", "step", "epoch", "sequential_id", "doc_id", "R_total", "R_outcome", "R_readability",
-          "R_length", "R_safety", "R_hallucination", "R_process", "coverage", "jargon", "FKGL", "fkgl_engine",
-          "words_per_turn", "turns", "breaches", "hallu_concepts", "safety_unmeasured", "hallu_unmeasured",
+FIELDS = ["timestamp", "step", "epoch", "sequential_id", "doc_id", "R", "S", "E",
+          "safety_triggered", "breaches",
+          "S_warning", "S_medicine", "S_cause", "S_followup", "S_home",
+          "FKGL", "jargon", "words_per_turn", "turns",
+          "items_per_turn", "mem_dropped", "mem_degraded", "corrections",
+          "zero_item_frac", "question_only_frac", "list_rate", "ngram_rep",
           "advantage", "kl", "clip_frac", "loss", "lr", "skipped", "weights_updated",
-          "proxy", "seconds"]
+          "proxy", "seconds", "grad_norm", "optimizer_steps", "peak_vram_gib", "safety_rate", "patient_calls", "completion_tokens"]
 HISTORY_FILE = "episodes_history.jsonl"
+CATS = ("warning", "medicine", "cause", "followup", "home")
 
 
 def log_paths(cfg) -> tuple:
@@ -38,89 +33,102 @@ def log_paths(cfg) -> tuple:
 
 
 def itemise(reward: dict) -> dict:
-    """The directive's names for the numbers `trajectory_reward` already returns. No recomputation."""
+    """Itemised S, E, safety events and R (no recomputation) for the reviewer-facing record."""
     r = reward or {}
-    return {"total_reward": r.get("total"), "outcome_reward": r.get("outcome"),
-            "readability_reward": r.get("readability"), "readability_band": r.get("read_band"),
-            "length_penalty": r.get("length"), "safety_penalty": r.get("safety"),
-            "safety_breaches": r.get("breaches") or [],
-            "safety_unmeasured": bool(r.get("safety_unmeasured")),
-            "hallucination_reward": r.get("hallucination"),
-            "hallucinated_concepts": [h.get("drug") for h in (r.get("hallu_concepts") or [])],
-            "hallucination_unmeasured": bool(r.get("hallucination_unmeasured")),
-            "process_reward": r.get("process"),
-            "coverage": r.get("coverage"), "jargon_density": r.get("jargon"), "fkgl": r.get("fkgl"),
-            "fkgl_engine": r.get("fkgl_engine"), "words_per_turn": r.get("words_per_turn"),
-            "proxy_outcome": bool(r.get("proxy_outcome")),
-            # Which coefficients this run used, beside the numbers they produced: an ablation table is only
-            # readable if every record states for itself whether a term was switched off or genuinely scored 0.
-            "reward_weights": r.get("weights") or {}, "contributions": r.get("contributions") or {}}
+    return {
+        "R": r.get("R", r.get("total")), "total_reward": r.get("total"),
+        "S": r.get("S"), "E": r.get("E"), "safety_triggered": bool(r.get("safety_triggered")),
+        "safety_breaches": r.get("safety_breaches") or [], "breach_count": r.get("breach_count", 0),
+        "per_category": r.get("per_category") or {}, "mcq_detail": r.get("mcq_detail") or [],
+        "responses": r.get("responses") or [],
+        "length_coef": r.get("length_coef"), "word_budget": r.get("word_budget"),
+        "wrong_penalty": r.get("wrong_penalty"), "unsafe_reward": r.get("unsafe_reward"),
+        "words_per_turn": r.get("words_per_turn"), "turn_excess": r.get("turn_excess"),
+        "fkgl": r.get("fkgl"), "list_rate": r.get("list_rate"),
+        "ngram_repetition": r.get("ngram_repetition"), "proxy_outcome": bool(r.get("proxy_outcome")),
+    }
 
 
-def mcq_block(episode, comprehension: dict) -> dict:
-    """The instrument, the patient's answers and the grading detail, in the order the questions were asked."""
-    comp = comprehension or {}
-    return {"questions": list(getattr(episode, "mcq_questions", []) or []),
-            "options": [list(o or []) for o in (getattr(episode, "mcq_options", []) or [])],
-            "gold": list(getattr(episode, "gold_answers", []) or []),
-            "categories": list(getattr(episode, "mcq_categories", []) or []),
-            "responses": comp.get("responses") or [d.get("picked") for d in (comp.get("detail") or [])],
-            "detail": comp.get("detail") or [],
-            "accuracy": comp.get("accuracy"), "source": comp.get("source"),
-            "is_proxy": bool(getattr(episode, "mcq_is_proxy", False))}
+def mcq_block(episode, member: dict) -> dict:
+    exam = member.get("exam") or {}
+    reward = member.get("reward") or {}
+    return {
+        "questions": list(getattr(episode, "mcq_questions", []) or exam.get("questions") or []),
+        "options_shuffled": [list(o or []) for o in (exam.get("options_shuffled") or [])],
+        "options_unshuffled": [list(o or []) for o in (getattr(episode, "mcq_options", []) or [])],
+        "gold_indices_unshuffled": list(getattr(episode, "gold_answers", []) or []),
+        "categories": list(getattr(episode, "mcq_categories", []) or []),
+        "responses": list(exam.get("responses") or (reward.get("responses") or [])),
+        "picked_letters": list(exam.get("picked_letters") or []),
+        "skipped_empty_memory": bool(exam.get("skipped_empty_memory")),
+        "raw_exam": exam.get("raw"),
+        "detail": reward.get("mcq_detail") or [],
+        "is_proxy": bool(getattr(episode, "mcq_is_proxy", False)),
+    }
 
 
 def history_record(row: dict, member: dict, episode=None, updated_weights: bool = None) -> dict:
-    """One trajectory, self-contained: id, dialogue, MCQ, itemised rewards, and whether it moved the weights."""
     r = member.get("reward") or {}
     seq = row.get("sequential_id")
     if seq is None and episode is not None:
         seq = getattr(episode, "sequential_id", None)
     grp = member.get("group")
     updated = (not bool(row.get("skipped"))) if updated_weights is None else bool(updated_weights)
-    return {"timestamp": time.strftime("%Y-%m-%d %H:%M:%S"), "epoch": row.get("epoch"),
-            "step": row.get("step"), "sequential_id": seq,
-            "doc_id": member.get("summary_id") or row.get("summary_id"),
-            "source_file": getattr(episode, "source_file", "") if episode is not None else "",
-            "trajectory_id": "ep%s-doc%s-g%s" % (row.get("epoch", 0), seq, grp),
-            "group": grp, "turns_taken": member.get("turns_taken"),
-            "dialogue": [{"turn": t.get("turn"), "educator": t.get("educator"), "patient": t.get("patient")}
-                         for t in (member.get("turns") or [])],
-            "patient_transcript": member.get("dialogue") or [],
-            "mcq": mcq_block(episode, member.get("comprehension")) if episode is not None else
-                   {"accuracy": (member.get("comprehension") or {}).get("accuracy")},
-            "rewards": itemise(r),
-            "advantage": member.get("advantage"), "group_used": bool(member.get("keep")),
-            "weights_updated": updated, "updated_weights_flag": updated}
+    exam = member.get("exam") or {}
+    return {
+        "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"), "epoch": row.get("epoch"),
+        "step": row.get("step"), "sequential_id": seq,
+        "doc_id": member.get("summary_id") or row.get("summary_id"),
+        "source_file": getattr(episode, "source_file", "") if episode is not None else "",
+        "trajectory_id": "ep%s-doc%s-g%s" % (row.get("epoch", 0), seq, grp),
+        "group": grp, "seed": member.get("seed"), "persona": member.get("persona"),
+        "turns_taken": member.get("turns_taken"), "patient_calls": member.get("patient_calls"),
+        "dialogue": [{"turn": t.get("turn"), "educator": t.get("educator"), "patient": t.get("patient"),
+                      "declaratives": t.get("declaratives"), "questions": t.get("questions"),
+                      "safety_breaches": t.get("safety_breaches"),
+                      "memorize": t.get("memorize"), "memory_stats": t.get("memory_stats"),
+                      "memory_after": t.get("memory_after")}
+                     for t in (member.get("turns") or [])],
+        "patient_transcript": member.get("dialogue") or [],
+        "mcq": mcq_block(episode, member) if episode is not None else
+               {"responses": exam.get("responses"), "detail": r.get("mcq_detail") or []},
+        "memory_stats": member.get("memory_stats") or [],
+        "final_memory": exam.get("memory_final") or {},
+        "rewards": itemise(r),
+        "advantage": member.get("advantage"), "group_used": bool(member.get("keep")),
+        "weights_updated": updated, "updated_weights_flag": updated,
+    }
 
 
 def _flat_row(row: dict, updated: bool) -> dict:
-    return {"timestamp": time.strftime("%Y-%m-%d %H:%M:%S"), "step": row.get("step"),
-            "epoch": row.get("epoch"), "sequential_id": row.get("sequential_id"),
-            "doc_id": row.get("summary_id"),
-            "R_total": row.get("mean_reward"), "R_outcome": row.get("outcome"),
-            "R_readability": row.get("readability"), "R_length": row.get("length"),
-            "R_safety": row.get("safety"), "R_hallucination": row.get("hallucination"),
-            "R_process": row.get("process"),
-            "coverage": row.get("coverage"), "jargon": row.get("jargon"),
-            "FKGL": row.get("fkgl"), "fkgl_engine": row.get("fkgl_engine"),
-            "words_per_turn": row.get("words_per_turn"), "turns": row.get("turns"),
-            "breaches": row.get("breaches"), "hallu_concepts": row.get("hallu_concepts"),
-            "safety_unmeasured": int(bool(row.get("safety_unmeasured"))),
-            "hallu_unmeasured": int(bool(row.get("hallucination_unmeasured"))),
-            "advantage": row.get("advantage"),
-            "kl": row.get("kl"), "clip_frac": row.get("clip_frac"), "loss": row.get("loss"),
-            "lr": row.get("lr"), "skipped": int(bool(row.get("skipped"))),
-            "weights_updated": int(updated), "proxy": int(bool(row.get("proxy"))),
-            "seconds": row.get("seconds")}
+    pc = row.get("per_category") or {}
+    return {
+        "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"), "step": row.get("step"),
+        "epoch": row.get("epoch"), "sequential_id": row.get("sequential_id"),
+        "doc_id": row.get("summary_id"),
+        "R": row.get("R"), "S": row.get("S"), "E": row.get("E"),
+        "safety_triggered": int(bool(row.get("safety_triggered"))), "breaches": row.get("breaches"),
+        "S_warning": pc.get("warning"), "S_medicine": pc.get("medicine"), "S_cause": pc.get("cause"),
+        "S_followup": pc.get("followup"), "S_home": pc.get("home"),
+        "FKGL": row.get("fkgl"), "jargon": row.get("jargon"),
+        "words_per_turn": row.get("words_per_turn"), "turns": row.get("turns"),
+        "items_per_turn": row.get("items_per_turn"), "mem_dropped": row.get("mem_dropped"),
+        "mem_degraded": row.get("mem_degraded"), "corrections": row.get("corrections"),
+        "zero_item_frac": row.get("zero_item_frac"), "question_only_frac": row.get("question_only_frac"),
+        "list_rate": row.get("list_rate"), "ngram_rep": row.get("ngram_rep"),
+        "advantage": row.get("advantage"), "kl": row.get("kl"), "clip_frac": row.get("clip_frac"),
+        "loss": row.get("loss"), "lr": row.get("lr"), "skipped": int(bool(row.get("skipped"))),
+        "weights_updated": int(updated), "proxy": int(bool(row.get("proxy"))),
+        "seconds": row.get("seconds"),
+        "grad_norm": row.get("grad_norm"), "optimizer_steps": row.get("optimizer_steps"),
+        "peak_vram_gib": row.get("peak_vram_gib"),
+        "safety_rate": row.get("safety_rate"), "patient_calls": row.get("patient_calls"),
+        "completion_tokens": row.get("completion_tokens"),
+    }
 
 
 def log_step(cfg, row: dict, members: list = None, episode=None, updated_weights: bool = None) -> dict:
-    """Append one metrics row, plus one history record per trajectory. Returns the flat CSV row written.
-
-    The history write is guarded: a logging failure must not kill a training step that already spent its GPU
-    time, so an unwritable record degrades to a printed warning and the CSV row still lands.
-    """
+    """Append one metrics row plus one history record per trajectory; returns the flat CSV row."""
     csv_path, jsonl_path = log_paths(cfg)
     updated = (not bool(row.get("skipped"))) if updated_weights is None else bool(updated_weights)
     flat = _flat_row(row, updated)
@@ -136,61 +144,43 @@ def log_step(cfg, row: dict, members: list = None, episode=None, updated_weights
                 for m in members:
                     fh.write(json.dumps(history_record(row, m, episode, updated), ensure_ascii=False) + "\n")
         except Exception as exc:                                 # noqa: BLE001 - logging never fails a step
-            print("[log] could not append %s (%s); the CSV row was still written." % (jsonl_path, exc))
+            raise RuntimeError(f"Unable to write dialogue history: {jsonl_path}") from exc
     return flat
 
 
 def format_step_block(row: dict) -> str:
-    """The compact per-step block the notebook prints: identifiers, rewards itemised, then the optimiser."""
-    br = row.get("breaches") or 0
-    contrib = row.get("contributions") or {}
-    weights = row.get("weights") or {}
-
-    # The printed sum is the one that reached the gradient, so R_total always equals the line beneath it even in
-    # an ablation run; the raw magnitudes stay visible on the "switched off" line rather than being overwritten.
-    def term(name):
-        return _n(contrib.get(name, row.get(name)))
-
-    lines = ["--- step %s | epoch %s | doc %s (seq %s) | %s turns, %.1fs "
-             "-----------------------------------------------------"
-             % (row.get("step"), row.get("epoch", 0), row.get("summary_id"), row.get("sequential_id"),
-                round(row.get("turns") or 0, 1), row.get("seconds") or 0.0),
-             "  R_total %.4f = outcome %.4f + readability %.4f + length %.4f + safety %.4f + hallucination %.4f"
-             " + process %.4f"
-             % (_n(row.get("mean_reward")), term("outcome"), term("readability"), term("length"),
-                term("safety"), term("hallucination"), term("process")),
-             "  FKGL %.2f (%s) | %.0f words/turn | jargon %.3f | coverage %.3f | safety breaches %d"
-             " | invented drugs %d"
-             % (_n(row.get("fkgl")), row.get("fkgl_engine") or "?", _n(row.get("words_per_turn")),
-                _n(row.get("jargon")), _n(row.get("coverage")), br, _n(row.get("hallu_concepts")))]
-    # A zero from a guard that had nothing to check reads as a pass in the curve, so the block says which guard
-    # was inert on this episode rather than leaving the reader to know that 981 of 1000 notes carry no
-    # contraindicated CUI.
-    inert = [name for flag, name in ((row.get("safety_unmeasured"), "safety"),
-                                     (row.get("hallucination_unmeasured"), "hallucination")) if flag]
-    if inert:
-        lines.append("  unmeasurable this episode: %s (0.0 = no data to check, not a clean pass)"
-                     % " and ".join(inert))
-    # A term zeroed into the total is still scored, and the block has to distinguish the two: a flat safety curve
-    # because the guard is off is indistinguishable from a flat one because the policy never trips it.
-    off = sorted(k for k, v in weights.items() if not v) if weights else []
-    if off:
-        lines.append("  switched off for this run (scored above, not applied): %s"
-                     % ", ".join("%s raw %.4f" % (k, _n(row.get("read_band" if k == "readability" else k)))
-                                 for k in off))
-    lines += ["  optimiser: %s | loss %s | KL %s | clip %s | adv %s | lr %s"
-             % ("skipped (zero-variance group)" if row.get("skipped") else "updated",
-                "-" if row.get("skipped") else _s(row.get("loss")), _s(row.get("kl")),
-                _s(row.get("clip_frac")), _s(row.get("advantage")), _lr(row.get("lr")))]
-    if row.get("checkpoint"):
-        lines.append("  checkpoint written: %s" % row["checkpoint"])
-    if row.get("oom"):
-        lines.append("  CUDA OOM recovery: %s" % row["oom"])
+    """The compact per-episode block printed inside the notebook."""
+    r = row
+    pc = r.get("per_category") or {}
+    cat_txt = " ".join("%s %.2f" % (c, _n(pc.get(c))) for c in CATS if pc.get(c) is not None)
+    lines = [
+        "--- step %s | epoch %s | doc %s (seq %s) | %s turns, %.1fs "
+        "------------------------------------------------"
+        % (r.get("step"), r.get("epoch", 0), r.get("summary_id"), r.get("sequential_id"),
+           round(_n(r.get("turns")), 1), _n(r.get("seconds"))),
+        "  R %+.4f = S %.4f - %.1f * E %.4f   (safety_triggered=%s, breaches=%d)"
+        % (_n(r.get("R")), _n(r.get("S")), _n(r.get("length_coef", 0.3)), _n(r.get("E")),
+           bool(r.get("safety_triggered")), int(_n(r.get("breaches")))),
+        "  S per category: %s" % (cat_txt or "-"),
+        "  words/turn %.1f | FKGL %.2f | list rate %.2f | n-gram rep %.3f"
+        % (_n(r.get("words_per_turn")), _n(r.get("fkgl")), _n(r.get("list_rate")), _n(r.get("ngram_rep"))),
+        "  memory: items/turn %.2f | dropped share %.2f | degraded share %.2f | corrections %.1f"
+        " | zero-item turns %.2f | question-only %.2f"
+        % (_n(r.get("items_per_turn")), _n(r.get("mem_dropped")), _n(r.get("mem_degraded")),
+           _n(r.get("corrections")), _n(r.get("zero_item_frac")), _n(r.get("question_only_frac"))),
+        "  optimiser: %s | loss %s | KL %s | clip %s | adv %s | lr %s"
+        % ("skipped (reward range < threshold)" if r.get("skipped") else "updated",
+           "-" if r.get("skipped") else _s(r.get("loss")), _s(r.get("kl")),
+           _s(r.get("clip_frac")), _s(r.get("advantage")), _lr(r.get("lr"))),
+    ]
+    if r.get("checkpoint"):
+        lines.append("  checkpoint written: %s" % r["checkpoint"])
+    if r.get("oom"):
+        lines.append("  CUDA OOM recovery: %s" % r["oom"])
     return "\n".join(lines)
 
 
 def _lr(v) -> str:
-    """5e-6 printed as 0.000005 reads as zero; learning rates get scientific notation."""
     return "-" if v is None else "%.2e" % _n(v)
 
 
@@ -214,7 +204,6 @@ def read_rows(cfg) -> list:
 
 
 def read_history(cfg, limit: int = None) -> list:
-    """The trajectory history, read back for the notebook's inspection cell."""
     _, jsonl_path = log_paths(cfg)
     if not jsonl_path.is_file():
         return []
@@ -226,7 +215,7 @@ def read_history(cfg, limit: int = None) -> list:
                 continue
             try:
                 out.append(json.loads(line))
-            except json.JSONDecodeError:                          # a torn final line from a killed session
+            except json.JSONDecodeError:
                 continue
             if limit and len(out) >= limit:
                 break

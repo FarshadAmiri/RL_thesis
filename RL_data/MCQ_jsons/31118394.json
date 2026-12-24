@@ -1,107 +1,121 @@
 {
-  "document_id": "31118394",
-  "source_text_file": "31118394_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Carvedilol"
-    ],
-    "prescribed_cuis": [
-      "C0054836"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0007193",
-      "C0030252",
-      "C0013404",
-      "C0012833",
-      "C0018801",
-      "C0026850",
-      "C5238774",
-      "C0018799",
-      "C3277906",
-      "C0917713",
-      "C0027061",
-      "C0232164",
-      "C0040732",
-      "C0017382",
-      "C5780237",
-      "C0149721",
-      "C3887486",
-      "C0021368",
-      "C0018188",
-      "C0242231",
-      "C0026846",
-      "C0600177"
-    ]
+ "document_id": "31118394",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "c0fb79cae52c4bf3f3b8fa3d66f128378d4d8f8c0a15038ef3a987117478dde1",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31118394_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Dilated Cardiomyopathy",
+    "High blood pressure",
+    "Heart valve disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Carvedilol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "dyspnea": "shortness of breath",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypertrophy": "thickening of the heart muscle",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "pulmonary congestion": "fluid accumulation in the lungs"
+  {
+   "question": "What medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine 5 mg once daily",
+    "Carvedilol 1.25 mg once daily",
+    "Lisinopril 10 mg twice daily",
+    "Metoprolol 50 mg once daily"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Carvedilol",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "Carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience increased shortness of breath?",
+   "category": "warning",
+   "options": [
+    "Call your doctor immediately",
+    "Take a pain reliever",
+    "Wait for a week to see if it improves",
+    "Increase your exercise"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which type of follow-up is recommended for you?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up appointments to monitor cardiac function",
+    "A visit to a nutritionist",
+    "Physical therapy sessions",
+    "A consultation with a dermatologist"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What significant genetic finding was revealed after your LVAD implantation?",
+   "category": "cause",
+   "options": [
+    "A deletion in the dystrophin gene",
+    "A mutation in the BRCA gene",
+    "An increase in cholesterol levels",
+    "A normal genetic profile"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Carvedilol"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "dyspnea": "shortness of breath",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypertrophy": "thickening of the heart muscle",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "pulmonary congestion": "fluid accumulation in the lungs"
+ }
 }

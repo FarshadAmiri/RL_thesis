@@ -1,107 +1,123 @@
 {
-  "document_id": "35622944",
-  "source_text_file": "35622944_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "furosemide",
-      "100% oxygen",
-      "dopamine"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C1305553",
-      "C0013030"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0553668",
-      "C0239134",
-      "C2138230",
-      "C0034063",
-      "C1321120",
-      "C0020649",
-      "C5848920",
-      "C5830458",
-      "C0015672",
-      "C0012833",
-      "C0851792",
-      "C0878544",
-      "C0018802",
-      "C3258293",
-      "C0013604",
-      "C0344911",
-      "C0276138"
-    ]
+ "document_id": "35622944",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "fdf187227e8d498dd7801fda66527f2da362e86158e3e95ff7d857a75500816d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35622944_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Symptoms of fatigue or cardiovascular distress",
+    "Improved sleep patterns",
+    "Changes in weight"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take 100% oxygen exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "congestive heart failure": "heart failure with fluid building up in the body",
-    "dyspnea": "shortness of breath",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "chest radiograph": "a chest x-ray picture"
+  {
+   "question": "Which specialist should you continue to follow up with?",
+   "category": "followup",
+   "options": [
+    "Orthopedic surgeon",
+    "Cardiologist",
+    "Pulmonologist",
+    "Primary care physician"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "furosemide"
-      ],
-      "correct_index": 3,
-      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Knee injury",
+    "Hip arthroscopy for labral tear",
+    "Viral myocarditis",
+    "Pulmonary edema"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity level should you gradually increase after discharge?",
+   "category": "home",
+   "options": [
+    "Heavy practices and games",
+    "Light stretching exercises",
+    "Activity levels as tolerated",
+    "High-intensity workouts"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What medication was administered for hypotension during your treatment?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Dopamine",
+    "Furosemide",
+    "Lisinopril"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "furosemide",
+   "100% oxygen",
+   "dopamine"
   ]
+ },
+ "jargon_map": {
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "congestive heart failure": "heart failure with fluid building up in the body",
+  "dyspnea": "shortness of breath",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "chest radiograph": "a chest x-ray picture"
+ }
 }

@@ -1,102 +1,125 @@
 {
-  "document_id": "37879984",
-  "source_text_file": "37879984_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Dopamine",
-      "Epinephrine",
-      "Norepinephrine",
-      "potassium supplementation",
-      "Tranprostonil"
-    ],
-    "prescribed_cuis": [
-      "C0013030",
-      "C0014563",
-      "C0028351",
-      "C0304475"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1832680",
-      "C6069410",
-      "C0264714",
-      "C5927899",
-      "C0003811",
-      "C0235480",
-      "C2242390",
-      "C0232292",
-      "C0003504",
-      "C3807623"
-    ]
+ "document_id": "37879984",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "067e3062298e9371c55ee8601023c832455fc617bb25d43fec23970c843edbae",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37879984_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe aortic valve insufficiency",
+    "Chronic obstructive pulmonary disease",
+    "Diabetes management",
+    "Kidney failure"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Dopamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Epinephrine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "arrhythmia": "an abnormal heart rhythm",
-    "shortness of breath": "difficulty breathing",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "left ventricular assist device (lvad) implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+  {
+   "question": "What medication therapy was initiated for you during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Aspirin therapy",
+    "Warfarin anticoagulation therapy",
+    "Statin therapy",
+    "Beta-blocker therapy"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Dopamine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "Dopamine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor after discharge regarding your health?",
+   "category": "home",
+   "options": [
+    "Daily blood sugar levels",
+    "Daily weight and symptoms of heart failure",
+    "Weekly blood pressure only",
+    "Monthly cholesterol levels"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Where should you go for your regular outpatient reviews?",
+   "category": "followup",
+   "options": [
+    "The cardiology clinic at our hospital",
+    "The diabetes clinic at our hospital",
+    "The general practice clinic",
+    "The emergency department"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Chest tightness and shortness of breath",
+    "Mild headache",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Dopamine",
+   "Epinephrine",
+   "Norepinephrine",
+   "potassium supplementation",
+   "Tranprostonil"
   ]
+ },
+ "jargon_map": {
+  "arrhythmia": "an abnormal heart rhythm",
+  "shortness of breath": "difficulty breathing",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "left ventricular assist device (lvad) implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+ }
 }

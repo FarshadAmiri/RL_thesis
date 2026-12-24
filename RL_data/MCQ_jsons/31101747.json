@@ -1,107 +1,135 @@
 {
-  "document_id": "31101747",
-  "source_text_file": "31101747_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "lenalidomide",
-      "azacitidine",
-      "intravenous cefepime",
-      "idarubicin"
-    ],
-    "prescribed_cuis": [
-      "C1144149",
-      "C0004475",
-      "C0055003",
-      "C0020789"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C3463824",
-      "C0023467",
-      "C4720856",
-      "C1145670",
-      "C0035078",
-      "C0015967",
-      "C0746883",
-      "C0878544",
-      "C0572579",
-      "C0085619",
-      "C0278061",
-      "C0020649",
-      "C0231835",
-      "C3805211",
-      "C0882849",
-      "C5395246"
-    ]
+ "document_id": "31101747",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "b51d3421c9e0271f81fa74a01e2add795b4f141d0d7e741d443026640c8562a6",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31101747_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Myelodysplastic syndrome with transformation to acute myeloid leukaemia",
+    "Chronic obstructive pulmonary disease",
+    "Diabetes complications"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take lenalidomide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take azacitidine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "renal failure": "the kidneys are not working properly",
-    "orthopnea": "shortness of breath when lying flat",
-    "shortness of breath": "difficulty breathing",
-    "hypotension": "low blood pressure",
-    "hypertension": "high blood pressure",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  {
+   "question": "What medication was used during your treatment that caused cardiomyopathy?",
+   "category": "cause",
+   "options": [
+    "Cytarabine",
+    "Idarubicin",
+    "Lenalidomide",
+    "Azacitidine"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "lenalidomide",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "lenalidomide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection or fever",
+    "Weight loss",
+    "Improved energy levels"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of follow-up care was discussed for you?",
+   "category": "followup",
+   "options": [
+    "Visit to a cardiologist",
+    "Visit to a hematologist",
+    "Visit to a nephrologist",
+    "Visit to a pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was one of the treatments you received for volume overload?",
+   "category": "medicine",
+   "options": [
+    "Antibiotics",
+    "Diuretics",
+    "Steroids",
+    "Blood transfusions"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your treatment regarding cardiac function?",
+   "category": "cause",
+   "options": [
+    "It worsened significantly",
+    "It remained unchanged",
+    "It improved after treatment",
+    "It was not assessed"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "lenalidomide",
+   "azacitidine",
+   "intravenous cefepime",
+   "idarubicin"
   ]
+ },
+ "jargon_map": {
+  "renal failure": "the kidneys are not working properly",
+  "orthopnea": "shortness of breath when lying flat",
+  "shortness of breath": "difficulty breathing",
+  "hypotension": "low blood pressure",
+  "hypertension": "high blood pressure",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+ }
 }

@@ -1,101 +1,122 @@
 {
-  "document_id": "34160394",
-  "source_text_file": "34160394_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antibiotics",
-      "Inotropic agent (substance)"
-    ],
-    "prescribed_cuis": [
-      "C0003232",
-      "C0304509"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0235480",
-      "C0007193",
-      "C0018801",
-      "C5678618",
-      "C5439136",
-      "C0015967",
-      "C0013404",
-      "C1457887",
-      "C0748243",
-      "C0235527",
-      "C1850534",
-      "C3279654",
-      "C0034063",
-      "C0032285"
-    ]
+ "document_id": "34160394",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "218f01e0e0945c07d037a73185ac8095d31e96536b14813340916252ae3559dc",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "34160394_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe heart failure",
+    "Kidney failure",
+    "Lung infection",
+    "High blood pressure"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antibiotics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Inotropic agent (substance) exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "the lvad insertion": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone",
+    "Aspirin",
+    "Metformin",
+    "Lisinopril"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "antibiotics",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "antibiotics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you watch for after going home?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Recurrence of symptoms like dyspnea",
+    "Improved energy levels",
+    "Weight gain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In eight months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What should you do if you experience new symptoms?",
+   "category": "home",
+   "options": [
+    "Ignore them",
+    "Call your doctor",
+    "Wait for your next appointment",
+    "Take more medication"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antibiotics",
+   "Inotropic agent (substance)"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "the lvad insertion": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+ }
 }

@@ -1,107 +1,123 @@
 {
-  "document_id": "38561731",
-  "source_text_file": "38561731_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "epinephrine",
-      "milrinone drips",
-      "diuretics"
-    ],
-    "prescribed_cuis": [
-      "C0014563",
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0023380",
-      "C0010200",
-      "C4760994",
-      "C0239340",
-      "C0581381",
-      "C1820858",
-      "C0036980",
-      "C3714514",
-      "C0860045",
-      "C0403723",
-      "C0018801",
-      "C0857353",
-      "C0342602",
-      "C0085614",
-      "C1273070",
-      "C5818067",
-      "C0012739",
-      "C0018790",
-      "C0878544"
-    ]
+ "document_id": "38561731",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "6be9479aa4abf6507ed8cf87d25fe7d13168d288d99f1483183d379b025e4996",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38561731_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for the patient's admission?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Decompensated dilated cardiomyopathy with cardiogenic shock",
+    "Acute respiratory distress syndrome",
+    "Severe allergic reaction"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take epinephrine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take milrinone drips exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "tachycardia": "a heart rate that is faster than normal",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "cardiomegaly": "an enlarged heart"
+  {
+   "question": "What specific follow-up is recommended for the family?",
+   "category": "followup",
+   "options": [
+    "Follow-up with a pediatric cardiologist",
+    "Follow-up with genetic counseling",
+    "Follow-up with a nutritionist",
+    "Follow-up with a pulmonologist"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "epinephrine"
-      ],
-      "correct_index": 3,
-      "explanation": "epinephrine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath"
-      ],
-      "correct_index": 3,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should the family monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Persistent cough",
+    "Improved energy levels",
+    "Decreased urination"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was one of the treatments the patient received during hospitalization?",
+   "category": "medicine",
+   "options": [
+    "Oral antibiotics",
+    "Epinephrine and milrinone drips",
+    "Inhaled corticosteroids",
+    "Intravenous fluids only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What condition was confirmed by the echocardiogram?",
+   "category": "cause",
+   "options": [
+    "Normal heart function",
+    "Severe biventricular dysfunction",
+    "Mild mitral valve prolapse",
+    "Atrial septal defect"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "epinephrine",
+   "milrinone drips",
+   "diuretics"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "tachycardia": "a heart rate that is faster than normal",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "cardiomegaly": "an enlarged heart"
+ }
 }

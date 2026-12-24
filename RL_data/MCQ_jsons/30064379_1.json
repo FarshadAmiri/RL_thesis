@@ -1,101 +1,110 @@
 {
-  "document_id": "30064379_1",
-  "source_text_file": "30064379_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "albumin"
-    ],
-    "prescribed_cuis": [
-      "C5966160"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0023891",
-      "C0745744",
-      "C0019151",
-      "C0003962",
-      "C2062979",
-      "C0014867",
-      "C0085631",
-      "C0020538",
-      "C0155919",
-      "C0034063",
-      "C0036980",
-      "C5541996",
-      "C0520863",
-      "C1560305",
-      "C0741291",
-      "C0040053"
-    ]
+ "document_id": "30064379_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d9087a89c3cc65ef1f33144f0dcaa18aa17dd4866f2b815e9dea44b2cb68368a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30064379_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Heart failure",
+    "Alcohol-related liver cirrhosis",
+    "Kidney disease",
+    "Diabetes complications"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take albumin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ascites": "fluid accumulation in the abdomen",
-    "ischemia": "reduced blood flow to an organ or tissue",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
-    "hypertension": "high blood pressure",
-    "pulmonary edema": "fluid accumulation in the lungs"
+  {
+   "question": "What specific follow-up is planned for your family after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the liver clinic",
+    "Follow-up with family regarding post-mortem care and support services",
+    "Schedule a cardiac evaluation",
+    "Arrange for physical therapy"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "albumin",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "albumin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What significant complication did you experience during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Pulmonary embolism",
+    "Hepatic encephalopathy",
+    "Chronic kidney disease",
+    "Diabetes mellitus"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your liver transplantation surgery?",
+   "category": "cause",
+   "options": [
+    "Successful recovery with no complications",
+    "Gradual improvement in liver function",
+    "Withdrawal of treatment after discussions with family",
+    "Immediate discharge from the hospital"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 4,
+  "accepted": 4,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "albumin"
   ]
+ },
+ "jargon_map": {
+  "ascites": "fluid accumulation in the abdomen",
+  "ischemia": "reduced blood flow to an organ or tissue",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
+  "hypertension": "high blood pressure",
+  "pulmonary edema": "fluid accumulation in the lungs"
+ }
 }

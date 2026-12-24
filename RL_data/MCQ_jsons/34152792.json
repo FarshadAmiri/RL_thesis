@@ -1,108 +1,126 @@
 {
-  "document_id": "34152792",
-  "source_text_file": "34152792_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Low-dose aspirin",
-      "Clopidogrel",
-      "Atorvastatin",
-      "Furosemide",
-      "Lisinopril",
-      "Metoprolol"
-    ],
-    "prescribed_cuis": [
-      "C0004057",
-      "C0070166",
-      "C0286651",
-      "C0016860",
-      "C0065374",
-      "C0025859"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2960127",
-      "C1956346",
-      "C0020538",
-      "C0743327",
-      "C0742339",
-      "C1413078",
-      "C0700148",
-      "C0013404",
-      "C0012833",
-      "C1457887",
-      "C3163633",
-      "C5393825",
-      "C0023211"
-    ]
+ "document_id": "34152792",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "e1c02d9c8461bae01fa116338786293c723279226cac253e91722aab9d030ca9",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34152792_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Heart failure with preserved ejection fraction",
+    "High blood pressure",
+    "Coronary artery disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Low-dose aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Clopidogrel exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize DYSPNEA ON EXERTION PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "hypertension": "high blood pressure",
-    "congestion": "buildup of fluid in body tissues or organs",
-    "dyspnea": "shortness of breath",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Furosemide",
+    "Warfarin",
+    "Digoxin",
+    "Amlodipine"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Low-dose aspirin",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Low-dose aspirin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "DYSPNEA ON EXERTION PROGRESSIVE",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "DYSPNEA ON EXERTION PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased chest discomfort or dizziness",
+    "Slight fatigue",
+    "Occasional shortness of breath"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you follow up with cardiology?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two weeks",
+    "In three months",
+    "In six weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What significant improvement did you report after the procedure?",
+   "category": "home",
+   "options": [
+    "Increased chest pain",
+    "Reduction in dyspnea",
+    "Increased dizziness",
+    "Worsening fatigue"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Low-dose aspirin",
+   "Clopidogrel",
+   "Atorvastatin",
+   "Furosemide",
+   "Lisinopril",
+   "Metoprolol"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "hypertension": "high blood pressure",
+  "congestion": "buildup of fluid in body tissues or organs",
+  "dyspnea": "shortness of breath",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+ }
 }

@@ -1,90 +1,132 @@
 {
-  "document_id": "30878476",
-  "source_text_file": "30878476_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "COPD"
-    ],
-    "prescribed_cuis": [
-      "C1647218"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2733492",
-      "C0349782",
-      "C6090724",
-      "C1561643",
-      "C1647218",
-      "C0420204"
-    ]
+ "document_id": "30878476",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "8c3d360f40f04281b1fce2bee394ee733cb09192848abb863ec7b744eb2d91d4",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30878476_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic obstructive pulmonary disease",
+    "Acute on chronic heart failure",
+    "Chronic kidney disease",
+    "Ischemic cardiomyopathy"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take COPD exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "chronic kidney disease": "long-term reduced kidney function",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "myocardial": "relating to the heart muscle"
+  {
+   "question": "What significant improvement was noted in your ejection fraction after the procedure?",
+   "category": "cause",
+   "options": [
+    "38% to 48%",
+    "23% to 36%",
+    "1.1 cm² to 1.6 cm²",
+    "Decreased by 25%"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "COPD",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "COPD was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary clinic",
+    "Cardiology clinic",
+    "Nephrology clinic",
+    "General practice"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Heart rate and symptoms of heart failure",
+    "Weight gain only",
+    "Lung function"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the transcatheter aortic valve replacement procedure?",
+   "category": "cause",
+   "options": [
+    "No change in cardiac function",
+    "Improved ejection fraction and aortic valve area",
+    "Increased symptoms of heart failure",
+    "Worsening kidney function"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one symptom you should be aware of that may require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath or chest pain",
+    "Mild headache",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "COPD"
   ]
+ },
+ "jargon_map": {
+  "chronic kidney disease": "long-term reduced kidney function",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "myocardial": "relating to the heart muscle"
+ }
 }

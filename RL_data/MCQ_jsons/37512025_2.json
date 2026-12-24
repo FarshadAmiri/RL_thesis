@@ -1,102 +1,121 @@
 {
-  "document_id": "37512025_2",
-  "source_text_file": "37512025_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "levofloxacin"
-    ],
-    "prescribed_cuis": [
-      "C0282386"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1719672",
-      "C0018801",
-      "C0026766",
-      "C0015967",
-      "C0015672",
-      "C0231528",
-      "C0085636",
-      "C0009450",
-      "C0235029",
-      "C0472369",
-      "C0948008",
-      "C0348080",
-      "C3531914",
-      "C0039685",
-      "C0577795",
-      "C2063351",
-      "C0162770",
-      "C0020542"
-    ]
+ "document_id": "37512025_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "f5d00ca2b01446872dc776406340c98482d6a00110beaf9df75f1aeb0f321d00",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37512025_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe sepsis",
+    "Pulmonary valve surgery",
+    "Chronic heart failure",
+    "Routine check-up"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take levofloxacin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "fatigue": "unusual tiredness or lack of energy",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "hypertension": "high blood pressure",
-    "renal failure": "the kidneys are not working properly",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What specific medication was initiated prior to your transfer?",
+   "category": "medicine",
+   "options": [
+    "Ceftriaxone",
+    "Levofloxacin",
+    "Metronidazole",
+    "Linezolid"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "levofloxacin",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "levofloxacin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection or fever",
+    "Weight gain",
+    "Improved energy levels"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of follow-up discussions will be held regarding your case?",
+   "category": "followup",
+   "options": [
+    "Physical therapy options",
+    "Potential future management strategies",
+    "Nutritional counseling",
+    "Medication adjustments"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What treatment was provided for your heart and renal failure?",
+   "category": "cause",
+   "options": [
+    "Antibiotics only",
+    "Diuretics and dobutamine",
+    "Surgery",
+    "Physical therapy"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "levofloxacin"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "fatigue": "unusual tiredness or lack of energy",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "hypertension": "high blood pressure",
+  "renal failure": "the kidneys are not working properly",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

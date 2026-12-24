@@ -1,97 +1,133 @@
 {
-  "document_id": "34962277",
-  "source_text_file": "34962277_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "aspirin",
-      "warfarin"
-    ],
-    "prescribed_cuis": [
-      "C0004057",
-      "C0043031"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0002940",
-      "C0011849",
-      "C0020538",
-      "C0232164",
-      "C0397130",
-      "C1272307",
-      "C1422135",
-      "C5395153",
-      "C0012634"
-    ]
+ "document_id": "34962277",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "841b50352ca834d49a9951e5867aec9b3a01547ed820b5b423d4ea19495dab25",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34962277_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 2,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medications should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin and warfarin",
+    "Aspirin and ibuprofen",
+    "Warfarin and clopidogrel",
+    "Aspirin and metformin"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "aneurysm": "a bulging, weakened area of a blood vessel wall",
-    "diabetes mellitus": "high blood sugar (diabetes)",
-    "hypertension": "high blood pressure",
-    "an implantable left ventricular assist device (lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure",
+    "Heart rate",
+    "INR levels",
+    "Blood sugar"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "aspirin",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "aspirin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which clinics should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology and orthopedic clinics",
+    "Cardiology and vascular surgery clinics",
+    "Vascular surgery and diabetes clinics",
+    "General surgery and cardiology clinics"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Diabetes management",
+    "End-stage heart failure",
+    "Kidney failure",
+    "Pulmonary hypertension"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the follow-up CT scan after your discharge?",
+   "category": "cause",
+   "options": [
+    "It showed a new AAA",
+    "It showed complete repair of the AAA",
+    "It showed worsening heart function",
+    "It showed no change in condition"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the target INR level you should maintain while on warfarin?",
+   "category": "medicine",
+   "options": [
+    "1–2",
+    "2–3",
+    "3–4",
+    "4–5"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 2,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "aspirin",
+   "warfarin"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "aneurysm": "a bulging, weakened area of a blood vessel wall",
+  "diabetes mellitus": "high blood sugar (diabetes)",
+  "hypertension": "high blood pressure",
+  "an implantable left ventricular assist device (lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+ }
 }

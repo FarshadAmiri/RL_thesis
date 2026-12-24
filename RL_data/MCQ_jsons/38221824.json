@@ -1,103 +1,121 @@
 {
-  "document_id": "38221824",
-  "source_text_file": "38221824_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "carbamazepine"
-    ],
-    "prescribed_cuis": [
-      "C0006949"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0008031",
-      "C3541994",
-      "C5779628",
-      "C0086565",
-      "C4521932",
-      "C6097191",
-      "C0018790",
-      "C0032285",
-      "C0019077",
-      "C0026766",
-      "C0264856",
-      "C0042510",
-      "C1610068",
-      "C1960273",
-      "C0034063",
-      "C0017526",
-      "C0087086",
-      "C0333383"
-    ]
+ "document_id": "38221824",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "b40ce1b467cc361ae2a4b51b6d6e30808ddc1824b0d52eb815750e81972d8ee7",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38221824_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 3,
+     "followup": 0,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Giant Cell Myocarditis",
+    "Drug-Induced Hypersensitivity Syndrome",
+    "Dyspnea and chest pain",
+    "Multiorgan Failure"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take carbamazepine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocarditis and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "pneumonia": "a lung infection",
-    "edema": "swelling caused by excess fluid",
-    "myocarditis": "inflammation of the heart muscle",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What condition was confirmed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Atypical Drug-Induced Hypersensitivity Syndrome",
+    "Giant Cell Myocarditis",
+    "Ventricular Fibrillation",
+    "Chronic Active Inflammation"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "carbamazepine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "carbamazepine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is inflamed (swollen and irritated), often after an infection",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What treatment was given for your Giant Cell Myocarditis?",
+   "category": "medicine",
+   "options": [
+    "Carbamazepine",
+    "Prednisolone",
+    "Methylprednisolone",
+    "Isoproterenol"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What serious complication did you experience during your hospital stay?",
+   "category": "warning",
+   "options": [
+    "Gastrointestinal bleeding",
+    "Rash",
+    "Numbness in the left cheek",
+    "Elevated liver enzymes"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the outcome of your treatment for Giant Cell Myocarditis?",
+   "category": "cause",
+   "options": [
+    "Improvement in symptoms",
+    "Surgical intervention",
+    "Multiorgan failure",
+    "Successful recovery"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 3,
+   "followup": 0,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "carbamazepine"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "pneumonia": "a lung infection",
+  "edema": "swelling caused by excess fluid",
+  "myocarditis": "inflammation of the heart muscle",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

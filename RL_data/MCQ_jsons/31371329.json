@@ -1,102 +1,124 @@
 {
-  "document_id": "31371329",
-  "source_text_file": "31371329_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "oral furosemide",
-      "diuretics",
-      "oral diuretics",
-      "Oral diuretics"
-    ],
-    "prescribed_cuis": [
-      "C3217036",
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013604",
-      "C0030252",
-      "C0008031",
-      "C2900888",
-      "C0040771",
-      "C6022346",
-      "C4555205",
-      "C0018801",
-      "C0012634",
-      "C3279654",
-      "C2945572",
-      "C0027651",
-      "C0279607"
-    ]
+ "document_id": "31371329",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "ef15b3c93d1eaf7dd9951e47fe2caccef1e59bf379c98be1b730f71eeba45c36",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31371329_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Oral furosemide",
+    "Oral diuretics",
+    "Oral beta-blockers",
+    "Oral anticoagulants"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take oral furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "edema": "swelling caused by excess fluid",
-    "orthopnea": "shortness of breath when lying flat",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "shortness of breath": "difficulty breathing",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "congestive heart failure": "heart failure with fluid building up in the body"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Fractured right humerus",
+    "Increasing bilateral lower limb edema",
+    "Suspected congestive cardiac failure",
+    "Hepatocellular carcinoma"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "oral furosemide"
-      ],
-      "correct_index": 3,
-      "explanation": "oral furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "A racing, pounding, or irregular heartbeat"
-      ],
-      "correct_index": 3,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Eating only canned and processed foods",
-        "Replacing water with salty sports drinks",
-        "Adding extra salt to improve taste"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for after discharge that would require immediate attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe shortness of breath",
+    "Improved energy levels",
+    "Decreased urination"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of care was concluded to be appropriate for you at the multidisciplinary meeting?",
+   "category": "cause",
+   "options": [
+    "Invasive surgical treatment",
+    "Supportive symptom-based care",
+    "Aggressive chemotherapy",
+    "Regular physical therapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the follow-up plan after your discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "Visit the gastrointestinal clinic",
+    "Visit the oncology clinic",
+    "Visit the nephrology clinic"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "oral furosemide",
+   "diuretics",
+   "oral diuretics",
+   "Oral diuretics"
   ]
+ },
+ "jargon_map": {
+  "edema": "swelling caused by excess fluid",
+  "orthopnea": "shortness of breath when lying flat",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "shortness of breath": "difficulty breathing",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "congestive heart failure": "heart failure with fluid building up in the body"
+ }
 }

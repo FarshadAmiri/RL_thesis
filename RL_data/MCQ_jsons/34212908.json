@@ -1,100 +1,121 @@
 {
-  "document_id": "34212908",
-  "source_text_file": "34212908_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "betamethasone"
-    ],
-    "prescribed_cuis": [
-      "C0005308"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0042963",
-      "C0010200",
-      "C0032241",
-      "C0012634",
-      "C5212823",
-      "C0035439",
-      "C0018824",
-      "C0231187",
-      "C0013604",
-      "C0035435",
-      "C3640049",
-      "C0860268",
-      "C0004144",
-      "C0032227",
-      "C1961112"
-    ]
+ "document_id": "34212908",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "b33968d59589f2f3a10bfc812d67665b4724ceafe2e714ce616479ecd1aad6bc",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34212908_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Right basal pleuropneumonia",
+    "Severe aortic and mitral steno-insufficiency",
+    "Undiagnosed Rheumatic Heart Disease",
+    "Pulmonary edema"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take betamethasone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "chest radiograph": "a chest x-ray picture",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "edema": "swelling caused by excess fluid",
-    "pleural effusion": "fluid collection around the lungs",
-    "pulmonary edema": "fluid accumulation in the lungs"
+  {
+   "question": "What should you monitor closely for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of infection",
+    "Signs of cardiac decompensation",
+    "Signs of respiratory distress",
+    "Signs of joint pain"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "betamethasone",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "betamethasone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms",
-        "Stay in bed all day and avoid all movement",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
-      ],
-      "correct_index": 3,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with regularly?",
+   "category": "followup",
+   "options": [
+    "Pediatric pulmonologist",
+    "Pediatric cardiologist",
+    "General practitioner",
+    "Rheumatologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What treatment will you begin for your condition?",
+   "category": "medicine",
+   "options": [
+    "Antibiotic therapy",
+    "Betamethasone",
+    "Treatment for rheumatic heart disease",
+    "Pain management"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was one of the findings from your echocardiogram?",
+   "category": "cause",
+   "options": [
+    "Enlarged cardiac silhouette",
+    "Increased inflammatory markers",
+    "Prolonged PR interval",
+    "Negative COVID-19 test"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "betamethasone"
   ]
+ },
+ "jargon_map": {
+  "chest radiograph": "a chest x-ray picture",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "edema": "swelling caused by excess fluid",
+  "pleural effusion": "fluid collection around the lungs",
+  "pulmonary edema": "fluid accumulation in the lungs"
+ }
 }

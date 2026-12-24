@@ -1,92 +1,121 @@
 {
-  "document_id": "32986689",
-  "source_text_file": "32986689_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Diuretics"
-    ],
-    "prescribed_cuis": [
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0007193",
-      "C0239202",
-      "C0013404",
-      "C0018801",
-      "C4086268",
-      "C0747635",
-      "C0023211"
-    ]
+ "document_id": "32986689",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "9abba039b63c2dbcf049d04e2d7fa76242ef7bde594700a048736f3c58e03403",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32986689_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain",
+    "Progressive dyspnea for 2 months",
+    "Severe fatigue",
+    "High blood pressure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "cardiomegaly": "an enlarged heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "beta-blocker": "a medication that slows the heart rate and lowers the heart's workload"
+  {
+   "question": "What medication should you take daily at home for heart failure?",
+   "category": "medicine",
+   "options": [
+    "Furosemide 40 mg/day",
+    "Candesartan 10 mg/day",
+    "Carvedilol 20 mg/day",
+    "Aspirin 81 mg/day"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Diuretics",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "Diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Dyspnea, progressive",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It measures how tall you have grown",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you do if you notice signs of heart failure exacerbation?",
+   "category": "warning",
+   "options": [
+    "Continue your current medications",
+    "Immediately resume CRT",
+    "Wait for your next appointment",
+    "Increase your physical activity"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you have your next follow-up appointment to monitor your cardiac function?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "Regular follow-up appointments",
+    "In six months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is an important aspect of your home care plan?",
+   "category": "home",
+   "options": [
+    "Increase salt intake",
+    "Monitor for symptoms of heart failure",
+    "Limit fluid intake to 5 liters per day",
+    "Stop all medications if feeling better"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Diuretics"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "cardiomegaly": "an enlarged heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "beta-blocker": "a medication that slows the heart rate and lowers the heart's workload"
+ }
 }

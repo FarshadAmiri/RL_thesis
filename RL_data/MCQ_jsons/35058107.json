@@ -1,87 +1,119 @@
 {
-  "document_id": "35058107",
-  "source_text_file": "35058107_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "aspirin"
-    ],
-    "prescribed_cuis": [
-      "C0004057"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0340643",
-      "C0013687",
-      "C0003537",
-      "C0007785",
-      "C0013922"
-    ]
+ "document_id": "35058107",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "6afedd5f76bf13c7f0c18e33af42875a9e1398a7a9c238e18cf00521f1aa2b4e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35058107_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute exacerbation of chronic heart failure",
+    "Pneumonia",
+    "Kidney failure",
+    "Diabetes complications"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "embolism": "a blockage of a blood vessel by a traveling clot",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What medication should you take at home for your condition?",
+   "category": "medicine",
+   "options": [
+    "Aspirin and clopidogrel",
+    "Warfarin and aspirin",
+    "Lisinopril and metoprolol",
+    "Atorvastatin and clopidogrel"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "aspirin",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "aspirin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
-      ],
-      "correct_index": 3,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with for ongoing management?",
+   "category": "followup",
+   "options": [
+    "Endocrinology",
+    "Cardiology",
+    "Gastroenterology",
+    "Pulmonology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity restriction were you advised to follow after discharge?",
+   "category": "home",
+   "options": [
+    "Maintain absolute bedrest",
+    "Engage in light exercise",
+    "Increase daily walking",
+    "Participate in physical therapy"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional dizziness"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "aspirin"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "embolism": "a blockage of a blood vessel by a traveling clot",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

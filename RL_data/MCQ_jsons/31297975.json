@@ -1,99 +1,123 @@
 {
-  "document_id": "31297975",
-  "source_text_file": "31297975_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "prednisolone",
-      "methotrexate",
-      "tocilizumab"
-    ],
-    "prescribed_cuis": [
-      "C0032950",
-      "C0025677"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1281998",
-      "C0155626",
-      "C0018801",
-      "C3272501",
-      "C0872084",
-      "C5395209",
-      "C4476551",
-      "C0238669",
-      "C0003860",
-      "C2939172",
-      "C0332448"
-    ]
+ "document_id": "31297975",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "e279297127dd987dcb5a08faa736c9a415e5941d48fac8d1fa35e600367cad4d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31297975_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the daily dose of prednisolone you should take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "10 mg",
+    "20 mg",
+    "25 mg",
+    "30 mg"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take methotrexate exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe chest pain",
+    "Mild fatigue",
+    "Slight headache"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "prednisolone",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "prednisolone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology clinic",
+    "Rehabilitation clinic",
+    "Pulmonary clinic",
+    "Endocrinology clinic"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute myocardial infarction",
+    "Refractory heart failure",
+    "Severe aortic regurgitation",
+    "Takayasu arteritis"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor at home to support your recovery?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Cardiac function and inflammatory markers",
+    "Weight only",
+    "Dietary intake"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "prednisolone",
+   "methotrexate",
+   "tocilizumab"
   ]
+ },
+ "jargon_map": {
+  "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

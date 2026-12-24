@@ -1,105 +1,132 @@
 {
-  "document_id": "30064356_2",
-  "source_text_file": "30064356_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Sacubitril-Valsartan"
-    ],
-    "prescribed_cuis": [
-      "C4033631"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0743330",
-      "C5927899",
-      "C0007193",
-      "C2080706",
-      "C0020538",
-      "C0242339",
-      "C1561640",
-      "C1561643",
-      "C0342277",
-      "C0009324",
-      "C0004763",
-      "C0741282",
-      "C0581374",
-      "C5393153",
-      "C0086439",
-      "C1820858",
-      "C0428642",
-      "C0018801",
-      "C1275743",
-      "C0030685"
-    ]
+ "document_id": "30064356_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "de87a868e1b1e2392ad1a45ad8661e184bc3a434493172a789ba28ffa9ffa00e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30064356_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dyspnea at rest due to dilated cardiomyopathy",
+    "Worsening kidney function",
+    "Atrial fibrillation management",
+    "Diabetes complications"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Sacubitril-Valsartan exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Rest Dyspnea as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "hypertension": "high blood pressure"
+  {
+   "question": "What medication was administered during your hospital stay to improve your condition?",
+   "category": "medicine",
+   "options": [
+    "Sacubitril-Valsartan",
+    "Levosimendan",
+    "Diuretics",
+    "Aspirin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Sacubitril-Valsartan",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "Sacubitril-Valsartan was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Rest Dyspnea",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Rest Dyspnea can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What improvement was noted in your heart function after treatment?",
+   "category": "cause",
+   "options": [
+    "Ejection fraction increased to 35%",
+    "Ejection fraction decreased to 25%",
+    "Mean pulmonary artery pressure increased",
+    "Heart rate decreased significantly"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary clinic",
+    "Cardiology clinic",
+    "Diabetes clinic",
+    "Gastroenterology clinic"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional dizziness"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is one important activity you need to monitor at home?",
+   "category": "home",
+   "options": [
+    "Daily weight monitoring",
+    "Regular exercise routine",
+    "Dietary changes",
+    "Blood sugar levels"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Sacubitril-Valsartan"
   ]
+ },
+ "jargon_map": {
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "hypertension": "high blood pressure"
+ }
 }

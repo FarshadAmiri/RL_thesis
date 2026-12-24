@@ -1,120 +1,132 @@
 {
-  "document_id": "32075597",
-  "source_text_file": "32075597_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "furosemide",
-      "captopril",
-      "spironolactone",
-      "dobutamine",
-      "ERT",
-      "Furosemide",
-      "Captopril",
-      "Spironolactone",
-      "Carvedilol",
-      "Digoxin",
-      "Aspirin",
-      "Domperidone"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C0006938",
-      "C0037982",
-      "C0012963",
-      "C0054836",
-      "C0012265",
-      "C0004057",
-      "C0013015"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1961112",
-      "C0476273",
-      "C1285291",
-      "C0009450",
-      "C0007876",
-      "C0473244",
-      "C0221766",
-      "C0026267",
-      "C2700617",
-      "C0042963",
-      "C4314979",
-      "C0026709",
-      "C0016522",
-      "C0581381",
-      "C0023786",
-      "C0340369",
-      "C0018802"
-    ]
+ "document_id": "32075597",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "7af9ee422615d009bd49dfe91ab2baef8f2b67bdbd828b2d4cc56de8c44e0d6b",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32075597_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is one of the medications you need to take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Ibuprofen",
+    "Amoxicillin",
+    "Metformin"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take captopril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Wheezing as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "hepatomegaly": "an enlarged liver",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "regurgitation": "leaking (backward flow) through a heart valve"
+  {
+   "question": "What condition was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Respiratory distress",
+    "Cardiac decompensation",
+    "Mucopolysaccharidosis",
+    "Hyporexia"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "furosemide"
-      ],
-      "correct_index": 3,
-      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Wheezing",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Wheezing can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist do you need to follow up with for your cardiac health?",
+   "category": "followup",
+   "options": [
+    "Endocrinology",
+    "Cardiology",
+    "Pulmonology",
+    "Hematology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Mild cough",
+    "Irritability",
+    "Fatigue"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is one activity you should monitor at home?",
+   "category": "home",
+   "options": [
+    "Daily weight",
+    "Dietary restrictions",
+    "Physical therapy sessions",
+    "Sleep patterns"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "furosemide",
+   "captopril",
+   "spironolactone",
+   "dobutamine",
+   "ERT",
+   "Furosemide",
+   "Captopril",
+   "Spironolactone",
+   "Carvedilol",
+   "Digoxin",
+   "Aspirin",
+   "Domperidone"
   ]
+ },
+ "jargon_map": {
+  "hepatomegaly": "an enlarged liver",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "regurgitation": "leaking (backward flow) through a heart valve"
+ }
 }

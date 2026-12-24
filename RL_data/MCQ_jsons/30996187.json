@@ -1,93 +1,131 @@
 {
-  "document_id": "30996187",
-  "source_text_file": "30996187_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous magnesium",
-      "calcium",
-      "alfacalcidol"
-    ],
-    "prescribed_cuis": [
-      "C0024467",
-      "C0006675",
-      "C0044410"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1510446",
-      "C0264716",
-      "C1561643",
-      "C0152165",
-      "C0239842",
-      "C0342583",
-      "C0020598"
-    ]
+ "document_id": "30996187",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "af17a877ae5513635a8ae8c70bccc6718ea9613104fc98ae137de84ffe4d79dc",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30996187_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Persistent vomiting and hand tremors",
+    "Chest pain and shortness of breath",
+    "High blood pressure and dizziness",
+    "Severe headache and confusion"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous magnesium exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take calcium exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "chronic kidney disease": "long-term reduced kidney function",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood"
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure levels",
+    "Electrolyte levels",
+    "Blood sugar levels",
+    "Weight changes"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "intravenous magnesium",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "intravenous magnesium was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which medication was discontinued due to suspected side effects?",
+   "category": "medicine",
+   "options": [
+    "Thiazide",
+    "Alfacalcidol",
+    "PPI",
+    "Magnesium"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "Who should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "A cardiologist",
+    "A nephrologist",
+    "Your primary care physician",
+    "An endocrinologist"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What treatment did you receive for your low magnesium levels?",
+   "category": "cause",
+   "options": [
+    "Intravenous calcium",
+    "Oral potassium",
+    "Intravenous magnesium",
+    "Oral vitamin D"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased hand tremors",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional dizziness"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous magnesium",
+   "calcium",
+   "alfacalcidol"
   ]
+ },
+ "jargon_map": {
+  "chronic kidney disease": "long-term reduced kidney function",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood"
+ }
 }

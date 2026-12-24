@@ -1,125 +1,134 @@
 {
-  "document_id": "35551679_2",
-  "source_text_file": "35551679_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "oral calcium replacement",
-      "parenteral calcium",
-      "oral calcium",
-      "cholecalciferol",
-      "magnesium",
-      "calcitriol",
-      "phosphorus-restricted diet",
-      "phosphorus-binding agents",
-      "Ramipril",
-      "carvedilol",
-      "intravenous furosemide",
-      "Oral calcium",
-      "ramipril",
-      "furosemide"
-    ],
-    "prescribed_cuis": [
-      "C0600112",
-      "C0006675",
-      "C0008318",
-      "C0024467",
-      "C0006674",
-      "C0072973",
-      "C0054836",
-      "C0016860"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C4330470",
-      "C0193790",
-      "C5767706",
-      "C0018801",
-      "C5194182",
-      "C0006705",
-      "C0085615",
-      "C1277187",
-      "C0745677",
-      "C0344720",
-      "C3279654",
-      "C0020542",
-      "C1389280",
-      "C0392525",
-      "C0027709",
-      "C0745147",
-      "C0700148",
-      "C0860814",
-      "C5393825",
-      "C0749690"
-    ]
+ "document_id": "35551679_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "5d8a1e747eece0d6e26bfa6abd409874df3475204111bc74f39ac117d569c25e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35551679_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the daily dose of oral calcium you should take at home?",
+   "category": "medicine",
+   "options": [
+    "1500 mg",
+    "3000 mg",
+    "2000 mg",
+    "1000 mg"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take oral calcium replacement exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take parenteral calcium exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased swelling in the legs",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional dizziness"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "oral calcium replacement"
-      ],
-      "correct_index": 3,
-      "explanation": "oral calcium replacement was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with for your heart failure management?",
+   "category": "followup",
+   "options": [
+    "Endocrinologist",
+    "Cardiologist",
+    "Nephrologist",
+    "Pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary restriction is part of your home care plan?",
+   "category": "home",
+   "options": [
+    "Low sodium diet",
+    "Phosphorus-restricted diet",
+    "Low carbohydrate diet",
+    "High protein diet"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Heart failure",
+    "Kidney stones",
+    "Pneumonia"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "oral calcium replacement",
+   "parenteral calcium",
+   "oral calcium",
+   "cholecalciferol",
+   "magnesium",
+   "calcitriol",
+   "phosphorus-restricted diet",
+   "phosphorus-binding agents",
+   "Ramipril",
+   "carvedilol",
+   "intravenous furosemide",
+   "Oral calcium",
+   "ramipril",
+   "furosemide"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+ }
 }

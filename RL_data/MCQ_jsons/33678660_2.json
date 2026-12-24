@@ -1,94 +1,122 @@
 {
-  "document_id": "33678660_2",
-  "source_text_file": "33678660_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "low molecular weight heparin",
-      "Enoxaparin",
-      "warfarin"
-    ],
-    "prescribed_cuis": [
-      "C3536766",
-      "C0206460",
-      "C0043031"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0264766",
-      "C0032961",
-      "C0242073",
-      "C0030252",
-      "C1272307",
-      "C0003281"
-    ]
+ "document_id": "33678660_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "c4b11cc785d5f16b9ac6e6f610d0e95bf57cd9ab5817898ba38ecf2fa76d253e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33678660_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Warfarin",
+    "Enoxaparin",
+    "Clopidogrel"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take low molecular weight heparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Enoxaparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "stenosis": "narrowing of a heart valve or blood vessel",
-    "congestion": "buildup of fluid in body tissues or organs"
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Chest congestion",
+    "Termination of pregnancy",
+    "Mitral valve replacement",
+    "Thrombectomy"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "low molecular weight heparin",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "low molecular weight heparin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "A racing, pounding, or irregular heartbeat",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Ignore new or worsening symptoms",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly"
-      ],
-      "correct_index": 3,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which doctor should you follow up with for your anticoagulation therapy?",
+   "category": "followup",
+   "options": [
+    "Obstetrician",
+    "Cardiologist",
+    "Surgeon",
+    "Endocrinologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor after your procedure?",
+   "category": "home",
+   "options": [
+    "Blood pressure",
+    "International normalized ratio (INR)",
+    "Heart rate",
+    "Weight"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Severe chest pain",
+    "Fatigue",
+    "Nausea"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "low molecular weight heparin",
+   "Enoxaparin",
+   "warfarin"
   ]
+ },
+ "jargon_map": {
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "stenosis": "narrowing of a heart valve or blood vessel",
+  "congestion": "buildup of fluid in body tissues or organs"
+ }
 }

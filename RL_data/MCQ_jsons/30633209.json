@@ -1,99 +1,122 @@
 {
-  "document_id": "30633209",
-  "source_text_file": "30633209_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "edoxaban",
-      "Edoxaban"
-    ],
-    "prescribed_cuis": [
-      "C2975435"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0587044",
-      "C0004238",
-      "C0262469",
-      "C0743327",
-      "C0087086",
-      "C5967594",
-      "C0349782",
-      "C0155626",
-      "C0917814",
-      "C2029148",
-      "C2126073",
-      "C0013132",
-      "C1457887"
-    ]
+ "document_id": "30633209",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "ef3ad8e8933e8d660683dd9211dd9f12b6212d6aa0ceca496b642f8cd41ad7ae",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30633209_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Warfarin 3.75 mg/day",
+    "Edoxaban 60 mg/day",
+    "Aspirin 81 mg/day",
+    "Clopidogrel 75 mg/day"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take edoxaban exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Edoxaban exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize DYSPNEA ON EXERTION PROGRESSIVE as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "mri": "a scan that uses magnets to take detailed pictures of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "dyspnea": "shortness of breath",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  {
+   "question": "What should you do if you experience new neurological symptoms?",
+   "category": "warning",
+   "options": [
+    "Call your doctor in a week",
+    "Report them immediately",
+    "Wait to see if they go away",
+    "Take an extra dose of edoxaban"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "edoxaban"
-      ],
-      "correct_index": 3,
-      "explanation": "edoxaban was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "DYSPNEA ON EXERTION PROGRESSIVE"
-      ],
-      "correct_index": 3,
-      "explanation": "DYSPNEA ON EXERTION PROGRESSIVE can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What condition was confirmed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Atrial fibrillation",
+    "Coronary artery disease",
+    "Left ventricular thrombus",
+    "Heart failure"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is the purpose of your follow-up appointments?",
+   "category": "followup",
+   "options": [
+    "To monitor your blood pressure",
+    "To check your INR and echocardiography",
+    "To adjust your diet",
+    "To schedule a surgery"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you take edoxaban?",
+   "category": "home",
+   "options": [
+    "Once a week",
+    "Twice a day",
+    "60 mg every day",
+    "As needed"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "edoxaban",
+   "Edoxaban"
   ]
+ },
+ "jargon_map": {
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "mri": "a scan that uses magnets to take detailed pictures of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "dyspnea": "shortness of breath",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+ }
 }

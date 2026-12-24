@@ -1,104 +1,124 @@
 {
-  "document_id": "38184640",
-  "source_text_file": "38184640_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Dobutamine",
-      "furosemide",
-      "Insulin",
-      "IABP"
-    ],
-    "prescribed_cuis": [
-      "C0012963",
-      "C0016860",
-      "C0021641"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0745177",
-      "C0018801",
-      "C0581377",
-      "C0018818",
-      "C0015672",
-      "C0038999",
-      "C2919802",
-      "C0012634",
-      "C0022427",
-      "C0239340",
-      "C0021308",
-      "C0242073",
-      "C0747635",
-      "C0239981"
-    ]
+ "document_id": "38184640",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "b79e72016540aafecdfc47cea015b8564e096c9dcaaa62091b860a63fedc3232",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38184640_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Persistent hypotension and intractable heart failure",
+    "Severe anemia and hypoalbuminemia",
+    "Coronary artery disease and diabetes management",
+    "Pulmonary congestion and pleural effusion"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "shortness of breath": "difficulty breathing",
-    "fatigue": "unusual tiredness or lack of energy",
-    "angina": "chest pain or discomfort caused by reduced blood flow to the heart",
-    "ascites": "fluid accumulation in the abdomen",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What medication should you continue taking at home for diabetes management?",
+   "category": "medicine",
+   "options": [
+    "Dobutamine",
+    "Furosemide",
+    "Insulin",
+    "Norepinephrine"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Dobutamine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "Dobutamine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience shortness of breath or excessive fatigue?",
+   "category": "warning",
+   "options": [
+    "Ignore it and rest",
+    "Contact your healthcare provider",
+    "Increase your physical activity",
+    "Take more medication"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which type of follow-up appointment do you have scheduled?",
+   "category": "followup",
+   "options": [
+    "Cardiology",
+    "Endocrinology",
+    "Pulmonology",
+    "Nephrology"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific activity should you monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure",
+    "Your blood sugar levels",
+    "Your weight",
+    "Your heart rate"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Dobutamine",
+   "furosemide",
+   "Insulin",
+   "IABP"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "shortness of breath": "difficulty breathing",
+  "fatigue": "unusual tiredness or lack of energy",
+  "angina": "chest pain or discomfort caused by reduced blood flow to the heart",
+  "ascites": "fluid accumulation in the abdomen",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

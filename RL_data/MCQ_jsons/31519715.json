@@ -1,116 +1,140 @@
 {
-  "document_id": "31519715",
-  "source_text_file": "31519715_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "dobutamine",
-      "furosemide",
-      "Calcium gluconate infusion",
-      "oral calcium tablets",
-      "calcitriol",
-      "Antihypertensive Agents",
-      "ramipril",
-      "carvedilol",
-      "benzthiazide"
-    ],
-    "prescribed_cuis": [
-      "C0012963",
-      "C0016860",
-      "C1245242",
-      "C0006674",
-      "C0003364",
-      "C0072973",
-      "C0054836",
-      "C0053245"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020626",
-      "C0231807",
-      "C3887784",
-      "C0085619",
-      "C1956415",
-      "C4280951",
-      "C0231835",
-      "C0013604",
-      "C0520861",
-      "C0020598",
-      "C0234181",
-      "C0018802",
-      "C4314193",
-      "C0085681",
-      "C0344911",
-      "C4551825"
-    ]
+ "document_id": "31519715",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "0846256e5184a37c2c7ed327ae4211e6008b42f95efa53f6612617fa7f4b56cc",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "31519715_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main condition the patient was diagnosed with during their hospital stay?",
+   "category": "cause",
+   "options": [
+    "Hypoparathyroidism",
+    "Dilated Cardiomyopathy",
+    "Megaloblastic Anemia",
+    "Congestive Heart Failure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "edema": "swelling caused by excess fluid",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "What medication should the patient take daily for their calcium deficiency?",
+   "category": "medicine",
+   "options": [
+    "Calcitriol 0.5 µg",
+    "Calcium gluconate infusion",
+    "Calcium tablets 3 g",
+    "Cyanocobalamin injections"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "dobutamine",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "dobutamine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should the patient monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of dehydration",
+    "Tingling in hands and feet",
+    "Weight gain"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "When is the next follow-up appointment recommended?",
+   "category": "followup",
+   "options": [
+    "In 1 month",
+    "In 3 months",
+    "In 6 months",
+    "In 1 week"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which medication should the patient continue taking for hypertension?",
+   "category": "medicine",
+   "options": [
+    "Dobutamine",
+    "Furosemide",
+    "Ramipril",
+    "Calcium gluconate"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the patient's ejection fraction at the last follow-up?",
+   "category": "home",
+   "options": [
+    "15%",
+    "25%",
+    "10%",
+    "20%"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "dobutamine",
+   "furosemide",
+   "Calcium gluconate infusion",
+   "oral calcium tablets",
+   "calcitriol",
+   "Antihypertensive Agents",
+   "ramipril",
+   "carvedilol",
+   "benzthiazide"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "edema": "swelling caused by excess fluid",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

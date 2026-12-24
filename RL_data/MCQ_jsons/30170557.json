@@ -1,108 +1,136 @@
 {
-  "document_id": "30170557",
-  "source_text_file": "30170557_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "cefoperazone/sulbactam",
-      "voriconazole",
-      "Voriconazole",
-      "potassium permanganate",
-      "Oral voriconazole"
-    ],
-    "prescribed_cuis": [
-      "C1507165",
-      "C0393080",
-      "C0032838",
-      "C3218865"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0264714",
-      "C4047580",
-      "C0730604",
-      "C0020538",
-      "C0277854",
-      "C0043144",
-      "C0013604",
-      "C0018801",
-      "C0018150",
-      "C0876973",
-      "C0001699",
-      "C0033702",
-      "C1512080",
-      "C0034161",
-      "C0333348",
-      "C0043240"
-    ]
+ "document_id": "30170557",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "b1bf9a7e755fc3590325b80825600ce7227538a7b15674fa239303ea0ef6de76",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "30170557_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Acute heart failure",
+    "Chronic kidney disease",
+    "Diabetes management",
+    "Severe asthma attack"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take cefoperazone/sulbactam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take voriconazole exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Wheezing as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "diabetes mellitus": "high blood sugar (diabetes)",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "dyspnea": "shortness of breath",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "mri": "a scan that uses magnets to take detailed pictures of the heart"
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Cefoperazone/sulbactam",
+    "Oral voriconazole",
+    "Piperacillin/tazobactam",
+    "Potassium permanganate"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "cefoperazone/sulbactam"
-      ],
-      "correct_index": 3,
-      "explanation": "cefoperazone/sulbactam was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Wheezing",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Wheezing can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When is your first follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "One week post-discharge",
+    "One month post-discharge",
+    "Two months post-discharge",
+    "Three months post-discharge"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of infection in leg ulcers",
+    "Improved sleep patterns",
+    "Decreased thirst"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What treatment was done for the ulcers on your leg?",
+   "category": "cause",
+   "options": [
+    "Incision and drainage",
+    "Laser therapy",
+    "Topical ointment application",
+    "Surgical removal"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do with the potassium permanganate solution?",
+   "category": "home",
+   "options": [
+    "Use it daily on the ulcers",
+    "Take it orally",
+    "Apply it only if the ulcers worsen",
+    "Store it in the refrigerator"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "cefoperazone/sulbactam",
+   "voriconazole",
+   "Voriconazole",
+   "potassium permanganate",
+   "Oral voriconazole"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "diabetes mellitus": "high blood sugar (diabetes)",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "dyspnea": "shortness of breath",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "mri": "a scan that uses magnets to take detailed pictures of the heart"
+ }
 }

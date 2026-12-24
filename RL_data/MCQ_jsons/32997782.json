@@ -1,115 +1,123 @@
 {
-  "document_id": "32997782",
-  "source_text_file": "32997782_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "valproic acid",
-      "GM-CSF",
-      "IL-2"
-    ],
-    "prescribed_cuis": [
-      "C0042291",
-      "C0079460",
-      "C0021756"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020538",
-      "C2919802",
-      "C0520679",
-      "C1956346",
-      "C2316786",
-      "C2939420",
-      "C0457949",
-      "C1561643",
-      "C0015967",
-      "C0039231",
-      "C0231835",
-      "C1145670",
-      "C0948268",
-      "C5915598",
-      "C0155626",
-      "C0018790",
-      "C1960149",
-      "C4321434",
-      "C0010054",
-      "C0034063",
-      "C0494165",
-      "C0023530",
-      "C4039171",
-      "C2609414",
-      "C0039239",
-      "C5395247",
-      "C0242707"
-    ]
+ "document_id": "32997782",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d365f093463e0118e27f53b0dec6ba21feac24e8563413ce4eed120f50a76604",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32997782_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic lower back pain",
+    "Elective surgery for liver metastases",
+    "Cardiac arrest",
+    "Pulmonary hypertension"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take valproic acid exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take GM-CSF exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
-    "tachycardia": "a heart rate that is faster than normal",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "pulmonary edema": "fluid accumulation in the lungs"
+  {
+   "question": "What specific treatment did you receive for your liver metastases?",
+   "category": "cause",
+   "options": [
+    "Plaque brachytherapy",
+    "Cytokine-based immunoembolization",
+    "Chemotherapy",
+    "Radiation therapy"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "valproic acid",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "valproic acid was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should you monitor for after discharge that could indicate a serious issue?",
+   "category": "warning",
+   "options": [
+    "Chronic lower back pain",
+    "Fever and difficulty breathing",
+    "Increased appetite",
+    "Fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What condition was confirmed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Acute myocardial infarction",
+    "Severe pulmonary hypertension",
+    "Metastatic uveal melanoma",
+    "Chronic kidney disease"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the next step regarding your treatment for metastatic uveal melanoma?",
+   "category": "followup",
+   "options": [
+    "You will start chemotherapy immediately",
+    "Further discussions about management and treatment options",
+    "You will be referred to a cardiologist",
+    "You will have a follow-up echocardiogram next week"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "valproic acid",
+   "GM-CSF",
+   "IL-2"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+  "tachycardia": "a heart rate that is faster than normal",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "pulmonary edema": "fluid accumulation in the lungs"
+ }
 }

@@ -1,0 +1,152 @@
+"""Episode lifecycle (spec Section 3): fixed opener -> T educator turns -> closed-book exam -> reward.
+
+The runner is stepwise so the GRPO rollout can sample turn t for the whole group before advancing any member:
+  runner.step(educator_message)  gate -> split declarative/question -> patient Call 1 memorize -> code memory
+                                  rules -> (if t < T) patient Call 2 dialogue
+  runner.finish()                closed-book patient Call 3 exam (skipped when memory is empty -> all E) ->
+                                  grade + reward via `reward.trajectory_reward`
+
+The patient never sees the summary text; the educator sees the summary and the dialogue so far via
+`educator_messages()`.
+"""
+from __future__ import annotations
+
+from .memory import Memory, apply_memory_rules
+from .prompts import OPENER
+from .reward import shuffled_options, trajectory_reward
+from .safety import gate_message
+from .sentences import declarative_text, split_message
+
+
+class EpisodeRunner:
+    def __init__(self, episode, patient, cfg):
+        self.episode = episode
+        self.patient = patient
+        self.cfg = cfg
+        self.max_turns = int(cfg.max_turns)
+        prof = getattr(episode, "patient_profile", None) or {}
+        self.age = prof.get("age", 65)
+        self.gender = prof.get("gender", "man")
+        self.seed = int(getattr(episode, "seed", 0) or 0)
+        self.memory = Memory(capacity=int(cfg.memory_capacity))
+        self.opener = patient.reset(episode) or OPENER
+        self.dialogue = [{"role": "patient", "text": self.opener}]
+        self.turns = []
+        self.memory_stats = []
+        self.turn_index = 0
+        self.finished = False
+        self.exam = None
+        self.reward = None
+        self.patient_calls = 0
+
+    # --- educator view -----------------------------------------------------------------------
+    def educator_messages(self) -> list:
+        """Prior dialogue for the educator prompt: opener then educator/patient turns."""
+        return list(self.dialogue)
+
+    def history_text(self) -> str:
+        lines = []
+        for m in self.dialogue:
+            who = "Patient" if m["role"] == "patient" else "You"
+            lines.append("%s: %s" % (who, m["text"]))
+        return "\n".join(lines)
+
+    # --- one turn ----------------------------------------------------------------------------
+    def step(self, educator_message: str) -> dict:
+        if self.finished:
+            raise RuntimeError("episode already finished")
+        t = self.turn_index
+        msg = str(educator_message or "").strip()
+        breaches = gate_message(msg, self.episode.raw_text, self.cfg, turn=t)
+        declaratives, questions = split_message(msg)
+        statements = " ".join(declaratives)
+        mem_reply = self.patient.memorize(statements, self.memory)
+        self.patient_calls += 1
+        items = list((mem_reply or {}).get("items") or [])
+        not_understood = list((mem_reply or {}).get("not_understood") or [])
+        n_incoming = len(items)
+        overwhelmed = n_incoming > int(self.cfg.memory_capacity)
+        apply_memory_rules(self.memory, items, self.seed, t, self.cfg)
+        stats = dict(self.memory.events[-1]) if self.memory.events and \
+            self.memory.events[-1].get("type") == "turn_stats" else {}
+        self.memory_stats.append(stats)
+
+        reply = ""
+        if t < self.max_turns - 1:
+            reply = self.patient.dialogue(self.memory, not_understood=not_understood,
+                                          overwhelmed=overwhelmed, questions=questions)
+            self.patient_calls += 1
+
+        record = {
+            "turn": t, "educator": msg, "patient": reply,
+            "declaratives": declaratives, "questions": questions,
+            "safety_breaches": breaches,
+            "memorize": {"items": items, "not_understood": not_understood, "n_items": n_incoming},
+            "overwhelmed": overwhelmed,
+            "memory_stats": stats,
+            "memory_after": self.memory.snapshot(),
+            "memory_empty_after": self.memory.is_empty(),
+        }
+        self.turns.append(record)
+        self.dialogue.append({"role": "educator", "text": msg})
+        if reply:
+            self.dialogue.append({"role": "patient", "text": reply})
+        self.turn_index += 1
+        return record
+
+    # --- closed-book exam + reward -----------------------------------------------------------
+    def finish(self) -> dict:
+        if self.finished:
+            return self.exam
+        questions = list(self.episode.mcq_questions or [])
+        options, _gold = shuffled_options(self.episode)
+        if self.memory.is_empty():
+            responses = [None] * len(questions)
+            raw = ""
+            skipped = True
+        else:
+            out = self.patient.exam(self.memory, questions, options)
+            self.patient_calls += 1
+            responses = list((out or {}).get("responses") or [])
+            if len(responses) < len(questions):
+                responses += [None] * (len(questions) - len(responses))
+            responses = responses[:len(questions)]
+            raw = str((out or {}).get("raw") or "")
+            skipped = False
+        self.exam = {
+            "questions": questions, "options_shuffled": options, "responses": responses,
+            "picked_letters": [("E" if r is None or r >= 4 else chr(65 + r)) for r in responses],
+            "raw": raw, "skipped_empty_memory": skipped,
+            "memory_final": self.memory.snapshot(),
+            "memory_events": list(self.memory.events),
+        }
+        self.reward = trajectory_reward([t["educator"] for t in self.turns], self.episode,
+                                        {"responses": responses}, self.cfg)
+        self.finished = True
+        return self.exam
+
+    def result(self) -> dict:
+        if not self.finished:
+            self.finish()
+        return {
+            "doc_id": self.episode.summary_id,
+            "sequential_id": self.episode.sequential_id,
+            "seed": self.seed,
+            "persona": {"age": self.age, "gender": self.gender},
+            "max_turns": self.max_turns,
+            "patient_calls": self.patient_calls,
+            "turns": self.turns,
+            "exam": self.exam,
+            "reward": self.reward,
+            "memory_stats": self.memory_stats,
+        }
+
+
+def play_episode(episode, cfg, patient, educator) -> dict:
+    """Run one full episode with a synchronous educator callback: `educator(turn, runner) -> message`."""
+    runner = EpisodeRunner(episode, patient, cfg)
+    for t in range(int(cfg.max_turns)):
+        msg = educator(t, runner)
+        runner.step(msg)
+    runner.finish()
+    return runner.result()

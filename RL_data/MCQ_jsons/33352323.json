@@ -1,125 +1,131 @@
 {
-  "document_id": "33352323",
-  "source_text_file": "33352323_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Enalapril",
-      "Atenolol",
-      "Rosuvastatin",
-      "nasal cannula",
-      "non-invasive mask ventilation",
-      "CPAP",
-      "PCV",
-      "Hydroxychloroquine",
-      "Azithromycin",
-      "Ceftriaxone",
-      "Enoxaparin",
-      "Tocilizumab",
-      "off-label recombinant tissue plasminogen activator"
-    ],
-    "prescribed_cuis": [
-      "C0014025",
-      "C0004147",
-      "C0965129",
-      "C0179574",
-      "C1424863",
-      "C0020336",
-      "C0052796",
-      "C0007561",
-      "C0206460",
-      "C1609165"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0476273",
-      "C5203670",
-      "C5400891",
-      "C0850149",
-      "C0239573",
-      "C0231528",
-      "C0239202",
-      "C0028754",
-      "C0020538",
-      "C1701940",
-      "C0036983",
-      "C0314787",
-      "C0032285",
-      "C5830458",
-      "C0442886",
-      "C0340194",
-      "C0009566",
-      "C0034065",
-      "C0149871",
-      "C0010957",
-      "C0021368"
-    ]
+ "document_id": "33352323",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "4cf38cb09d065ed6923b2cea90fc680ee8ec41096c009376b967c8541a75e68e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33352323_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe respiratory distress due to COVID-19 infection",
+    "Acute pulmonary complications",
+    "Ventilator-associated pneumonia",
+    "Hypertension crisis"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Enalapril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Atenolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "pneumonia": "a lung infection",
-    "dyspnea": "shortness of breath",
-    "hypertension": "high blood pressure",
-    "embolism": "a blockage of a blood vessel by a traveling clot"
+  {
+   "question": "What medication was administered to you during your hospital stay that is not part of your home medications?",
+   "category": "medicine",
+   "options": [
+    "Enalapril",
+    "Hydroxychloroquine",
+    "Atenolol",
+    "Rosuvastatin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Enalapril",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "Enalapril was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Dyspnea, progressive",
-        "Mild dry skin"
-      ],
-      "correct_index": 2,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after your discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure only",
+    "Your oxygen saturation levels",
+    "Your weight only",
+    "Your blood glucose levels only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is an important symptom to watch for after discharge that would require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Dry cough",
+    "High-grade fever",
+    "Increased shortness of breath",
+    "Fatigue"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What type of follow-up appointment should you schedule after discharge?",
+   "category": "followup",
+   "options": [
+    "A visit to the cardiology clinic",
+    "A visit to the pulmonary clinic",
+    "A visit to the infectious disease clinic",
+    "A visit to the primary care physician"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Enalapril",
+   "Atenolol",
+   "Rosuvastatin",
+   "nasal cannula",
+   "non-invasive mask ventilation",
+   "CPAP",
+   "PCV",
+   "Hydroxychloroquine",
+   "Azithromycin",
+   "Ceftriaxone",
+   "Enoxaparin",
+   "Tocilizumab",
+   "off-label recombinant tissue plasminogen activator"
   ]
+ },
+ "jargon_map": {
+  "pneumonia": "a lung infection",
+  "dyspnea": "shortness of breath",
+  "hypertension": "high blood pressure",
+  "embolism": "a blockage of a blood vessel by a traveling clot"
+ }
 }

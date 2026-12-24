@@ -1,103 +1,123 @@
 {
-  "document_id": "34779152_2",
-  "source_text_file": "34779152_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "successfully deployed",
-      "amiodarone",
-      "dexamethasone"
-    ],
-    "prescribed_cuis": [
-      "C0002598",
-      "C0011777"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0151826",
-      "C0027497",
-      "C0042963",
-      "C0700590",
-      "C0007787",
-      "C0027051",
-      "C1522577",
-      "C1283169",
-      "C4717275",
-      "C2958200",
-      "C0750197",
-      "C0042510",
-      "C3698299",
-      "C0023518",
-      "C5983225"
-    ]
+ "document_id": "34779152_2",
+ "schema": "p5-direct-v5",
+ "split": "val",
+ "summary_sha256": "9b8204707c324ebd6f176a6801e2bb2359c45e366847c5c59ab24e8d92ffe496",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "34779152_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain and nausea",
+    "Routine check-up",
+    "COVID-19 symptoms",
+    "High blood pressure"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take successfully deployed exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "nausea": "feeling sick to the stomach",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Dexamethasone",
+    "Amiodarone",
+    "Ceftriaxone",
+    "Aspirin"
+   ],
+   "correct_index": 3
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "successfully deployed",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "successfully deployed was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "New or worsening chest pain or pressure",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When is your first follow-up visit scheduled?",
+   "category": "followup",
+   "options": [
+    "In 1 week",
+    "In 4 weeks",
+    "In 8 weeks",
+    "In 6 months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What should you watch for after discharge that may require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased sweating",
+    "Chest pain or loss of consciousness",
+    "Sore throat"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What lifestyle change is recommended after your discharge?",
+   "category": "home",
+   "options": [
+    "Increase physical activity immediately",
+    "Avoid high-sodium foods",
+    "Stop all medications",
+    "Skip follow-up appointments"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "successfully deployed",
+   "amiodarone",
+   "dexamethasone"
   ]
+ },
+ "jargon_map": {
+  "nausea": "feeling sick to the stomach",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+ }
 }

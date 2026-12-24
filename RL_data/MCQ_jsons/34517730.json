@@ -1,100 +1,134 @@
 {
-  "document_id": "34517730",
-  "source_text_file": "34517730_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "home milrinone",
-      "Impella 5.5",
-      "Impella"
-    ],
-    "prescribed_cuis": [
-      "C0128513"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0581377",
-      "C0036980",
-      "C0877438",
-      "C5393153",
-      "C1561643",
-      "C0011860",
-      "C3263896",
-      "C0344893",
-      "C0340369",
-      "C5395153",
-      "C0035015",
-      "C3714514",
-      "C0009566"
-    ]
+ "document_id": "34517730",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "9cb3c1cf102c833376126821f45203191f1248852d8d19816c6f4e70c4240d37",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "34517730_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe diabetes complications",
+    "Acute decompensated heart failure",
+    "Chronic kidney disease",
+    "Severe mitral regurgitation"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take home milrinone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Impella 5.5 exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "chronic kidney disease": "long-term reduced kidney function",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "an impella 5.5 microaxial trans-valvular ventricular assist device": "a pump that helps a weakened heart pump blood to the body",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "diabetes mellitus": "high blood sugar (diabetes)"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Milrinone",
+    "Insulin",
+    "Aspirin",
+    "Lisinopril"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "home milrinone",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "home milrinone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Replacing water with salty sports drinks",
-        "Adding extra salt to improve taste",
-        "Eating only canned and processed foods"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What dietary change should you follow after discharge?",
+   "category": "home",
+   "options": [
+    "High-protein diet",
+    "Low-sodium diet",
+    "High-sugar diet",
+    "Low-fat diet"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you contact your healthcare provider?",
+   "category": "warning",
+   "options": [
+    "If you feel tired",
+    "If you notice signs of infection or complications",
+    "If you have a headache",
+    "If you want to change your diet"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Endocrinologist",
+    "Cardiologist",
+    "Nephrologist",
+    "Pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor daily after going home?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Weight",
+    "Blood pressure",
+    "Heart rate"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "home milrinone",
+   "Impella 5.5",
+   "Impella"
   ]
+ },
+ "jargon_map": {
+  "chronic kidney disease": "long-term reduced kidney function",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "an impella 5.5 microaxial trans-valvular ventricular assist device": "a pump that helps a weakened heart pump blood to the body",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "diabetes mellitus": "high blood sugar (diabetes)"
+ }
 }

@@ -1,93 +1,119 @@
 {
-  "document_id": "37396700_5",
-  "source_text_file": "37396700_5_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0877208",
-      "C0018801",
-      "C2721775",
-      "C0566515",
-      "C0239134",
-      "C1837098",
-      "C4280951",
-      "C1956415",
-      "C0030252",
-      "C0205307",
-      "C0476273",
-      "C0013604",
-      "C0425687"
-    ]
+ "document_id": "37396700_5",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "50755eea1a886e59290c2d5ca6a238ac19d0f1e093ca6f8d27b2f8f0013c2958",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37396700_5_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "New-onset Peripartum Cardiomyopathy with cardiac failure",
+    "Pneumonia",
+    "Hypertension",
+    "Diabetes Mellitus"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "edema": "swelling caused by excess fluid",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "s3 gallop": "an extra heart sound often heard in heart failure"
+  {
+   "question": "What specific symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Difficulty in breathing",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+  {
+   "question": "What activity should you avoid after discharge?",
+   "category": "home",
+   "options": [
+    "Walking for exercise",
+    "Heavy lifting",
+    "Driving a car",
+    "Cooking meals"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is your follow-up plan after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "Visit the orthopedic clinic",
+    "Visit the dermatology clinic",
+    "Visit the gastroenterology clinic"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What medication was started during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Antibiotics",
+    "Diuretics",
+    "Antidepressants",
+    "Antihypertensives"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "edema": "swelling caused by excess fluid",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "s3 gallop": "an extra heart sound often heard in heart failure"
+ }
 }

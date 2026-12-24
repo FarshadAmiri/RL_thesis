@@ -1,94 +1,119 @@
 {
-  "document_id": "30612105",
-  "source_text_file": "30612105_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0030252",
-      "C0577583",
-      "C0743841",
-      "C0235527",
-      "C0004238",
-      "C0524702",
-      "C0748428",
-      "C0018801",
-      "C0574002",
-      "C0748427",
-      "C5855751",
-      "C0087086",
-      "C0747635",
-      "C0031039"
-    ]
+ "document_id": "30612105",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "e35d46929d26482e42e6192375464bf98117c343bd7e3ade38506062d5d8ec5e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30612105_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Oral anticoagulation therapy",
+    "Beta-blockers",
+    "Diuretics"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "chest radiograph": "a chest x-ray picture",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Right heart failure with atrial fibrillation",
+    "Pneumonia",
+    "Acute kidney injury"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "A racing, pounding, or irregular heartbeat",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+  {
+   "question": "What should you monitor as part of your heart failure management?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Fluid intake and weight",
+    "Cholesterol levels",
+    "Exercise frequency"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your follow-up echocardiogram scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In four weeks",
+    "In six weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Worsening shortness of breath",
+    "Mild headache",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "chest radiograph": "a chest x-ray picture",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

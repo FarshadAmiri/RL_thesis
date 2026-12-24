@@ -1,100 +1,122 @@
 {
-  "document_id": "37197964",
-  "source_text_file": "37197964_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "amiodarone",
-      "iron-chelating agents"
-    ],
-    "prescribed_cuis": [
-      "C0002598",
-      "C0022086"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0392514",
-      "C5568618",
-      "C0271623",
-      "C0018801",
-      "C0232197",
-      "C0745677",
-      "C1562095",
-      "C5395154",
-      "C5395205",
-      "C0004238",
-      "C3887486",
-      "C0333596",
-      "C0018995"
-    ]
+ "document_id": "37197964",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "ef729eaf9e2f2522e38b4cef88b7f80db1461b720d8bd0a9d89ebb7b5ca5e7dd",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37197964_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition were you admitted for?",
+   "category": "cause",
+   "options": [
+    "Severe heart failure secondary to primary hemochromatosis",
+    "Acute respiratory distress syndrome",
+    "Chronic obstructive pulmonary disease",
+    "Diabetes mellitus"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take iron-chelating agents exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "troponin": "a blood test that detects heart muscle injury",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "cardiomegaly": "an enlarged heart",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Symptoms of heart failure",
+    "Signs of infection",
+    "Changes in vision",
+    "Skin rashes"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "amiodarone",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "amiodarone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with for hypogonadotropic hypogonadism?",
+   "category": "followup",
+   "options": [
+    "Cardiology",
+    "Endocrinology",
+    "Hematology",
+    "Gastroenterology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What medication should you adhere to after discharge?",
+   "category": "medicine",
+   "options": [
+    "Iron-chelating agents",
+    "Antibiotics",
+    "Antidepressants",
+    "Pain relievers"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the outcome of your treatment regarding your heart function?",
+   "category": "cause",
+   "options": [
+    "Improved cardiac function with normalized ECG",
+    "Worsened heart failure symptoms",
+    "No change in heart function",
+    "Development of new arrhythmias"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "amiodarone",
+   "iron-chelating agents"
   ]
+ },
+ "jargon_map": {
+  "troponin": "a blood test that detects heart muscle injury",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "cardiomegaly": "an enlarged heart",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

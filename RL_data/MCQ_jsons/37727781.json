@@ -1,99 +1,133 @@
 {
-  "document_id": "37727781",
-  "source_text_file": "37727781_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "warfarin",
-      "Warfarin"
-    ],
-    "prescribed_cuis": [
-      "C0043031"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0003507",
-      "C0003506",
-      "C3873910",
-      "C0581377",
-      "C1541923",
-      "C0344404",
-      "C0149520",
-      "C1457887",
-      "C3714514",
-      "C0577871",
-      "C5195049",
-      "C1285498",
-      "C0087086"
-    ]
+ "document_id": "37727781",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "91d967e90fd628b99b94b620fd8ee6bfd8a477f03b47254577f3b25b3d645f69",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37727781_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the target INR you need to maintain while on warfarin therapy at home?",
+   "category": "medicine",
+   "options": [
+    "2.0–3.0",
+    "2.5–3.5",
+    "3.0–4.0",
+    "1.5–2.5"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "dyspnea": "shortness of breath",
-    "shortness of breath": "difficulty breathing",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What should you do if you experience new symptoms after discharge?",
+   "category": "warning",
+   "options": [
+    "Ignore them and wait for your next appointment",
+    "Report them promptly",
+    "Take more medication",
+    "Visit the emergency room immediately"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "warfarin",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "warfarin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Dyspnea on exertion",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What condition led to your admission for surgery?",
+   "category": "cause",
+   "options": [
+    "Aortic regurgitation",
+    "Acute cholecystitis",
+    "Aortic valve stenosis",
+    "Infective endocarditis"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Warfarin",
+    "Heparin",
+    "Diuretics"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you monitor your INR levels?",
+   "category": "home",
+   "options": [
+    "Only when you feel unwell",
+    "Regularly as advised",
+    "Once a month",
+    "Every day"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the follow-up plan after your discharge?",
+   "category": "followup",
+   "options": [
+    "A follow-up appointment in one month",
+    "A follow-up appointment in six months",
+    "No follow-up needed",
+    "A follow-up appointment in two weeks"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "warfarin",
+   "Warfarin"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "dyspnea": "shortness of breath",
+  "shortness of breath": "difficulty breathing",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

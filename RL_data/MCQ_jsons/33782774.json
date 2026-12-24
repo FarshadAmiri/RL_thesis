@@ -1,97 +1,121 @@
 {
-  "document_id": "33782774",
-  "source_text_file": "33782774_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "dobutamine"
-    ],
-    "prescribed_cuis": [
-      "C0012963"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013264",
-      "C0007193",
-      "C0349782",
-      "C0018801",
-      "C0013404",
-      "C1414083",
-      "C0004239",
-      "C0021308",
-      "C0476273",
-      "C0587660",
-      "C2748518",
-      "C3266753"
-    ]
+ "document_id": "33782774",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "f22ff4babc9cfa572b06eada227c48aa08a3d41543f80eb0a05d75c0dc520341",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33782774_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of heart failure or respiratory distress",
+    "Signs of infection or fever",
+    "Signs of dehydration or fatigue",
+    "Signs of allergic reaction or rash"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "cardiomegaly": "an enlarged heart",
-    "heartmate 3 lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad pump": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Dobutamine at 1–3 mcg/kg/min",
+    "Aspirin 81 mg daily",
+    "Lisinopril 10 mg daily",
+    "Metoprolol 25 mg twice daily"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "dobutamine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "dobutamine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which type of clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology clinic",
+    "Pulmonary clinic",
+    "Endocrinology clinic",
+    "Nephrology clinic"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Heart failure and dyspnea secondary to DCM and ischemic cardiomyopathy",
+    "Acute myocardial infarction",
+    "Severe respiratory distress",
+    "Electrolyte imbalance"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What type of exercises should you engage in at home?",
+   "category": "home",
+   "options": [
+    "Rehabilitation exercises as tolerated",
+    "High-intensity interval training",
+    "Yoga and meditation",
+    "Strength training with weights"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "dobutamine"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "cardiomegaly": "an enlarged heart",
+  "heartmate 3 lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad pump": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+ }
 }

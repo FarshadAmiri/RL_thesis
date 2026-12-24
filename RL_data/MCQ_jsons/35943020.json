@@ -1,102 +1,125 @@
 {
-  "document_id": "35943020",
-  "source_text_file": "35943020_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Imatinib",
-      "Sunitinib",
-      "diuretics",
-      "beta-blockers",
-      "ACE inhibitor"
-    ],
-    "prescribed_cuis": [
-      "C0935989",
-      "C1176020",
-      "C0012798",
-      "C0001645",
-      "C0003015"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020676",
-      "C0039082",
-      "C0013404",
-      "C0018802",
-      "C0242656",
-      "C0239340",
-      "C0085615",
-      "C6009855",
-      "C0018801"
-    ]
+ "document_id": "35943020",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "0855683df7f4a8c6ea9c121d01d5c7d945a28768a462b85053a8fd9af889b6c5",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35943020_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking for heart failure after discharge?",
+   "category": "medicine",
+   "options": [
+    "Imatinib",
+    "Sunitinib",
+    "Diuretics",
+    "Levothyroxine"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Imatinib exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Sunitinib exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypothyroidism": "an underactive thyroid gland",
-    "dyspnea": "shortness of breath",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What is the main reason for your recent hospital admission?",
+   "category": "cause",
+   "options": [
+    "Increased thyroid function",
+    "Congestive heart failure",
+    "Disease progression of GIST",
+    "Hand-foot syndrome"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Imatinib",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "Imatinib was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "How often should you have cardiac monitoring after discharge?",
+   "category": "followup",
+   "options": [
+    "Every week",
+    "Every month",
+    "Every three months",
+    "Every six months"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do if you experience a recurrence of dyspnea?",
+   "category": "warning",
+   "options": [
+    "Ignore it and wait for your next appointment",
+    "Contact your healthcare provider",
+    "Increase your Sunitinib dose",
+    "Stop taking your heart failure medications"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your treatment with Sunitinib after addressing heart failure management?",
+   "category": "home",
+   "options": [
+    "LVEF decreased further",
+    "Pleural effusion recurred",
+    "Both chest X-ray and echocardiogram normalized",
+    "You were discharged without any changes"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Imatinib",
+   "Sunitinib",
+   "diuretics",
+   "beta-blockers",
+   "ACE inhibitor"
   ]
+ },
+ "jargon_map": {
+  "hypothyroidism": "an underactive thyroid gland",
+  "dyspnea": "shortness of breath",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

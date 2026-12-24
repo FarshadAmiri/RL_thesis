@@ -1,124 +1,124 @@
 {
-  "document_id": "36472919",
-  "source_text_file": "36472919_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "vincristine",
-      "doxorubicin",
-      "dexamethasone",
-      "rituximab"
-    ],
-    "prescribed_cuis": [
-      "C0042679",
-      "C0013089",
-      "C0011777",
-      "C0393022"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C5980104",
-      "C0241898",
-      "C0581394",
-      "C0015672",
-      "C0239340",
-      "C0009806",
-      "C3830476",
-      "C2363736",
-      "C0027497",
-      "C0741246",
-      "C0035078",
-      "C0017181",
-      "C0086565",
-      "C0030312",
-      "C0746883",
-      "C0085584",
-      "C0743336",
-      "C0025289",
-      "C0024299",
-      "C1536570",
-      "C4076282",
-      "C4265203",
-      "C0020538",
-      "C0020473",
-      "C0162316",
-      "C2919802",
-      "C0012634",
-      "C0006826",
-      "C4082695",
-      "C0013604",
-      "C0456863",
-      "C0006413",
-      "C0009566"
-    ]
+ "document_id": "36472919",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "7e42a5360ebb140bcba76e39e14bd722146d9e245d973296a418206e07fe8146",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36472919_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "High blood pressure",
+    "Burkitt lymphoma",
+    "Diabetes complications",
+    "Alcohol use disorder"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take vincristine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take doxorubicin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "orthopnea": "shortness of breath when lying flat",
-    "shortness of breath": "difficulty breathing",
-    "nausea": "feeling sick to the stomach",
-    "hypertension": "high blood pressure",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "Which type of follow-up care is recommended for you after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology for heart issues",
+    "Oncology for lymphoma management",
+    "Gastroenterology for digestive health",
+    "Nephrology for kidney care"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "vincristine",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "vincristine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "New or worsening chest pain or pressure",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What specific symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased abdominal distention",
+    "Mild fatigue",
+    "Slight weight gain",
+    "Occasional headaches"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was one of the treatments you received during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Physical therapy",
+    "Chemotherapy with vincristine and rituximab",
+    "Surgery to remove a mass",
+    "Antibiotics for infection"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you do to manage your symptoms at home?",
+   "category": "home",
+   "options": [
+    "Avoid all physical activity",
+    "Monitor for signs of infection",
+    "Increase your alcohol intake",
+    "Stop taking all medications"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "vincristine",
+   "doxorubicin",
+   "dexamethasone",
+   "rituximab"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "orthopnea": "shortness of breath when lying flat",
+  "shortness of breath": "difficulty breathing",
+  "nausea": "feeling sick to the stomach",
+  "hypertension": "high blood pressure",
+  "edema": "swelling caused by excess fluid"
+ }
 }

@@ -1,94 +1,133 @@
 {
-  "document_id": "35414115_1",
-  "source_text_file": "35414115_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antibiotics",
-      "inotropic agents",
-      "inotropic support"
-    ],
-    "prescribed_cuis": [
-      "C0003232",
-      "C0304509",
-      "C5147552"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015967",
-      "C6097191",
-      "C0080309",
-      "C1457887",
-      "C0242698",
-      "C4049886"
-    ]
+ "document_id": "35414115_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "f1bf3e70a107da5f406a6f90a51ff26170df43856d604c5a154fb2d5e4abd559",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35414115_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Fulminant myocarditis",
+    "Pneumonia",
+    "Acute appendicitis"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antibiotics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take inotropic agents exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocarditis and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "tachycardia": "a heart rate that is faster than normal",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "myocarditis": "inflammation of the heart muscle",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "What device was implanted to assist your heart function during your hospital stay?",
+   "category": "home",
+   "options": [
+    "Pacemaker",
+    "Impella CP device",
+    "Defibrillator",
+    "ECMO"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "antibiotics"
-      ],
-      "correct_index": 3,
-      "explanation": "antibiotics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is inflamed (swollen and irritated), often after an infection"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor after discharge according to your care plan?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Heart rate and symptoms",
+    "Weight changes",
+    "Fluid intake"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the Impella device support during your treatment?",
+   "category": "cause",
+   "options": [
+    "No change in heart function",
+    "Improvement in left ventricular ejection fraction",
+    "Worsening of symptoms",
+    "Need for heart transplant"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "Next week",
+    "In one month",
+    "In two weeks",
+    "On a specific date not mentioned"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "What specific symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased fever",
+    "Chest pain or shortness of breath",
+    "Fatigue"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antibiotics",
+   "inotropic agents",
+   "inotropic support"
   ]
+ },
+ "jargon_map": {
+  "tachycardia": "a heart rate that is faster than normal",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "myocarditis": "inflammation of the heart muscle",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

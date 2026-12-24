@@ -1,87 +1,121 @@
 {
-  "document_id": "36742441_1",
-  "source_text_file": "36742441_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "SBRT)",
-      "5 fractions"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0023928",
-      "C0001418",
-      "C0005558",
-      "C4285114"
-    ]
+ "document_id": "36742441_1",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "cd789028abb8199edc549807fdd3deb36d18640894be65b7766383220db74b62",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36742441_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "To evaluate a heart condition",
+    "To treat a chest wall mass",
+    "To manage diabetes",
+    "To perform a routine check-up"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take SBRT) exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take 5 fractions exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "heartmate 3 left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "hm 3 lvad) implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad log files": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "fatigue": "unusual tiredness or lack of energy"
+  {
+   "question": "What type of therapy did you receive during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Chemotherapy",
+    "Stereotactic body radiation therapy",
+    "Physical therapy",
+    "Antibiotic treatment"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "SBRT)"
-      ],
-      "correct_index": 3,
-      "explanation": "SBRT) was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after your radiation therapy?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe fatigue or unusual symptoms",
+    "Improved breathing",
+    "Weight gain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is your follow-up plan after discharge?",
+   "category": "followup",
+   "options": [
+    "You need to see a cardiologist",
+    "You have a scheduled appointment for monitoring heart failure and lung cancer",
+    "You should return for a routine blood test",
+    "You need to visit a nutritionist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one of the conditions you have that requires ongoing monitoring?",
+   "category": "home",
+   "options": [
+    "Hypertension",
+    "Heart failure",
+    "Asthma",
+    "Chronic kidney disease"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "SBRT)",
+   "5 fractions"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "heartmate 3 left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "hm 3 lvad) implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad log files": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "fatigue": "unusual tiredness or lack of energy"
+ }
 }

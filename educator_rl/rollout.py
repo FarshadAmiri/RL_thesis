@@ -1,49 +1,66 @@
-"""Multi-turn rollout: policy speaks, patient answers, trajectory reward is computed once per episode member.
+"""Multi-turn rollout for the closed-book managed-memory patient (spec Sections 3, 7, 8).
 
-Credit assignment is trajectory-level: the group's advantage is broadcast to every educator turn of that
-trajectory. Turn-level credit (each turn scored against the patient reply it produced) is the obvious
-alternative and is listed as a known limitation in the README, because it needs a per-turn reward model
-this pipeline does not have.
+Each of the G group members is an independent EpisodeRunner sharing the same summary, persona and episode
+seed. Each turn's prompts are sampled in chunks of `rollout_micro_batch` (default 1 for 8 GB cards) while
+keeping the group turn-synchronised. Each educator turn is stored as one teacher-forcing record: prompt =
+educator prompt + dialogue so far, completion = the educator message.
+`completion_mask` is 1 only on completion tokens, so patient replies and prompt tokens never receive gradient;
+every educator token in every turn of trajectory i later gets the same trajectory-level advantage A_i.
 """
 from __future__ import annotations
 
 import time
+from concurrent.futures import ThreadPoolExecutor
 
-from .rewards import trajectory_reward
+from .episode import EpisodeRunner
+from .llm import clean_output, generation_kwargs, had_think, render_chat_prompt
 from .patient import make_patient
+from .prompts import educator_prompt
 
-MAX_SUMMARY_CHARS = 2600          # keeps prompt + completion inside num_ctx on a T4 at 3B
+
+def render_educator_prompt(tokenizer, prompt: str):
+    """Render the raw educator prompt through the chat template with thinking disabled (spec 10.3)."""
+    rendered, mode = render_chat_prompt(tokenizer, prompt)
+    if mode == "disable_unsupported" and not getattr(tokenizer, "_thinking_warning_shown", False):
+        print("WARN: chat template mentions enable_thinking but rejected enable_thinking=False; "
+              "thinking is not disabled at the template level and any reasoning block is stripped.", flush=True)
+        try:
+            tokenizer._thinking_warning_shown = True
+        except Exception:                                      # noqa: BLE001 - frozen tokenizer
+            pass
+    return rendered, mode
 
 
-def chat_text(episode, turns, raw_summary: str = None) -> str:
-    """Render the conversation as a plain turn-tagged block; the notebook swaps in apply_chat_template."""
-    summary = (raw_summary if raw_summary is not None else episode.raw_text)[:MAX_SUMMARY_CHARS]
+def prompt_text(episode, runner, turn: int, cfg) -> str:
+    """Educator prompt (spec 7.1) followed by the dialogue so far and an answer cue."""
     prof = getattr(episode, "patient_profile", None) or {}
-    # The instruction states the reading level the reward scores, so the policy is not being graded on a target
-    # it was never told: FKGL 6-8, name a medicine only in words the patient already knows, one point per turn.
-    parts = ["[INSTRUCTION] Explain this discharge summary to the patient in plain English, one point at a "
-             "time: 6th to 8th grade reading level (about 6-8 words per sentence, no clinical terms unless you "
-             "say what they mean in everyday words). Name each medicine by what it does for them, not by its "
-             "class. Never recommend a medicine the summary says must be avoided.\n\n"
-             "[PATIENT PROFILE] %s-year-old %s, reads at a 6th-8th grade level, no medical background.\n\n"
-             "[DISCHARGE SUMMARY]\n%s"
-             % (prof.get("age", 65), prof.get("gender", "Male patient"), summary)]
-    for t in turns:
-        parts.append("[PATIENT]\n%s" % t["patient"])
+    summary = (getattr(episode, "raw_text", "") or "")[:int(cfg.max_summary_chars) or None]
+    head = educator_prompt(prof.get("age", 65), prof.get("gender", "man"), summary, int(cfg.max_turns), turn)
+    history = runner.history_text() if hasattr(runner, "history_text") else \
+        "\n".join(("Patient: %s" % m["text"]) if m.get("role") == "patient" else ("You: %s" % m["text"])
+                  for m in runner.dialogue)
+    return (head + "\n\nConversation so far:\n" + history + "\n\n"
+            "Write your next message to the patient (turn %d of %d):" % (turn + 1, int(cfg.max_turns)))
+
+
+def chat_text(episode, turns, raw_summary: str = None, turn: int = None, cfg=None) -> str:
+    """Plainer helper used by tests/tools: render the educator prompt for a list of turn dicts."""
+    class _R:
+        dialogue = []
+    r = _R()
+    r.dialogue = [{"role": "patient", "text": "Hello. I was told we would go over my discharge papers before "
+                                               "I go home."}]
+    for t in turns or []:
         if t.get("educator"):
-            parts.append("[EDUCATOR]\n%s" % t["educator"])
-    parts.append("[EDUCATOR]\n")
-    return "\n\n".join(parts)
+            r.dialogue.append({"role": "educator", "text": t["educator"]})
+        if t.get("patient"):
+            r.dialogue.append({"role": "patient", "text": t["patient"]})
+    from types import SimpleNamespace
+    c = cfg or SimpleNamespace(max_turns=5, max_summary_chars=2600)
+    return prompt_text(episode, r, len(turns or []) if turn is None else turn, c)
 
 
-def _encode_pair(tokenizer, prompt: str, completion: str, cfg):
-    p_ids = tokenizer(prompt, add_special_tokens=False)["input_ids"]
-    c_ids = tokenizer(completion, add_special_tokens=False)["input_ids"]
-    eos = tokenizer.eos_token_id
-    if eos is not None:
-        c_ids = c_ids + [eos]
-    p_ids = p_ids[-cfg.max_prompt_len:]
-    c_ids = c_ids[:cfg.max_completion_len]
+def _record_tokens(p_ids, c_ids):
     input_ids = p_ids + c_ids
     return {
         "input_ids": input_ids,
@@ -52,33 +69,48 @@ def _encode_pair(tokenizer, prompt: str, completion: str, cfg):
     }
 
 
-def generate_turn(policy, tokenizer, prompt: str, cfg):
-    """Sample one educator turn; returns (text, input_ids, completion_ids).
+def _stop_ids(policy, tokenizer):
+    eos = getattr(getattr(policy, "generation_config", None), "eos_token_id", None)
+    if eos is None:
+        eos = tokenizer.eos_token_id
+    return [eos] if isinstance(eos, int) else list(eos or [])
 
-    The one retry on CUDA OOM shortens the *prompt*, which is the only part of the request this loop controls:
-    a discharge summary plus five turns of dialogue is what pushes past a 16 GB card, and dropping the oldest
-    context tokens keeps the instruction and the recent exchange. A second failure propagates with the card's
-    numbers in the message, because "CUDA out of memory" alone never says whose allocation to blame.
+
+def _clean_generated(text: str) -> str:
+    return clean_output(text, who="educator turn")
+
+
+def generate_turn(policy, tokenizer, prompt: str, cfg, greedy: bool = False, return_meta: bool = False):
+    """Sample one educator turn; returns (text, input_ids, completion_ids[, meta]).
+
+    `meta` carries `had_think` (whether the raw decoded generation contained any reasoning marker) and the
+    prompt rendering `thinking_mode`, so B.7a can report leaks before cleaning.
     """
     import torch
-    enc = tokenizer(prompt, return_tensors="pt", add_special_tokens=False)
+    rendered, mode = render_educator_prompt(tokenizer, prompt)
+    enc = tokenizer(rendered, return_tensors="pt", add_special_tokens=False)
     enc = {k: v.to(policy.device) for k, v in enc.items()}
+    enc = {k: v[:, -cfg.max_prompt_len:] for k, v in enc.items()}
 
     def _sample(new_tokens):
         with torch.no_grad():
-            return policy.generate(
-                **enc, max_new_tokens=new_tokens, do_sample=True,
-                temperature=max(0.01, cfg.temperature), top_p=cfg.top_p,
-                pad_token_id=tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id,
-                eos_token_id=tokenizer.eos_token_id)
+            kw = dict(max_new_tokens=new_tokens, do_sample=not greedy,
+                      pad_token_id=tokenizer.pad_token_id if tokenizer.pad_token_id is not None
+                      else tokenizer.eos_token_id,
+                      eos_token_id=_stop_ids(policy, tokenizer) or None,
+                      **generation_kwargs(tokenizer))
+            if not greedy:
+                kw.update(temperature=max(0.01, cfg.temperature), top_p=cfg.top_p, top_k=0)
+            return policy.generate(**enc, **kw)
 
     try:
         out = _sample(cfg.max_completion_len)
     except torch.cuda.OutOfMemoryError as exc:
+        if not cfg.max_prompt_len:
+            raise
         torch.cuda.empty_cache()
         keep = max(64, cfg.max_prompt_len // 2)
         seq = enc["input_ids"].shape[1]
-        # Truncate every tensor that carries the sequence axis, so mask and ids stay the same length.
         enc = {k: (v[:, -keep:] if v.dim() == 2 and v.shape[-1] == seq else v) for k, v in enc.items()}
         try:
             out = _sample(max(32, cfg.max_completion_len // 2))
@@ -87,59 +119,56 @@ def generate_turn(policy, tokenizer, prompt: str, cfg):
             raise RuntimeError("CUDA OOM on %s while generating an educator turn: %s"
                                % (getattr(policy, "device", "?"), str(exc)[:200])) from exc
     new = out[0][enc["input_ids"].shape[1]:]
-    text = tokenizer.decode(new, skip_special_tokens=True).strip()
+    raw = tokenizer.decode(new, skip_special_tokens=True)
+    leaked = had_think(raw)
+    text = _clean_generated(raw)
+    if return_meta:
+        return text, list(enc["input_ids"][0].tolist()), new.tolist(), \
+            {"had_think": leaked, "thinking_mode": mode, "raw_reply": raw}
     return text, list(enc["input_ids"][0].tolist()), new.tolist()
 
 
-def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_factory=None) -> dict:
-    """One full dialogue under the current policy. Returns trajectory + reward + tokenised turns.
-
-    `range(cfg.max_turns)` is the only place the turn budget is read: the reward, the process term and the
-    patient's own `done` signal all scale with it, so MAX_TURNS is a knob rather than a cross-file edit.
-    """
+def run_rollout(policy, tokenizer, episode, cfg, group_index: int = 0, patient_factory=None,
+                greedy: bool = False) -> dict:
+    """One full episode under the current policy: T educator turns, patient calls, exam, reward."""
     patient = patient_factory() if patient_factory else make_patient(cfg)
-    patient.reset(episode)
-    turns, records = [], []
-    utterance = None
-    # Gradient checkpointing is enabled for the update, and transformers drops the KV cache whenever it is
-    # active in training mode - decode then recomputes the whole prompt for every token and a single turn
-    # takes minutes. Sampling needs no graph, so eval() (cache on) around generation, train() back for the
-    # backward that follows in update_from_group.
+    runner = EpisodeRunner(episode, patient, cfg)
+    records = []
     was_training = getattr(policy, "training", False)
     if was_training:
         policy.eval()
     try:
-        for turn in range(cfg.max_turns):
-            prompt = chat_text(episode, turns)
-            text, p_ids, c_ids = generate_turn(policy, tokenizer, prompt, cfg)
-            obs = patient.step(text)
-            turns.append({"turn": turn, "educator": text, "patient": obs["text"]})
-            records.append(_encode_pair(tokenizer, prompt, text, cfg) |
-                           {"turn": turn, "group": group_index})
-            if obs.get("done"):
-                break
-        comp = patient.evaluate_comprehension(episode)
+        for turn in range(int(cfg.max_turns)):
+            prompt = prompt_text(episode, runner, turn, cfg)
+            text, p_ids, c_ids = generate_turn(policy, tokenizer, prompt, cfg, greedy=greedy)
+            runner.step(text)
+            records.append(_record_tokens(p_ids, c_ids) | {"turn": turn, "group": group_index})
+        runner.finish()
     finally:
         if was_training:
             policy.train()
-    reward = trajectory_reward(turns, episode, comp, cfg)
     seq = getattr(episode, "sequential_id", -1)
+    res = runner.result()
     return {"summary_id": episode.summary_id, "sequential_id": seq, "group": group_index,
             "trajectory_id": "doc%s-g%d" % (seq, group_index),
-            "turns": turns, "records": records, "reward": reward, "comprehension": comp,
-            "dialogue": patient.transcript(), "turns_taken": len(turns)}
+            "seed": runner.seed, "persona": res["persona"],
+            "turns": res["turns"], "records": records, "reward": res["reward"],
+            "exam": res["exam"], "memory_stats": res["memory_stats"],
+            "dialogue": list(runner.dialogue), "patient_calls": res["patient_calls"],
+            "turns_taken": len(res["turns"])}
 
 
-def _pad_batch(tokenizer, prompts):
-    """Left-pad tokenised prompts into one [B, L] tensor plus its attention mask and per-row lengths."""
+def _pad_batch(tokenizer, prompts, max_prompt_len):
     import torch
-    encs = [tokenizer(p, return_tensors="pt", add_special_tokens=False) for p in prompts]
-    lens = [int(e["input_ids"].shape[1]) for e in encs]
+    rendered = [render_educator_prompt(tokenizer, p)[0] for p in prompts]
+    encs = [tokenizer(p, return_tensors="pt", add_special_tokens=False)["input_ids"][0, -max_prompt_len:]
+            for p in rendered]
+    lens = [len(e) for e in encs]
     pad = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id
     ids = torch.full((len(encs), max(lens)), pad, dtype=torch.long)
     attn = torch.zeros((len(encs), max(lens)), dtype=torch.long)
     for i, e in enumerate(encs):
-        ids[i, -lens[i]:] = e["input_ids"][0]
+        ids[i, -lens[i]:] = e
         attn[i, -lens[i]:] = 1
     return ids, attn, lens, max(lens)
 
@@ -148,76 +177,98 @@ def _sample_batch(policy, tokenizer, prompts, cfg):
     """One batched sample across the group; per-row truncation on CUDA OOM mirrors generate_turn."""
     import torch
     device = getattr(policy, "device", "cpu")
-    ids, attn, lens, width = _pad_batch(tokenizer, prompts)
+    ids, attn, lens, width = _pad_batch(tokenizer, prompts, cfg.max_prompt_len)
     ids, attn = ids.to(device), attn.to(device)
+    stops = _stop_ids(policy, tokenizer)
 
     def _sample(new_tokens):
         with torch.no_grad():
             return policy.generate(
                 input_ids=ids, attention_mask=attn, max_new_tokens=new_tokens, do_sample=True,
-                temperature=max(0.01, cfg.temperature), top_p=cfg.top_p,
+                temperature=max(0.01, cfg.temperature), top_p=cfg.top_p, top_k=0,
                 pad_token_id=tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id,
-                eos_token_id=tokenizer.eos_token_id)
+                eos_token_id=stops or None, **generation_kwargs(tokenizer))
 
     try:
         out = _sample(cfg.max_completion_len)
     except torch.cuda.OutOfMemoryError:
+        if not cfg.max_prompt_len:
+            raise
         torch.cuda.empty_cache()
         keep = max(64, cfg.max_prompt_len // 2)
         ids, attn, width = ids[:, -keep:], attn[:, -keep:], min(width, keep)
         out = _sample(max(32, cfg.max_completion_len // 2))
-    return [tokenizer.decode(out[i, width:], skip_special_tokens=True).strip() for i in range(len(prompts))]
+    result = []
+    for i, length in enumerate(lens):
+        prompt_ids = ids[i, -min(length, width):].tolist()
+        completion_ids = out[i, width:].tolist()
+        for j, token in enumerate(completion_ids):
+            if token in stops:
+                completion_ids = completion_ids[:j + 1]
+                break
+        text = _clean_generated(tokenizer.decode(completion_ids, skip_special_tokens=True))
+        result.append((text, _record_tokens(prompt_ids, completion_ids)))
+    return result
 
 
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
-    """G rollouts of one episode, turn-synchronised so each educator turn is a single batched sample."""
-    import torch
+    """G rollouts of one episode sharing summary/persona/seed, sampled turn-synchronised across the group."""
     from .grpo import group_advantages
-    seq, G = getattr(episode, "sequential_id", "?"), cfg.num_generations
+    seq, G = getattr(episode, "sequential_id", "?"), int(cfg.num_generations)
     patients = [patient_factory() if patient_factory else make_patient(cfg) for _ in range(G)]
-    for p in patients:
-        p.reset(episode)
-    turns, records, comps = [[] for _ in range(G)], [[] for _ in range(G)], [None] * G
-    active, t0 = list(range(G)), time.time()
-    # Gradient checkpointing drops the KV cache in training mode (and transformers says so on every forward);
-    # sampling needs no graph, so eval() keeps the cache and train() comes back for the update.
+    workers = min(cfg.patient_workers, G) if cfg.patient_backend == "api" else 1
+    runners = [EpisodeRunner(episode, patients[i], cfg) for i in range(G)]
+    records = [[] for _ in range(G)]
+    t0 = time.time()
     was_training = getattr(policy, "training", False)
     if was_training:
         policy.eval()
+    pool = ThreadPoolExecutor(max_workers=workers) if workers > 1 else None
     try:
-        for turn in range(cfg.max_turns):
-            if not active:
-                break
-            print("[rollout] doc %s · turn %d/%d · %d active" % (seq, turn + 1, cfg.max_turns, len(active)),
-                  flush=True)
-            prompts = [chat_text(episode, turns[i]) for i in active]
-            texts = _sample_batch(policy, tokenizer, prompts, cfg)
-            nxt = []
-            for i, text, prompt in zip(active, texts, prompts):
-                obs = patients[i].step(text)
-                turns[i].append({"turn": turn, "educator": text, "patient": obs["text"]})
-                records[i].append(_encode_pair(tokenizer, prompt, text, cfg) | {"turn": turn, "group": i})
-                if not obs.get("done"):
-                    nxt.append(i)
-            active = nxt
+        for turn in range(int(cfg.max_turns)):
+            print("[rollout] doc %s · turn %d/%d · %d active" % (seq, turn + 1, cfg.max_turns, G), flush=True)
+            prompts = [prompt_text(episode, runners[i], turn, cfg) for i in range(G)]
+            chunk = max(1, min(G, int(getattr(cfg, "rollout_micro_batch", 1) or 1)))
+            samples = []
+            for start in range(0, G, chunk):
+                part = prompts[start:start + chunk]
+                samples.extend(_sample_batch(policy, tokenizer, part, cfg))
+            if pool:
+                list(pool.map(lambda pair: pair[0].step(pair[1][0]), zip(runners, samples)))
+            else:
+                for runner, (text, _) in zip(runners, samples):
+                    runner.step(text)
+            for i, (_, record) in enumerate(samples):
+                records[i].append(record | {"turn": turn, "group": i})
+        if pool:
+            list(pool.map(lambda runner: runner.finish(), runners))
+        else:
+            for runner in runners:
+                runner.finish()
     finally:
+        if pool:
+            pool.shutdown(wait=True)
         if was_training:
             policy.train()
+    members = []
     for i in range(G):
-        comps[i] = patients[i].evaluate_comprehension(episode)
-    members = [{"summary_id": episode.summary_id, "sequential_id": seq, "group": i,
-                "trajectory_id": "doc%s-g%d" % (seq, i), "turns": turns[i], "records": records[i],
-                "reward": trajectory_reward(turns[i], episode, comps[i], cfg),
-                "comprehension": comps[i], "dialogue": patients[i].transcript(),
-                "turns_taken": len(turns[i])} for i in range(G)]
+        res = runners[i].result()
+        members.append({"summary_id": episode.summary_id, "sequential_id": seq, "group": i,
+                        "trajectory_id": "doc%s-g%d" % (seq, i), "seed": runners[i].seed,
+                        "persona": res["persona"], "turns": res["turns"], "records": records[i],
+                        "reward": res["reward"], "exam": res["exam"], "memory_stats": res["memory_stats"],
+                        "dialogue": list(runners[i].dialogue), "patient_calls": res["patient_calls"],
+                        "turns_taken": len(res["turns"])})
     elapsed = time.time() - t0
     for m in members:
-        print("[rollout] doc %s · %d/%d done: %d turns, %d words, R_total %.3f"
-              % (seq, m["group"] + 1, G, m["turns_taken"],
-                 sum(len(t["educator"].split()) for t in m["turns"]), m["reward"]["total"]), flush=True)
+        rw = m["reward"]
+        print("[rollout] doc %s · %d/%d done: S %.3f E %.3f R %.3f | words/turn %.1f | safety %s"
+              % (seq, m["group"] + 1, G, rw["S"], rw["E"], rw["R"], rw["words_per_turn"],
+                 "TRIGGERED" if rw["safety_triggered"] else "ok"), flush=True)
     print("[rollout] doc %s · group done in %.0fs" % (seq, elapsed), flush=True)
-    advs, keep = group_advantages([m["reward"]["total"] for m in members],
-                                 cfg.adv_eps, cfg.skip_zero_variance_groups)
+    advs, keep = group_advantages([m["reward"]["R"] for m in members], eps=cfg.adv_eps,
+                                 skip_group_if_range_below=cfg.skip_group_if_range_below,
+                                 advantage_std_norm=cfg.advantage_std_norm)
     for m, a in zip(members, advs):
         m["advantage"] = a
         m["keep"] = keep

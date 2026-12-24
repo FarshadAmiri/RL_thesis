@@ -1,113 +1,128 @@
 {
-  "document_id": "37988720_2",
-  "source_text_file": "37988720_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "hydroxychloroquine",
-      "low-dose prednisolone",
-      "Perindopril",
-      "sacubitril-valsartan",
-      "Rosuvastatin",
-      "Nebivolol",
-      "Empagliflozin",
-      "Bisoprolol",
-      "Sacubitril-valsartan",
-      "Spironolactone"
-    ],
-    "prescribed_cuis": [
-      "C0020336",
-      "C0032950",
-      "C0136123",
-      "C4033631",
-      "C0965129",
-      "C0068475",
-      "C3490348",
-      "C0053799",
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C3839346",
-      "C5674896",
-      "C2609414",
-      "C0521471",
-      "C0730604",
-      "C0009676",
-      "C0013362",
-      "C1836805",
-      "C0018801",
-      "C0948268",
-      "C0235430",
-      "C0001122",
-      "C0748123"
-    ]
+ "document_id": "37988720_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "f6007be6538e9bf93dfbdc2159808232b9fedff3f404f866e4e2d9a12c695e58",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37988720_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home for heart failure?",
+   "category": "medicine",
+   "options": [
+    "Sacubitril-valsartan",
+    "Empagliflozin",
+    "Bisoprolol",
+    "Rosuvastatin"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take hydroxychloroquine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take low-dose prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must follow the recommended diet to support heart recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "edema": "swelling caused by excess fluid",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased confusion",
+    "Slight cough",
+    "Fatigue"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "hydroxychloroquine",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "hydroxychloroquine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which type of follow-up appointment is recommended for you?",
+   "category": "followup",
+   "options": [
+    "Kidney clinic",
+    "Heart failure monitoring",
+    "Diabetes management",
+    "Pulmonary rehabilitation"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary consultation is recommended for you?",
+   "category": "home",
+   "options": [
+    "To manage cholesterol levels",
+    "To ensure adequate nutrition and glucose management",
+    "To reduce sodium intake",
+    "To increase protein intake"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute kidney injury",
+    "Heart failure with reduced ejection fraction",
+    "Severe metabolic acidosis",
+    "Chronic obstructive pulmonary disease"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "hydroxychloroquine",
+   "low-dose prednisolone",
+   "Perindopril",
+   "sacubitril-valsartan",
+   "Rosuvastatin",
+   "Nebivolol",
+   "Empagliflozin",
+   "Bisoprolol",
+   "Sacubitril-valsartan",
+   "Spironolactone"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "edema": "swelling caused by excess fluid",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

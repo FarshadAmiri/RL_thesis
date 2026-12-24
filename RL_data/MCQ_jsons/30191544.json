@@ -1,92 +1,131 @@
 {
-  "document_id": "30191544",
-  "source_text_file": "30191544_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "rehabilitation"
-    ],
-    "prescribed_cuis": [
-      "C1306847"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0234428",
-      "C2219809",
-      "C2751807",
-      "C0004238",
-      "C0948008",
-      "C0442840",
-      "C5974192",
-      "C0013362",
-      "C0151636",
-      "C0264978"
-    ]
+ "document_id": "30191544",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "fa1bd3667911c0d57ec8d1bad5e83e166700b7f00efdbf2aa09e2fb39ef4ec48",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30191544_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe muscle wasting",
+    "Sudden disturbance of consciousness",
+    "Atrial fibrillation",
+    "Cerebral infarction"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take rehabilitation exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of atrial fibrillation and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "mri": "a scan that uses magnets to take detailed pictures of the heart",
-    "anticoagulant": "a blood thinner that prevents clots",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "embolism": "a blockage of a blood vessel by a traveling clot"
+  {
+   "question": "What medication therapy was started after your procedure?",
+   "category": "medicine",
+   "options": [
+    "Aspirin therapy",
+    "Direct oral anticoagulation therapy",
+    "Statin therapy",
+    "Antidepressant therapy"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "rehabilitation",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "rehabilitation was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The upper heart chambers beat in an irregular, often rapid way",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased muscle strength",
+    "Signs of another stroke",
+    "Improved vision",
+    "Decreased heart rate"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Where will you continue your rehabilitation after discharge?",
+   "category": "home",
+   "options": [
+    "At home",
+    "In a rehabilitation hospital",
+    "At a physical therapy clinic",
+    "In a nursing home"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the endovascular therapy you received?",
+   "category": "cause",
+   "options": [
+    "Partial recanalization of the artery",
+    "Complete recanalization of the left internal carotid artery",
+    "No change in symptoms",
+    "Worsening of neurological symptoms"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the recommended follow-up for your cardiac condition?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up appointments",
+    "Only if symptoms worsen",
+    "Once a year",
+    "No follow-up needed"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "rehabilitation"
   ]
+ },
+ "jargon_map": {
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "mri": "a scan that uses magnets to take detailed pictures of the heart",
+  "anticoagulant": "a blood thinner that prevents clots",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "embolism": "a blockage of a blood vessel by a traveling clot"
+ }
 }

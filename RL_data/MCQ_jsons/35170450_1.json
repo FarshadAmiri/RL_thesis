@@ -1,112 +1,136 @@
 {
-  "document_id": "35170450_1",
-  "source_text_file": "35170450_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Spironolactone",
-      "Frusemide",
-      "Losartan",
-      "Bisoprolol",
-      "Warfarin"
-    ],
-    "prescribed_cuis": [
-      "C0037982",
-      "C0016860",
-      "C0126174",
-      "C0053799",
-      "C0043031"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0231807",
-      "C0038999",
-      "C0030252",
-      "C0085619",
-      "C0577979",
-      "C0027092",
-      "C0024796",
-      "C0685095",
-      "C5395209",
-      "C0003486",
-      "C0456007",
-      "C0392477",
-      "C0042282",
-      "C0023316",
-      "C0086543",
-      "C0149721",
-      "C0344911",
-      "C5393825",
-      "C1273070"
-    ]
+ "document_id": "35170450_1",
+ "schema": "p5-direct-v5",
+ "split": "val",
+ "summary_sha256": "1bece7b072252f325d5a70777ea26fd328bdc84fb0fb00348b340438cd1b9bdc",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "35170450_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main condition that led to your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe aortic regurgitation",
+    "Chronic obstructive pulmonary disease",
+    "Acute myocardial infarction",
+    "Pulmonary embolism"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Frusemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "orthopnea": "shortness of breath when lying flat",
-    "hypertension": "high blood pressure",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "Which medication should you take once daily?",
+   "category": "medicine",
+   "options": [
+    "Warfarin",
+    "Frusemide",
+    "Aspirin",
+    "Metoprolol"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Spironolactone",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "Spironolactone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Signs of bleeding or bruising",
+    "Improved vision",
+    "Weight gain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "On an outpatient basis",
+    "In one month",
+    "In three months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What surgical procedure did you undergo?",
+   "category": "cause",
+   "options": [
+    "Coronary artery bypass grafting",
+    "Bentall procedure",
+    "Valve replacement",
+    "Aortic stenting"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the dose of Spironolactone you should take?",
+   "category": "medicine",
+   "options": [
+    "50 mg once daily",
+    "25 mg once daily",
+    "10 mg twice daily",
+    "100 mg once daily"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Spironolactone",
+   "Frusemide",
+   "Losartan",
+   "Bisoprolol",
+   "Warfarin"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "orthopnea": "shortness of breath when lying flat",
+  "hypertension": "high blood pressure",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

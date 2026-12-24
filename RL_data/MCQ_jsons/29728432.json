@@ -1,84 +1,118 @@
 {
-  "document_id": "29728432",
-  "source_text_file": "29728432_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "guidewire"
-    ],
-    "prescribed_cuis": [
-      "C6091596"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0004096",
-      "C0264716",
-      "C2047394",
-      "C2230709"
-    ]
+ "document_id": "29728432",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "cfd7bf040c941e0c30c3bcd5d04b0b0c0e9c30ec9b27396ffb1c1e43c7ea1bd8",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "29728432_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What specific home medication should you monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Asthma inhaler usage",
+    "Blood pressure medication",
+    "Pain relievers as needed",
+    "Cholesterol medication"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take guidewire exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "significant tortuosity of the left ureter in the sciatic foramen": "a medical term used in your summary - ask your care team to explain it",
-    "left costal-vertebral angle (cva) tenderness": "a medical term used in your summary - ask your care team to explain it"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic heart failure",
+    "Left lumbar back pain",
+    "Asthma exacerbation",
+    "Kidney stones"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "guidewire",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "guidewire was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience any recurrence of left lumbar back pain?",
+   "category": "warning",
+   "options": [
+    "Take over-the-counter pain medication",
+    "Contact your physician immediately",
+    "Wait a few days to see if it improves",
+    "Increase your physical activity"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which follow-up is recommended for your urological health?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "See a urologist for monitoring",
+    "Schedule a CT scan in one month",
+    "Attend a pulmonary rehabilitation program"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome after the removal of the ureteral stent?",
+   "category": "cause",
+   "options": [
+    "Recurrence of the hernia",
+    "Improvement in kidney function",
+    "No recurrence of the ureterosciatic hernia",
+    "Need for further surgery"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "guidewire"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "significant tortuosity of the left ureter in the sciatic foramen": "a medical term used in your summary - ask your care team to explain it",
+  "left costal-vertebral angle (cva) tenderness": "a medical term used in your summary - ask your care team to explain it"
+ }
 }

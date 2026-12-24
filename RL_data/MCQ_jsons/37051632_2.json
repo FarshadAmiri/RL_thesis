@@ -1,100 +1,121 @@
 {
-  "document_id": "37051632_2",
-  "source_text_file": "37051632_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "vasopressors"
-    ],
-    "prescribed_cuis": [
-      "C0042397"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C4082173",
-      "C0431384",
-      "C0025362",
-      "C0085631",
-      "C0039231",
-      "C0020649",
-      "C4039171",
-      "C5230913",
-      "C4062443",
-      "C0034065",
-      "C0221045",
-      "C1258192",
-      "C0456260",
-      "C0026766"
-    ]
+ "document_id": "37051632_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "9beced914368c81be2c7fbd47ae8f18c4f8a9a0d79eec8d2921f4c886cdd999a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37051632_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Thiamine 100 mg IV every 8 hours",
+    "Broad-spectrum antibiotics",
+    "Lactate supplements",
+    "Renal replacement therapy"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take vasopressors exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must follow the recommended diet to support heart recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "tachycardia": "a heart rate that is faster than normal",
-    "hypotension": "low blood pressure",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "shortness of breath": "difficulty breathing",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe lactic acidosis",
+    "High-output heart failure",
+    "Progressive exertional dyspnoea",
+    "Disseminated intravascular coagulopathy"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "vasopressors"
-      ],
-      "correct_index": 3,
-      "explanation": "vasopressors was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience worsening shortness of breath after discharge?",
+   "category": "warning",
+   "options": [
+    "Contact your primary care physician",
+    "Increase your thiamine dosage",
+    "Stop taking all medications",
+    "Wait for a week to see if it improves"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Who should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "A cardiologist",
+    "Your primary care physician and a specialist",
+    "A nutritionist",
+    "An emergency department"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you receive thiamine after discharge?",
+   "category": "medicine",
+   "options": [
+    "Every 4 hours",
+    "Every 6 hours",
+    "Every 8 hours",
+    "Every 12 hours"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "vasopressors"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "tachycardia": "a heart rate that is faster than normal",
+  "hypotension": "low blood pressure",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "shortness of breath": "difficulty breathing",
+  "edema": "swelling caused by excess fluid"
+ }
 }

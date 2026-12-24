@@ -1,99 +1,123 @@
 {
-  "document_id": "38108875",
-  "source_text_file": "38108875_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "transcatheter closure of the fistula",
-      "12-mm Amplatzer vascular plug II (AVP-II; Abbott) and Penumbra coils",
-      "medication adjustments"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1956346",
-      "C0010055",
-      "C0345050",
-      "C0002940",
-      "C0018801",
-      "C3839346",
-      "C0581377",
-      "C1275743",
-      "C0340678",
-      "C1546635",
-      "C5933017",
-      "C3532952",
-      "C0009566",
-      "C4720856",
-      "C1298791"
-    ]
+ "document_id": "38108875",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "26cc8ec8fc292aabff8d532b6c8ea0f13839d0d06fafc41414ca8ba05ec7f172",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38108875_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Decompensated heart failure",
+    "Coronary artery disease",
+    "Aortic aneurysm repair",
+    "Cardiac resynchronization therapy"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take transcatheter closure of the fistula exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take 12-mm Amplatzer vascular plug II (AVP-II; Abbott) and Penumbra coils exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "aneurysm": "a bulging, weakened area of a blood vessel wall",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "tachycardia": "a heart rate that is faster than normal",
-    "troponin": "a blood test that detects heart muscle injury"
+  {
+   "question": "When should you schedule your follow-up appointment with cardiology?",
+   "category": "followup",
+   "options": [
+    "Within 1-2 weeks",
+    "Within 3-4 weeks",
+    "Within 5-6 weeks",
+    "Within 7-8 weeks"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "transcatheter closure of the fistula",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "transcatheter closure of the fistula was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of heart failure exacerbation",
+    "Signs of infection",
+    "Signs of stroke",
+    "Signs of diabetes"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific procedure was performed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Transcatheter closure of a fistula",
+    "Coronary artery bypass grafting",
+    "Aortic valve replacement",
+    "Pacemaker insertion"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is one of the medications you were adjusted on before discharge?",
+   "category": "medicine",
+   "options": [
+    "Blood pressure medication",
+    "Cholesterol medication",
+    "Diuretic medication",
+    "Anticoagulant medication"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "transcatheter closure of the fistula",
+   "12-mm Amplatzer vascular plug II (AVP-II; Abbott) and Penumbra coils",
+   "medication adjustments"
   ]
+ },
+ "jargon_map": {
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "aneurysm": "a bulging, weakened area of a blood vessel wall",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "tachycardia": "a heart rate that is faster than normal",
+  "troponin": "a blood test that detects heart muscle injury"
+ }
 }

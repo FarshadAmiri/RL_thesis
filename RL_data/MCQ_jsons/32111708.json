@@ -1,117 +1,131 @@
 {
-  "document_id": "32111708",
-  "source_text_file": "32111708_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "low-dose valsartan/sacubitril",
-      "prednisolone",
-      "azathioprine",
-      "calcium",
-      "vitamin D3",
-      "methotrexate",
-      "Prednisolone",
-      "Azathioprine",
-      "Calcium",
-      "Vitamin D3",
-      "Methotrexate"
-    ],
-    "prescribed_cuis": [
-      "C0032950",
-      "C0004482",
-      "C0006675",
-      "C3265062",
-      "C0025677"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0581377",
-      "C0011633",
-      "C0302592",
-      "C0743330",
-      "C0574066",
-      "C0010200",
-      "C2184249",
-      "C0476273",
-      "C0241137",
-      "C0010520",
-      "C0333243",
-      "C0877438",
-      "C0221198",
-      "C1457887",
-      "C0012634",
-      "C0039239",
-      "C0333875",
-      "C0021167"
-    ]
+ "document_id": "32111708",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "030badb547e8b762007e8c94de0018946dfc721df990e5f75583077f6d588c93",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32111708_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take daily after discharge?",
+   "category": "medicine",
+   "options": [
+    "Azathioprine 50 mg",
+    "Prednisolone 20 mg",
+    "Methotrexate 5 mg",
+    "Calcium + Vitamin D3 twice daily"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take low-dose valsartan/sacubitril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Rest Dyspnea as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "cyanosis": "bluish skin color caused by low oxygen",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "What should you do if you experience new symptoms after discharge?",
+   "category": "warning",
+   "options": [
+    "Ignore them and wait for your follow-up",
+    "Report them immediately",
+    "Take over-the-counter medication",
+    "Call your family doctor for advice"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "low-dose valsartan/sacubitril"
-      ],
-      "correct_index": 3,
-      "explanation": "low-dose valsartan/sacubitril was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Rest Dyspnea",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Rest Dyspnea can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you see for your rheumatological care?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Oncologist",
+    "Rheumatologist",
+    "Gynaecologist"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Cervical cancer",
+    "Acute decompensated heart failure",
+    "Dermatomyositis",
+    "Severe respiratory infection"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you take Methotrexate after discharge?",
+   "category": "medicine",
+   "options": [
+    "Once daily",
+    "Once weekly",
+    "Twice weekly",
+    "Every other day"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "low-dose valsartan/sacubitril",
+   "prednisolone",
+   "azathioprine",
+   "calcium",
+   "vitamin D3",
+   "methotrexate",
+   "Prednisolone",
+   "Azathioprine",
+   "Calcium",
+   "Vitamin D3",
+   "Methotrexate"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "cyanosis": "bluish skin color caused by low oxygen",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "edema": "swelling caused by excess fluid"
+ }
 }

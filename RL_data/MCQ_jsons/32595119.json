@@ -1,116 +1,128 @@
 {
-  "document_id": "32595119",
-  "source_text_file": "32595119_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "isotonic fluids",
-      "gradual sodium correction",
-      "Torsemide",
-      "Spironolactone",
-      "Metolazone",
-      "Metoprolol succinate",
-      "Olanzapine",
-      "Mirtazapine"
-    ],
-    "prescribed_cuis": [
-      "C0076840",
-      "C0037982",
-      "C0025854",
-      "C0724633",
-      "C0171023",
-      "C0049506"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015672",
-      "C0004134",
-      "C0278061",
-      "C0233514",
-      "C0020625",
-      "C1956346",
-      "C0036980",
-      "C3839346",
-      "C0020538",
-      "C0036341",
-      "C2673338",
-      "C0233522",
-      "C1457887",
-      "C2364172",
-      "C0513836",
-      "C1314190",
-      "C0018801",
-      "C0013687",
-      "C0546817"
-    ]
+ "document_id": "32595119",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "95819ebbe35ae67821536a2a93b147f78490a3d6b94012ed4efbdc40bb8d7b3d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32595119_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe hypotonic hyponatremia from over-diuresis",
+    "Heart failure with reduced ejection fraction",
+    "Cardiogenic shock",
+    "Schizophrenia"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take isotonic fluids exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take gradual sodium correction exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "short-term left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypertension": "high blood pressure"
+  {
+   "question": "Which medication should you take at home for your diuretic regimen?",
+   "category": "medicine",
+   "options": [
+    "Furosemide 100 mg daily",
+    "Torsemide 100 mg twice daily",
+    "Spironolactone 50 mg daily",
+    "Metoprolol 50 mg daily"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "isotonic fluids",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "isotonic fluids was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Replacing water with salty sports drinks",
-        "Eating only canned and processed foods",
-        "Adding extra salt to improve taste"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "When should you follow up with your cardiologist?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In four weeks",
+    "In six weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor closely at home?",
+   "category": "home",
+   "options": [
+    "Blood pressure only",
+    "Volume status and weight",
+    "Fluid intake only",
+    "Heart rate only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Return of fatigue or altered mental status",
+    "Mild dizziness"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "isotonic fluids",
+   "gradual sodium correction",
+   "Torsemide",
+   "Spironolactone",
+   "Metolazone",
+   "Metoprolol succinate",
+   "Olanzapine",
+   "Mirtazapine"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "hyponatremia": "a lower-than-normal level of sodium (salt) in the blood",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "short-term left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypertension": "high blood pressure"
+ }
 }

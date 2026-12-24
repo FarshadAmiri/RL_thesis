@@ -1,111 +1,128 @@
 {
-  "document_id": "33442925",
-  "source_text_file": "33442925_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antivirals",
-      "antibiotics",
-      "Oseltamivir",
-      "Lopinavir/ritonavir",
-      "Ceftriaxone",
-      "Linezolid",
-      "Furosemide",
-      "Spironolactone"
-    ],
-    "prescribed_cuis": [
-      "C0003451",
-      "C0003232",
-      "C0874161",
-      "C0939237",
-      "C0007561",
-      "C0663241",
-      "C0016860",
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015967",
-      "C0010200",
-      "C0231528",
-      "C0020538",
-      "C5203676",
-      "C5574851",
-      "C1282982",
-      "C2945826",
-      "C5400891",
-      "C2880328",
-      "C0043050",
-      "C0520863",
-      "C0748120"
-    ]
+ "document_id": "33442925",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "8bea4924ffe4c51c811c0266d9d13ff5bf1131800e269c3dcf5c47a1bb74233a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33442925_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home every 12 hours for COVID-19?",
+   "category": "medicine",
+   "options": [
+    "Ceftriaxone",
+    "Oseltamivir",
+    "Furosemide",
+    "Spironolactone"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antivirals exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take antibiotics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "edema": "swelling caused by excess fluid",
-    "hypertension": "high blood pressure",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Fever over 38°C",
+    "Increased cough",
+    "Shortness of breath",
+    "Loss of appetite"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "antivirals",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "antivirals was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you follow up with your primary care physician?",
+   "category": "followup",
+   "options": [
+    "In two weeks",
+    "In one week",
+    "In three days",
+    "In four weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Hypertension",
+    "COVID-19",
+    "Respiratory distress",
+    "Fluid imbalance"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity restriction was advised during your treatment?",
+   "category": "home",
+   "options": [
+    "Increased physical activity",
+    "Fluid restriction",
+    "High-sodium diet",
+    "No medication changes"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antivirals",
+   "antibiotics",
+   "Oseltamivir",
+   "Lopinavir/ritonavir",
+   "Ceftriaxone",
+   "Linezolid",
+   "Furosemide",
+   "Spironolactone"
   ]
+ },
+ "jargon_map": {
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "edema": "swelling caused by excess fluid",
+  "hypertension": "high blood pressure",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+ }
 }

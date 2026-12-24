@@ -1,99 +1,123 @@
 {
-  "document_id": "35831150",
-  "source_text_file": "35831150_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Intravenous furosemide",
-      "Dobutamine",
-      "noninvasive positive pressure ventilation"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C0012963",
-      "C1458061"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0473390",
-      "C0743323",
-      "C0700292",
-      "C0041427",
-      "C0476273",
-      "C0231239",
-      "C0235886",
-      "C0242073",
-      "C0039239",
-      "C0027540"
-    ]
+ "document_id": "35831150",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "b68bb4fcb0415cb9fbca9005fa81046781f978781441b3f8e8c8468e746f9be0",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35831150_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe abdominal pain",
+    "Threatened premature labor",
+    "High blood pressure",
+    "Severe headache"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Intravenous furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Dobutamine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Acute dyspnea as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "cardiomegaly": "an enlarged heart",
-    "anemia": "a lower-than-normal level of red blood cells"
+  {
+   "question": "Which medication should you take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "ACE Inhibitor",
+    "Antibiotics",
+    "Insulin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Intravenous furosemide",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Intravenous furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Acute dyspnea",
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Acute dyspnea can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms"
-      ],
-      "correct_index": 0,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "When should you have your first follow-up ECG after discharge?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In one month",
+    "In three months",
+    "In six months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity restriction was advised for you at home?",
+   "category": "home",
+   "options": [
+    "Avoid heavy lifting",
+    "Limit fluid intake",
+    "Increase physical activity",
+    "Stop all medications"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Intravenous furosemide",
+   "Dobutamine",
+   "noninvasive positive pressure ventilation"
   ]
+ },
+ "jargon_map": {
+  "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "cardiomegaly": "an enlarged heart",
+  "anemia": "a lower-than-normal level of red blood cells"
+ }
 }

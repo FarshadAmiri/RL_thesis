@@ -1,92 +1,121 @@
 {
-  "document_id": "29997384",
-  "source_text_file": "29997384_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "bromocriptine"
-    ],
-    "prescribed_cuis": [
-      "C0006230"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C5678618",
-      "C3472699",
-      "C0080309",
-      "C0271815",
-      "C0042514",
-      "C1271991",
-      "C1457887",
-      "C0232164"
-    ]
+ "document_id": "29997384",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "b86c7aec0d0e6010ea62cba2f7ec34d90df159d1532ed50dea4dc4144ef052cd",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "29997384_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe heart failure",
+    "Postpartum thyroiditis",
+    "Elevated serum prolactin levels",
+    "Ventricular tachycardia episodes"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take bromocriptine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "tachycardia": "a heart rate that is faster than normal",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What medication should you continue taking for your condition?",
+   "category": "medicine",
+   "options": [
+    "Bromocriptine",
+    "Aspirin",
+    "Metoprolol",
+    "Lisinopril"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "bromocriptine"
-      ],
-      "correct_index": 3,
-      "explanation": "bromocriptine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Fainting or passing out"
-      ],
-      "correct_index": 3,
-      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you seek help after discharge?",
+   "category": "warning",
+   "options": [
+    "If you have a fever over 100°F",
+    "If you experience increased fainting or heart palpitations",
+    "If you feel tired all the time",
+    "If you have a headache"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In twelve months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure and heart rate",
+    "Your weight and diet",
+    "Your sleep patterns",
+    "Your exercise routine"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "bromocriptine"
   ]
+ },
+ "jargon_map": {
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "tachycardia": "a heart rate that is faster than normal",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

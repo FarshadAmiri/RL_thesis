@@ -1,99 +1,133 @@
 {
-  "document_id": "37493620",
-  "source_text_file": "37493620_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "prednisone",
-      "Prednisone"
-    ],
-    "prescribed_cuis": [
-      "C0032952"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0231807",
-      "C0008031",
-      "C0015672",
-      "C0030554",
-      "C0151788",
-      "C0018801",
-      "C0039082",
-      "C0012634",
-      "C5817559",
-      "C1457887",
-      "C0039239",
-      "C0745091",
-      "C0442874"
-    ]
+ "document_id": "37493620",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "dc2303759e285f4050f43df8c00890f27f565a6a32c5fb359b368195198e3c1e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37493620_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Eosinophilic myocarditis",
+    "Heart failure",
+    "Left tibial nerve neuropathy",
+    "Chest pain"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take prednisone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Prednisone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Prednisone with a tapering schedule",
+    "Metoprolol",
+    "Lisinopril"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "prednisone",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "prednisone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Dyspnea on exertion",
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "How often should you have follow-up visits after discharge?",
+   "category": "followup",
+   "options": [
+    "Every week",
+    "Every two weeks",
+    "Monthly",
+    "Every three months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New or worsening symptoms",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your treatment with prednisone?",
+   "category": "cause",
+   "options": [
+    "Eosinophil count normalized",
+    "Heart function worsened",
+    "Chest pain increased",
+    "Leg paresthesias improved"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do with your heart failure medications?",
+   "category": "home",
+   "options": [
+    "Stop taking them",
+    "Take them as prescribed",
+    "Take them only when you feel symptoms",
+    "Change the dosage on your own"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "prednisone",
+   "Prednisone"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

@@ -1,103 +1,122 @@
 {
-  "document_id": "33139369",
-  "source_text_file": "33139369_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "levetiracetam",
-      "methadone"
-    ],
-    "prescribed_cuis": [
-      "C0377265",
-      "C0025605"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0730604",
-      "C5397535",
-      "C0014544",
-      "C1269683",
-      "C0524662",
-      "C0740418",
-      "C0241526",
-      "C0237284",
-      "C0155626",
-      "C0264490",
-      "C2882221",
-      "C0243026",
-      "C0013221",
-      "C0161543",
-      "C0039239",
-      "C1560305"
-    ]
+ "document_id": "33139369",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "3d6dc13c7561346f398b9a61607c91decb51b1c523938525858cd0afee729552",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33139369_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic back pain",
+    "Witnessed overdose of methadone",
+    "Chronic obstructive pulmonary disease",
+    "Seizure disorder"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take levetiracetam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take methadone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "tachycardia": "a heart rate that is faster than normal",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Levetiracetam 500 mg daily",
+    "Methadone 60 mg daily",
+    "Norepinephrine 0.3 mg/kg/min",
+    "Isotonic fluids"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "levetiracetam",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "levetiracetam was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When is your follow-up transthoracic echocardiogram (TTE) scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In one month",
+    "In three months"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Unresponsiveness",
+    "Mild cough"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What activity should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure",
+    "Your weight",
+    "Your exercise routine",
+    "Your diet"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "levetiracetam",
+   "methadone"
   ]
+ },
+ "jargon_map": {
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "tachycardia": "a heart rate that is faster than normal",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)"
+ }
 }

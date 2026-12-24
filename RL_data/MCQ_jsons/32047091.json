@@ -1,94 +1,132 @@
 {
-  "document_id": "32047091",
-  "source_text_file": "32047091_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous Lasix"
-    ],
-    "prescribed_cuis": [
-      "C0699992"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2169544",
-      "C0086287",
-      "C1442451",
-      "C1457887",
-      "C2931618",
-      "C0018801",
-      "C0039239",
-      "C0747635",
-      "C0221045"
-    ]
+ "document_id": "32047091",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "e724c69ca064116722e8656411790a322f2ebf1192ffb92bfe0e82f6794dc5a9",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32047091_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe headache",
+    "Subacute onset dyspnea for 1 month",
+    "Chest pain",
+    "High blood pressure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous Lasix exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new onset dyspnea as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "tachycardia": "a heart rate that is faster than normal",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "cardiomegaly": "an enlarged heart",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What specific medication was given to you during your treatment?",
+   "category": "medicine",
+   "options": [
+    "Intravenous Lasix",
+    "Oral antibiotics",
+    "Aspirin",
+    "Insulin"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "intravenous Lasix",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "intravenous Lasix was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "New onset dyspnea"
-      ],
-      "correct_index": 3,
-      "explanation": "New onset dyspnea can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What is the follow-up plan after your discharge?",
+   "category": "followup",
+   "options": [
+    "Follow-up with a primary care physician",
+    "Follow-up with oncology and cardiology as needed",
+    "No follow-up is needed",
+    "Follow-up with a nutritionist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath",
+    "Headaches",
+    "Fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What significant treatment did you receive that resolved your heart failure?",
+   "category": "cause",
+   "options": [
+    "Chemotherapy",
+    "Total abdominal hysterectomy",
+    "Endovascular embolization",
+    "Medication adjustment"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you do to monitor your condition at home?",
+   "category": "home",
+   "options": [
+    "Keep a record of your weight and any changes in symptoms",
+    "Avoid all physical activity",
+    "Limit your fluid intake to one cup a day",
+    "Stop taking all medications"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous Lasix"
   ]
+ },
+ "jargon_map": {
+  "tachycardia": "a heart rate that is faster than normal",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "cardiomegaly": "an enlarged heart",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

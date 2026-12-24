@@ -1,93 +1,121 @@
 {
-  "document_id": "37980253",
-  "source_text_file": "37980253_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "milrinone"
-    ],
-    "prescribed_cuis": [
-      "C0128513"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C1882087",
-      "C2700378",
-      "C3472699",
-      "C0020542",
-      "C2733024",
-      "C0013922",
-      "C2364172",
-      "C1457887"
-    ]
+ "document_id": "37980253",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "07574a1e2d4cfc66d13fb09125609d11838f769e52abfcc8505fb081c829111c",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37980253_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Heart transplant evaluation",
+    "Pulmonary hypertension treatment",
+    "Deep vein thrombosis management",
+    "Cardiac resynchronization therapy"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take milrinone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "embolism": "a blockage of a blood vessel by a traveling clot",
-    "hypertension": "high blood pressure",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  {
+   "question": "What should you monitor closely after discharge?",
+   "category": "warning",
+   "options": [
+    "Your blood pressure only",
+    "Your heart rate only",
+    "Any acute changes in your condition",
+    "Your weight only"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "milrinone"
-      ],
-      "correct_index": 3,
-      "explanation": "milrinone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Replacing water with salty sports drinks",
-        "Eating only canned and processed foods",
-        "Adding extra salt to improve taste",
-        "Reducing salt (sodium) in your meals"
-      ],
-      "correct_index": 3,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What medication should you continue to take at home?",
+   "category": "medicine",
+   "options": [
+    "Milrinone",
+    "Sodium nitroprusside",
+    "Impella 5.5",
+    "None specified"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "What is the next step in your care plan regarding follow-up?",
+   "category": "followup",
+   "options": [
+    "You will have a follow-up appointment scheduled",
+    "You need to schedule a follow-up yourself",
+    "You will not need any follow-up",
+    "You will be referred to a different hospital"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is an important aspect of your discharge instructions?",
+   "category": "home",
+   "options": [
+    "You should avoid all physical activity",
+    "You need to adhere to your medication and monitor symptoms",
+    "You should only rest and not monitor anything",
+    "You can stop all medications after a week"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "milrinone"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "embolism": "a blockage of a blood vessel by a traveling clot",
+  "hypertension": "high blood pressure",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+ }
 }

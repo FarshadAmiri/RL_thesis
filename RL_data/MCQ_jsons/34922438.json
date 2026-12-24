@@ -1,94 +1,121 @@
 {
-  "document_id": "34922438",
-  "source_text_file": "34922438_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "PEA"
-    ],
-    "prescribed_cuis": [
-      "C1572795"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2363973",
-      "C0034065",
-      "C0392674",
-      "C0012833",
-      "C0039070",
-      "C1457887",
-      "C0020542",
-      "C0022116",
-      "C0021308"
-    ]
+ "document_id": "34922438",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "74e743dcfe6ff313787508874cb8575656d1456f6b7f0f90b57a6a96302a43c2",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34922438_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic Thromboembolic Pulmonary Hypertension",
+    "Pulmonary embolism secondary to CTEPH",
+    "Severe residual pulmonary hypertension",
+    "Unstable hemodynamics"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take PEA exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "syncope": "fainting or passing out",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "ischemia": "reduced blood flow to an organ or tissue"
+  {
+   "question": "What specific symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased shortness of breath",
+    "Persistent dizziness",
+    "Post-exercise exhaustion",
+    "Severe headache"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "PEA",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "PEA was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Fainting or passing out",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels"
-      ],
-      "correct_index": 3,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What is one of the treatments you received during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Inhaled nitric oxide",
+    "Oral anticoagulants",
+    "Physical therapy",
+    "Diuretics"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do regarding follow-up care after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "Schedule a follow-up with your primary care physician",
+    "See a pulmonologist",
+    "Attend a rehabilitation program"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What activity restriction should you follow after discharge?",
+   "category": "home",
+   "options": [
+    "Avoid heavy lifting",
+    "Limit fluid intake",
+    "Increase physical activity",
+    "Stop all medications"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "PEA"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "syncope": "fainting or passing out",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "ischemia": "reduced blood flow to an organ or tissue"
+ }
 }

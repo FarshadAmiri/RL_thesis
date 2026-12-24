@@ -1,103 +1,133 @@
 {
-  "document_id": "32652947",
-  "source_text_file": "32652947_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "various diuretics",
-      "dialysis schedule"
-    ],
-    "prescribed_cuis": [
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018802",
-      "C1561643",
-      "C0003460",
-      "C0007193",
-      "C0018801",
-      "C1737264",
-      "C5848920",
-      "C0879626",
-      "C0020621",
-      "C0042514",
-      "C1272641",
-      "C1457887",
-      "C2825032",
-      "C0027712",
-      "C0007189",
-      "C0020649",
-      "C0009566",
-      "C3163633"
-    ]
+ "document_id": "32652947",
+ "schema": "p5-direct-v5",
+ "split": "val",
+ "summary_sha256": "e15eefe2965eea40bc8fd378bad9f1d2b16e36288db82b3ef6cf2e9d5a393c77",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "32652947_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 2,
+     "medicine": 0,
+     "cause": 1,
+     "followup": 2,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "How often should you go for hemodialysis after discharge?",
+   "category": "home",
+   "options": [
+    "Once a week",
+    "Twice a week",
+    "Three times a week",
+    "Every day"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take various diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dialysis schedule exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "congestive heart failure": "heart failure with fluid building up in the body",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "hypokalemia": "a lower-than-normal level of potassium in the blood",
-    "chronic kidney disease": "long-term reduced kidney function",
-    "hypotension": "low blood pressure",
-    "tachycardia": "a heart rate that is faster than normal"
+  {
+   "question": "What should you monitor for while at home?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Symptoms of hypotension",
+    "Improved kidney function",
+    "Weight gain"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "various diuretics",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "various diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with regularly?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Endocrinologist",
+    "Pulmonologist",
+    "Dermatologist"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is a potential complication you should be aware of during dialysis?",
+   "category": "warning",
+   "options": [
+    "Increased energy levels",
+    "Intradialytic hypotension",
+    "Improved heart rate",
+    "Decreased blood pressure"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of tests should you expect to have weekly?",
+   "category": "followup",
+   "options": [
+    "Blood tests pre-dialysis",
+    "Urine tests post-dialysis",
+    "X-rays",
+    "Electrocardiograms"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What device was implanted to help monitor your condition?",
+   "category": "cause",
+   "options": [
+    "Pacemaker",
+    "CardioMEMS device",
+    "Dialysis catheter",
+    "Blood pressure monitor"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 2,
+   "medicine": 0,
+   "cause": 1,
+   "followup": 2,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "various diuretics",
+   "dialysis schedule"
   ]
+ },
+ "jargon_map": {
+  "congestive heart failure": "heart failure with fluid building up in the body",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "hypokalemia": "a lower-than-normal level of potassium in the blood",
+  "chronic kidney disease": "long-term reduced kidney function",
+  "hypotension": "low blood pressure",
+  "tachycardia": "a heart rate that is faster than normal"
+ }
 }

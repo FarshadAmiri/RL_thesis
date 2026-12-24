@@ -1,98 +1,135 @@
 {
-  "document_id": "31912911_1",
-  "source_text_file": "31912911_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "subcutaneous Azacitidine",
-      "angiotensin-converting enzyme (ACE) inhibitor",
-      "β-blocker",
-      "ACE inhibitor dosage"
-    ],
-    "prescribed_cuis": [
-      "C0004475",
-      "C1999216"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0023467",
-      "C3463824",
-      "C0155626",
-      "C0162577",
-      "C1524072",
-      "C4716646",
-      "C4284232",
-      "C0009566",
-      "C0022116",
-      "C0020538"
-    ]
+ "document_id": "31912911_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "334064c7a95e12694fc8c29f5c8e090e962976ce3a2c00531730f8ab81a24ec7",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31912911_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home for your condition?",
+   "category": "medicine",
+   "options": [
+    "Azacitidine (AZA) 75 mg/m²",
+    "Angiotensin-converting enzyme (ACE) inhibitor",
+    "Aspirin",
+    "β-blocker"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take subcutaneous Azacitidine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take angiotensin-converting enzyme (ACE) inhibitor exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "ischemia": "reduced blood flow to an organ or tissue",
-    "hypertension": "high blood pressure",
-    "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "ace inhibitor": "a medication that relaxes blood vessels and lowers the heart's workload"
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute Myeloid Leukemia (AML)",
+    "Acute myocardial infarction",
+    "Congestive heart failure",
+    "Myelodysplastic Syndrome (MDS)"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "subcutaneous Azacitidine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "subcutaneous Azacitidine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood pressure only",
+    "Your cardiac function and hematologic status",
+    "Your weight only",
+    "Your medication adherence only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What change was made to your ACE inhibitor dosage during treatment?",
+   "category": "medicine",
+   "options": [
+    "It was increased",
+    "It was decreased",
+    "It was stopped",
+    "No change was made"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is the next step in your care plan regarding AML treatment?",
+   "category": "followup",
+   "options": [
+    "Start a new chemotherapy regimen immediately",
+    "Continue with best supportive care",
+    "Schedule a surgery",
+    "Begin radiation therapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased fatigue",
+    "Shortness of breath or significant congestive failure",
+    "Mild headache",
+    "Slight fever"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "subcutaneous Azacitidine",
+   "angiotensin-converting enzyme (ACE) inhibitor",
+   "β-blocker",
+   "ACE inhibitor dosage"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "ischemia": "reduced blood flow to an organ or tissue",
+  "hypertension": "high blood pressure",
+  "myocardial infarction": "a heart attack (blockage of blood flow to part of the heart muscle)",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "ace inhibitor": "a medication that relaxes blood vessels and lowers the heart's workload"
+ }
 }

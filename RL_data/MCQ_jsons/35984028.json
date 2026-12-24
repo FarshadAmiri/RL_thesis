@@ -1,111 +1,121 @@
 {
-  "document_id": "35984028",
-  "source_text_file": "35984028_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "levosimendan"
-    ],
-    "prescribed_cuis": [
-      "C0246904"
-    ],
-    "contraindicated_cuis": [
-      "C0042397"
-    ],
-    "diagnoses_cuis": [
-      "C2919802",
-      "C0020538",
-      "C0032285",
-      "C0264490",
-      "C1739395",
-      "C0231218",
-      "C0239573",
-      "C0010200",
-      "C0239202",
-      "C0020649",
-      "C0039231",
-      "C1273449",
-      "C5830458",
-      "C0011847",
-      "C1457887",
-      "C5574851",
-      "C0748141",
-      "C0023518",
-      "C3665444",
-      "C0024312",
-      "C3266753",
-      "C4022789",
-      "C1303258",
-      "C3887506"
-    ]
+ "document_id": "35984028",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "dfc319e78da2934e53384443af689a7926a2ec8541b3f2026738e4397a47f014",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35984028_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe COVID-19 pneumonia",
+    "Hypertension",
+    "Type-2 diabetes mellitus",
+    "Acute kidney injury"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take levosimendan exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "pneumonia": "a lung infection",
-    "hypotension": "low blood pressure",
-    "tachycardia": "a heart rate that is faster than normal",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+  {
+   "question": "When should you have your follow-up appointment with your primary care physician?",
+   "category": "followup",
+   "options": [
+    "Within one week",
+    "Within two weeks",
+    "Within one month",
+    "Within three days"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "levosimendan",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "levosimendan was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Dyspnea, progressive",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What medication should you continue taking at home for your heart condition?",
+   "category": "medicine",
+   "options": [
+    "IV dexamethasone",
+    "Levosimendan",
+    "Aspirin",
+    "Metoprolol"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "High blood pressure",
+    "Residual respiratory symptoms",
+    "Increased blood sugar",
+    "Chest pain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you avoid during your recovery at home?",
+   "category": "home",
+   "options": [
+    "Walking short distances",
+    "Heavy lifting",
+    "Taking prescribed medications",
+    "Eating a balanced diet"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "levosimendan"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "pneumonia": "a lung infection",
+  "hypotension": "low blood pressure",
+  "tachycardia": "a heart rate that is faster than normal",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+ }
 }

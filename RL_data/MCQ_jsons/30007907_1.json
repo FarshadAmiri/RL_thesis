@@ -1,91 +1,121 @@
 {
-  "document_id": "30007907_1",
-  "source_text_file": "30007907_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "endovascular closure"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0030252",
-      "C0743325",
-      "C0037088",
-      "C3279654",
-      "C5395247",
-      "C0003855",
-      "C1546635",
-      "C0161832"
-    ]
+ "document_id": "30007907_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "ff6d647001e7039e0aef23fc6eba28f060b8c7c07b7bcdb05b183f9b2aa06c82",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30007907_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Elective cervical disc prolapse surgery",
+    "Shortness of breath and a cardiac murmur",
+    "Severe pulmonary hypertension",
+    "Arteriovenous fistula closure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take endovascular closure exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "dyspnea": "shortness of breath",
-    "hypertension": "high blood pressure"
+  {
+   "question": "What specific symptom should you monitor after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Shortness of breath",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "endovascular closure"
-      ],
-      "correct_index": 3,
-      "explanation": "endovascular closure was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What follow-up is planned after your discharge?",
+   "category": "followup",
+   "options": [
+    "A visit to the cardiology clinic",
+    "A follow-up appointment in three months",
+    "A lung function test in one month",
+    "A check-up with your primary care physician"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you continue to monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Your weight",
+    "Your cardiac function and pulmonary pressures",
+    "Your blood sugar levels",
+    "Your cholesterol levels"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the procedure performed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Complete exclusion of the arteriovenous fistula",
+    "Worsening of pulmonary hypertension",
+    "No change in symptoms",
+    "Increased heart murmur"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "endovascular closure"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "dyspnea": "shortness of breath",
+  "hypertension": "high blood pressure"
+ }
 }

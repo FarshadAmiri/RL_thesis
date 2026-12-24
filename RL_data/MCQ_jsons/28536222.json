@@ -1,109 +1,127 @@
 {
-  "document_id": "28536222",
-  "source_text_file": "28536222_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "furosemide",
-      "ramipril",
-      "digoxin",
-      "carvedilol",
-      "eplerenone",
-      "warfarin",
-      "ivabradine"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C0072973",
-      "C0012265",
-      "C0054836",
-      "C0961485",
-      "C0043031",
-      "C0257190"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0574066",
-      "C0008031",
-      "C0574002",
-      "C0232285",
-      "C0857256",
-      "C1291077",
-      "C0948008",
-      "C5678001",
-      "C0017382",
-      "C0087086",
-      "C0027059",
-      "C0004238"
-    ]
+ "document_id": "28536222",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "c2da831dfc95c8efbe65f33ae74c53fc3399c7aca503e7b0f045490bf833211c",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "28536222_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe headache and dizziness",
+    "Increasing shortness of breath, chest pain, and pedal edema",
+    "High blood pressure and anxiety",
+    "Severe abdominal pain and nausea"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take ramipril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "myocarditis": "inflammation of the heart muscle",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+  {
+   "question": "Which medication was adjusted due to hypotension during your treatment?",
+   "category": "medicine",
+   "options": [
+    "Digoxin",
+    "Furosemide",
+    "Ramipril",
+    "Warfarin"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "furosemide",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "furosemide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "New or worsening chest pain or pressure",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is inflamed (swollen and irritated), often after an infection"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience worsening shortness of breath after discharge?",
+   "category": "warning",
+   "options": [
+    "Ignore it and wait for your follow-up appointment",
+    "Contact your healthcare provider immediately",
+    "Take more of your medications",
+    "Rest and drink more fluids"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonologist",
+    "Cardiologist",
+    "Endocrinologist",
+    "Nephrologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific activity should you monitor after your discharge?",
+   "category": "home",
+   "options": [
+    "Your blood sugar levels",
+    "Your weight and any signs of fluid retention",
+    "Your exercise routine",
+    "Your dietary habits"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "furosemide",
+   "ramipril",
+   "digoxin",
+   "carvedilol",
+   "eplerenone",
+   "warfarin",
+   "ivabradine"
   ]
+ },
+ "jargon_map": {
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "myocarditis": "inflammation of the heart muscle",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+ }
 }

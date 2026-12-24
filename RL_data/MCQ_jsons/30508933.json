@@ -1,111 +1,122 @@
 {
-  "document_id": "30508933",
-  "source_text_file": "30508933_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "proton-pump inhibitor",
-      "potassium chloride"
-    ],
-    "prescribed_cuis": [
-      "C0358591",
-      "C0032825"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0034089",
-      "C0018817",
-      "C6111178",
-      "C0018801",
-      "C0231807",
-      "C1511562",
-      "C3532952",
-      "C0232493",
-      "C1971624",
-      "C0221490",
-      "C3272315",
-      "C0008767",
-      "C4551650",
-      "C0018823",
-      "C0267071",
-      "C0232164",
-      "C0332448",
-      "C3714514",
-      "C0006826",
-      "C2959520",
-      "C0036439",
-      "C5393825",
-      "C0333293",
-      "C0041582"
-    ]
+ "document_id": "30508933",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "cd6925c7ef93b225c56bf29f540bc3b57274cca6f5b2467408d23d82b2ffa8d4",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30508933_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Potassium chloride",
+    "Proton-pump inhibitor",
+    "Aspirin",
+    "Beta-blocker"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take proton-pump inhibitor exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take potassium chloride exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
-    "Patient must follow the recommended diet to support heart recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "defibrillator": "a device that delivers an electric shock to stop dangerous rhythms",
-    "cardiomegaly": "an enlarged heart",
-    "left ventricular assist device implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "dyspnea": "shortness of breath"
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased appetite",
+    "Severe dysphagia",
+    "Fatigue"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "proton-pump inhibitor",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "proton-pump inhibitor was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Dyspnea on exertion",
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you have your next follow-up appointment?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two months",
+    "In three months",
+    "In four months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Physical exercise",
+    "Fluid intake",
+    "Heart function",
+    "Weight loss"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Heart failure exacerbation",
+    "Esophageal ulceration",
+    "Atrial fibrillation",
+    "Dysphagia"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "proton-pump inhibitor",
+   "potassium chloride"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "defibrillator": "a device that delivers an electric shock to stop dangerous rhythms",
+  "cardiomegaly": "an enlarged heart",
+  "left ventricular assist device implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "dyspnea": "shortness of breath"
+ }
 }

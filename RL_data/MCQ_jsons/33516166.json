@@ -1,106 +1,122 @@
 {
-  "document_id": "33516166",
-  "source_text_file": "33516166_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "hydroxychloroquine",
-      "lopinavir/ritonavir",
-      "tocilizumab"
-    ],
-    "prescribed_cuis": [
-      "C0020336",
-      "C0939237",
-      "C1609165"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C3714514",
-      "C0264490",
-      "C0034065",
-      "C0026766",
-      "C0024291",
-      "C1145670",
-      "C0028754",
-      "C0020538",
-      "C4554139",
-      "C1850534",
-      "C1382398",
-      "C1444783",
-      "C1412002",
-      "C0344893",
-      "C0332448",
-      "C0022660",
-      "C5574851",
-      "C0319232",
-      "C0009566"
-    ]
+ "document_id": "33516166",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "41f425a4e2c0cc08f0c076cc07478855e0acc41a4ecc975412ce73433e613e54",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33516166_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 2,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute kidney failure",
+    "SARS-CoV-2 infection",
+    "Pulmonary embolism",
+    "Hemophagocytic lymphohistiocytosis (HLH)"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take hydroxychloroquine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take lopinavir/ritonavir exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "edema": "swelling caused by excess fluid",
-    "hypertension": "high blood pressure",
-    "pneumonia": "a lung infection",
-    "embolism": "a blockage of a blood vessel by a traveling clot",
-    "infiltrate": "abnormal cells or fluid collected inside tissue"
+  {
+   "question": "What specific condition should you be monitored for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of renal failure",
+    "Signs of HLH",
+    "Signs of hypertension",
+    "Signs of pneumonia"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "hydroxychloroquine",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "hydroxychloroquine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What was one of the experimental treatments you received during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Dexamethasone",
+    "Hydroxychloroquine",
+    "Lisinopril",
+    "Amoxicillin"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you do if you notice signs of worsening respiratory distress?",
+   "category": "warning",
+   "options": [
+    "Call your primary care physician",
+    "Wait for your follow-up appointment",
+    "Take over-the-counter medication",
+    "Ignore it unless it gets worse"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is the recommended follow-up for your condition?",
+   "category": "followup",
+   "options": [
+    "A visit to the cardiology clinic",
+    "A visit to the infectious disease clinic",
+    "A visit to the hematology clinic",
+    "A visit to the pulmonary clinic"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 2,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "hydroxychloroquine",
+   "lopinavir/ritonavir",
+   "tocilizumab"
   ]
+ },
+ "jargon_map": {
+  "edema": "swelling caused by excess fluid",
+  "hypertension": "high blood pressure",
+  "pneumonia": "a lung infection",
+  "embolism": "a blockage of a blood vessel by a traveling clot",
+  "infiltrate": "abnormal cells or fluid collected inside tissue"
+ }
 }

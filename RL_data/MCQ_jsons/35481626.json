@@ -1,102 +1,139 @@
 {
-  "document_id": "35481626",
-  "source_text_file": "35481626_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "prednisolone",
-      "beta-blockers",
-      "sodium glucose co-transporter 2 inhibitors",
-      "angiotensin receptor-neprilysin inhibitors",
-      "aldosterone antagonists",
-      "intravenous diuretics",
-      "multi-point pacing",
-      "single-point pacing"
-    ],
-    "prescribed_cuis": [
-      "C0032950",
-      "C0001645",
-      "C4301634",
-      "C5783940",
-      "C0002007",
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0392077",
-      "C0581377",
-      "C0019993",
-      "C0749225",
-      "C0242073"
-    ]
+ "document_id": "35481626",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d29cec51b83a177774ec64fd857071208d775c744f4d5f1a8b32b4e4b33b6571",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35481626_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your recent hospital admission?",
+   "category": "cause",
+   "options": [
+    "Recurrent hospitalizations due to decompensated heart failure",
+    "Severe mitral regurgitation",
+    "Cardiac sarcoidosis diagnosis",
+    "Elevated BNP levels"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take beta-blockers exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "cardiomegaly": "an enlarged heart",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "dyspnea": "shortness of breath",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Prednisolone 10 mg/day",
+    "Intravenous diuretics",
+    "Beta-blockers at maximally tolerated doses",
+    "Sodium glucose co-transporter 2 inhibitors"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "prednisolone",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "prednisolone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Dyspnea, progressive",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Reducing salt (sodium) in your meals",
-        "Eating only canned and processed foods",
-        "Replacing water with salty sports drinks",
-        "Adding extra salt to improve taste"
-      ],
-      "correct_index": 0,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "home",
+   "options": [
+    "Signs of heart failure exacerbation",
+    "Blood pressure only",
+    "Weight gain only",
+    "Dietary sodium intake only"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "When should you have your next follow-up appointment?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In two weeks"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What significant treatment did you receive during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Transcatheter mitral valve repair (TMVR)",
+    "Implantation of a defibrillator",
+    "Oral steroid therapy",
+    "Intravenous diuretics"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased exercise capacity",
+    "Progressive dyspnea on exertion",
+    "Stable blood pressure",
+    "Decreased BNP levels"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "prednisolone",
+   "beta-blockers",
+   "sodium glucose co-transporter 2 inhibitors",
+   "angiotensin receptor-neprilysin inhibitors",
+   "aldosterone antagonists",
+   "intravenous diuretics",
+   "multi-point pacing",
+   "single-point pacing"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "cardiomegaly": "an enlarged heart",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "dyspnea": "shortness of breath",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

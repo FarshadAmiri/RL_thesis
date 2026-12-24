@@ -1,123 +1,126 @@
 {
-  "document_id": "38431769",
-  "source_text_file": "38431769_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "pulse dose of methylprednisolone",
-      "azathioprine",
-      "Prednisone",
-      "Cyclosporine",
-      "Azathioprine",
-      "Amiodarone"
-    ],
-    "prescribed_cuis": [
-      "C0025815",
-      "C0004482",
-      "C0032952",
-      "C0010592",
-      "C0002598"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0030252",
-      "C0085619",
-      "C0581394",
-      "C0004238",
-      "C0020538",
-      "C0004096",
-      "C0520679",
-      "C0001418",
-      "C0020473",
-      "C5194182",
-      "C0020676",
-      "C0042514",
-      "C3266753",
-      "C0007193",
-      "C0264856",
-      "C1820858",
-      "C4048329",
-      "C3532952",
-      "C0029118",
-      "C1457887",
-      "C0005558",
-      "C1516048",
-      "C0007189",
-      "C0013687",
-      "C0004144",
-      "C0034065",
-      "C0877438",
-      "C0750194",
-      "C0018801"
-    ]
+ "document_id": "38431769",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "5156f0565c2527f212ea1e109ee6b8a014bdb7d28cd8093a12daa3c32d23f364",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38431769_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Giant cell myocarditis",
+    "Heart failure exacerbation",
+    "Pulmonary embolism"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take pulse dose of methylprednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take azathioprine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "orthopnea": "shortness of breath when lying flat",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "hypertension": "high blood pressure",
-    "hypothyroidism": "an underactive thyroid gland",
-    "cardiomegaly": "an enlarged heart"
+  {
+   "question": "What medication should you take daily after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone 200 mg daily",
+    "Prednisone 60 mg daily",
+    "Azathioprine 100 mg daily",
+    "Cyclosporine 50 mg daily"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "pulse dose of methylprednisolone",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "pulse dose of methylprednisolone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you follow up with cardiology?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two months",
+    "In three months",
+    "In four months"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased shortness of breath",
+    "Slight fatigue",
+    "Occasional palpitations"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific activity should you monitor at home?",
+   "category": "home",
+   "options": [
+    "Daily blood pressure readings",
+    "Weekly weight measurements",
+    "Monthly blood sugar levels",
+    "Daily exercise routine"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "pulse dose of methylprednisolone",
+   "azathioprine",
+   "Prednisone",
+   "Cyclosporine",
+   "Azathioprine",
+   "Amiodarone"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "orthopnea": "shortness of breath when lying flat",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "hypertension": "high blood pressure",
+  "hypothyroidism": "an underactive thyroid gland",
+  "cardiomegaly": "an enlarged heart"
+ }
 }

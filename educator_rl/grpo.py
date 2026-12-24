@@ -1,39 +1,38 @@
-"""GRPO objective: group-relative advantages, per-token clipped ratio, k3 KL estimate.
+"""Multi-turn GRPO objective (spec Section 8).
 
-Two things the task spec got wrong and this module does not:
-  * the surrogate ratio is **per token** with the clip applied per token, not one sequence-level ratio;
-  * the KL term is the k3 estimator (unbiased, non-negative), not an exact divergence.
+Advantages:
+    A_i = R_i - mean(R_group)                     (no std normalisation by default)
+    group skipped when max(R) - min(R) < skip_group_if_range_below (0.02)
+
+Loss for one rollout (summed over every educator token in every turn, fixed normaliser L = T * max_new_tokens):
+    J = (1 / (G * B)) * sum_i (1 / L) * sum_tokens
+            [ -min(rho * A_i, clip(rho, 1-eps, 1+eps) * A_i) + beta * KL_k3(pi || pi_ref) ]
+Patient and prompt tokens are masked out by `completion_mask`, so only educator tokens receive gradient.
 """
 from __future__ import annotations
 
 import statistics
 
 
-def group_advantages(rewards, eps: float = 1e-8, skip_zero_variance: bool = True):
-    """A_i = (R_i - mean(R)) / (std(R) + eps) over one group of G rollouts.
-
-    Returns (advantages, keep). `keep` is False for the whole group when every reward is identical: the
-    advantage is then 0 for all members and the update is pure KL-shrinkage noise.
-    """
-    g = list(rewards)
+def group_advantages(rewards, eps: float = 1e-8, skip_group_if_range_below: float = 0.02,
+                     advantage_std_norm: bool = False):
+    """Return (advantages, keep). `keep` is False when the group is too uniform to carry signal."""
+    g = [float(r) for r in rewards]
     if len(g) < 2:
         return [0.0] * len(g), False
-    mean = statistics.fmean(g)
-    sd = statistics.pstdev(g)
-    if skip_zero_variance and sd <= eps:
+    if skip_group_if_range_below is not None and (max(g) - min(g)) < float(skip_group_if_range_below):
         return [0.0] * len(g), False
-    return [round((r - mean) / (sd + eps), 6) for r in g], True
+    mean = statistics.fmean(g)
+    adv = [r - mean for r in g]
+    if advantage_std_norm:
+        sd = statistics.pstdev(g)
+        denom = max(sd, 0.1) + eps
+        adv = [a / denom for a in adv]
+    return adv, True
 
 
 def _last_logits(model, ids, attn, keep):
-    """Logits for the last `keep` positions only, or the full matrix when the model rejects the kwarg.
-
-    A [T, vocab] logit matrix is what pushed MedGemma-2-E4B's update past 14.5 GB of T4: T~1280 positions x
-    ~262k vocab, upcast to fp32 for the softmax, saved for backward. Only the completion-token logits are
-    used, so ask the model to project just those positions (transformers calls the argument logits_to_keep
-    or num_logits_to_keep depending on the release). The shape check also covers a wrapper that accepts the
-    argument but ignores it: we slice the tail instead of trusting it.
-    """
+    """Logits for the last `keep` positions only (or the full matrix when the model rejects the kwarg)."""
     for kw in ("logits_to_keep", "num_logits_to_keep"):
         try:
             out = model(input_ids=ids, attention_mask=attn, **{kw: keep}).logits[0]
@@ -44,11 +43,10 @@ def _last_logits(model, ids, attn, keep):
 
 
 def token_logprobs(model, input_ids, attention_mask, completion_mask):
-    """Per-token log p(x_t | x_<t) for the positions where completion_mask is 1.
+    """Per-token log p(x_t | x_<t) at positions where completion_mask is 1.
 
     input_ids: LongTensor [T]; masks: LongTensor/Bool [T]. Logits at position t-1 predict token t, so the
-    mask is shifted by one before gathering. Completion tokens are the tail of the sequence (_encode_pair),
-    so logits are computed for the last c+1 positions only.
+    completion tokens are the tail of the sequence and logits are computed only for the last c+1 positions.
     """
     import torch
     ids = input_ids.unsqueeze(0)
@@ -58,7 +56,7 @@ def token_logprobs(model, input_ids, attention_mask, completion_mask):
     keep = min(n_comp + 1, ids.shape[1])
     logits = _last_logits(model, ids, attention_mask.unsqueeze(0), keep)[:keep - 1, :]
     logp = torch.log_softmax(logits.float(), dim=-1)
-    targets = ids[0, ids.shape[1] - (keep - 1):]          # the completion tokens, in order
+    targets = ids[0, ids.shape[1] - (keep - 1):]
     tok_lp = logp.gather(-1, targets.unsqueeze(-1)).squeeze(-1)
     tail = completion_mask[-(keep - 1):].bool()
     sel = tok_lp[tail]
@@ -72,21 +70,28 @@ def per_token_kl(logp_new, logp_ref):
     return torch.exp(d) - d - 1.0
 
 
-def grpo_loss(logp_new, logp_old, logp_ref, advantage, clip_epsilon=0.2, beta_kl=0.04):
-    """Scalar loss for one completion, plus diagnostics.
+def grpo_loss(logp_new, logp_old, logp_ref, advantage, clip_epsilon: float = 0.2,
+              beta_kl: float = 0.02, normalizer: float = None):
+    """Clipped surrogate + k3 KL for one masked sequence, with diagnostics.
 
-    logp_* are 1-D tensors of per-token log-probs over the same completion tokens.
+    `normalizer` is the fixed L of spec 8.3 (T * max_new_tokens). When omitted the token mean is returned,
+    which is convenient for unit tests; the training loop always passes the fixed normalizer.
     """
     import torch
     adv = logp_new.new_tensor(float(advantage))
     log_ratio = (logp_new - logp_old.detach()).clamp(-20.0, 20.0)
     ratio = torch.exp(log_ratio)
     clipped = torch.clamp(ratio, 1.0 - clip_epsilon, 1.0 + clip_epsilon)
-    surrogate = -torch.min(ratio * adv, clipped * adv).mean()
-    kl = per_token_kl(logp_new, logp_ref.detach()).mean() if logp_ref is not None else logp_new.new_zeros(())
-    loss = surrogate + beta_kl * kl
+    per_tok_surr = -torch.min(ratio * adv, clipped * adv)
+    if logp_ref is not None:
+        per_tok_kl = per_token_kl(logp_new, logp_ref.detach())
+    else:
+        per_tok_kl = torch.zeros_like(per_tok_surr)
+    L = float(normalizer) if normalizer else float(max(1, logp_new.numel()))
+    loss = (per_tok_surr.sum() + beta_kl * per_tok_kl.sum()) / L
     with torch.no_grad():
-        stats = {"surrogate": float(surrogate), "kl": float(kl),
+        stats = {"surrogate": float(per_tok_surr.mean()), "kl": float(per_tok_kl.mean()),
                  "ratio_mean": float(ratio.mean()),
-                 "clip_frac": float(((ratio - 1.0).abs() >= clip_epsilon).float().mean())}
+                 "clip_frac": float(((ratio - 1.0).abs() >= clip_epsilon).float().mean()),
+                 "tokens": int(logp_new.numel()), "normalizer": L}
     return loss, stats

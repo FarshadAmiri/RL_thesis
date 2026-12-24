@@ -1,108 +1,137 @@
 {
-  "document_id": "35735185",
-  "source_text_file": "35735185_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "azithromycin",
-      "enoxaparin",
-      "remdesivir",
-      "ceftriaxone",
-      "Isoprenaline infusion",
-      "Continuous isoprenaline infusion"
-    ],
-    "prescribed_cuis": [
-      "C0052796",
-      "C0206460",
-      "C4726677",
-      "C0007561"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020538",
-      "C0011847",
-      "C0008031",
-      "C0013404",
-      "C1536220",
-      "C4716594",
-      "C0748712",
-      "C0264891",
-      "C3714514",
-      "C0004245",
-      "C5852836",
-      "C0023211",
-      "C5574851",
-      "C5442561",
-      "C0009566"
-    ]
+ "document_id": "35735185",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "6cdefef66ff22947a7c1325c5130697ff647d1ff6f7211b107fd7b617c4a5d13",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35735185_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain and dyspnea",
+    "Severe hypertension",
+    "Diabetes complications",
+    "Routine check-up"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take azithromycin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take enoxaparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "hypertension": "high blood pressure"
+  {
+   "question": "What specific device was implanted during your procedure?",
+   "category": "cause",
+   "options": [
+    "Pacemaker",
+    "CRT-D device",
+    "Defibrillator only",
+    "Stent"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "azithromycin",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "azithromycin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "New or worsening chest pain or pressure",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)"
-      ],
-      "correct_index": 3,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you continue to monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Cardiac function and device performance",
+    "Weight and diet",
+    "Blood pressure only"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the follow-up plan for your echocardiography?",
+   "category": "followup",
+   "options": [
+    "Every month",
+    "Every six months",
+    "As needed",
+    "Regular appointments for checks"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased chest pain or dyspnea",
+    "Fatigue",
+    "Slight fever"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your echocardiography at the one-month follow-up?",
+   "category": "cause",
+   "options": [
+    "Ejection fraction increased to 35%",
+    "Ejection fraction decreased to 20%",
+    "No change in ejection fraction",
+    "Ejection fraction increased to 50%"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "azithromycin",
+   "enoxaparin",
+   "remdesivir",
+   "ceftriaxone",
+   "Isoprenaline infusion",
+   "Continuous isoprenaline infusion"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "hypertension": "high blood pressure"
+ }
 }

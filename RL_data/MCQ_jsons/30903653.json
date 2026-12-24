@@ -1,112 +1,136 @@
 {
-  "document_id": "30903653",
-  "source_text_file": "30903653_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Metoprolol",
-      "Ramipril",
-      "Spironolactone",
-      "Furosemide",
-      "Apixaban"
-    ],
-    "prescribed_cuis": [
-      "C0025859",
-      "C0072973",
-      "C0037982",
-      "C0016860",
-      "C1831808"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C1850534",
-      "C3671051",
-      "C0232197",
-      "C4554252",
-      "C0009566",
-      "C5194182",
-      "C1262477",
-      "C0455626",
-      "C4284232",
-      "C1869077",
-      "C0019080",
-      "C0235886",
-      "C0747635",
-      "C0004238",
-      "C0012634",
-      "C5395154",
-      "C0020542",
-      "C0013604"
-    ]
+ "document_id": "30903653",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "08f4da2c35dc9db0e8c6d3c1fd61805b72ed8aa99a5cb472c867d8f9bfde84b2",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30903653_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the dose of apixaban you should take at home?",
+   "category": "medicine",
+   "options": [
+    "2.5 mg once a day",
+    "2.5 mg twice a day",
+    "5 mg once a day",
+    "5 mg twice a day"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Metoprolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Ramipril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "hepatomegaly": "an enlarged liver",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+  {
+   "question": "What symptom should you report immediately after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New symptoms related to bleeding",
+    "Improved energy levels",
+    "Weight loss"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Metoprolol",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "Metoprolol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath"
-      ],
-      "correct_index": 3,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which medication's dose was adjusted during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Apixaban",
+    "Furosemide",
+    "Spironolactone",
+    "Metoprolol"
+   ],
+   "correct_index": 3
+  },
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Microcytic anaemia",
+    "Dyspnoea and generalized oedema",
+    "Atrial fibrillation",
+    "Coronary artery disease"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor regularly due to your medications?",
+   "category": "home",
+   "options": [
+    "Blood pressure only",
+    "Weight only",
+    "Renal function and electrolytes",
+    "Heart rate only"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What type of follow-up is required after discharge?",
+   "category": "followup",
+   "options": [
+    "Routine check-up for diabetes",
+    "Close follow-up for heart failure management",
+    "Follow-up for respiratory issues",
+    "Regular dental check-ups"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Metoprolol",
+   "Ramipril",
+   "Spironolactone",
+   "Furosemide",
+   "Apixaban"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "hepatomegaly": "an enlarged liver",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+ }
 }

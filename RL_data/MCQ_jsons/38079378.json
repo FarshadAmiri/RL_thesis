@@ -1,101 +1,126 @@
 {
-  "document_id": "38079378",
-  "source_text_file": "38079378_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous ceftriaxone",
-      "doxycycline",
-      "rifampin",
-      "antibiotics",
-      "Doxycycline",
-      "Rifampin"
-    ],
-    "prescribed_cuis": [
-      "C0007561",
-      "C0013090",
-      "C0035608",
-      "C0003232"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0741197",
-      "C0009676",
-      "C1510412",
-      "C0020542",
-      "C0039240",
-      "C0004239",
-      "C4524105",
-      "C0745681"
-    ]
+ "document_id": "38079378",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "c74c74309e80e5c6b76334f44b9ee43c7d34c2b8ad98fe317646be03b4273f49",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38079378_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home for the next 12 weeks?",
+   "category": "medicine",
+   "options": [
+    "Rifampin 300 mg twice daily",
+    "Doxycycline 100 mg twice daily",
+    "Ceftriaxone 1 g daily",
+    "Doxycycline 200 mg once daily"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous ceftriaxone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take doxycycline exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
-    "hypertension": "high blood pressure",
-    "tachycardia": "a heart rate that is faster than normal"
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Recurrence of symptoms",
+    "Weight gain",
+    "Improved motor function"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "intravenous ceftriaxone"
-      ],
-      "correct_index": 3,
-      "explanation": "intravenous ceftriaxone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels"
-      ],
-      "correct_index": 3,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Infectious disease specialist",
+    "Pulmonologist",
+    "Neurologist",
+    "Orthopedic surgeon"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute aphasia and confusion",
+    "Pulmonary hypertension",
+    "Atrial flutter",
+    "Vegetations on heart valves"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "How long will you be taking rifampin after your surgery?",
+   "category": "medicine",
+   "options": [
+    "4 weeks",
+    "6 weeks",
+    "8 weeks",
+    "12 weeks"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous ceftriaxone",
+   "doxycycline",
+   "rifampin",
+   "antibiotics",
+   "Doxycycline",
+   "Rifampin"
   ]
+ },
+ "jargon_map": {
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs",
+  "hypertension": "high blood pressure",
+  "tachycardia": "a heart rate that is faster than normal"
+ }
 }

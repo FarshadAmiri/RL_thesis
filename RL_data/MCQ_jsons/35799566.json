@@ -1,106 +1,125 @@
 {
-  "document_id": "35799566",
-  "source_text_file": "35799566_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Amlodipine",
-      "Simvastatin",
-      "Insulin glargine",
-      "Warfarin",
-      "oral warfarin"
-    ],
-    "prescribed_cuis": [
-      "C0051696",
-      "C0074554",
-      "C0907402",
-      "C0043031",
-      "C3216123"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0012634",
-      "C0342277",
-      "C0020538",
-      "C0242339",
-      "C0017168",
-      "C0085096",
-      "C0185098",
-      "C0850291",
-      "C0000727",
-      "C0549198",
-      "C0795692",
-      "C0019322",
-      "C1398354"
-    ]
+ "document_id": "35799566",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "3050c5d311d38f50bc44a4acc208b49366585f97eea0073c2dbb3a6fbd9133d3",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35799566_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine 10 mg daily",
+    "Warfarin 1-2 mg daily",
+    "Insulin glargine 10 units at bedtime",
+    "Simvastatin 40 mg daily"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Amlodipine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Simvastatin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "anemia": "a lower-than-normal level of red blood cells",
-    "diabetes mellitus": "high blood sugar (diabetes)"
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure",
+    "Blood sugar levels",
+    "INR as per protocol",
+    "Cholesterol levels"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Amlodipine"
-      ],
-      "correct_index": 3,
-      "explanation": "Amlodipine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Acute kidney injury",
+    "Strangulated umbilical hernia",
+    "Heart failure",
+    "Diabetes complications"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the INR goal range you should aim for with your warfarin?",
+   "category": "warning",
+   "options": [
+    "1.0 to 1.5",
+    "1.7 to 2.2",
+    "2.5 to 3.0",
+    "3.0 to 3.5"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you have your follow-up appointments?",
+   "category": "followup",
+   "options": [
+    "As scheduled",
+    "In one month",
+    "In two weeks",
+    "In three months"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Amlodipine",
+   "Simvastatin",
+   "Insulin glargine",
+   "Warfarin",
+   "oral warfarin"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "anemia": "a lower-than-normal level of red blood cells",
+  "diabetes mellitus": "high blood sugar (diabetes)"
+ }
 }

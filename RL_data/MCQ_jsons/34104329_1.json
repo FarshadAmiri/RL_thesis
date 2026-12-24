@@ -1,87 +1,132 @@
 {
-  "document_id": "34104329_1",
-  "source_text_file": "34104329_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "inflow cannula"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1820858",
-      "C0033377",
-      "C5436204",
-      "C0021107",
-      "C5927896"
-    ]
+ "document_id": "34104329_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "0f6795732161400b873d670d12a8d729cf87bb04b01fcbe9cd7684e3d86595b7",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34104329_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe mitral regurgitation",
+    "Heart failure exacerbation",
+    "End-stage nonischemic cardiomyopathy",
+    "Routine check-up"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take inflow cannula exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heartware ventricular assist device (medtronic)": "a pump that helps a weakened heart pump blood to the body",
-    "the lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad placement": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "increasing lvad speed": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+  {
+   "question": "What device was implanted during your procedure?",
+   "category": "cause",
+   "options": [
+    "MitraClip XTR",
+    "HeartWare ventricular assist device",
+    "Pacemaker",
+    "Stent"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "inflow cannula",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "inflow cannula was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you continue to do after discharge regarding your medication?",
+   "category": "medicine",
+   "options": [
+    "Stop all medications",
+    "Change the dosage of your medications",
+    "Maintain your current medication regimen",
+    "Add new medications"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is the follow-up plan for your cardiac function?",
+   "category": "followup",
+   "options": [
+    "No follow-up is needed",
+    "Follow-up in one month",
+    "Routine follow-up appointments",
+    "Emergency visit if symptoms worsen"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild fatigue",
+    "Increased shortness of breath",
+    "Slight chest discomfort",
+    "Occasional palpitations"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What lifestyle modifications should you maintain after discharge?",
+   "category": "home",
+   "options": [
+    "Increase physical activity without limits",
+    "Follow the lifestyle modifications discussed",
+    "Stop all physical activities",
+    "Change your diet to high sodium"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "inflow cannula"
   ]
+ },
+ "jargon_map": {
+  "heartware ventricular assist device (medtronic)": "a pump that helps a weakened heart pump blood to the body",
+  "the lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad placement": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "increasing lvad speed": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+ }
 }

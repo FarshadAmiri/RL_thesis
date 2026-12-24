@@ -1,111 +1,122 @@
 {
-  "document_id": "38793020",
-  "source_text_file": "38793020_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "levosimendan",
-      "angiotensin receptor-neprilysin inhibitor"
-    ],
-    "prescribed_cuis": [
-      "C0246904",
-      "C5783940"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0426359",
-      "C2584688",
-      "C5442425",
-      "C0004238",
-      "C0264502",
-      "C0037369",
-      "C0001948",
-      "C0018802",
-      "C0027059",
-      "C0236078",
-      "C0341742",
-      "C0005687",
-      "C0238124",
-      "C0020564",
-      "C3266753",
-      "C0155686",
-      "C0151654",
-      "C0013604",
-      "C0023518",
-      "C0151609",
-      "C0277964",
-      "C0038536",
-      "C0017086",
-      "C2960393"
-    ]
+ "document_id": "38793020",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "2a9ba6c3194a22297277deadff8ba98f86423b6395ba9706bfd6ef338233385d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38793020_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What should you do if you notice any signs of infection after discharge?",
+   "category": "warning",
+   "options": [
+    "Wait a few days to see if it improves",
+    "Contact your primary care physician",
+    "Seek immediate medical attention",
+    "Take over-the-counter medication"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take levosimendan exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take angiotensin receptor-neprilysin inhibitor exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "congestive heart failure": "heart failure with fluid building up in the body",
-    "hypertrophy": "thickening of the heart muscle",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "myocarditis": "inflammation of the heart muscle",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "Which department should you follow up with for your cardiac condition?",
+   "category": "followup",
+   "options": [
+    "Endocrinology",
+    "Cardiology",
+    "Urology",
+    "Pulmonology"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "levosimendan",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "levosimendan was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What medication therapy was discontinued before your discharge?",
+   "category": "medicine",
+   "options": [
+    "Cefixime",
+    "Levosimendan",
+    "SGLT2 inhibitor therapy",
+    "Corticosteroid therapy"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute myocardial infarction",
+    "Septic state due to urinary symptoms",
+    "Chronic coronary syndrome",
+    "Atrial fibrillation"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for after discharge regarding your urinary symptoms?",
+   "category": "home",
+   "options": [
+    "Increased appetite",
+    "Changes in urinary symptoms",
+    "Weight gain",
+    "Skin rashes"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "levosimendan",
+   "angiotensin receptor-neprilysin inhibitor"
   ]
+ },
+ "jargon_map": {
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "congestive heart failure": "heart failure with fluid building up in the body",
+  "hypertrophy": "thickening of the heart muscle",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "myocarditis": "inflammation of the heart muscle",
+  "edema": "swelling caused by excess fluid"
+ }
 }

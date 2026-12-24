@@ -1,102 +1,121 @@
 {
-  "document_id": "29884668",
-  "source_text_file": "29884668_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "spironolactone"
-    ],
-    "prescribed_cuis": [
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0020538",
-      "C2039715",
-      "C0877438",
-      "C0268016",
-      "C0018801",
-      "C1445941",
-      "C0239340",
-      "C1956415",
-      "C3713420",
-      "C0013604",
-      "C0023211",
-      "C0700148",
-      "C5395244",
-      "C0151654",
-      "C0151744",
-      "C0002726",
-      "C0020621"
-    ]
+ "document_id": "29884668",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "7a2dfa8c2097070380c82b60050917371356802a55f6186221bcfc5cc31da60c",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "29884668_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication were you started on that helped improve your blood pressure and potassium levels?",
+   "category": "medicine",
+   "options": [
+    "Clonidine",
+    "Spironolactone",
+    "Furosemide",
+    "Hydralazine"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea on exertion as an emergency red flag and seek immediate medical attention.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Worsening exertional dyspnoea and heart failure",
+    "Elevated blood pressure",
+    "Chronic hypokalaemia",
+    "Adrenal gland adenoma"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "spironolactone",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "spironolactone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Dyspnea on exertion",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "Dyspnea on exertion can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist teams should you follow up with after your surgery?",
+   "category": "followup",
+   "options": [
+    "Endocrinology and nephrology",
+    "Cardiology and endocrinology",
+    "Pulmonology and cardiology",
+    "General surgery and nephrology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What specific symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased lower extremity swelling",
+    "Severe headache",
+    "Chest pain or discomfort",
+    "Mild shortness of breath"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What activity or monitoring instruction was given for your care at home?",
+   "category": "home",
+   "options": [
+    "Limit physical activity for two weeks",
+    "Monitor your blood pressure regularly",
+    "Increase your fluid intake",
+    "Avoid all medications"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "spironolactone"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "edema": "swelling caused by excess fluid"
+ }
 }

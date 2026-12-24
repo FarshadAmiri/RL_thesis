@@ -1,119 +1,126 @@
 {
-  "document_id": "37960808",
-  "source_text_file": "37960808_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "angiotensin receptor neprilysin inhibitor",
-      "β-receptor blocker",
-      "loop diuretics",
-      "aldosterone receptor antagonist",
-      "Sodium-dependent glucose transporters-2 inhibitor",
-      "Rivaroxaban"
-    ],
-    "prescribed_cuis": [
-      "C5783940",
-      "C0354100",
-      "C4521976",
-      "C1999216",
-      "C1739768"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0232292",
-      "C0030252",
-      "C0015672",
-      "C1282310",
-      "C0518031",
-      "C0027059",
-      "C0235480",
-      "C2919802",
-      "C3714552",
-      "C0003550",
-      "C0007787",
-      "C4732796",
-      "C2960127",
-      "C0553980",
-      "C0087086",
-      "C1533591",
-      "C1457887",
-      "C1517942",
-      "C0007222",
-      "C0239340",
-      "C0020564",
-      "C0587044",
-      "C1261287",
-      "C3495916",
-      "C0018801"
-    ]
+ "document_id": "37960808",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "45343cf8a553a5de1a58adc48796ccc735c909539c070215c32bc05726cee9eb",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37960808_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication were you prescribed for managing your paroxysmal atrial fibrillation and ventricular thrombus?",
+   "category": "medicine",
+   "options": [
+    "Aldosterone receptor antagonist",
+    "Rivaroxaban",
+    "Loop diuretics",
+    "Sodium-dependent glucose transporters-2 inhibitor"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take angiotensin receptor neprilysin inhibitor exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take β-receptor blocker exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "shortness of breath": "difficulty breathing",
-    "fatigue": "unusual tiredness or lack of energy",
-    "myocarditis": "inflammation of the heart muscle",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "hypertrophy": "thickening of the heart muscle"
+  {
+   "question": "What should you monitor for after discharge and report immediately?",
+   "category": "warning",
+   "options": [
+    "Increased physical activity",
+    "New symptoms",
+    "Changes in diet",
+    "Weight gain"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "angiotensin receptor neprilysin inhibitor",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "angiotensin receptor neprilysin inhibitor was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "A racing, pounding, or irregular heartbeat",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Replacing water with salty sports drinks",
-        "Reducing salt (sodium) in your meals",
-        "Adding extra salt to improve taste",
-        "Eating only canned and processed foods"
-      ],
-      "correct_index": 1,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with as part of your care plan?",
+   "category": "followup",
+   "options": [
+    "Endocrinologist",
+    "Cardiologist",
+    "Neurologist",
+    "Pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest tightness and palpitations",
+    "Transient ischemic attack",
+    "Heart failure with preserved ejection fraction",
+    "Type 2 diabetes management"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What significant improvement did you report during your follow-up?",
+   "category": "home",
+   "options": [
+    "Increased chest pain",
+    "Improvement in symptoms and daily activities",
+    "Worsening shortness of breath",
+    "New episodes of palpitations"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "angiotensin receptor neprilysin inhibitor",
+   "β-receptor blocker",
+   "loop diuretics",
+   "aldosterone receptor antagonist",
+   "Sodium-dependent glucose transporters-2 inhibitor",
+   "Rivaroxaban"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "shortness of breath": "difficulty breathing",
+  "fatigue": "unusual tiredness or lack of energy",
+  "myocarditis": "inflammation of the heart muscle",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "hypertrophy": "thickening of the heart muscle"
+ }
 }

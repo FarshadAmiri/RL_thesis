@@ -1,97 +1,119 @@
 {
-  "document_id": "37565914",
-  "source_text_file": "37565914_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "sacubitril/valsartan",
-      "magnesium isoglycyrrhizinate"
-    ],
-    "prescribed_cuis": [
-      "C4033631",
-      "C1958566"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0730604",
-      "C0264716",
-      "C0041326",
-      "C0029456",
-      "C0232292",
-      "C4255032",
-      "C1850534",
-      "C0151763",
-      "C0022353",
-      "C0000737",
-      "C0856054",
-      "C0013604",
-      "C0019169",
-      "C0220847"
-    ]
+ "document_id": "37565914",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "e708da5d5710df9666e3675088a3acdbcab0633c1d2751be42d7a2bfb6bc96d1",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37565914_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication was initiated for your chronic heart failure during your hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Sacubitril/valsartan (100 mg twice daily)",
+    "Magnesium isoglycyrrhizinate (100 mg daily)",
+    "Polyene phosphatidylcholine capsules (456 mg three times daily)",
+    "Aspirin (81 mg daily)"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take sacubitril/valsartan exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take magnesium isoglycyrrhizinate exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "edema": "swelling caused by excess fluid",
-    "shortness of breath": "difficulty breathing",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What symptom should you report to your doctor if it occurs after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Jaundice",
+    "Improved breathing",
+    "Weight loss"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "sacubitril/valsartan",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "sacubitril/valsartan was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Severe shortness of breath",
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Severe shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Hematologist",
+    "Hepatologist",
+    "Endocrinologist"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe headache",
+    "Chest tightness and severe shortness of breath",
+    "High blood pressure",
+    "Diabetes management"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Liver function tests",
+    "Blood pressure",
+    "Cholesterol levels"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "sacubitril/valsartan",
+   "magnesium isoglycyrrhizinate"
   ]
+ },
+ "jargon_map": {
+  "edema": "swelling caused by excess fluid",
+  "shortness of breath": "difficulty breathing",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

@@ -1,100 +1,133 @@
 {
-  "document_id": "30555102",
-  "source_text_file": "30555102_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous cyclophosphamide",
-      "oral prednisolone"
-    ],
-    "prescribed_cuis": [
-      "C0010583",
-      "C0358513"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0451733",
-      "C2717865",
-      "C1739395",
-      "C0015672",
-      "C1971624",
-      "C3279454",
-      "C0041296",
-      "C0043144",
-      "C2080706",
-      "C0746128",
-      "C3266753",
-      "C1145670",
-      "C0012634"
-    ]
+ "document_id": "30555102",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "2c1eebe46385369515441aca50a3c15a74e5dde3c14166d5d3dffcb90fc41204",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30555102_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Rapid progressive glomerulonephritis due to ANCA-associated vasculitis",
+    "Chronic obstructive pulmonary disease",
+    "Heart failure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous cyclophosphamide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take oral prednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Wheezing as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "dyspnea": "shortness of breath",
-    "edema": "swelling caused by excess fluid",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle"
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Oral prednisolone 20 mg daily",
+    "Intravenous cyclophosphamide 500 mg",
+    "Aspirin 81 mg daily",
+    "Metoprolol 50 mg daily"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "intravenous cyclophosphamide",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "intravenous cyclophosphamide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Wheezing",
-        "Mild dry skin"
-      ],
-      "correct_index": 2,
-      "explanation": "Wheezing can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with for your cardiac function?",
+   "category": "followup",
+   "options": [
+    "Nephrologist",
+    "Cardiologist",
+    "Pulmonologist",
+    "Rheumatologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild headache",
+    "Increased fatigue",
+    "Severe dyspnea or wheezing",
+    "Slight fever"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What type of therapy did you receive for your respiratory failure?",
+   "category": "cause",
+   "options": [
+    "Oxygen therapy",
+    "Plasma exchange therapy",
+    "Antibiotic therapy",
+    "Diuretic therapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Blood sugar levels",
+    "Renal function and AAV activity",
+    "Weight gain",
+    "Blood pressure only"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous cyclophosphamide",
+   "oral prednisolone"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "dyspnea": "shortness of breath",
+  "edema": "swelling caused by excess fluid",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle"
+ }
 }

@@ -1,110 +1,138 @@
 {
-  "document_id": "31018862",
-  "source_text_file": "31018862_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "octreotide",
-      "diuretics",
-      "vasodilators",
-      "ACE inhibitors",
-      "β-blockers",
-      "spironolactone",
-      "Octreotide"
-    ],
-    "prescribed_cuis": [
-      "C0028833",
-      "C0012798",
-      "C0042402",
-      "C0003015",
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0001206",
-      "C3496180",
-      "C0085298",
-      "C0744684",
-      "C0018820",
-      "C0264795",
-      "C0018802",
-      "C0018801",
-      "C1457887",
-      "C0013216",
-      "C0012634",
-      "C0023211",
-      "C0346308",
-      "C2919575",
-      "C0340279"
-    ]
+ "document_id": "31018862",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "44878a3e7e27fc9700cada644e450d64984b4e27744be26804d31d55d598822d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31018862_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home for hormone control?",
+   "category": "medicine",
+   "options": [
+    "Octreotide, 40 mg monthly",
+    "Octreotide, 200 μg daily",
+    "Spironolactone, 25 mg daily",
+    "ACE inhibitor, as needed"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take octreotide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "presyncope": "feeling close to fainting",
-    "hypertension": "high blood pressure",
-    "diabetes mellitus": "high blood sugar (diabetes)",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New shortness of breath",
+    "Improved energy levels",
+    "Weight gain"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "octreotide",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "octreotide was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "When is your first follow-up appointment scheduled after discharge?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In one month",
+    "In three months",
+    "In six months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Worsening acromegaly",
+    "Recurrent shortness of breath",
+    "Elevated blood pressure",
+    "Electrocardiogram abnormalities"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is one of the key treatments you received during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Cardiac resynchronization therapy with defibrillator",
+    "Coronary angiography",
+    "Stereotactic radiosurgery",
+    "Holter monitor placement"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What activity should you continue to monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Daily exercise routine",
+    "Fluid intake",
+    "Dietary restrictions",
+    "Weight lifting"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "octreotide",
+   "diuretics",
+   "vasodilators",
+   "ACE inhibitors",
+   "β-blockers",
+   "spironolactone",
+   "Octreotide"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "presyncope": "feeling close to fainting",
+  "hypertension": "high blood pressure",
+  "diabetes mellitus": "high blood sugar (diabetes)",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

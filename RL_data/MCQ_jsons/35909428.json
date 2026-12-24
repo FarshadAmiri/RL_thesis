@@ -1,119 +1,137 @@
 {
-  "document_id": "35909428",
-  "source_text_file": "35909428_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "ramipril",
-      "bisoprolol",
-      "spironolactone",
-      "furosemide",
-      "digoxin",
-      "warfarin"
-    ],
-    "prescribed_cuis": [
-      "C0072973",
-      "C0053799",
-      "C0037982",
-      "C0016860",
-      "C0012265",
-      "C0043031"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0231807",
-      "C0085619",
-      "C1956415",
-      "C2184249",
-      "C0239134",
-      "C0577979",
-      "C0037299",
-      "C0011847",
-      "C1287509",
-      "C0277854",
-      "C0010520",
-      "C0024164",
-      "C0018801",
-      "C0020542",
-      "C0162521",
-      "C0013216",
-      "C1457887",
-      "C0449440",
-      "C0013604",
-      "C0019163",
-      "C0162770",
-      "C0262525",
-      "C5395148",
-      "C5395206"
-    ]
+ "document_id": "35909428",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "0e70621bf1e117990d10afecf5f40d44c8dedb1a0b2474a1c624ea9e7a7fa146",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35909428_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Lutembacher syndrome with heart failure",
+    "Acute kidney injury",
+    "Pneumonia"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take ramipril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take bisoprolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand that stopping smoking protects the heart and improves recovery.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
-    "hypertension": "high blood pressure",
-    "edema": "swelling caused by excess fluid",
-    "ascites": "fluid accumulation in the abdomen"
+  {
+   "question": "Which medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Ramipril",
+    "Ibuprofen",
+    "Metformin"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "ramipril",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "ramipril was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Changes in symptoms or clinical status",
+    "Improved sleep quality",
+    "Weight gain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary clinic",
+    "Cardiology clinic",
+    "Endocrinology clinic",
+    "Gastroenterology clinic"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your treatment during the hospital stay?",
+   "category": "cause",
+   "options": [
+    "Worsening of symptoms",
+    "Stabilization of clinical parameters",
+    "Need for immediate surgery",
+    "Development of new symptoms"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity did you decline due to financial constraints?",
+   "category": "home",
+   "options": [
+    "Regular exercise",
+    "Surgery",
+    "Medication adherence",
+    "Follow-up appointments"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "ramipril",
+   "bisoprolol",
+   "spironolactone",
+   "furosemide",
+   "digoxin",
+   "warfarin"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "paroxysmal nocturnal dyspnea": "waking up at night suddenly short of breath",
+  "hypertension": "high blood pressure",
+  "edema": "swelling caused by excess fluid",
+  "ascites": "fluid accumulation in the abdomen"
+ }
 }

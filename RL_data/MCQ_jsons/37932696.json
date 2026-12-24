@@ -1,101 +1,123 @@
 {
-  "document_id": "37932696",
-  "source_text_file": "37932696_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "spironolactone",
-      "eplerenone",
-      "bisoprolol"
-    ],
-    "prescribed_cuis": [
-      "C0037982",
-      "C0961485",
-      "C0053799"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0018801",
-      "C0004238",
-      "C0032227",
-      "C2072879",
-      "C0346306",
-      "C0020538",
-      "C0009777",
-      "C0747635",
-      "C0001430",
-      "C3163633",
-      "C0034897",
-      "C0032520"
-    ]
+ "document_id": "37932696",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "e3cb01c24cfc6bd80ed4ce5f5f7897891c8e730c68d9797f7babf8ee6540a5d0",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37932696_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe left-dominant heart failure",
+    "Atrial fibrillation",
+    "Primary aldosteronism",
+    "Hypertension"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take spironolactone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take eplerenone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
-    "pleural effusion": "fluid collection around the lungs",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "hypertension": "high blood pressure"
+  {
+   "question": "Which medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Spironolactone",
+    "Amlodipine",
+    "Metoprolol",
+    "Lisinopril"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "spironolactone"
-      ],
-      "correct_index": 3,
-      "explanation": "spironolactone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of heart failure or hypertension",
+    "Signs of infection",
+    "Signs of diabetes",
+    "Signs of kidney failure"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What type of follow-up appointments are you advised to continue?",
+   "category": "followup",
+   "options": [
+    "For cardiac assessment and adrenal function",
+    "For diabetes management",
+    "For routine physical exams",
+    "For allergy testing"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the outcome of your laparoscopic adrenalectomy?",
+   "category": "cause",
+   "options": [
+    "Improvement in heart failure management",
+    "Worsening of heart failure symptoms",
+    "No change in heart function",
+    "Increased aldosterone levels"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "spironolactone",
+   "eplerenone",
+   "bisoprolol"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye",
+  "pleural effusion": "fluid collection around the lungs",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "hypertension": "high blood pressure"
+ }
 }

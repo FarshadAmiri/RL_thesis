@@ -1,116 +1,129 @@
 {
-  "document_id": "37720304",
-  "source_text_file": "37720304_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "digoxin",
-      "metoprolol succinate",
-      "sacubitril-valsartan",
-      "spironolactone",
-      "Digoxin",
-      "Metoprolol succinate",
-      "Sacubitril-valsartan",
-      "Spironolactone",
-      "Dapagliflozin"
-    ],
-    "prescribed_cuis": [
-      "C0012265",
-      "C0724633",
-      "C4033631",
-      "C0037982",
-      "C2353951"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C4087508",
-      "C0039082",
-      "C3266753",
-      "C0231807",
-      "C2184249",
-      "C0020473",
-      "C0020538",
-      "C2919802",
-      "C1867743",
-      "C0085298",
-      "C0231835",
-      "C0039231",
-      "C3698093",
-      "C0878544",
-      "C0878670",
-      "C5395247",
-      "C0702240",
-      "C0039239",
-      "C0008767"
-    ]
+ "document_id": "37720304",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "09bde5086bb349063abef5c52a17349c3538d063d6b79733e3f46f8b688b4d64",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37720304_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is one of the medications you need to take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Metoprolol succinate",
+    "Lisinopril",
+    "Atorvastatin"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take digoxin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take metoprolol succinate exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "hypertension": "high blood pressure",
-    "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
-    "tachycardia": "a heart rate that is faster than normal",
-    "chest radiograph": "a chest x-ray picture"
+  {
+   "question": "What should you do if you experience chest pain after discharge?",
+   "category": "warning",
+   "options": [
+    "Call your doctor in the morning",
+    "Contact emergency services",
+    "Take a pain reliever",
+    "Wait to see if it goes away"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "digoxin",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "digoxin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Replacing water with salty sports drinks",
-        "Adding extra salt to improve taste",
-        "Eating only canned and processed foods",
-        "Reducing salt (sodium) in your meals"
-      ],
-      "correct_index": 3,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with for ongoing management of your heart condition?",
+   "category": "followup",
+   "options": [
+    "Endocrinologist",
+    "Cardiologist",
+    "Pulmonologist",
+    "Nephrologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary change should you maintain after discharge?",
+   "category": "home",
+   "options": [
+    "High-protein diet",
+    "Low-sodium diet",
+    "Low-carb diet",
+    "High-fiber diet"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute exacerbation of heart failure",
+    "Severe hypertension",
+    "Diabetes management",
+    "Routine check-up"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "digoxin",
+   "metoprolol succinate",
+   "sacubitril-valsartan",
+   "spironolactone",
+   "Digoxin",
+   "Metoprolol succinate",
+   "Sacubitril-valsartan",
+   "Spironolactone",
+   "Dapagliflozin"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "hypertension": "high blood pressure",
+  "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
+  "tachycardia": "a heart rate that is faster than normal",
+  "chest radiograph": "a chest x-ray picture"
+ }
 }

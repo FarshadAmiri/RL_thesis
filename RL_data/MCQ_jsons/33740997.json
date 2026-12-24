@@ -1,103 +1,121 @@
 {
-  "document_id": "33740997",
-  "source_text_file": "33740997_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "diuretics"
-    ],
-    "prescribed_cuis": [
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0004238",
-      "C0031038",
-      "C0015672",
-      "C0008031",
-      "C0853946",
-      "C0013404",
-      "C1457887",
-      "C0232197",
-      "C0748243",
-      "C3266752",
-      "C0036429",
-      "C4746913",
-      "C0225973",
-      "C5395246",
-      "C1394407",
-      "C2609313",
-      "C0010709",
-      "C0006281"
-    ]
+ "document_id": "33740997",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "1bc49802fed310a07e71451d9d046e0060a002b205f59b5b1ec67e8a328b06f8",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33740997_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain and dyspnea",
+    "Routine check-up",
+    "Medication adjustment",
+    "Infection treatment"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "fatigue": "unusual tiredness or lack of energy",
-    "dyspnea": "shortness of breath",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "congestive heart failure": "heart failure with fluid building up in the body",
-    "hypertension": "high blood pressure"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Diuretics",
+    "Amiodarone",
+    "Beta blockers",
+    "Aspirin"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "diuretics",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "New or worsening chest pain or pressure",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "When is your first follow-up appointment scheduled after discharge?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In three months",
+    "In six months",
+    "In one week"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "New symptoms",
+    "Weight gain",
+    "Blood pressure only",
+    "Diet changes"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What lifestyle change is recommended for your recovery?",
+   "category": "home",
+   "options": [
+    "Increase physical activity",
+    "Maintain a heart-healthy lifestyle",
+    "Reduce fluid intake",
+    "Avoid all medications"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "diuretics"
   ]
+ },
+ "jargon_map": {
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "fatigue": "unusual tiredness or lack of energy",
+  "dyspnea": "shortness of breath",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "congestive heart failure": "heart failure with fluid building up in the body",
+  "hypertension": "high blood pressure"
+ }
 }

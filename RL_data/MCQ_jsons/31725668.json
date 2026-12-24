@@ -1,103 +1,236 @@
 {
-  "document_id": "31725668",
-  "source_text_file": "31725668_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "melphalan",
-      "dexamethasone"
-    ],
-    "prescribed_cuis": [
-      "C0025241",
-      "C0011777"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0239202",
-      "C5230917",
-      "C0239574",
-      "C0239134",
-      "C0700292",
-      "C1457887",
-      "C0517867",
-      "C1565489",
-      "C0747635",
-      "C0149721",
-      "C3163633",
-      "C0268380",
-      "C0238239",
-      "C2936349",
-      "C0332448",
-      "C0026764"
+ "document_id": "31725668",
+ "schema": "p5-paired-single-v4",
+ "split": "train",
+ "summary_sha256": "cf4905bab4d6f175d1795f8482229963482d8ea90b79a5ea97c2ec2af7768081",
+ "run_signature": "9447d60b543a1f6420422f09f30773d19dc222d274866405f1814bdc38de8571",
+ "summary_file": "31725668_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "ccc559377db7bee0e8d1cfb5653c2adba0e0d4e0085cef6a840e5e79e766b0d9"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 3,
+    "accepted": 3,
+    "rejected": 0,
+    "rejection_rate": 0.0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 0,
+     "followup": 1,
+     "home": 0
+    },
+    "has_warning": true,
+    "has_medicine": true,
+    "count_in_range": true,
+    "rejection_reasons": {},
+    "has_two_topics": true,
+    "has_care_topic": true
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "items": [
+  {
+   "fact_id": "f1",
+   "category": "followup",
+   "fact": "The patient should continue follow-up with hematology for ongoing treatment.",
+   "source_line": 48,
+   "evidence": "- Continue follow-up with hematology for ongoing treatment.",
+   "train_q": {
+    "question": "Who should the patient follow up with for ongoing treatment?",
+    "correct": "Hematology",
+    "distractors": [
+     "Cardiology",
+     "Oncology",
+     "Nephrology"
     ]
+   },
+   "eval_q": {
+    "question": "Which specialist is the patient advised to see for continued care?",
+    "correct": "Hematology",
+    "distractors": [
+     "Pulmonology",
+     "Rheumatology",
+     "Endocrinology"
+    ]
+   }
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take melphalan exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dexamethasone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
-    "dyspnea": "shortness of breath",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "edema": "swelling caused by excess fluid",
-    "pleural effusion": "fluid collection around the lungs"
+  {
+   "fact_id": "f2",
+   "category": "medicine",
+   "fact": "The patient is prescribed melphalan and dexamethasone for chemotherapy.",
+   "source_line": 42,
+   "evidence": "The patient was referred to hematology for further management and subsequently transferred to another facility for chemotherapy with melphalan and dexamethasone.",
+   "train_q": {
+    "question": "What chemotherapy medications has the patient been prescribed?",
+    "correct": "Melphalan and dexamethasone",
+    "distractors": [
+     "Cyclophosphamide and prednisone",
+     "Vincristine and doxorubicin",
+     "Carboplatin and etoposide"
+    ]
+   },
+   "eval_q": {
+    "question": "Which two drugs are part of the patient's chemotherapy regimen?",
+    "correct": "Melphalan and dexamethasone",
+    "distractors": [
+     "Methotrexate and 5-FU",
+     "Gemcitabine and cisplatin",
+     "Dexamethasone and rituximab"
+    ]
+   }
   },
+  {
+   "fact_id": "f3",
+   "category": "warning",
+   "fact": "The patient should monitor for any new symptoms or changes in condition.",
+   "source_line": 49,
+   "evidence": "- Monitor for any new symptoms or changes in condition.",
+   "train_q": {
+    "question": "What should the patient watch for after discharge?",
+    "correct": "New symptoms or changes in condition",
+    "distractors": [
+     "Improved appetite",
+     "Increased energy levels",
+     "Better sleep patterns"
+    ]
+   },
+   "eval_q": {
+    "question": "What changes should the patient be alert for following discharge?",
+    "correct": "New symptoms or changes in condition",
+    "distractors": [
+     "Less frequent headaches",
+     "Decreased thirst",
+     "More regular bowel movements"
+    ]
+   }
+  }
+ ],
+ "validation": {
+  "raw_items": 3,
+  "accepted": 3,
+  "rejected": 0,
+  "rejection_rate": 0.0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 0,
+   "followup": 1,
+   "home": 0
+  },
+  "has_warning": true,
+  "has_medicine": true,
+  "count_in_range": true,
+  "rejection_reasons": {},
+  "has_two_topics": true,
+  "has_care_topic": true
+ },
+ "rejected_items": [],
+ "flat_compat": {
   "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "melphalan",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "melphalan was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Dyspnea, progressive"
-      ],
-      "correct_index": 3,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Ignore new or worsening symptoms",
-        "Stop all medicines as soon as you feel better",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 2,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+   {
+    "question": "Who should the patient follow up with for ongoing treatment?",
+    "options": [
+     "Hematology",
+     "Cardiology",
+     "Oncology",
+     "Nephrology"
+    ],
+    "correct_index": 0,
+    "category": "follow_up"
+   },
+   {
+    "question": "What chemotherapy medications has the patient been prescribed?",
+    "options": [
+     "Melphalan and dexamethasone",
+     "Cyclophosphamide and prednisone",
+     "Vincristine and doxorubicin",
+     "Carboplatin and etoposide"
+    ],
+    "correct_index": 0,
+    "category": "medication_adherence"
+   },
+   {
+    "question": "What should the patient watch for after discharge?",
+    "options": [
+     "New symptoms or changes in condition",
+     "Improved appetite",
+     "Increased energy levels",
+     "Better sleep patterns"
+    ],
+    "correct_index": 0,
+    "category": "red_flags"
+   }
+  ],
+  "educational_checkpoints": [
+   "The patient should continue follow-up with hematology for ongoing treatment.",
+   "The patient is prescribed melphalan and dexamethasone for chemotherapy.",
+   "The patient should monitor for any new symptoms or changes in condition."
   ]
+ },
+ "comprehension_mcqs": [
+  {
+   "question": "Who should the patient follow up with for ongoing treatment?",
+   "options": [
+    "Hematology",
+    "Cardiology",
+    "Oncology",
+    "Nephrology"
+   ],
+   "correct_index": 0,
+   "category": "follow_up"
+  },
+  {
+   "question": "What chemotherapy medications has the patient been prescribed?",
+   "options": [
+    "Melphalan and dexamethasone",
+    "Cyclophosphamide and prednisone",
+    "Vincristine and doxorubicin",
+    "Carboplatin and etoposide"
+   ],
+   "correct_index": 0,
+   "category": "medication_adherence"
+  },
+  {
+   "question": "What should the patient watch for after discharge?",
+   "options": [
+    "New symptoms or changes in condition",
+    "Improved appetite",
+    "Increased energy levels",
+    "Better sleep patterns"
+   ],
+   "correct_index": 0,
+   "category": "red_flags"
+  }
+ ],
+ "educational_checkpoints": [
+  "The patient should continue follow-up with hematology for ongoing treatment.",
+  "The patient is prescribed melphalan and dexamethasone for chemotherapy.",
+  "The patient should monitor for any new symptoms or changes in condition."
+ ],
+ "safety_profile": {
+  "prescribed_medications": [
+   "melphalan",
+   "dexamethasone"
+  ]
+ },
+ "jargon_map": {
+  "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+  "dyspnea": "shortness of breath",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "edema": "swelling caused by excess fluid",
+  "pleural effusion": "fluid collection around the lungs"
+ }
 }

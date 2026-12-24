@@ -1,111 +1,124 @@
 {
-  "document_id": "31948453",
-  "source_text_file": "31948453_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Antithyroid Agents",
-      "Lugol's solution",
-      "increased methimazole dosage",
-      "esmolol"
-    ],
-    "prescribed_cuis": [
-      "C0040125",
-      "C0065234",
-      "C0116569"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0008031",
-      "C0020550",
-      "C0018801",
-      "C0004238",
-      "C0034063",
-      "C0032227",
-      "C0037052",
-      "C0015967",
-      "C0041657",
-      "C0039231",
-      "C0519030",
-      "C0038056",
-      "C0026766",
-      "C1963227",
-      "C0013604",
-      "C3266752",
-      "C4022789",
-      "C3163633",
-      "C3714514",
-      "C6022277"
-    ]
+ "document_id": "31948453",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "4798a6843dead15e5a3230ede2c9fd78506ee40d5d7f8ce65ceb86c81115c489",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31948453_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest pain and dyspnea",
+    "High blood pressure",
+    "Diabetes management",
+    "Kidney failure"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Antithyroid Agents exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Lugol's solution exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "hyperthyroidism": "an overactive thyroid gland",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "edema": "swelling caused by excess fluid",
-    "pleural effusion": "fluid collection around the lungs"
+  {
+   "question": "What medication were you prescribed to take at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Methimazole 10 mg three times daily",
+    "Aspirin 81 mg once daily",
+    "Lugol’s solution once daily",
+    "Esmolol as needed"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Antithyroid Agents"
-      ],
-      "correct_index": 3,
-      "explanation": "Antithyroid Agents was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you do if you experience extreme tachycardia after discharge?",
+   "category": "warning",
+   "options": [
+    "Call your doctor immediately",
+    "Take a walk to calm down",
+    "Ignore it if it goes away",
+    "Take an extra dose of methimazole"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What follow-up is planned regarding your condition?",
+   "category": "followup",
+   "options": [
+    "Visit the endocrinology clinic",
+    "Follow-up with family regarding your condition",
+    "Schedule a routine check-up in one month",
+    "Return to the cardiology clinic in two weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was one of the key treatments you received during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Coronary artery bypass grafting (CABG) surgery",
+    "Insulin therapy for diabetes",
+    "Physical therapy for mobility",
+    "Chemotherapy for cancer"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Antithyroid Agents",
+   "Lugol's solution",
+   "increased methimazole dosage",
+   "esmolol"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "hyperthyroidism": "an overactive thyroid gland",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "edema": "swelling caused by excess fluid",
+  "pleural effusion": "fluid collection around the lungs"
+ }
 }

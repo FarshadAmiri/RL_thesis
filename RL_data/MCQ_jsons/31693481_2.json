@@ -1,105 +1,133 @@
 {
-  "document_id": "31693481_2",
-  "source_text_file": "31693481_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "inotropes",
-      "low-molecular-weight heparins"
-    ],
-    "prescribed_cuis": [
-      "C0304509",
-      "C3536766"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0007193",
-      "C0428772",
-      "C0264408",
-      "C0270549",
-      "C0013404",
-      "C0018801",
-      "C3263896",
-      "C0877208",
-      "C1391998",
-      "C0009676",
-      "C0241816",
-      "C1290840",
-      "C0012634",
-      "C0002986",
-      "C0521026",
-      "C4551524",
-      "C0026848",
-      "C3811915"
-    ]
+ "document_id": "31693481_2",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "90e03e2bc86c27c2fa58fc77ea4f23c17bfb46ffc762d484088dbdcd4891b54a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31693481_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 2,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Dilated Cardiomyopathy",
+    "Anxiety disorder exacerbation",
+    "Congenital heart defect"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take inotropes exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take low-molecular-weight heparins exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "a left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+  {
+   "question": "What should you monitor for after your cardiac transplantation?",
+   "category": "home",
+   "options": [
+    "Signs of infection",
+    "Weight gain",
+    "Blood pressure only",
+    "Asthma symptoms"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "inotropes"
-      ],
-      "correct_index": 3,
-      "explanation": "inotropes was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialists should you continue to follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Endocrinologist and neurologist",
+    "Cardiology and metabolic specialists",
+    "Pulmonologist and psychiatrist",
+    "Obstetrician and pediatrician"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was one of the treatments you received in the ICU?",
+   "category": "cause",
+   "options": [
+    "Inotropes",
+    "Antibiotics",
+    "Steroids",
+    "Diuretics"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is the suspected metabolic disorder related to your condition?",
+   "category": "cause",
+   "options": [
+    "Mitochondrial storage disease",
+    "Diabetes mellitus",
+    "Hyperthyroidism",
+    "Cystic fibrosis"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you discuss with your family regarding your suspected condition?",
+   "category": "followup",
+   "options": [
+    "Dietary changes",
+    "Genetic counseling",
+    "Exercise plans",
+    "Medication adjustments"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 2,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "inotropes",
+   "low-molecular-weight heparins"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "a left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body"
+ }
 }

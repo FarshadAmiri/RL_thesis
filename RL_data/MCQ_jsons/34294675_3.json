@@ -1,100 +1,135 @@
 {
-  "document_id": "34294675_3",
-  "source_text_file": "34294675_3_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Intravenous dexamethasone",
-      "Xarelto",
-      "Amiodarone",
-      "Dexamethasone"
-    ],
-    "prescribed_cuis": [
-      "C0011777",
-      "C3159309",
-      "C0002598"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015967",
-      "C0746674",
-      "C0004239",
-      "C0085580",
-      "C1561643",
-      "C1457887",
-      "C5574851",
-      "C0034065",
-      "C0741276",
-      "C3279654"
-    ]
+ "document_id": "34294675_3",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "abed20622b6b2c76da4b5e29eb91adb4fdd8dcd1acaafd696f4b287803a4130b",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "34294675_3_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Shortness of breath and fever",
+    "Chest pain and dizziness",
+    "Nausea and vomiting",
+    "Headache and fatigue"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Intravenous dexamethasone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Xarelto exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "chronic kidney disease": "long-term reduced kidney function",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "troponin": "a blood test that detects heart muscle injury",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ekg": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "Which medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Dexamethasone",
+    "Amiodarone",
+    "Xarelto (Rivaroxaban)",
+    "Aspirin"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Intravenous dexamethasone"
-      ],
-      "correct_index": 3,
-      "explanation": "Intravenous dexamethasone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "When should you follow up with your primary care physician?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "Within one week",
+    "In two weeks",
+    "In three days"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What new symptoms should you watch for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased energy levels",
+    "New shortness of breath or fever",
+    "Improved appetite",
+    "Better sleep patterns"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What treatment was given during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Oral antibiotics",
+    "Intravenous dexamethasone",
+    "Surgery",
+    "Physical therapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What condition was noted during your physical examination?",
+   "category": "cause",
+   "options": [
+    "Normal heart rhythm",
+    "Irregular heart rhythm",
+    "High blood pressure",
+    "Low oxygen levels"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Intravenous dexamethasone",
+   "Xarelto",
+   "Amiodarone",
+   "Dexamethasone"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "chronic kidney disease": "long-term reduced kidney function",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "troponin": "a blood test that detects heart muscle injury",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ekg": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

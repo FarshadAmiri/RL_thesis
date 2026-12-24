@@ -1,103 +1,126 @@
 {
-  "document_id": "37828735_3",
-  "source_text_file": "37828735_3_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Amiodarone",
-      "Valsartan/sacubitril",
-      "Diuretics",
-      "Anticoagulants",
-      "iron supplements",
-      "Phosphocreatine"
-    ],
-    "prescribed_cuis": [
-      "C0002598",
-      "C4033631",
-      "C0012798",
-      "C0003280",
-      "C0721124",
-      "C0031634"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0152021",
-      "C0039685",
-      "C1261287",
-      "C0231179",
-      "C5395207",
-      "C0004239",
-      "C0009566",
-      "C0013604",
-      "C0344893"
-    ]
+ "document_id": "37828735_3",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "f8c1e0b50133f7fd92a7eba14ff0d3737912e8b5a59845bd0e1510ee6cf7ee77",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37828735_3_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home for your heart condition after discharge?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone (2 months)",
+    "Valsartan/sacubitril (50 mg twice daily for 3 months)",
+    "Phosphocreatine (8 g)",
+    "Torasemide (as needed)"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Valsartan/sacubitril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "stenosis": "narrowing of a heart valve or blood vessel",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "edema": "swelling caused by excess fluid",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "diuretic": "a water pill that helps the body remove excess fluid",
-    "anticoagulant": "a blood thinner that prevents clots"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe pulmonary valve regurgitation",
+    "Tricuspid bioprosthesis dysfunction",
+    "Atrial flutter",
+    "Congenital heart disease"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Amiodarone",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "Amiodarone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stop all medicines as soon as you feel better",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Ignore new or worsening symptoms"
-      ],
-      "correct_index": 1,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge that would require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased energy levels",
+    "Severe shortness of breath",
+    "Mild fatigue",
+    "Slight swelling in the legs"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you follow up for ongoing management of your cardiac function?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In three months",
+    "In four weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you avoid during your recovery at home?",
+   "category": "home",
+   "options": [
+    "Light walking",
+    "Heavy lifting",
+    "Taking prescribed medications",
+    "Monitoring your weight"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Amiodarone",
+   "Valsartan/sacubitril",
+   "Diuretics",
+   "Anticoagulants",
+   "iron supplements",
+   "Phosphocreatine"
   ]
+ },
+ "jargon_map": {
+  "stenosis": "narrowing of a heart valve or blood vessel",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "edema": "swelling caused by excess fluid",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "diuretic": "a water pill that helps the body remove excess fluid",
+  "anticoagulant": "a blood thinner that prevents clots"
+ }
 }

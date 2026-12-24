@@ -1,95 +1,121 @@
 {
-  "document_id": "32664079",
-  "source_text_file": "32664079_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antegrade approach"
-    ],
-    "prescribed_cuis": [
-      "C0677513"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C2080706",
-      "C1277187",
-      "C1956346",
-      "C0010055",
-      "C0015264",
-      "C3839711",
-      "C3272265",
-      "C0013404",
-      "C0564405",
-      "C1299436"
-    ]
+ "document_id": "32664079",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "8c12527a7f35bd6b997180132bc949f35e5f14140b4da2a2b68ff7e813c8997b",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32664079_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dyspnea secondary to left ventricular systolic dysfunction",
+    "Chest pain due to a heart attack",
+    "High blood pressure complications",
+    "Severe headache and dizziness"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antegrade approach exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize severe dyspnea requiring oxygen as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocardial infarction and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
-    "pci": "a balloon or stent procedure to open narrowed heart arteries"
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Symptoms of recurrent angina or dyspnea",
+    "Increased appetite and weight gain",
+    "Frequent headaches and fatigue",
+    "Changes in vision or hearing"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "antegrade approach",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "antegrade approach was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Severe dyspnea requiring oxygen",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Severe dyspnea requiring oxygen can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocardial infarction' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "Part of the heart muscle was damaged by a blocked artery (heart attack)",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "Part of the heart muscle was damaged by a blocked artery (heart attack). The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonology",
+    "Cardiology",
+    "Endocrinology",
+    "Gastroenterology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your intervention during the hospital stay?",
+   "category": "cause",
+   "options": [
+    "Successful stenting of the occluded artery",
+    "No change in heart function",
+    "Increased symptoms of dyspnea",
+    "Need for further surgery"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is one of the discharge medications you will need to take at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Antibiotics",
+    "Pain relievers",
+    "Antidepressants"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antegrade approach"
   ]
+ },
+ "jargon_map": {
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "percutaneous coronary intervention": "a balloon or stent procedure to open narrowed heart arteries",
+  "pci": "a balloon or stent procedure to open narrowed heart arteries"
+ }
 }

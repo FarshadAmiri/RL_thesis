@@ -1,112 +1,126 @@
 {
-  "document_id": "34111275",
-  "source_text_file": "34111275_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antibiotics",
-      "prednisone",
-      "lisinopril",
-      "carvedilol",
-      "bumetanide",
-      "metolazone"
-    ],
-    "prescribed_cuis": [
-      "C0003232",
-      "C0032952",
-      "C0065374",
-      "C0054836",
-      "C0006376",
-      "C0025854"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1449563",
-      "C4714873",
-      "C0239202",
-      "C0086751",
-      "C0036974",
-      "C0040732",
-      "C0948268",
-      "C0418981",
-      "C0018801",
-      "C0009566",
-      "C0747635",
-      "C5393825",
-      "C0022116",
-      "C0021308",
-      "C3887486",
-      "C0440752",
-      "C5212823"
-    ]
+ "document_id": "34111275",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "796dbb2a1f6defaf5f81724c95624b598b76841c78c23588bbbc24bca56d2ab2",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34111275_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Lisinopril",
+    "Metoprolol",
+    "Warfarin"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antibiotics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take prednisone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "tachycardia": "a heart rate that is faster than normal",
-    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
-    "a tandemheart percutaneous ventricular assist device": "a pump that helps a weakened heart pump blood to the body"
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of infection",
+    "Signs of heart failure",
+    "Signs of dehydration",
+    "Signs of high blood pressure"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "antibiotics",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 1,
-      "explanation": "antibiotics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Dyspnea, progressive"
-      ],
-      "correct_index": 3,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which type of follow-up appointments should you continue to have?",
+   "category": "followup",
+   "options": [
+    "Cardiology appointments",
+    "Pulmonary appointments",
+    "General practice appointments",
+    "Endocrinology appointments"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Idiopathic cardiomyopathy",
+    "Acute respiratory distress",
+    "Chronic obstructive pulmonary disease"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is an important outcome of your treatment during hospitalization?",
+   "category": "cause",
+   "options": [
+    "Improvement in lung function",
+    "Placement of a ventricular assist device",
+    "Successful heart transplant",
+    "Resolution of pneumonia"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antibiotics",
+   "prednisone",
+   "lisinopril",
+   "carvedilol",
+   "bumetanide",
+   "metolazone"
   ]
+ },
+ "jargon_map": {
+  "tachycardia": "a heart rate that is faster than normal",
+  "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
+  "a tandemheart percutaneous ventricular assist device": "a pump that helps a weakened heart pump blood to the body"
+ }
 }

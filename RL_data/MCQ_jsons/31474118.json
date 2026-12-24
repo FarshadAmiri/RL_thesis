@@ -1,99 +1,132 @@
 {
-  "document_id": "31474118",
-  "source_text_file": "31474118_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "aspirin"
-    ],
-    "prescribed_cuis": [
-      "C0004057"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0152101",
-      "C0344760",
-      "C0018818",
-      "C0238995",
-      "C6092694",
-      "C3841811",
-      "C1623038",
-      "C0020542",
-      "C0012634",
-      "C3163633",
-      "C0034065",
-      "C0264714",
-      "C0034063",
-      "C1281998"
-    ]
+ "document_id": "31474118",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "687ba8b30894efb278669d48d6bcfaa5d76709c2d8f26a09f0c5379e0ad1a26b",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31474118_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "New onset sharp chest pain at rest",
+    "Severe systemic ventricle dysfunction",
+    "Elevated transaminases",
+    "Pulmonary edema noted"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sharp chest pain as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "tachycardia": "a heart rate that is faster than normal",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "chest radiograph": "a chest x-ray picture",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin 81 mg daily",
+    "Heparin injections",
+    "Inotropic therapy",
+    "IABP support"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "aspirin"
-      ],
-      "correct_index": 3,
-      "explanation": "aspirin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Sharp chest pain",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Sharp chest pain can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which clinic should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Heart Failure Clinic",
+    "Pulmonary Clinic",
+    "Cardiology Clinic",
+    "Transplant Clinic"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased chest pain",
+    "Mild headache",
+    "Slight fatigue",
+    "Nausea"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What significant procedure did you undergo during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Orthotopic heart transplant",
+    "Coronary angiography",
+    "Balloon angioplasty",
+    "IABP placement"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What ongoing support will you need after your heart transplant?",
+   "category": "home",
+   "options": [
+    "Mechanical circulatory support",
+    "Regular monitoring and follow-up",
+    "Daily exercise regimen",
+    "Dietary restrictions"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "aspirin"
   ]
+ },
+ "jargon_map": {
+  "tachycardia": "a heart rate that is faster than normal",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "chest radiograph": "a chest x-ray picture",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "coronary angiography": "an x-ray test of the heart's blood vessels using contrast dye"
+ }
 }

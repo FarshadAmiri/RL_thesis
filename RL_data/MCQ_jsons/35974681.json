@@ -1,111 +1,126 @@
 {
-  "document_id": "35974681",
-  "source_text_file": "35974681_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous loop diuretics",
-      "Diuretics",
-      "phenprocoumon",
-      "Bumetanide",
-      "Spironolactone",
-      "Phenprocoumon"
-    ],
-    "prescribed_cuis": [
-      "C0354100",
-      "C0012798",
-      "C0031444",
-      "C0006376",
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0743327",
-      "C0015672",
-      "C0232487",
-      "C5230913",
-      "C0013404",
-      "C0020676",
-      "C0039239",
-      "C0162770",
-      "C1565489",
-      "C5395154",
-      "C0012634",
-      "C0013687",
-      "C0226054",
-      "C0009348",
-      "C0034065",
-      "C2939420",
-      "C1860336"
-    ]
+ "document_id": "35974681",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "ad68e9ea7173ef2e52364774dda104255e9052cc73ffcfe51b3fb0244977b554",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "35974681_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home for your heart condition?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine 5 mg",
+    "Bumetanide 1 mg",
+    "Lisinopril 10 mg",
+    "Metoprolol 50 mg"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous loop diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "dyspnea": "shortness of breath",
-    "syncope": "fainting or passing out",
-    "hypothyroidism": "an underactive thyroid gland",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New or worsening dyspnea",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "intravenous loop diuretics",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "intravenous loop diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Dyspnea, progressive",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Ignore new or worsening symptoms",
-        "Stop all medicines as soon as you feel better",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 0,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which department should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonary",
+    "Cardiology",
+    "Endocrinology",
+    "Gastroenterology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe chest pain",
+    "Progressive dyspnea on exertion",
+    "High blood pressure",
+    "Severe abdominal pain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the target INR for your phenprocoumon medication?",
+   "category": "medicine",
+   "options": [
+    "1–2",
+    "2–3",
+    "3–4",
+    "4–5"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous loop diuretics",
+   "Diuretics",
+   "phenprocoumon",
+   "Bumetanide",
+   "Spironolactone",
+   "Phenprocoumon"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "dyspnea": "shortness of breath",
+  "syncope": "fainting or passing out",
+  "hypothyroidism": "an underactive thyroid gland",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

@@ -1,101 +1,121 @@
 {
-  "document_id": "30278547",
-  "source_text_file": "30278547_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "midazolam"
-    ],
-    "prescribed_cuis": [
-      "C0026056"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1960546",
-      "C0001779",
-      "C0079399",
-      "C0030252",
-      "C0232292",
-      "C0239574",
-      "C0028081",
-      "C2219734",
-      "C0522224",
-      "C0009566",
-      "C0746866",
-      "C1457887",
-      "C1861329",
-      "C0027149",
-      "C0948268",
-      "C0235527"
-    ]
+ "document_id": "30278547",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "88fdf58940720b216e152e6f07a6da69f87531d3e104376958020e95e4b09f3a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30278547_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Cardiac myxoma",
+    "Pulmonary embolism",
+    "Thoracic vertebra tumor and cardiac myxoma",
+    "Acute myocardial infarction"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take midazolam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "syncope": "fainting or passing out",
-    "edema": "swelling caused by excess fluid",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "Which specialists should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Oncology and orthopedics",
+    "Neurology and cardiology",
+    "Pulmonology and nephrology",
+    "Endocrinology and gastroenterology"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "midazolam",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "midazolam was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "A racing, pounding, or irregular heartbeat",
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Changes in appetite",
+    "Signs of complications such as changes in neurological status or cardiac symptoms",
+    "Increased physical activity",
+    "Weight gain"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of services should be arranged for your recovery?",
+   "category": "home",
+   "options": [
+    "Nutritional counseling",
+    "Pain management and rehabilitation services",
+    "Home health aide services",
+    "Psychological counseling"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your surgery?",
+   "category": "cause",
+   "options": [
+    "Successful resection of thoracic vertebral lesions",
+    "No change in symptoms",
+    "Development of new complications",
+    "Increased pain levels"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "midazolam"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "syncope": "fainting or passing out",
+  "edema": "swelling caused by excess fluid",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

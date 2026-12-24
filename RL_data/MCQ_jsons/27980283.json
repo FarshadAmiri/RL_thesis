@@ -1,96 +1,122 @@
 {
-  "document_id": "27980283",
-  "source_text_file": "27980283_transformed_step1.txt",
-  "is_clean_subset": false,
-  "safety_profile": {
-    "prescribed_medications": [
-      "everting mattress sutures",
-      "oral diuretics"
-    ],
-    "prescribed_cuis": [
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C5395209",
-      "C5194214",
-      "C3889085",
-      "C0231807",
-      "C0018801",
-      "C5830458",
-      "C0034063",
-      "C0242073",
-      "C0345003",
-      "C0428797"
-    ]
+ "document_id": "27980283",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "87da38d77f48903828579f41ed47eff36a2f6b07bb43a213b06f9aa03b609d62",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "27980283_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your recent hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe aortic regurgitation",
+    "Tricuspid valve repair",
+    "Routine check-up",
+    "Mild heart failure"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take everting mattress sutures exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take oral diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "dyspnea": "shortness of breath",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "pulmonary congestion": "fluid accumulation in the lungs",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Oral diuretics",
+    "Blood thinners",
+    "Beta-blockers",
+    "ACE inhibitors"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "everting mattress sutures",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "everting mattress sutures was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild chest pain",
+    "Increased shortness of breath",
+    "Fatigue",
+    "Slight swelling in the legs"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When should you follow up in the outpatient clinic?",
+   "category": "followup",
+   "options": [
+    "In one month",
+    "In two months",
+    "In three weeks",
+    "In four weeks"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific activity should you monitor after discharge?",
+   "category": "home",
+   "options": [
+    "Daily weight",
+    "Dietary sodium intake",
+    "Exercise routine",
+    "Fluid intake"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "everting mattress sutures",
+   "oral diuretics"
   ]
+ },
+ "jargon_map": {
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "dyspnea": "shortness of breath",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "pulmonary congestion": "fluid accumulation in the lungs",
+  "edema": "swelling caused by excess fluid"
+ }
 }

@@ -1,111 +1,125 @@
 {
-  "document_id": "38166547",
-  "source_text_file": "38166547_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "norepinephrine",
-      "furosemide",
-      "amiodarone",
-      "esmolol",
-      "levosimendan"
-    ],
-    "prescribed_cuis": [
-      "C0016860",
-      "C0002598",
-      "C0116569",
-      "C0246904"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0010200",
-      "C0043144",
-      "C0013404",
-      "C0007193",
-      "C0010054",
-      "C0020538",
-      "C0011860",
-      "C6054318",
-      "C0694549",
-      "C0243026",
-      "C4039867",
-      "C0581377",
-      "C0085612",
-      "C0004238",
-      "C1609524",
-      "C0232197",
-      "C4505323",
-      "C4533435",
-      "C0018801"
-    ]
+ "document_id": "38166547",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "3160b0e5e6702532117f70ca78c7ae0e9b69e498e20b92deffd38a362778eae5",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38166547_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute hypoxemic respiratory failure",
+    "Severe community-acquired pneumonia",
+    "Dilated cardiomyopathy",
+    "Coronary atherosclerotic heart disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take norepinephrine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Wheezing as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "hypertension": "high blood pressure",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+  {
+   "question": "Which two specialists should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Cardiology and nephrology",
+    "Pulmonology and endocrinology",
+    "Cardiology and pulmonology",
+    "Endocrinology and gastroenterology"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "norepinephrine",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "norepinephrine was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Wheezing",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "Wheezing can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What medication should you take at home for your heart condition?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone",
+    "Doxycycline",
+    "Levosimendan",
+    "Esmolol"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased cough",
+    "Worsening dyspnea",
+    "Mild fever",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood sugar levels",
+    "Your weight",
+    "Your blood pressure",
+    "Your oxygen saturation"
+   ],
+   "correct_index": 3
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "norepinephrine",
+   "furosemide",
+   "amiodarone",
+   "esmolol",
+   "levosimendan"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "hypertension": "high blood pressure",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid"
+ }
 }

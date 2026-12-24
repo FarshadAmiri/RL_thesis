@@ -1,103 +1,124 @@
 {
-  "document_id": "31873067",
-  "source_text_file": "31873067_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous urapidil",
-      "Furosemide",
-      "Aldactazine",
-      "Clopidogrel"
-    ],
-    "prescribed_cuis": [
-      "C0077857",
-      "C0016860",
-      "C0051121",
-      "C0070166"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1261287",
-      "C0235480",
-      "C0428977",
-      "C0743323",
-      "C0009676",
-      "C0003467",
-      "C0020578",
-      "C0020538",
-      "C0235886",
-      "C0032227",
-      "C0149721",
-      "C0009566"
-    ]
+ "document_id": "31873067",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "f8c262d58a9a0c0db8c522822d6463b10510e3966820ebf35d2e092540b7484c",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31873067_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home for managing fluid overload?",
+   "category": "medicine",
+   "options": [
+    "Clopidogrel",
+    "Aldactazine",
+    "Furosemide",
+    "Warfarin"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous urapidil exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "stenosis": "narrowing of a heart valve or blood vessel",
-    "bradycardia": "a heart rate that is slower than normal",
-    "syncope": "fainting or passing out",
-    "pleural effusion": "fluid collection around the lungs",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "echocardiography": "an ultrasound scan of the heart (echo)"
+  {
+   "question": "What is the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe calcified aortic stenosis",
+    "Paroxysmal atrial fibrillation",
+    "Fluid overload",
+    "Anxiety crises"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "intravenous urapidil",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "intravenous urapidil was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Mild fatigue after light activity",
-        "Fainting or passing out",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 2,
-      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels"
-      ],
-      "correct_index": 3,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which team should you follow up with for ongoing management of your heart condition?",
+   "category": "followup",
+   "options": [
+    "Pulmonology team",
+    "Cardiology team",
+    "Primary care physician",
+    "Endocrinology team"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased leg edema",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional cough"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific activity should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Daily weight",
+    "Dietary sodium intake",
+    "Physical exercise",
+    "Fluid intake"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous urapidil",
+   "Furosemide",
+   "Aldactazine",
+   "Clopidogrel"
   ]
+ },
+ "jargon_map": {
+  "stenosis": "narrowing of a heart valve or blood vessel",
+  "bradycardia": "a heart rate that is slower than normal",
+  "syncope": "fainting or passing out",
+  "pleural effusion": "fluid collection around the lungs",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "echocardiography": "an ultrasound scan of the heart (echo)"
+ }
 }

@@ -1,95 +1,121 @@
 {
-  "document_id": "32841512",
-  "source_text_file": "32841512_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "vasopressors"
-    ],
-    "prescribed_cuis": [
-      "C0042397"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0877438",
-      "C0276138",
-      "C1167870",
-      "C5395154",
-      "C3841811",
-      "C0040732",
-      "C0424575",
-      "C0035015",
-      "C0009566",
-      "C0748297",
-      "C0087086"
-    ]
+ "document_id": "32841512",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "fc2da5bde5112e5d59c33edddc9f15981513a8fdf7edfb4c2ed601e853cd9eaa",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32841512_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Mycophenolate mofetil",
+    "Lisinopril",
+    "Metoprolol"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take vasopressors exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of myocarditis and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "myocarditis": "inflammation of the heart muscle",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute heart failure",
+    "Non-ischaemic cardiomyopathy",
+    "Severe tricuspid regurgitation",
+    "Viral myocarditis"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "vasopressors",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "vasopressors was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'myocarditis' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is inflamed (swollen and irritated), often after an infection"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle is inflamed (swollen and irritated), often after an infection. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of infection",
+    "Signs of rejection or complications",
+    "Changes in appetite",
+    "Increased physical activity"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which team should you follow up with for ongoing management?",
+   "category": "followup",
+   "options": [
+    "Pulmonology team",
+    "Cardiology team",
+    "Nephrology team",
+    "Endocrinology team"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of rehabilitation should you continue after discharge?",
+   "category": "home",
+   "options": [
+    "Physical therapy",
+    "Cardiac rehabilitation",
+    "Occupational therapy",
+    "Speech therapy"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "vasopressors"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "myocarditis": "inflammation of the heart muscle",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

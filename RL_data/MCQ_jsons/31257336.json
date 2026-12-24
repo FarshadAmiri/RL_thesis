@@ -1,89 +1,132 @@
 {
-  "document_id": "31257336",
-  "source_text_file": "31257336_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "red blood cells"
-    ],
-    "prescribed_cuis": [
-      "C0014792"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C6104766",
-      "C1449563",
-      "C2945560",
-      "C0851638",
-      "C0030705",
-      "C0040053"
-    ]
+ "document_id": "31257336",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "001bc1693985330848a2f9a4a72fde9b994fcb6907c5d667e5d9929ca5f81329",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "31257336_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Warfarin",
+    "Metoprolol",
+    "Lisinopril"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take red blood cells exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "continuous-flow lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "his lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Heart attack",
+    "Advanced heart failure",
+    "Pulmonary embolism",
+    "Arrhythmia"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "red blood cells"
-      ],
-      "correct_index": 3,
-      "explanation": "red blood cells was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which team should you follow up with for ongoing management?",
+   "category": "followup",
+   "options": [
+    "Pulmonology team",
+    "Cardiology team",
+    "Endocrinology team",
+    "Nephrology team"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Chest pain or worsening heart failure symptoms",
+    "Mild fatigue"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the outcome of your treatment for pump thrombosis?",
+   "category": "cause",
+   "options": [
+    "No change in symptoms",
+    "Symptoms improved",
+    "Worsening heart failure",
+    "Need for surgery"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure only",
+    "Weight and heart failure symptoms",
+    "Blood sugar levels",
+    "Cholesterol levels"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "red blood cells"
   ]
+ },
+ "jargon_map": {
+  "continuous-flow lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad implantation": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "his lvad": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

@@ -1,111 +1,137 @@
 {
-  "document_id": "37120586",
-  "source_text_file": "37120586_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "piperacillin sulbactam",
-      "furosemide",
-      "spironolactone",
-      "digoxin",
-      "metoprolol",
-      "aspirin"
-    ],
-    "prescribed_cuis": [
-      "C2599911",
-      "C0016860",
-      "C0037982",
-      "C0012265",
-      "C0025859",
-      "C0004057"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0010200",
-      "C0086582",
-      "C5890003",
-      "C0151686",
-      "C0391853",
-      "C0014591",
-      "C1960469",
-      "C0020542",
-      "C0032285",
-      "C0018801",
-      "C0232164",
-      "C0700148",
-      "C0149651",
-      "C5395154",
-      "C0013687",
-      "C3809192"
-    ]
+ "document_id": "37120586",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "b90e1d3bced50527dc3ad53c5a4ee8db2428f459cbb90c278bf8df026fcd53a2",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "37120586_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Fever for 1 week",
+    "Coughing for 1 week",
+    "Difficulty breathing for 1 week",
+    "Vomiting for 1 week"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take piperacillin sulbactam exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "congestion": "buildup of fluid in body tissues or organs",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "pneumonia": "a lung infection",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "digoxin": "a medication that helps the heart beat more strongly and slowly",
-    "pulmonary hypertension": "high blood pressure in the arteries of the lungs"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Ibuprofen",
+    "Amoxicillin",
+    "Prednisone"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "piperacillin sulbactam"
-      ],
-      "correct_index": 3,
-      "explanation": "piperacillin sulbactam was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "home",
+   "options": [
+    "Weight gain",
+    "Pulmonary hypertension and cardiac function",
+    "Fever and cough",
+    "Skin rashes"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the significance of the ACVRL1 gene mutation found in your genetic testing?",
+   "category": "warning",
+   "options": [
+    "It indicates a risk for diabetes",
+    "It has no implications for your health",
+    "It requires genetic counseling for family",
+    "It means you need to stop all medications"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What treatment was effective in resolving your pneumonia?",
+   "category": "cause",
+   "options": [
+    "Digoxin",
+    "Piperacillin sulbactam",
+    "Metoprolol",
+    "Spironolactone"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What follow-up is recommended for you after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "See a nutritionist",
+    "Schedule a dental appointment",
+    "Attend a physical therapy session"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "piperacillin sulbactam",
+   "furosemide",
+   "spironolactone",
+   "digoxin",
+   "metoprolol",
+   "aspirin"
   ]
+ },
+ "jargon_map": {
+  "congestion": "buildup of fluid in body tissues or organs",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "pneumonia": "a lung infection",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "digoxin": "a medication that helps the heart beat more strongly and slowly",
+  "pulmonary hypertension": "high blood pressure in the arteries of the lungs"
+ }
 }

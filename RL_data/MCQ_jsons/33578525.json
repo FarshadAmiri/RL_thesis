@@ -1,105 +1,115 @@
 {
-  "document_id": "33578525",
-  "source_text_file": "33578525_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "diuretics"
-    ],
-    "prescribed_cuis": [
-      "C0012798"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0024796",
-      "C4016054",
-      "C0012634",
-      "C5558435",
-      "C0700292",
-      "C3694081",
-      "C0012798",
-      "C1145670",
-      "C0018801",
-      "C5395247",
-      "C0199470",
-      "C0026766",
-      "C0017382",
-      "C0015930",
-      "C0805393",
-      "C0003706",
-      "C0009918",
-      "C0221356",
-      "C0013581",
-      "C0023316",
-      "C2985438"
-    ]
+ "document_id": "33578525",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "986ce41206f4cb1b5b71918cd148e15fc7f2b647c88990c75e29698d528b990d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33578525_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 4,
+    "rejected": 1,
+    "categories": {
+     "warning": 0,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition was diagnosed based on the musculoskeletal score?",
+   "category": "cause",
+   "options": [
+    "Down syndrome",
+    "Marfan syndrome",
+    "Congenital heart disease",
+    "Cystic fibrosis"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take diuretics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "cardiomegaly": "an enlarged heart",
-    "bradycardia": "a heart rate that is slower than normal",
-    "cyanosis": "bluish skin color caused by low oxygen",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "hypoxemia": "a lower-than-normal level of oxygen in the blood",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+  {
+   "question": "What type of counseling is recommended for the family?",
+   "category": "followup",
+   "options": [
+    "Nutritional counseling",
+    "Genetic counseling",
+    "Physical therapy",
+    "Psychological counseling"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "diuretics"
-      ],
-      "correct_index": 3,
-      "explanation": "diuretics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What was one of the significant findings from the echocardiography?",
+   "category": "cause",
+   "options": [
+    "Normal cardiac contractility",
+    "Severe pulmonary hypertension",
+    "Aortic stenosis",
+    "Mitral valve prolapse"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the patient's condition after 32 days?",
+   "category": "cause",
+   "options": [
+    "The patient was discharged home",
+    "The patient underwent successful surgery",
+    "The patient succumbed to his condition",
+    "The patient was transferred to another facility"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 4,
+  "rejected": 1,
+  "categories": {
+   "warning": 0,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [
+  {
+   "index": 0,
+   "reason": "expected four distinct options"
+  }
+ ],
+ "safety_profile": {
+  "prescribed_medications": [
+   "diuretics"
   ]
+ },
+ "jargon_map": {
+  "cardiomegaly": "an enlarged heart",
+  "bradycardia": "a heart rate that is slower than normal",
+  "cyanosis": "bluish skin color caused by low oxygen",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "hypoxemia": "a lower-than-normal level of oxygen in the blood",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs"
+ }
 }

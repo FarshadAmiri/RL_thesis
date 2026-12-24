@@ -1,99 +1,121 @@
 {
-  "document_id": "38503920",
-  "source_text_file": "38503920_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Carvedilol"
-    ],
-    "prescribed_cuis": [
-      "C0054836"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013264",
-      "C1414083",
-      "C0574135",
-      "C0032285",
-      "C0020649",
-      "C0015674",
-      "C0745830",
-      "C0085619",
-      "C2039037",
-      "C1457887",
-      "C0018801",
-      "C0948575",
-      "C0421222",
-      "C0013604"
-    ]
+ "document_id": "38503920",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "72ecbfd10675c1f10e9263b7a10a090e11936892a8ed2e42f858cc386b26159a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38503920_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication regimen were you discharged on for your diuretic therapy?",
+   "category": "medicine",
+   "options": [
+    "Increased diuretic regimen",
+    "Decreased diuretic regimen",
+    "No diuretic therapy",
+    "Same diuretic regimen as before"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Carvedilol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "hypotension": "low blood pressure",
-    "pneumonia": "a lung infection",
-    "orthopnea": "shortness of breath when lying flat",
-    "edema": "swelling caused by excess fluid",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "hepatomegaly": "an enlarged liver"
+  {
+   "question": "What condition led to your admission?",
+   "category": "cause",
+   "options": [
+    "Acute respiratory failure",
+    "Duchenne Muscular Dystrophy",
+    "Pneumonia",
+    "Heart failure"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Carvedilol",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 0,
-      "explanation": "Carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor remotely after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure readings",
+    "Pulmonary artery pressures",
+    "Blood glucose levels",
+    "Weight changes"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased cough and dyspnea",
+    "Weight loss",
+    "Increased appetite",
+    "Fatigue"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What is the follow-up plan after discharge?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up appointments as needed",
+    "Visit the emergency room weekly",
+    "No follow-up required",
+    "Monthly visits to the cardiologist"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Carvedilol"
   ]
+ },
+ "jargon_map": {
+  "hypotension": "low blood pressure",
+  "pneumonia": "a lung infection",
+  "orthopnea": "shortness of breath when lying flat",
+  "edema": "swelling caused by excess fluid",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "hepatomegaly": "an enlarged liver"
+ }
 }

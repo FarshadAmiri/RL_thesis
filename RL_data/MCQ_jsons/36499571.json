@@ -1,104 +1,135 @@
 {
-  "document_id": "36499571",
-  "source_text_file": "36499571_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "carbimazole",
-      "Carbimazole",
-      "Propranolol",
-      "genetic counseling"
-    ],
-    "prescribed_cuis": [
-      "C0006983",
-      "C0033497",
-      "C0017382"
-    ],
-    "contraindicated_cuis": [
-      "C2827447"
-    ],
-    "diagnoses_cuis": [
-      "C0746810",
-      "C0018021",
-      "C0348024",
-      "C0232197",
-      "C0018800",
-      "C0034063",
-      "C0581377",
-      "C1457887",
-      "C0004238",
-      "C0018801",
-      "C0205360",
-      "C0020564"
-    ]
+ "document_id": "36499571",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "da3395072e7a372276a892b1a37e5804fb886ed1f32141bf84867ae4f4834093",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36499571_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home for thyroid management after discharge?",
+   "category": "medicine",
+   "options": [
+    "Propranolol 10 mg once daily",
+    "Carbimazole 10 mg twice daily",
+    "Propranolol 10 mg twice daily",
+    "Carbimazole 10 mg once daily"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take carbimazole exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Carbimazole exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "shortness of breath": "difficulty breathing",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "cardiomegaly": "an enlarged heart",
-    "pulmonary edema": "fluid accumulation in the lungs"
+  {
+   "question": "What condition was the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Atrial fibrillation",
+    "Thyroid hormone resistance syndrome",
+    "Acute decompensated heart failure",
+    "Enlargement of neck mass"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "carbimazole",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "carbimazole was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with for your thyroid dysfunction?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Endocrinologist",
+    "Genetic counselor",
+    "Pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased neck swelling",
+    "Shortness of breath",
+    "Fatigue",
+    "Headache"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the genetic testing performed during your hospitalization?",
+   "category": "cause",
+   "options": [
+    "Normal results",
+    "Heterozygous missense mutation in the THRβ gene",
+    "Homozygous mutation in the TSH gene",
+    "No mutation found"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "How often should you take propranolol after discharge?",
+   "category": "medicine",
+   "options": [
+    "Once daily",
+    "Twice daily",
+    "Three times daily",
+    "As needed"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "carbimazole",
+   "Carbimazole",
+   "Propranolol",
+   "genetic counseling"
   ]
+ },
+ "jargon_map": {
+  "shortness of breath": "difficulty breathing",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ekg": "a painless test that records the heart's electrical rhythm (ECG)",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "cardiomegaly": "an enlarged heart",
+  "pulmonary edema": "fluid accumulation in the lungs"
+ }
 }

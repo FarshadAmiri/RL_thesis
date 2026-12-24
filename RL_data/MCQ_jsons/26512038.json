@@ -1,68 +1,117 @@
 {
-  "document_id": "26512038",
-  "source_text_file": "26512038_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1457887",
-      "C3899107",
-      "C0237994",
-      "C0002940"
-    ]
-  },
-  "educational_checkpoints": [
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "aneurysm": "a bulging, weakened area of a blood vessel wall",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "shunt": "an abnormal connection allowing blood to flow where it should not"
-  },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Ignore new or worsening symptoms",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
+ "document_id": "26512038",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "85b295172230a6da02e8a6205f567571086eb9f9c5ac8a98aaea3c477fbc609d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "26512038_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 2,
+     "home": 0
     },
-    {
-      "question_id": "q2",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute heart failure symptoms",
+    "Severe chest pain",
+    "High blood pressure",
+    "Diabetes complications"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What specific device was used to close the aneurysm during your procedure?",
+   "category": "cause",
+   "options": [
+    "A 10/12 mm LIFETECH CERA PDA occlusion device",
+    "A stent",
+    "A balloon catheter",
+    "A pacemaker"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you monitor for after discharge and report immediately?",
+   "category": "warning",
+   "options": [
+    "New symptoms",
+    "Weight gain",
+    "Diet changes",
+    "Exercise tolerance"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What type of follow-up care is recommended after your discharge?",
+   "category": "followup",
+   "options": [
+    "Regular follow-up appointments",
+    "Physical therapy sessions",
+    "Nutritional counseling",
+    "Psychiatric evaluation"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "How long has the patient been on regular follow-up after the procedure?",
+   "category": "followup",
+   "options": [
+    "Three months",
+    "Six months",
+    "One year",
+    "Two months"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 2,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "aneurysm": "a bulging, weakened area of a blood vessel wall",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "shunt": "an abnormal connection allowing blood to flow where it should not"
+ }
 }

@@ -1,93 +1,132 @@
 {
-  "document_id": "33823878_3",
-  "source_text_file": "33823878_3_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "aspirin"
-    ],
-    "prescribed_cuis": [
-      "C0004057"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0027086",
-      "C1168330",
-      "C5678533",
-      "C2700378",
-      "C5678534",
-      "C5395154",
-      "C2979982",
-      "C1457887",
-      "C0019080",
-      "C0009566"
-    ]
+ "document_id": "33823878_3",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "802e1a7c4aeb2a5be8024ce8dd8f898d0faaf72f6af1dca3c38bfe2ea45a8c0c",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33823878_3_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 2
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking after discharge?",
+   "category": "medicine",
+   "options": [
+    "Aspirin and warfarin",
+    "Ibuprofen and aspirin",
+    "Warfarin and clopidogrel",
+    "Aspirin and acetaminophen"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take aspirin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "a heartmate ii left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad)": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "regurgitation": "leaking (backward flow) through a heart valve"
+  {
+   "question": "What specific symptom should you report immediately?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New symptoms related to bleeding",
+    "Mild headache",
+    "Fatigue"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "aspirin",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "aspirin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Excessive vaginal bleeding",
+    "Management of non-ischemic dilated cardiomyopathy",
+    "Heart transplant",
+    "Tricuspid valve annuloplasty"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor regularly after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure levels",
+    "INR levels",
+    "Cholesterol levels",
+    "Weight"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the INR level you were discharged with?",
+   "category": "home",
+   "options": [
+    "2.8",
+    "3.1",
+    "2.4",
+    "6.2"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What type of follow-up appointments should you have?",
+   "category": "followup",
+   "options": [
+    "Regular appointments to monitor INR levels",
+    "Monthly appointments for blood transfusions",
+    "Weekly appointments for heart transplant evaluations",
+    "Biannual appointments for routine check-ups"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 2
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "aspirin"
   ]
+ },
+ "jargon_map": {
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "a heartmate ii left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad)": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "lvad - implantation of left ventricular assist device": "a battery-operated pump implanted in the chest that helps a weak heart pump blood to the body",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "regurgitation": "leaking (backward flow) through a heart valve"
+ }
 }

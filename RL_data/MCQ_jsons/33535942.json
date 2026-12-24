@@ -1,96 +1,119 @@
 {
-  "document_id": "33535942",
-  "source_text_file": "33535942_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "warfarin",
-      "low-molecular-weight heparin"
-    ],
-    "prescribed_cuis": [
-      "C0043031",
-      "C0019139"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0457435",
-      "C5392833",
-      "C3808936",
-      "C3841811",
-      "C0162578",
-      "C0006110",
-      "C4721555",
-      "C0042580",
-      "C0152451",
-      "C0341306",
-      "C2215101",
-      "C0019080"
-    ]
+ "document_id": "33535942",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "8fbe78a7672bcaff935b48d2860646f292fe219d2aac3be918e30339ad45bba3",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33535942_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 0,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for the patient's admission?",
+   "category": "cause",
+   "options": [
+    "Severe dilated cardiomyopathy",
+    "Acute ischemic stroke",
+    "Organ donation",
+    "Thrombectomy procedure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take low-molecular-weight heparin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
-    "ischemia": "reduced blood flow to an organ or tissue",
-    "a thrombus in the terminal left internal carotid artery": "a medical term used in your summary - ask your care team to explain it"
+  {
+   "question": "What anticoagulation therapy was switched to during the hospital stay?",
+   "category": "medicine",
+   "options": [
+    "Warfarin",
+    "Aspirin",
+    "Low-molecular-weight heparin",
+    "Clopidogrel"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "warfarin"
-      ],
-      "correct_index": 3,
-      "explanation": "warfarin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice"
-      ],
-      "correct_index": 2,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 0,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What significant event occurred on day 2 of hospitalization?",
+   "category": "warning",
+   "options": [
+    "The patient was discharged",
+    "The patient became unresponsive",
+    "The patient underwent a thrombectomy",
+    "The patient started anticoagulation therapy"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of the patient's condition by day 6 of hospitalization?",
+   "category": "cause",
+   "options": [
+    "The patient was discharged home",
+    "Brain death was confirmed",
+    "The patient underwent a heart transplant",
+    "The patient recovered fully"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of support was provided to the family after the patient's passing?",
+   "category": "home",
+   "options": [
+    "Resources regarding organ donation",
+    "Information about rehabilitation",
+    "Instructions for home care",
+    "Follow-up appointments"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 0,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "warfarin",
+   "low-molecular-weight heparin"
   ]
+ },
+ "jargon_map": {
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder",
+  "ischemia": "reduced blood flow to an organ or tissue",
+  "a thrombus in the terminal left internal carotid artery": "a medical term used in your summary - ask your care team to explain it"
+ }
 }

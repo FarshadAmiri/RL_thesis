@@ -1,92 +1,121 @@
 {
-  "document_id": "38951889_1",
-  "source_text_file": "38951889_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "saphenous vein"
-    ],
-    "prescribed_cuis": [
-      "C0036186"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0232292",
-      "C1281999",
-      "C0020649",
-      "C0028961",
-      "C0007177",
-      "C0264688",
-      "C0036980",
-      "C0018817"
-    ]
+ "document_id": "38951889_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "3b756523b55569586735ea917a8a2dd97fdaf23170c936193b6b443984eff65d",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38951889_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chest tightness for one month",
+    "Severe hypokinesis in the right ventricle",
+    "Atrial septal defect",
+    "Cardiogenic shock"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take saphenous vein exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of atrial fibrillation and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
-    "hypotension": "low blood pressure",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat",
-    "shunt": "an abnormal connection allowing blood to flow where it should not"
+  {
+   "question": "What should you do to monitor your heart condition after discharge?",
+   "category": "home",
+   "options": [
+    "Avoid all physical activity",
+    "Continue monitoring cardiac function",
+    "Stop taking all medications",
+    "Only visit the hospital if you feel unwell"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "saphenous vein",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "saphenous vein was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'atrial fibrillation' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm",
-        "The upper heart chambers beat in an irregular, often rapid way"
-      ],
-      "correct_index": 3,
-      "explanation": "The upper heart chambers beat in an irregular, often rapid way. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which specialist should you follow up with after discharge?",
+   "category": "followup",
+   "options": [
+    "Pulmonology",
+    "Cardiology",
+    "Gastroenterology",
+    "Endocrinology"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What medication adherence is important for your recovery?",
+   "category": "medicine",
+   "options": [
+    "Take all medications as prescribed",
+    "Only take medications when you feel symptoms",
+    "Stop medications if you feel better",
+    "Take medications only in the morning"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Mild chest discomfort",
+    "Rapid atrial fibrillation",
+    "Slight fatigue",
+    "Occasional shortness of breath"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "saphenous vein"
   ]
+ },
+ "jargon_map": {
+  "cardiac catheterization": "a thin tube inserted into the heart vessels to measure pressures or treat blockages",
+  "hypotension": "low blood pressure",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat",
+  "shunt": "an abnormal connection allowing blood to flow where it should not"
+ }
 }

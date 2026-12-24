@@ -1,114 +1,125 @@
 {
-  "document_id": "32603465",
-  "source_text_file": "32603465_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Carvedilol",
-      "Lisinopril",
-      "Spironolactone",
-      "Torsemide",
-      "Hydralazine",
-      "Isosorbide dinitrate"
-    ],
-    "prescribed_cuis": [
-      "C0054836",
-      "C0065374",
-      "C0037982",
-      "C0076840",
-      "C0020223",
-      "C0022252"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0003125",
-      "C0581384",
-      "C1269683",
-      "C0015544",
-      "C2137071",
-      "C1262477",
-      "C0239202",
-      "C0010200",
-      "C0035243",
-      "C3280869",
-      "C2202996",
-      "C0234518",
-      "C0851638",
-      "C0344911",
-      "C5205676",
-      "C0685095",
-      "C0031039",
-      "C0087086",
-      "C0333348",
-      "C6104766"
-    ]
+ "document_id": "32603465",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "dd67006450f4d1855f7edbb2b893d48b65981ed556fc22b09e85d28c1b45d22f",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32603465_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take twice daily after discharge?",
+   "category": "medicine",
+   "options": [
+    "Lisinopril 10 mg",
+    "Carvedilol 12.5 mg",
+    "Spironolactone 50 mg",
+    "Hydralazine 10 mg"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Carvedilol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Lisinopril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Dyspnea, progressive as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "anemia": "a lower-than-normal level of red blood cells",
-    "echocardiogram": "an ultrasound scan of the heart",
-    "myocardial": "relating to the heart muscle"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Chest pain or shortness of breath",
+    "Mild fatigue"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Carvedilol",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "Carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Dyspnea, progressive",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Dyspnea, progressive can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe"
-      ],
-      "correct_index": 3,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which type of follow-up care is recommended after discharge?",
+   "category": "followup",
+   "options": [
+    "Physical therapy",
+    "Mental health and cardiac care",
+    "Nutritional counseling",
+    "Pulmonary rehabilitation"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary change was suggested for your zinc levels?",
+   "category": "home",
+   "options": [
+    "Increase protein intake",
+    "Limit sodium intake",
+    "Increase dietary zinc",
+    "Avoid carbohydrates"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Chronic anemia",
+    "Acute right-sided middle cerebral artery stroke",
+    "Major depression",
+    "Anorexia nervosa"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Carvedilol",
+   "Lisinopril",
+   "Spironolactone",
+   "Torsemide",
+   "Hydralazine",
+   "Isosorbide dinitrate"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "anemia": "a lower-than-normal level of red blood cells",
+  "echocardiogram": "an ultrasound scan of the heart",
+  "myocardial": "relating to the heart muscle"
+ }
 }

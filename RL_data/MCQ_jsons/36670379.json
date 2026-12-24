@@ -1,90 +1,132 @@
 {
-  "document_id": "36670379",
-  "source_text_file": "36670379_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Activation mapping"
-    ],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0030252",
-      "C0008031",
-      "C0012833",
-      "C0039070",
-      "C0085615",
-      "C4025752",
-      "C0009566"
-    ]
+ "document_id": "36670379",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "d2a53255a79bacc4477e6cc576935445faedcaf8cee4770144450487402081ee",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36670379_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "To treat a heart attack",
+    "To evaluate a wide-complex arrhythmia",
+    "To monitor high blood pressure",
+    "To perform heart surgery"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Activation mapping exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "syncope": "fainting or passing out",
-    "tachycardia": "a heart rate that is faster than normal",
-    "arrhythmia": "an abnormal heart rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm"
+  {
+   "question": "What specific follow-up is recommended after your discharge?",
+   "category": "followup",
+   "options": [
+    "A visit to the cardiology clinic",
+    "A visit to the pediatrician",
+    "A visit to the orthopedic clinic",
+    "A visit to the allergy specialist"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Activation mapping",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "Activation mapping was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 0,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What medication or treatment was performed to address your arrhythmia?",
+   "category": "medicine",
+   "options": [
+    "Radiofrequency ablation",
+    "Pacemaker insertion",
+    "Medication adjustment",
+    "Coronary artery bypass"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you monitor for after your discharge?",
+   "category": "warning",
+   "options": [
+    "Increased heart rate or unusual heartbeats",
+    "Swelling in the legs",
+    "Headaches",
+    "Nausea"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the outcome of the electrophysiological study performed during your hospitalization?",
+   "category": "cause",
+   "options": [
+    "It confirmed the tachycardia mechanism",
+    "It showed no issues with your heart",
+    "It indicated a need for surgery",
+    "It revealed a heart defect"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "How long were you monitored after the radiofrequency ablation procedure?",
+   "category": "home",
+   "options": [
+    "6 months",
+    "12 months",
+    "17 months",
+    "24 months"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Activation mapping"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "syncope": "fainting or passing out",
+  "tachycardia": "a heart rate that is faster than normal",
+  "arrhythmia": "an abnormal heart rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm"
+ }
 }

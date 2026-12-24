@@ -1,111 +1,139 @@
 {
-  "document_id": "39044225",
-  "source_text_file": "39044225_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous amiodarone",
-      "recombinant human brain natriuretic peptide",
-      "Sacubitril-valsartan",
-      "Trimethazidine",
-      "Ivabradine",
-      "Tolvaptan",
-      "Low molecular weight heparin",
-      "cardiologist"
-    ],
-    "prescribed_cuis": [
-      "C0002598",
-      "C2709270",
-      "C4033631",
-      "C0257190",
-      "C1176308",
-      "C3536766",
-      "C0586842"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C5678618",
-      "C0917713",
-      "C4054523",
-      "C0235710",
-      "C1820858",
-      "C0030252",
-      "C0018801",
-      "C0026850",
-      "C0030685",
-      "C5933017",
-      "C1277187",
-      "C0008350",
-      "C0008325"
-    ]
+ "document_id": "39044225",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "74c519d6c5996ff748d0aee67ec817f786b14490da94eacf96cd357c67c0cf7c",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "39044225_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Severe heart failure",
+    "Gallstones",
+    "Muscular dystrophy",
+    "Chest infection"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take recombinant human brain natriuretic peptide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "shortness of breath": "difficulty breathing",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "edema": "swelling caused by excess fluid",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+  {
+   "question": "Which medication should you take twice a day?",
+   "category": "medicine",
+   "options": [
+    "Ivabradine 5 mg",
+    "Tolvaptan 10 mg",
+    "Sacubitril-valsartan 25 mg",
+    "Trimethazidine 35 mg"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "intravenous amiodarone",
-        "Cough syrup with codeine",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 1,
-      "explanation": "intravenous amiodarone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "New or worsening chest pain or pressure",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Your weight and blood pressure",
+    "Your exercise routine",
+    "Your diet only",
+    "Your sleep patterns"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "When is your next follow-up appointment recommended?",
+   "category": "followup",
+   "options": [
+    "With a cardiologist and neurologist",
+    "With a general practitioner",
+    "With a surgeon",
+    "With a dietitian"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do if you experience worsening shortness of breath?",
+   "category": "warning",
+   "options": [
+    "Call your doctor immediately",
+    "Wait a few days to see if it improves",
+    "Take more medication",
+    "Ignore it"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which medication is taken once a day?",
+   "category": "medicine",
+   "options": [
+    "Sacubitril-valsartan",
+    "Ivabradine",
+    "Tolvaptan",
+    "Trimethazidine"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous amiodarone",
+   "recombinant human brain natriuretic peptide",
+   "Sacubitril-valsartan",
+   "Trimethazidine",
+   "Ivabradine",
+   "Tolvaptan",
+   "Low molecular weight heparin",
+   "cardiologist"
   ]
+ },
+ "jargon_map": {
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "shortness of breath": "difficulty breathing",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "edema": "swelling caused by excess fluid",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain"
+ }
 }

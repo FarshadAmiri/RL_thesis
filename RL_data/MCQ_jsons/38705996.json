@@ -1,105 +1,135 @@
 {
-  "document_id": "38705996",
-  "source_text_file": "38705996_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Ramipril",
-      "Bisoprolol",
-      "Metformin",
-      "Apixaban"
-    ],
-    "prescribed_cuis": [
-      "C0072973",
-      "C0053799",
-      "C0025598",
-      "C1831808"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0700200",
-      "C0151517",
-      "C0004238",
-      "C0574066",
-      "C2919802",
-      "C0020538",
-      "C0012833",
-      "C0003467",
-      "C2216003",
-      "C0344432",
-      "C0574002",
-      "C0034063",
-      "C0032227",
-      "C1739395"
-    ]
+ "document_id": "38705996",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "8c2fb31082656727acff022063c15d1b1032c5e9bc1cdd90f556a40257c99a73",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "38705996_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition was the patient diagnosed with during their hospital stay?",
+   "category": "cause",
+   "options": [
+    "Heart failure",
+    "Atrial fibrillation",
+    "Takotsubo cardiomyopathy",
+    "Complete heart block"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Ramipril exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Bisoprolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Presyncope as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their diagnosis of cardiomyopathy and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "presyncope": "feeling close to fainting",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "hypertension": "high blood pressure",
-    "bradycardia": "a heart rate that is slower than normal",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+  {
+   "question": "Which medication should the patient continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Ramipril 2.5 mg once daily",
+    "Sacubitril/valsartan 24/26 mg twice daily",
+    "Metformin 500 mg once daily",
+    "Eplerenone 12.5 mg twice daily"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Ramipril",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "Ramipril was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Presyncope",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Presyncope can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'cardiomyopathy' mean for your body?",
-      "options": [
-        "The heart muscle is diseased and pumps less effectively",
-        "The heart muscle is completely missing",
-        "The heart has completely stopped beating",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "The heart muscle is diseased and pumps less effectively. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should the patient monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New symptoms like worsening breathlessness",
+    "Improved energy levels",
+    "Stable blood pressure"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is the patient's next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In one month",
+    "In two weeks",
+    "In three months"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the patient's heart rate upon readmission?",
+   "category": "home",
+   "options": [
+    "32 bpm",
+    "90 bpm",
+    "180 bpm",
+    "60 bpm"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What procedure was performed during the hospital stay?",
+   "category": "cause",
+   "options": [
+    "Coronary angiogram",
+    "Pacemaker insertion",
+    "CT chest scan",
+    "Echocardiogram"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Ramipril",
+   "Bisoprolol",
+   "Metformin",
+   "Apixaban"
   ]
+ },
+ "jargon_map": {
+  "presyncope": "feeling close to fainting",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "hypertension": "high blood pressure",
+  "bradycardia": "a heart rate that is slower than normal",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)"
+ }
 }

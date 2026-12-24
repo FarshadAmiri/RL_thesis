@@ -1,107 +1,123 @@
 {
-  "document_id": "36988947",
-  "source_text_file": "36988947_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "carvedilol",
-      "amiodarone",
-      "atorvastatin"
-    ],
-    "prescribed_cuis": [
-      "C0054836",
-      "C0002598",
-      "C0286651"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1852092",
-      "C0020538",
-      "C0020473",
-      "C0004238",
-      "C0003537",
-      "C2202996",
-      "C0948008",
-      "C0748243",
-      "C0012797",
-      "C0008031",
-      "C0030252",
-      "C1510412",
-      "C0011847",
-      "C0021308",
-      "C3163633",
-      "C5768505",
-      "C0018180",
-      "C1318539"
-    ]
+ "document_id": "36988947",
+ "schema": "p5-direct-v5",
+ "split": "train",
+ "summary_sha256": "4128c957ad76fd0d1aa99db18eeb576f121679293ad5b396a7192291a53cd297",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "36988947_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your hospital admission?",
+   "category": "cause",
+   "options": [
+    "Chest pain and palpitations",
+    "Aphasia and right upper-extremity weakness",
+    "Shortness of breath and fatigue",
+    "High blood pressure and headaches"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take carvedilol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take amiodarone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "hypertension": "high blood pressure",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle"
+  {
+   "question": "Which medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Aspirin",
+    "Apixaban",
+    "Metformin",
+    "Lisinopril"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "carvedilol",
-        "Ibuprofen (an NSAID pain reliever)"
-      ],
-      "correct_index": 2,
-      "explanation": "carvedilol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "New or worsening chest pain or pressure",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 1,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you watch for that may require immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "New or worsening chest pain",
+    "Mild headaches",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "When is your next follow-up appointment recommended?",
+   "category": "followup",
+   "options": [
+    "With a neurologist next week",
+    "With cardiology and primary care",
+    "With a diabetes specialist next month",
+    "With a surgeon in two weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor at home after discharge?",
+   "category": "home",
+   "options": [
+    "Your blood sugar levels",
+    "Your weight only",
+    "Your exercise routine",
+    "Your sleep patterns"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "carvedilol",
+   "amiodarone",
+   "atorvastatin"
   ]
+ },
+ "jargon_map": {
+  "hypertension": "high blood pressure",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle"
+ }
 }

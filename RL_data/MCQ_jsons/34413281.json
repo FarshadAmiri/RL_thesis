@@ -1,119 +1,132 @@
 {
-  "document_id": "34413281",
-  "source_text_file": "34413281_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "propranolol"
-    ],
-    "prescribed_cuis": [
-      "C0033497"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0041657",
-      "C0030252",
-      "C0232492",
-      "C0750325",
-      "C0012833",
-      "C0019825",
-      "C1262477",
-      "C0036572",
-      "C0020538",
-      "C0005779",
-      "C1136084",
-      "C0268381",
-      "C0018801",
-      "C0039231",
-      "C0018790",
-      "C1960149",
-      "C3890580",
-      "C0243026",
-      "C0009566",
-      "C0043202",
-      "C0020550",
-      "C0040147",
-      "C1707737",
-      "C0020651",
-      "C0023518",
-      "C0085577",
-      "C0836924",
-      "C4229982",
-      "C0747635",
-      "C0497156",
-      "C0020564",
-      "C0281479",
-      "C1959632",
-      "C0015519"
-    ]
+ "document_id": "34413281",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "0c519414b44767ccb181b41cc0a30e976efd8128d84b58ea9696c62378992307",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34413281_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Systemic AL amyloidosis",
+    "Acute respiratory distress",
+    "Chronic kidney disease"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take propranolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize a racing, pounding, or irregular heartbeat as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "hypertension": "high blood pressure",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "hyperthyroidism": "an overactive thyroid gland",
-    "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+  {
+   "question": "What medication was initiated for your persistent tachycardia?",
+   "category": "medicine",
+   "options": [
+    "Amlodipine",
+    "Metoprolol",
+    "Carvedilol",
+    "Propranolol"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "A multivitamin tablet",
-        "Cough syrup with codeine",
-        "propranolol"
-      ],
-      "correct_index": 3,
-      "explanation": "propranolol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "A racing, pounding, or irregular heartbeat",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "A racing, pounding, or irregular heartbeat can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs"
-      ],
-      "correct_index": 3,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Where will you go for further management of AL amyloidosis?",
+   "category": "followup",
+   "options": [
+    "A general hospital",
+    "A specialized cancer hospital",
+    "A cardiology clinic",
+    "An urgent care center"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headaches",
+    "Shortness of breath",
+    "Nausea"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What specific treatment was given to correct your coagulopathy?",
+   "category": "cause",
+   "options": [
+    "Blood transfusion",
+    "Prothrombin concentrate",
+    "Vitamin K",
+    "Anticoagulants"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What activity should you avoid after discharge?",
+   "category": "home",
+   "options": [
+    "Heavy lifting",
+    "Walking",
+    "Swimming",
+    "Driving"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "propranolol"
   ]
+ },
+ "jargon_map": {
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "hypertension": "high blood pressure",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "hyperthyroidism": "an overactive thyroid gland",
+  "ejection fraction": "the percentage of blood the heart pumps out with each beat"
+ }
 }

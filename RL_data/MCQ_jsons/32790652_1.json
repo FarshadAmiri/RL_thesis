@@ -1,108 +1,121 @@
 {
-  "document_id": "32790652_1",
-  "source_text_file": "32790652_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "nasal cannula"
-    ],
-    "prescribed_cuis": [
-      "C0179574"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0000737",
-      "C0042963",
-      "C0011991",
-      "C0015967",
-      "C0008031",
-      "C0566515",
-      "C0423791",
-      "C1457887",
-      "C0032285",
-      "C5574851",
-      "C0599161",
-      "C0242184",
-      "C5830458",
-      "C0013687",
-      "C0020649",
-      "C0039239",
-      "C4229984",
-      "C5542848",
-      "C5203676",
-      "C0042776",
-      "C0149520",
-      "C0042384",
-      "C0476474"
-    ]
+ "document_id": "32790652_1",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "a3c5884f19fe08f911316ba276b224859e55fc5f4fd96db948947b04dc78591a",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "32790652_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition was the patient treated for during their hospital stay?",
+   "category": "cause",
+   "options": [
+    "Acute cholecystitis",
+    "Pneumonia",
+    "Vasculitis",
+    "SARS-CoV-2 infection"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take nasal cannula exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize new or worsening chest pain or pressure as an emergency red flag and seek immediate medical attention.",
-    "Patient must understand the importance of limiting salt (sodium) in meals to prevent fluid buildup.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "pneumonia": "a lung infection",
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "hypotension": "low blood pressure",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What medication should you continue to monitor for any residual symptoms after discharge?",
+   "category": "home",
+   "options": [
+    "Aspirin",
+    "Antibiotics",
+    "Intravenous immunoglobulin (IVIG)",
+    "Epinephrine"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "nasal cannula",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "nasal cannula was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Feeling slightly thirsty",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "New or worsening chest pain or pressure"
-      ],
-      "correct_index": 3,
-      "explanation": "New or worsening chest pain or pressure can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 2,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Which dietary change is recommended for your condition?",
-      "options": [
-        "Replacing water with salty sports drinks",
-        "Reducing salt (sodium) in your meals",
-        "Eating only canned and processed foods",
-        "Adding extra salt to improve taste"
-      ],
-      "correct_index": 1,
-      "explanation": "Reducing salt (sodium) in your meals; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "When is your follow-up visit with the pediatrician scheduled?",
+   "category": "followup",
+   "options": [
+    "In one week",
+    "In two weeks",
+    "In three weeks",
+    "In four weeks"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What symptom should prompt you to seek medical attention after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased abdominal pain",
+    "Improved breathing",
+    "Decreased appetite",
+    "Mild fever"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What was the main reason for the patient's admission?",
+   "category": "cause",
+   "options": [
+    "Abdominal pain and vomiting",
+    "Chest pain and difficulty breathing",
+    "Positive SARS-CoV-2 test",
+    "Maculopapular rash"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "nasal cannula"
   ]
+ },
+ "jargon_map": {
+  "pneumonia": "a lung infection",
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "hypotension": "low blood pressure",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

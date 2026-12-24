@@ -1,101 +1,121 @@
 {
-  "document_id": "38419301",
-  "source_text_file": "38419301_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "alteplase"
-    ],
-    "prescribed_cuis": [
-      "C0032143"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0232493",
-      "C0013604",
-      "C0476273",
-      "C5230913",
-      "C0020542",
-      "C0018790",
-      "C1960149",
-      "C1546956",
-      "C0004238",
-      "C0748243",
-      "C0085615",
-      "C1547308",
-      "C0042510",
-      "C0750197",
-      "C6009854"
-    ]
+ "document_id": "38419301",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "62eb91f5f0d6e6d56138130b034068520854e22ac39a8e70a2f5d4692effebe7",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "38419301_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 3,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dyspnea and epigastric pain",
+    "Chronic heart failure",
+    "Routine check-up",
+    "Minor injury"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take alteplase exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of hypertension and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "edema": "swelling caused by excess fluid",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
-    "chest x-ray": "a picture of the chest taken with x-rays"
+  {
+   "question": "What should you do for follow-up care after discharge?",
+   "category": "followup",
+   "options": [
+    "Visit a cardiologist",
+    "See a general practitioner",
+    "Schedule a physical therapy session",
+    "Attend a nutrition class"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "alteplase",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 2,
-      "explanation": "alteplase was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'hypertension' mean for your body?",
-      "options": [
-        "Blood pressure stays higher than normal, which strains the heart and blood vessels",
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 0,
-      "explanation": "Blood pressure stays higher than normal, which strains the heart and blood vessels. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Skip visits if you feel better",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What specific symptom should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe chest pain",
+    "Mild headache",
+    "Fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What significant treatment was performed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Electrical cardioversion",
+    "Appendectomy",
+    "Knee surgery",
+    "Antibiotic therapy"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What condition was confirmed during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Acute pulmonary thromboembolism",
+    "Chronic obstructive pulmonary disease",
+    "Diabetes mellitus",
+    "Hypertension"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 3,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "alteplase"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "edema": "swelling caused by excess fluid",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "atrial fibrillation": "an irregular and often rapid heart rhythm starting in the upper heart chambers",
+  "chest x-ray": "a picture of the chest taken with x-rays"
+ }
 }

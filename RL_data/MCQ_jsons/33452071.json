@@ -1,101 +1,121 @@
 {
-  "document_id": "33452071",
-  "source_text_file": "33452071_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "belimumab"
-    ],
-    "prescribed_cuis": [
-      "C1723401"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0521471",
-      "C0031046",
-      "C0013404",
-      "C0030252",
-      "C0018801",
-      "C0021368",
-      "C0024141",
-      "C0151735",
-      "C0581345",
-      "C0520863",
-      "C0475271",
-      "C0013687",
-      "C0031048",
-      "C0027059",
-      "C0019364",
-      "C0879626"
-    ]
+ "document_id": "33452071",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "9387bbd3e31bc1511e0519de65b00b475141751c11d91655faf40c9bd8422c36",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33452071_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking at home after discharge?",
+   "category": "medicine",
+   "options": [
+    "Hydrochloroquine 200 mg/day",
+    "Belimumab 200 mg/week",
+    "Prednisone 10 mg/day",
+    "Methotrexate 15 mg/week"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take belimumab exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "pericarditis": "inflammation of the lining around the heart",
-    "dyspnea": "shortness of breath",
-    "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "troponin": "a blood test that detects heart muscle injury"
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Severe asthma attack",
+    "Early-stage Heart Failure with preserved Ejection Fraction",
+    "Acute kidney injury",
+    "Pneumonia"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "belimumab",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "belimumab was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Sudden or worsening shortness of breath",
-        "Feeling slightly thirsty",
-        "Mild dry skin",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 0,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What symptom should you monitor for after discharge that would require immediate attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe chest pain",
+    "Mild headache",
+    "Slight fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which follow-up plan was mentioned for your condition?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "See a rheumatologist",
+    "Schedule a pulmonary function test",
+    "Attend a nutritionist appointment"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What activity should you avoid to help manage your condition?",
+   "category": "home",
+   "options": [
+    "High-intensity exercise",
+    "Walking for 30 minutes",
+    "Swimming",
+    "Yoga"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "belimumab"
   ]
+ },
+ "jargon_map": {
+  "pericarditis": "inflammation of the lining around the heart",
+  "dyspnea": "shortness of breath",
+  "palpitations": "a feeling of a fast, pounding, or irregular heartbeat",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "troponin": "a blood test that detects heart muscle injury"
+ }
 }

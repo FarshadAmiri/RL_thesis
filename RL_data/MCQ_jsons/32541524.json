@@ -1,111 +1,123 @@
 {
-  "document_id": "32541524",
-  "source_text_file": "32541524_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "antibiotics",
-      "propranolol",
-      "second TAE"
-    ],
-    "prescribed_cuis": [
-      "C0003232",
-      "C0033497"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0476273",
-      "C0010200",
-      "C0015967",
-      "C0010520",
-      "C4314562",
-      "C2053584",
-      "C0019209",
-      "C2973725",
-      "C0018801",
-      "C0032285",
-      "C2064402",
-      "C0020676",
-      "C0474965",
-      "C0204700",
-      "C0184633",
-      "C0012798",
-      "C5147552",
-      "C0033497",
-      "C0043094",
-      "C0009566",
-      "C0016522",
-      "C0687140",
-      "C3279654"
-    ]
+ "document_id": "32541524",
+ "schema": "p5-direct-v5",
+ "split": "val",
+ "summary_sha256": "0a800de6f892879f9ddfedc64fa74a8d48f9a80f23af52641ab70449c04ea21a",
+ "run_signature": "abb4fcfb421b803533a919cbe7d6ca4d960a540ef5df981e2284951c18281be5",
+ "summary_file": "32541524_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "b0a2149b044fa129ab689b2f8c989ebe0c3ad2cf60ee965ee2258de4e6895a04"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition was the infant diagnosed with that required treatment during the hospital stay?",
+   "category": "cause",
+   "options": [
+    "Pneumonia",
+    "Hepatic hemangioendothelioma",
+    "Hypothyroidism",
+    "Pulmonary artery hypertension"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take antibiotics exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take propranolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "cyanosis": "bluish skin color caused by low oxygen",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "hepatomegaly": "an enlarged liver",
-    "pneumonia": "a lung infection",
-    "hypothyroidism": "an underactive thyroid gland"
+  {
+   "question": "What medication was prescribed for hypothyroidism?",
+   "category": "medicine",
+   "options": [
+    "Propranolol at 1 mg/kg every 12 hours",
+    "Diuretics as needed",
+    "Oxygen therapy as needed",
+    "Antibiotics for pneumonia"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "antibiotics",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "antibiotics was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "To keep your condition controlled and stop it from getting worse",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "They only matter before hospital admission"
-      ],
-      "correct_index": 0,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown",
-        "It replaces the need for any blood tests"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What should you monitor for at home after discharge?",
+   "category": "warning",
+   "options": [
+    "Signs of respiratory distress",
+    "Signs of dehydration",
+    "Signs of fever only",
+    "Signs of skin rash"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "When is the next follow-up appointment scheduled?",
+   "category": "followup",
+   "options": [
+    "In one month with the pediatric cardiologist",
+    "In three months with the endocrinologist",
+    "In six months with the primary care physician",
+    "In one year with the surgeon"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What dietary recommendation should be maintained at home?",
+   "category": "home",
+   "options": [
+    "Fluid restriction as advised",
+    "High protein diet",
+    "Low carbohydrate diet",
+    "No dietary restrictions"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "antibiotics",
+   "propranolol",
+   "second TAE"
   ]
+ },
+ "jargon_map": {
+  "cyanosis": "bluish skin color caused by low oxygen",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "hepatomegaly": "an enlarged liver",
+  "pneumonia": "a lung infection",
+  "hypothyroidism": "an underactive thyroid gland"
+ }
 }

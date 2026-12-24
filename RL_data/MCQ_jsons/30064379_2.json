@@ -1,106 +1,110 @@
 {
-  "document_id": "30064379_2",
-  "source_text_file": "30064379_2_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "blood products"
-    ],
-    "prescribed_cuis": [
-      "C0456388"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0023891",
-      "C0745744",
-      "C0014867",
-      "C0041909",
-      "C2062979",
-      "C0018995",
-      "C3277906",
-      "C0040732",
-      "C0449820",
-      "C5395243",
-      "C2751808",
-      "C0232164",
-      "C0034063",
-      "C1836805",
-      "C0301608",
-      "C0023890",
-      "C0003811",
-      "C0392106",
-      "C0221757",
-      "C0392514",
-      "C0162770"
-    ]
+ "document_id": "30064379_2",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "d800fb47d1f49f03436b7511e78d06e754626f18d924823822e002b181925b7b",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30064379_2_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "categories": {
+     "warning": 0,
+     "medicine": 0,
+     "cause": 4,
+     "followup": 0,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe dehydration",
+    "Alcohol-related liver cirrhosis",
+    "Chronic kidney disease",
+    "Acute respiratory failure"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take blood products exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must limit alcohol intake as advised, because it can worsen heart function.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "pulmonary edema": "fluid accumulation in the lungs",
-    "cardiomegaly": "an enlarged heart",
-    "edema": "swelling caused by excess fluid",
-    "arrhythmia": "an abnormal heart rhythm",
-    "renal failure": "the kidneys are not working properly",
-    "echocardiogram": "an ultrasound scan of the heart"
+  {
+   "question": "What significant complication did you experience postoperatively?",
+   "category": "cause",
+   "options": [
+    "Severe metabolic acidosis",
+    "Acute appendicitis",
+    "Pneumonia",
+    "Deep vein thrombosis"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "blood products",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "blood products was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms"
-      ],
-      "correct_index": 0,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q3",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "They are optional once you feel better",
-        "They can be doubled safely without medical advice",
-        "To keep your condition controlled and stop it from getting worse"
-      ],
-      "correct_index": 3,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What condition was confirmed by genetic testing during your hospital stay?",
+   "category": "cause",
+   "options": [
+    "Alpha-1 antitrypsin deficiency",
+    "Hemochromatosis",
+    "Cystic fibrosis",
+    "Sickle cell disease"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the outcome of your liver transplant surgery?",
+   "category": "cause",
+   "options": [
+    "Successful recovery",
+    "Immediate discharge",
+    "Withdrawal of care due to deterioration",
+    "No complications"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 4,
+  "accepted": 4,
+  "rejected": 0,
+  "categories": {
+   "warning": 0,
+   "medicine": 0,
+   "cause": 4,
+   "followup": 0,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "blood products"
   ]
+ },
+ "jargon_map": {
+  "pulmonary edema": "fluid accumulation in the lungs",
+  "cardiomegaly": "an enlarged heart",
+  "edema": "swelling caused by excess fluid",
+  "arrhythmia": "an abnormal heart rhythm",
+  "renal failure": "the kidneys are not working properly",
+  "echocardiogram": "an ultrasound scan of the heart"
+ }
 }

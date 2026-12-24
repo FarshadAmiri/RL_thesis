@@ -1,99 +1,125 @@
 {
-  "document_id": "30295431",
-  "source_text_file": "30295431_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "Bisoprolol",
-      "Furosemide",
-      "Chlorthalidone",
-      "Acetazolamide",
-      "Spironolactone"
-    ],
-    "prescribed_cuis": [
-      "C0053799",
-      "C0016860",
-      "C0008294",
-      "C0000981",
-      "C0037982"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C1963123",
-      "C0026268",
-      "C0013404",
-      "C0232487",
-      "C5239551",
-      "C5395153"
-    ]
+ "document_id": "30295431",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "233b86712e2799015dff87180bc98dcd8e02365d72c0cfd193bcba746286a3dc",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30295431_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 2,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Increased dyspnoea and abdominal discomfort",
+    "Severe chest pain",
+    "Routine check-up after surgery",
+    "Medication adjustment"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take Bisoprolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Furosemide exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "furosemide": "a water pill (loop diuretic) that removes excess fluid",
-    "peripheral edema": "swelling of the legs, ankles, or feet caused by excess fluid",
-    "edema": "swelling caused by excess fluid",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "diuretic": "a water pill that helps the body remove excess fluid"
+  {
+   "question": "What medication should you continue taking at home?",
+   "category": "medicine",
+   "options": [
+    "Furosemide 160 mg daily",
+    "Aspirin 81 mg daily",
+    "Metoprolol 50 mg daily",
+    "Lisinopril 10 mg daily"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Bisoprolol",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet"
-      ],
-      "correct_index": 0,
-      "explanation": "Bisoprolol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 1,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement",
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms"
-      ],
-      "correct_index": 0,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It measures how tall you have grown",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It replaces the need for any blood tests",
-        "It shows how much muscle you gained overnight"
-      ],
-      "correct_index": 1,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "What symptom should prompt you to seek medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased abdominal discomfort",
+    "Mild headache",
+    "Slight fatigue",
+    "Occasional cough"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What improvement was noted in your renal function during hospitalization?",
+   "category": "cause",
+   "options": [
+    "Serum creatinine decreased from 1.81 to 1.44 mg/dL",
+    "Increased blood pressure",
+    "Weight gain of 1 kg",
+    "Increased heart rate"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which follow-up is planned after your discharge?",
+   "category": "followup",
+   "options": [
+    "Visit the cardiology clinic",
+    "See a nutritionist",
+    "Schedule a physical therapy session",
+    "Attend a diabetes education class"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 2,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "Bisoprolol",
+   "Furosemide",
+   "Chlorthalidone",
+   "Acetazolamide",
+   "Spironolactone"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "furosemide": "a water pill (loop diuretic) that removes excess fluid",
+  "peripheral edema": "swelling of the legs, ankles, or feet caused by excess fluid",
+  "edema": "swelling caused by excess fluid",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "diuretic": "a water pill that helps the body remove excess fluid"
+ }
 }

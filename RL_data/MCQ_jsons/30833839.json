@@ -1,129 +1,128 @@
 {
-  "document_id": "30833839",
-  "source_text_file": "30833839_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "warfarin",
-      "Intravenous immune globulin",
-      "rituximab",
-      "carvedilol",
-      "valsartan",
-      "mycophenolic acid",
-      "hydroxychloroquine",
-      "belimumab"
-    ],
-    "prescribed_cuis": [
-      "C0043031",
-      "C0085297",
-      "C0393022",
-      "C0054836",
-      "C0216784",
-      "C0026933",
-      "C0020336",
-      "C1723401"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0013404",
-      "C0085619",
-      "C0239340",
-      "C0043094",
-      "C0521471",
-      "C2004489",
-      "C5395151",
-      "C0085278",
-      "C1956346",
-      "C0476273",
-      "C0425687",
-      "C0018808",
-      "C0013604",
-      "C0238844",
-      "C3662487",
-      "C0878544",
-      "C5395209",
-      "C0027726",
-      "C0040034",
-      "C0023211",
-      "C5849517",
-      "C0040053",
-      "C2945572",
-      "C0685095",
-      "C3840127",
-      "C3532225",
-      "C2717961",
-      "C0018801",
-      "C0027059",
-      "C0002871"
-    ]
+ "document_id": "30833839",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "56ff63e911a7b604e3ca128b3191ae753c3e23faa386ceb8db1acc18e0a5c4b3",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "30833839_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 1,
+     "cause": 1,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you continue taking for heart failure after discharge?",
+   "category": "medicine",
+   "options": [
+    "Carvedilol",
+    "Furosemide",
+    "Valsartan",
+    "Hydroxychloroquine"
+   ],
+   "correct_index": 2
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take warfarin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Intravenous immune globulin exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize sudden or worsening shortness of breath as an emergency red flag and seek immediate medical attention.",
-    "Patient must know daily weight monitoring is required to catch fluid retention early.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests."
-  ],
-  "jargon_map": {
-    "dyspnea": "shortness of breath",
-    "orthopnea": "shortness of breath when lying flat",
-    "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "jugular venous distention": "swelling of the neck veins caused by fluid overload",
-    "edema": "swelling caused by excess fluid"
+  {
+   "question": "What symptom should prompt you to seek immediate medical attention?",
+   "category": "warning",
+   "options": [
+    "Increased appetite",
+    "Severe headache",
+    "Shortness of breath",
+    "Mild fatigue"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "warfarin",
-        "A multivitamin tablet",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 1,
-      "explanation": "warfarin was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild dry skin",
-        "Feeling slightly thirsty",
-        "Sudden or worsening shortness of breath",
-        "Mild fatigue after light activity"
-      ],
-      "correct_index": 2,
-      "explanation": "Sudden or worsening shortness of breath can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart is being damaged by a parasitic worm",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart has completely stopped beating"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "lifestyle",
-      "question": "Why is daily weight monitoring important for you?",
-      "options": [
-        "It shows how much muscle you gained overnight",
-        "It replaces the need for any blood tests",
-        "It helps catch fluid retention early, before symptoms get severe",
-        "It measures how tall you have grown"
-      ],
-      "correct_index": 2,
-      "explanation": "It helps catch fluid retention early, before symptoms get severe; this directly reduces the risk of fluid overload and re-hospitalization."
-    }
+  {
+   "question": "Which specialist should you follow up with every six months?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Nephrologist",
+    "Rheumatologist",
+    "Hematologist"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What condition was confirmed by the renal and cardiac biopsies?",
+   "category": "cause",
+   "options": [
+    "Severe aortic regurgitation",
+    "Catastrophic antiphospholipid syndrome",
+    "Nephrotic syndrome",
+    "Lupus flare"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What should you monitor periodically after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure only",
+    "Renal function and blood counts",
+    "Weight only",
+    "Heart rate only"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 1,
+   "cause": 1,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "warfarin",
+   "Intravenous immune globulin",
+   "rituximab",
+   "carvedilol",
+   "valsartan",
+   "mycophenolic acid",
+   "hydroxychloroquine",
+   "belimumab"
   ]
+ },
+ "jargon_map": {
+  "dyspnea": "shortness of breath",
+  "orthopnea": "shortness of breath when lying flat",
+  "coronary artery disease": "narrowing of the blood vessels that supply the heart muscle",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "jugular venous distention": "swelling of the neck veins caused by fluid overload",
+  "edema": "swelling caused by excess fluid"
+ }
 }

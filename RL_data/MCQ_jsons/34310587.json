@@ -1,75 +1,130 @@
 {
-  "document_id": "34310587",
-  "source_text_file": "34310587_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [],
-    "prescribed_cuis": [],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C3463824",
-      "C0002871",
-      "C0018801",
-      "C0018995",
-      "C0282193",
-      "C3887504",
-      "C4552187",
-      "C0016059",
-      "C0012634"
-    ]
-  },
-  "educational_checkpoints": [
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering.",
-    "Patient must understand their diagnosis of heart failure and what it means for their daily life."
-  ],
-  "jargon_map": {
-    "anemia": "a lower-than-normal level of red blood cells",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "troponin": "a blood test that detects heart muscle injury",
-    "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
-    "mri": "a scan that uses magnets to take detailed pictures of the heart",
-    "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
-  },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle is completely missing",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 2,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
+ "document_id": "34310587",
+ "schema": "p5-direct-v6",
+ "split": "val",
+ "summary_sha256": "6828b5505c8c249edb76e421d37d4f8c351274b9581865cb6a1b105e62abaa25",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "34310587_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 6,
+    "accepted": 6,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 2,
+     "home": 1
     },
-    {
-      "question_id": "q2",
-      "category": "medication_adherence",
-      "question": "Why is it important to take your prescribed medications every day?",
-      "options": [
-        "They only matter before hospital admission",
-        "To keep your condition controlled and stop it from getting worse",
-        "They can be doubled safely without medical advice",
-        "They are optional once you feel better"
-      ],
-      "correct_index": 1,
-      "explanation": "Daily adherence keeps your condition stable; skipping doses risks worsening."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better"
-      ],
-      "correct_index": 0,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
-  ]
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What condition should you monitor closely after discharge?",
+   "category": "home",
+   "options": [
+    "Blood pressure",
+    "Cardiac function",
+    "Blood sugar",
+    "Weight"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "Which specialist should you see for further evaluation of your heart condition?",
+   "category": "followup",
+   "options": [
+    "Hematologist",
+    "Cardiologist",
+    "Endocrinologist",
+    "Pulmonologist"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What was the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Severe anemia",
+    "Heart failure symptoms",
+    "Iron overload",
+    "Cardiac arrest"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the suspected condition related to your heart issues?",
+   "category": "cause",
+   "options": [
+    "Dilated cardiomyopathy",
+    "Hypertensive heart disease",
+    "Iron infiltration cardiomyopathy",
+    "Coronary artery disease"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What type of follow-up is recommended for your iron overload?",
+   "category": "followup",
+   "options": [
+    "Regular blood tests",
+    "Referral to a nutritionist",
+    "Referral to a cardiologist",
+    "Physical therapy sessions"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What should you do if you experience worsening heart failure symptoms?",
+   "category": "warning",
+   "options": [
+    "Call your primary care doctor",
+    "Wait for your next appointment",
+    "Go to the emergency department",
+    "Take more medication"
+   ],
+   "correct_index": 2
+  }
+ ],
+ "validation": {
+  "raw_items": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 2,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": []
+ },
+ "jargon_map": {
+  "anemia": "a lower-than-normal level of red blood cells",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "troponin": "a blood test that detects heart muscle injury",
+  "bnp": "a blood test (brain natriuretic peptide) that reflects heart strain",
+  "mri": "a scan that uses magnets to take detailed pictures of the heart",
+  "cardiomyopathy": "disease of the heart muscle that makes pumping blood harder"
+ }
 }

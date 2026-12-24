@@ -1,115 +1,133 @@
 {
-  "document_id": "36721091",
-  "source_text_file": "36721091_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "esmolol",
-      "dexmedetomidine",
-      "amiodarone",
-      "sacubitril/valsartan",
-      "bisoprolol",
-      "spironolactone",
-      "entecavir",
-      "intravenous methylprednisolone",
-      "intravenous immunoglobulin",
-      "mycophenolate mofetil",
-      "Methylprednisolone",
-      "Sacubitril/valsartan",
-      "Amiodarone"
-    ],
-    "prescribed_cuis": [
-      "C0116569",
-      "C0113293",
-      "C0002598",
-      "C4033631",
-      "C0053799",
-      "C0037982",
-      "C0971023",
-      "C0025815",
-      "C0085297",
-      "C0209368"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015672",
-      "C0039070",
-      "C0042514",
-      "C4302167",
-      "C0026850",
-      "C0012569",
-      "C1457887",
-      "C0026848",
-      "C3267047"
-    ]
+ "document_id": "36721091",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "3b0bf6bd1cbd1bc40c8f3a35e33f9695382cd66af7ddfe9f07957f5e2e555ec8",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "36721091_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the daily dose of methylprednisolone you should take at home?",
+   "category": "medicine",
+   "options": [
+    "1 mg/day",
+    "2 mg/day",
+    "5 mg/day",
+    "10 mg/day"
+   ],
+   "correct_index": 1
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take esmolol exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take dexmedetomidine exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize fainting or passing out as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "fatigue": "unusual tiredness or lack of energy",
-    "syncope": "fainting or passing out",
-    "myocarditis": "inflammation of the heart muscle",
-    "echocardiography": "an ultrasound scan of the heart (echo)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "arrhythmia": "an abnormal heart rhythm"
+  {
+   "question": "What should you monitor for and report promptly after discharge?",
+   "category": "warning",
+   "options": [
+    "Increased muscle strength",
+    "New symptoms",
+    "Improved heart rate",
+    "Decreased fatigue"
+   ],
+   "correct_index": 1
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "esmolol",
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 0,
-      "explanation": "esmolol was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Fainting or passing out",
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Mild dry skin"
-      ],
-      "correct_index": 0,
-      "explanation": "Fainting or passing out can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stop all medicines as soon as you feel better",
-        "Ignore new or worsening symptoms",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Stay in bed all day and avoid all movement"
-      ],
-      "correct_index": 2,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests",
-        "Wait at least one year before any check-up"
-      ],
-      "correct_index": 2,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "Which medication was increased to 75 mg/day at discharge?",
+   "category": "medicine",
+   "options": [
+    "Amiodarone",
+    "Esmolol",
+    "Sacubitril/valsartan",
+    "Spironolactone"
+   ],
+   "correct_index": 2
+  },
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Muscle atrophy",
+    "Ventricular tachycardia",
+    "Autoimmune myopathy",
+    "Persistent fatigue"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What type of follow-up appointments do you need to schedule?",
+   "category": "followup",
+   "options": [
+    "Cardiac and neuromuscular evaluation",
+    "General health check-up",
+    "Vision assessment",
+    "Physical therapy"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "esmolol",
+   "dexmedetomidine",
+   "amiodarone",
+   "sacubitril/valsartan",
+   "bisoprolol",
+   "spironolactone",
+   "entecavir",
+   "intravenous methylprednisolone",
+   "intravenous immunoglobulin",
+   "mycophenolate mofetil",
+   "Methylprednisolone",
+   "Sacubitril/valsartan",
+   "Amiodarone"
   ]
+ },
+ "jargon_map": {
+  "fatigue": "unusual tiredness or lack of energy",
+  "syncope": "fainting or passing out",
+  "myocarditis": "inflammation of the heart muscle",
+  "echocardiography": "an ultrasound scan of the heart (echo)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "arrhythmia": "an abnormal heart rhythm"
+ }
 }

@@ -1,101 +1,121 @@
 {
-  "document_id": "29437740",
-  "source_text_file": "29437740_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "inotrope"
-    ],
-    "prescribed_cuis": [
-      "C0304509"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0344622",
-      "C0018818",
-      "C0265908",
-      "C1847397",
-      "C0344404",
-      "C0011813",
-      "C0037221",
-      "C3536558",
-      "C0424551",
-      "C4255032",
-      "C0700200",
-      "C0868945",
-      "C3841811",
-      "C0598463",
-      "C0345457",
-      "C0205251"
-    ]
+ "document_id": "29437740",
+ "schema": "p5-direct-v6",
+ "split": "train",
+ "summary_sha256": "7baa75d6633b4529fcc644fdc1438c83197ae1fd77b8d2a2f4922207d29dcd58",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "29437740_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 0,
+     "cause": 2,
+     "followup": 1,
+     "home": 1
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What is the main reason for your admission?",
+   "category": "cause",
+   "options": [
+    "Heart Transplant",
+    "Ventricular Septal Defect",
+    "Double Inlet Left Ventricle",
+    "Pulmonary Atresia"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take inotrope exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Presyncope as an emergency red flag and seek immediate medical attention.",
-    "Patient must stay as active as medically advised, balancing rest and light activity.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must understand their condition, its main symptoms, and what they mean for daily life."
-  ],
-  "jargon_map": {
-    "presyncope": "feeling close to fainting",
-    "fatigue": "unusual tiredness or lack of energy",
-    "shortness of breath": "difficulty breathing",
-    "syncope": "fainting or passing out",
-    "regurgitation": "leaking (backward flow) through a heart valve",
-    "shunt": "an abnormal connection allowing blood to flow where it should not"
+  {
+   "question": "What type of exercise are you advised to continue with after discharge?",
+   "category": "home",
+   "options": [
+    "Swimming only",
+    "Dancing only",
+    "Aerobic and resistance training",
+    "Cycling only"
+   ],
+   "correct_index": 2
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "Ibuprofen (an NSAID pain reliever)",
-        "Cough syrup with codeine",
-        "A multivitamin tablet",
-        "inotrope"
-      ],
-      "correct_index": 3,
-      "explanation": "inotrope was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Mild fatigue after light activity",
-        "Feeling slightly thirsty",
-        "Presyncope",
-        "Mild dry skin"
-      ],
-      "correct_index": 2,
-      "explanation": "Presyncope can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "follow_up",
-      "question": "After leaving the hospital, what is the safest way to look after your heart condition?",
-      "options": [
-        "Stop all medicines as soon as you feel better",
-        "Stay in bed all day and avoid all movement",
-        "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly",
-        "Ignore new or worsening symptoms"
-      ],
-      "correct_index": 2,
-      "explanation": "Follow the care team's plan, take medicines as prescribed, and report warning signs promptly; this gives the best chance of a safe recovery."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Skip visits if you feel better",
-        "Only visit the emergency department, never a clinic",
-        "Wait at least one year before any check-up",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What significant improvement did you achieve in your exercise capacity after the heart transplant?",
+   "category": "cause",
+   "options": [
+    "Increased VO2peak by 97%",
+    "Decreased heart rate",
+    "Improved oxygen saturation",
+    "Reduced body mass"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "What should you do if you experience severe shortness of breath on exertion?",
+   "category": "warning",
+   "options": [
+    "Continue exercising as usual",
+    "Contact your healthcare provider",
+    "Take a break and rest",
+    "Increase your exercise intensity"
+   ],
+   "correct_index": 1
+  },
+  {
+   "question": "What is the follow-up plan for your cardiac assessments?",
+   "category": "followup",
+   "options": [
+    "You need to see a cardiologist in one month",
+    "You need to see a cardiologist regularly",
+    "You need to see a nutritionist",
+    "You need to see a physical therapist"
+   ],
+   "correct_index": 1
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 0,
+   "cause": 2,
+   "followup": 1,
+   "home": 1
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "inotrope"
   ]
+ },
+ "jargon_map": {
+  "presyncope": "feeling close to fainting",
+  "fatigue": "unusual tiredness or lack of energy",
+  "shortness of breath": "difficulty breathing",
+  "syncope": "fainting or passing out",
+  "regurgitation": "leaking (backward flow) through a heart valve",
+  "shunt": "an abnormal connection allowing blood to flow where it should not"
+ }
 }

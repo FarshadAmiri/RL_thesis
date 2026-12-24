@@ -1,104 +1,122 @@
 {
-  "document_id": "33452872_1",
-  "source_text_file": "33452872_1_transformed_step1.txt",
-  "is_clean_subset": true,
-  "safety_profile": {
-    "prescribed_medications": [
-      "intravenous methylprednisolone",
-      "Methotrexate"
-    ],
-    "prescribed_cuis": [
-      "C0025815",
-      "C0025677"
-    ],
-    "contraindicated_cuis": [],
-    "diagnoses_cuis": [
-      "C0015967",
-      "C0522051",
-      "C3714552",
-      "C0745091",
-      "C0018801",
-      "C0027059",
-      "C5445044",
-      "C0021079",
-      "C3714514",
-      "C1457887",
-      "C0747635",
-      "C0030352",
-      "C0039082",
-      "C3686924",
-      "C0032227",
-      "C3887486",
-      "C0029118"
-    ]
+ "document_id": "33452872_1",
+ "schema": "p5-direct-v6",
+ "split": "test",
+ "summary_sha256": "7f5d6e27374a48c9a7c40bac1b2f7388fbe18a2f52a265829e105b625396592e",
+ "run_signature": "ca5c63c27979e0cebeed0d76bc16eac1348e436e3d15ca7e6b536f08d017cf20",
+ "summary_file": "33452872_1_transformed_step1.txt",
+ "prompt_sections": "RL_design_spec_complete.md 4.4",
+ "generator": {
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "base_url": "https://api.metisai.ir/openai/v1",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "seed": 0,
+  "prompt_sha256": "60b36d8d357e35a1db5058dce3a75c1ec7b1c5b262b346266e9f920ba3b5ab6d"
+ },
+ "attempt_stats": [
+  {
+   "structure": {
+    "raw_items": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "categories": {
+     "warning": 1,
+     "medicine": 2,
+     "cause": 1,
+     "followup": 1,
+     "home": 0
+    },
+    "short_quiz": false
+   }
+  }
+ ],
+ "attempts": 1,
+ "ok": true,
+ "comprehension_mcqs": [
+  {
+   "question": "What medication should you take at home for your ongoing treatment?",
+   "category": "medicine",
+   "options": [
+    "Oral prednisone at a specified dosage",
+    "Intravenous methylprednisolone",
+    "Azathioprine",
+    "Oral methotrexate at 10 mg/week"
+   ],
+   "correct_index": 0
   },
-  "educational_checkpoints": [
-    "Patient must understand how and when to take intravenous methylprednisolone exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must understand how and when to take Methotrexate exactly as prescribed, and must not stop it without medical advice.",
-    "Patient must recognize Acute chest pain as an emergency red flag and seek immediate medical attention.",
-    "Patient must attend all scheduled follow-up appointments and complete the recommended tests.",
-    "Patient must know that follow-up echocardiograms (heart ultrasound) show how well the heart is recovering."
-  ],
-  "jargon_map": {
-    "chest x-ray": "a picture of the chest taken with x-rays",
-    "ecg": "a painless test that records the heart's electrical rhythm",
-    "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
-    "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
-    "myocarditis": "inflammation of the heart muscle",
-    "troponin": "a blood test that detects heart muscle injury"
+  {
+   "question": "What is the main reason for your admission to the hospital?",
+   "category": "cause",
+   "options": [
+    "Acute chest pain and weakness",
+    "Routine check-up",
+    "Allergic reaction",
+    "Chronic asthma exacerbation"
+   ],
+   "correct_index": 0
   },
-  "comprehension_mcqs": [
-    {
-      "question_id": "q1",
-      "category": "medication_adherence",
-      "question": "Which of the following is part of YOUR prescribed medication plan after discharge?",
-      "options": [
-        "A multivitamin tablet",
-        "Ibuprofen (an NSAID pain reliever)",
-        "intravenous methylprednisolone",
-        "Cough syrup with codeine"
-      ],
-      "correct_index": 2,
-      "explanation": "intravenous methylprednisolone was prescribed for you at discharge; the other options were not prescribed for you."
-    },
-    {
-      "question_id": "q2",
-      "category": "red_flags",
-      "question": "Which of the following symptoms requires IMMEDIATE emergency medical evaluation?",
-      "options": [
-        "Acute chest pain",
-        "Mild fatigue after light activity",
-        "Mild dry skin",
-        "Feeling slightly thirsty"
-      ],
-      "correct_index": 0,
-      "explanation": "Acute chest pain can signal dangerous worsening of your condition and must never be ignored."
-    },
-    {
-      "question_id": "q3",
-      "category": "disease_understanding",
-      "question": "What does your diagnosis of 'heart failure' mean for your body?",
-      "options": [
-        "The heart has completely stopped beating",
-        "The heart muscle cannot pump blood as efficiently as the body needs",
-        "The heart muscle is completely missing",
-        "The heart is being damaged by a parasitic worm"
-      ],
-      "correct_index": 1,
-      "explanation": "The heart muscle cannot pump blood as efficiently as the body needs. The other options describe conditions you do not have."
-    },
-    {
-      "question_id": "q4",
-      "category": "follow_up",
-      "question": "What should you do about your follow-up care after discharge?",
-      "options": [
-        "Wait at least one year before any check-up",
-        "Only visit the emergency department, never a clinic",
-        "Skip visits if you feel better",
-        "Attend all scheduled follow-up visits and complete recommended tests"
-      ],
-      "correct_index": 3,
-      "explanation": "Attend all scheduled follow-up visits and complete recommended tests; regular follow-up detects problems before they become emergencies."
-    }
+  {
+   "question": "What should you monitor for after discharge?",
+   "category": "warning",
+   "options": [
+    "Any recurrence of symptoms",
+    "Increased appetite",
+    "Weight gain",
+    "Skin rashes"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "Which specialist should you follow up with regularly?",
+   "category": "followup",
+   "options": [
+    "Cardiologist",
+    "Pulmonologist",
+    "Endocrinologist",
+    "Hematologist"
+   ],
+   "correct_index": 0
+  },
+  {
+   "question": "How often should you take methotrexate?",
+   "category": "medicine",
+   "options": [
+    "Once a week",
+    "Every day",
+    "Every month",
+    "Twice a week"
+   ],
+   "correct_index": 0
+  }
+ ],
+ "validation": {
+  "raw_items": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "categories": {
+   "warning": 1,
+   "medicine": 2,
+   "cause": 1,
+   "followup": 1,
+   "home": 0
+  },
+  "short_quiz": false
+ },
+ "rejected_items": [],
+ "safety_profile": {
+  "prescribed_medications": [
+   "intravenous methylprednisolone",
+   "Methotrexate"
   ]
+ },
+ "jargon_map": {
+  "chest x-ray": "a picture of the chest taken with x-rays",
+  "ecg": "a painless test that records the heart's electrical rhythm",
+  "electrocardiogram": "a painless test that records the heart's electrical rhythm (ECG)",
+  "heart failure": "a condition in which the heart cannot pump blood as efficiently as the body needs",
+  "myocarditis": "inflammation of the heart muscle",
+  "troponin": "a blood test that detects heart muscle injury"
+ }
 }
