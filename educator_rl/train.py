@@ -516,6 +516,14 @@ def _truncate_prompts(members, keep_prompt: int) -> None:
             r["completion_mask"] = [0] * keep_p + [1] * c
 
 
+def reuse_policy_logps(model, cfg):
+    """The rollout policy is still current for a single deterministic forward/backward pass."""
+    import torch
+    return (cfg.inner_epochs == 1 and cfg.lora_dropout == 0 and
+            not any(isinstance(m, torch.nn.Dropout) and m.p > 0 for m in model.modules()) and
+            not getattr(model.config, "attention_dropout", 0))
+
+
 def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: dict = None) -> dict:
     """Accumulate gradients for one summary's group (no optimizer step; the loop steps after B summaries).
 
@@ -541,13 +549,15 @@ def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: di
         for m in usable:
             for r in m["records"]:
                 ids, attn, mask = _tensors(tok, r, device)
-                logp_old = torch.tensor(r["logp_old"], dtype=torch.float32, device=device)
+                logp_old = torch.tensor(r["logp_old"], dtype=torch.float32, device=device) if "logp_old" in r else None
                 if ref_ctx is not None:
                     with ref_ctx(), torch.no_grad():
                         logp_ref = token_logprobs(model, ids, attn, mask)
-                else:
-                    logp_ref = logp_old.clone()
                 logp_new = token_logprobs(model, ids, attn, mask)
+                if logp_old is None:
+                    logp_old = logp_new.detach()
+                if ref_ctx is None:
+                    logp_ref = logp_old
                 loss, st = grpo_loss(logp_new, logp_old, logp_ref, m["advantage"],
                                      clip_epsilon=cfg.clip_epsilon, beta_kl=cfg.beta_kl, normalizer=L)
                 (loss * (scale / epochs)).backward()
@@ -747,7 +757,7 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["patient_seconds"] = members[0]["patient_seconds"]
             stats["patient_micro_batch"] = cfg.patient_micro_batch
             try:
-                if any(m.get("keep") for m in members):
+                if any(m.get("keep") for m in members) and not reuse_policy_logps(model, cfg):
                     compute_old_logps(model, tok, members, cfg)
                 stats["old_logps_seconds"] = round(time.perf_counter() - rollout_end, 3)
                 stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))

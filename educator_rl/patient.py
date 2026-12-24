@@ -600,7 +600,7 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
                                    'Use short phrases, double quotes and JSON null. No Markdown. '
                                    'Use only the nurse’s statements.')
             replies = self.generate_batch([prompts[i] for i in pending], self.temp_memorize, limit,
-                                          self.seed, prefix='{"items":[')
+                                          self.seed, prefix='{"items":[' if limit == 512 else "")
             for i, raw in zip(pending, replies):
                 if hasattr(inputs[i][0], "memory_debug"):
                     inputs[i][0].memory_debug.append(raw)

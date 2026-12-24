@@ -40,16 +40,23 @@ MEMORIZE_TEMPLATE = Template(
     '"""\n'
     "$statements\n"
     '"""\n\n'
-    "Write what would actually stick in your mind after hearing this once.\n"
-    "- One short item per distinct point (a few words each, at most 8 words).\n"
+    "Recall the new instructions and facts in the nurse's words. First identify what to do, "
+    "when, and why. Store each clear point in items, even if you don't know the medical reason.\n"
+    "- Use one short item per distinct point, at most $item_max_words words.\n"
     "- Put each item in one category: cause, warning, medicine, home, followup.\n"
-    "- You may keep the name of your illness or a medicine, but only together with what it is for or what to do.\n"
-    "- For any other medical word that was not explained in plain words, do not keep it. List it in "
-    '"not_understood".\n'
+    "- Keep an illness or medicine name only with its purpose or an action.\n"
+    "- Put only unexplained specialist terms in not_understood. Everyday actions, meals, times, "
+    "common symptoms and the words doctor and medicine are familiar. Keep any clear action even "
+    "if a different term is confusing. Use [] for not_understood if nothing is confusing.\n"
     "- Keep only what the nurse actually said. Do not add anything from your own knowledge.\n"
     '- If the nurse repeated or corrected something you already remember, set "update_of" to that item\'s id.\n\n'
-    "Return only JSON:\n"
-    '{"items":[{"category":"...","text":"...","update_of":null}],"not_understood":["..."]}'
+    "Format examples only. Never copy facts from these examples.\n"
+    'Nurse: Walk slowly each morning.\n'
+    '{"items":[{"category":"home","text":"Walk slowly each morning","update_of":null}],"not_understood":[]}\n'
+    'Nurse: You have tachycardia. Keep a record of your pulse.\n'
+    '{"items":[{"category":"home","text":"Keep a record of my pulse","update_of":null}],"not_understood":["tachycardia"]}\n'
+    "Return only JSON for the actual nurse message above. Use empty items only if it contains "
+    "no understandable point."
 )
 
 # --- Section 5.5: patient call 2, dialogue ----------------------------------------------

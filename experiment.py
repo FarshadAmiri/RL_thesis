@@ -19,7 +19,7 @@ from educator_rl.cohort import load_curated_episodes, MCQ_SCHEMA
 from educator_rl.config import ALLOWED_WRITE_ROOT, PKG_ROOT
 from educator_rl.data import write_manifest, episode_seed, persona_for
 from educator_rl.rollout import chat_text, generate_turn, _record_tokens, _sample_batch
-from educator_rl.train import (build_policy, train, write_metrics, update_from_group, compute_old_logps,
+from educator_rl.train import (build_policy, train, write_metrics, update_from_group, compute_old_logps, reuse_policy_logps,
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
@@ -169,6 +169,7 @@ def check_patient(cfg):
                 for case, r in zip(cases, runners)]
         write_json(path, {"effective_batch": cfg.patient_micro_batch, "cases": rows})
     print("[patient_check]", [row["score"] for row in rows], flush=True)
+    return rows
 
 
 def benchmark_patient(cfg, episode):
@@ -247,11 +248,15 @@ def benchmark(cfg, model, tok, episode):
     torch.cuda.empty_cache()
     torch.cuda.reset_peak_memory_stats()
     times = {}
-    for label, operation in (
-        ("old_logps", lambda: compute_old_logps(model, tok, members, cfg)),
+    operations = [
         ("reference_and_backward", lambda: update_from_group(model, tok, members, cfg, optimizer)),
         ("optimizer_step", lambda: _clip_and_step(model, optimizer, {})),
-    ):
+    ]
+    if reuse_policy_logps(model, cfg):
+        times["old_logps"] = 0.0
+    else:
+        operations.insert(0, ("old_logps", lambda: compute_old_logps(model, tok, members, cfg)))
+    for label, operation in operations:
         torch.cuda.synchronize()
         started = perf_counter()
         operation()
@@ -319,6 +324,11 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("The final test requires a trained adapter.")
     if mode == "train" and previous and not (previous / "optimizer_state.pt").is_file():
         raise ValueError("Continuation requires the previous optimizer state.")
+    if mode == "train" and backend == "local":
+        controls = check_patient(cfg)
+        if sum(row["score"] == 1 for row in controls) < 3:
+            raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
+                               "See patient_check.json before training.")
     train_set = corpus(cfg, "train")
     validation = corpus(cfg, "val")[:eval_notes]
     start, step = 0, 0
@@ -369,6 +379,8 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         return cfg.out_dir
     if validation:
         before = evaluate(cfg, model, tok, validation, "validation_before")
+        if before["abstention_rate"] == 1:
+            raise RuntimeError("All validation answers were E. Inspect validation_before.json before training.")
     rows = train(cfg, selected, model, tok, start_step=step)
     write_metrics(cfg, rows)
     updates = sum(bool(x["weights_updated"]) for x in rows)
