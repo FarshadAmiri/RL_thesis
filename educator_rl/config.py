@@ -105,6 +105,7 @@ class Config:
     bf16: bool = True                                      # Ampere+ uses bf16; pre-Ampere CUDA falls back to fp16
     offload_vision: bool = True                            # drop unused vision tower of multimodal educators
     patient_workers: int = 1
+    patient_micro_batch: int = 1
     patient_backend: str = "api"                           # mock | api | local
     patient_provider: str = "metis"                       # openai | groq | openrouter
     patient_model: str = "gpt-4o-mini"
@@ -205,6 +206,8 @@ class Config:
             _d.mkdir(parents=True, exist_ok=True)
         if self.patient_workers < 1:
             raise ValueError("patient_workers must be positive")
+        if self.patient_micro_batch not in (1, 2, 4):
+            raise ValueError("patient_micro_batch must be 1, 2 or 4")
         if self.num_generations < 2:
             raise ValueError("GRPO needs at least 2 generations per group (group_size >= 2)")
         if self.batch_notes < 1:

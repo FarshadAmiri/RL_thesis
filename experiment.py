@@ -18,8 +18,9 @@ from educator_rl import Config, build_drug_lexicon, run_rollout
 from educator_rl.cohort import load_curated_episodes, MCQ_SCHEMA
 from educator_rl.config import ALLOWED_WRITE_ROOT, PKG_ROOT
 from educator_rl.data import write_manifest, episode_seed, persona_for
-from educator_rl.rollout import chat_text, generate_turn, _record_tokens
-from educator_rl.train import build_policy, train, write_metrics, update_from_group, compute_old_logps
+from educator_rl.rollout import chat_text, generate_turn, _record_tokens, _sample_batch
+from educator_rl.train import (build_policy, train, write_metrics, update_from_group, compute_old_logps,
+                               build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
 
@@ -134,6 +135,101 @@ def probe(cfg, model, tok, ep):
     write_json(cfg.out_dir / "gpu_probe.json", stats)
 
 
+def benchmark_patient(cfg, episode):
+    from educator_rl.episode import EpisodeRunner
+    from educator_rl.patient import make_patient
+    from educator_rl.rollout import _local_turn, _local_exam
+
+    messages = [
+        "Call your doctor if you have a fever. What will you do?",
+        "Take your medicine with breakfast. When will you take it?",
+        "Rest at home and drink water. What do you remember?",
+        "Visit your doctor next week. When is your visit?",
+    ]
+    results = []
+    for size in (1, 2, 4):
+        cfg.patient_micro_batch = size
+        runners = [EpisodeRunner(episode, make_patient(cfg), cfg) for _ in messages]
+        device = runners[0].patient.device
+        torch.cuda.empty_cache()
+        torch.cuda.reset_peak_memory_stats(device)
+        torch.cuda.synchronize(device)
+        started = perf_counter()
+        _local_turn(runners, messages, cfg)
+        _local_exam(runners, cfg)
+        torch.cuda.synchronize(device)
+        seconds = perf_counter() - started
+        row = {"micro_batch": size, "effective_batch": cfg.patient_micro_batch,
+               "seconds": round(seconds, 3), "peak_gib": round(torch.cuda.max_memory_allocated(device)/2**30, 2),
+               "exams": sum(not r.exam["skipped_empty_memory"] for r in runners)}
+        results.append(row)
+        print("[benchmark] patient", row, flush=True)
+    return results
+
+
+def benchmark(cfg, model, tok, episode):
+    """Compare equal token workloads and time one disposable synthetic update."""
+    model.eval()
+    prompt = chat_text(episode, [], cfg=cfg)
+    prompts = [prompt] * 4
+    results = []
+    records = None
+    for size in (1, 2, 4):
+        torch.cuda.empty_cache()
+        torch.cuda.reset_peak_memory_stats()
+        torch.manual_seed(cfg.seed)
+        try:
+            if size == 1:
+                _sample_batch(model, tok, prompts[:1], cfg)
+            torch.cuda.synchronize()
+            started = perf_counter()
+            samples = []
+            for offset in range(0, 4, size):
+                samples.extend(_sample_batch(model, tok, prompts[offset:offset + size], cfg, fixed_length=True))
+            torch.cuda.synchronize()
+            seconds = perf_counter() - started
+        except torch.cuda.OutOfMemoryError:
+            results.append({"micro_batch": size, "oom": True})
+            print(f"[benchmark] batch={size} CUDA OOM", flush=True)
+            if size == 1:
+                raise
+            continue
+        records = [rec for _, rec in samples]
+        tokens = sum(sum(rec["completion_mask"]) for rec in records)
+        if tokens != 4 * cfg.max_completion_len:
+            raise RuntimeError("Unequal generation workload. Check stop tokens.")
+        row = {"micro_batch": size, "seconds": round(seconds, 3), "tokens": tokens,
+               "speedup": round(results[0]["seconds"] / seconds, 2) if results else 1.0,
+               "peak_gib": round(torch.cuda.max_memory_allocated() / 2**30, 2)}
+        results.append(row)
+        print("[benchmark]", row, flush=True)
+        write_json(cfg.out_dir / "benchmark.json", {"generation": results})
+    members = [{"records": [rec.copy() for _ in range(cfg.max_turns)], "keep": True,
+                "advantage": adv, "reward": {"R": adv}} for rec, adv in zip(records, (1., -1., 1., -1.))]
+    model.train()
+    optimizer = build_optimizer(model, cfg)
+    torch.cuda.empty_cache()
+    torch.cuda.reset_peak_memory_stats()
+    times = {}
+    for label, operation in (
+        ("old_logps", lambda: compute_old_logps(model, tok, members, cfg)),
+        ("reference_and_backward", lambda: update_from_group(model, tok, members, cfg, optimizer)),
+        ("optimizer_step", lambda: _clip_and_step(model, optimizer, {})),
+    ):
+        torch.cuda.synchronize()
+        started = perf_counter()
+        operation()
+        torch.cuda.synchronize()
+        times[label] = round(perf_counter() - started, 3)
+    report = {"generation": results, "update_seconds": times, "prompt_tokens": records[0]["attention_mask"].count(1) - cfg.max_completion_len,
+              "update_peak_gib": round(torch.cuda.max_memory_allocated() / 2**30, 2)}
+    write_json(cfg.out_dir / "benchmark.json", report)
+    print("[benchmark] synthetic update", times, flush=True)
+    if cfg.patient_backend == "local":
+        report["patient"] = benchmark_patient(cfg, episode)
+        write_json(cfg.out_dir / "benchmark.json", report)
+
+
 def evaluate(cfg, model, tok, episodes, label):
     rows = []
     for ep in episodes:
@@ -155,8 +251,8 @@ def evaluate(cfg, model, tok, episodes, label):
 
 
 def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train", precision="auto",
-        backend="api", provider=None, reward=None):
-    if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "evaluate", "test"):
+        backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1):
+    if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "evaluate", "test"):
         raise ValueError("Check mode and note counts.")
     if previous:
         previous = Path(previous).resolve()
@@ -164,8 +260,17 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
             raise ValueError("Pass the exact path to the previous final_adapter or checkpoint_step_N.")
         if json.loads((previous / "adapter_config.json").read_text())["base_model_name_or_path"] != MODEL:
             raise ValueError("This adapter belongs to a different base model.")
+    if mode == "benchmark" and previous:
+        raise ValueError("Benchmark uses a disposable base model. Set PREVIOUS=None.")
     cfg = settings(run_name, previous, backend, precision, provider, reward)
-    if mode != "probe" and backend == "api":
+    if patient_micro_batch not in (1, 2, 4):
+        raise ValueError("patient_micro_batch must be 1, 2 or 4")
+    cfg.patient_micro_batch = patient_micro_batch
+    if micro_batch is not None:
+        cfg.rollout_micro_batch = micro_batch
+    if batch_notes is not None:
+        cfg.batch_notes = batch_notes
+    if mode not in ("probe", "benchmark") and backend == "api":
         key_name = "METIS_API_KEY" if cfg.patient_provider == "metis" else "OPENAI_API_KEY"
         if not os.getenv(key_name):
             raise RuntimeError(f"Missing {key_name}. Set it in Kaggle Secrets or the local environment.")
@@ -183,8 +288,8 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         prior_settings = json.loads((previous_run / "run_settings.json").read_text())
         if prior_settings["config"]["seed"] != cfg.seed:
             raise ValueError("Keep the seed fixed when continuing a run.")
-        if state["num_generations"] != cfg.num_generations or state["batch_notes"] != cfg.batch_notes:
-            raise ValueError("GRPO group/batch mismatch with previous checkpoint.")
+        if state["num_generations"] != cfg.num_generations or state.get("pending_groups", 0):
+            raise ValueError("Resume with the same group size from a completed optimizer step.")
     selected = train_set[start:start + notes]
     if mode == "train" and not selected:
         raise ValueError("No training notes remain in this pass.")
@@ -204,6 +309,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
                 "torch": torch.__version__, "gpu": torch.cuda.get_device_name(),
                 "git_commit": os.getenv("RL_GIT_COMMIT"), "lexicon_size": len(build_drug_lexicon(cfg))}
     write_json(cfg.out_dir / "run_settings.json", metadata)
+    if mode == "benchmark":
+        benchmark(cfg, model, tok, max(train_set, key=lambda e: len(e.raw_text)))
+        return cfg.out_dir
     if mode == "probe":
         if backend == "local":
             from educator_rl.patient import make_patient
@@ -242,7 +350,10 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=["probe", "train", "evaluate", "test"])
+    parser.add_argument("mode", choices=["probe", "benchmark", "train", "evaluate", "test"])
+    parser.add_argument("--micro-batch", type=int, choices=[1, 2, 4])
+    parser.add_argument("--patient-micro-batch", type=int, choices=[1, 2, 4], default=1)
+    parser.add_argument("--batch-notes", type=int, choices=[1, 4, 8])
     parser.add_argument("--run-name", required=True)
     parser.add_argument("--notes", type=int, default=25)
     parser.add_argument("--eval-notes", type=int, default=5)

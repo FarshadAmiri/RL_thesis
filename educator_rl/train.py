@@ -740,11 +740,16 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             t0 = time.time()
             torch.manual_seed(ep.seed + epoch * 1000003)
             members = run_group(model, tok, ep, cfg)
+            rollout_end = time.perf_counter()
             stats = {"epoch": epoch, "step": step, "summary_id": ep.summary_id,
                      "sequential_id": ep.sequential_id, "started": t0}
+            stats["rollout_seconds"] = round(time.time() - t0, 3)
+            stats["patient_seconds"] = members[0]["patient_seconds"]
+            stats["patient_micro_batch"] = cfg.patient_micro_batch
             try:
                 if any(m.get("keep") for m in members):
                     compute_old_logps(model, tok, members, cfg)
+                stats["old_logps_seconds"] = round(time.perf_counter() - rollout_end, 3)
                 stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))
             except torch.cuda.OutOfMemoryError as exc:
                 optimizer.zero_grad(set_to_none=True)
@@ -763,11 +768,21 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
                     if torch.cuda.is_available():
                         torch.cuda.empty_cache()
                     stats.update({"skipped": True, "oom": "%s" % str(exc2)[:200]})
+            backward_end = time.perf_counter()
+            stats["backward_seconds"] = round(backward_end - rollout_end - stats.get("old_logps_seconds", 0), 3)
             stepped = False
             if not stats.get("skipped"):
                 pending += 1
             if pending >= max(1, int(cfg.batch_notes)) or index == len(episodes) - 1:
                 stepped = _flush_step()
+            if torch.cuda.is_available():
+                torch.cuda.synchronize()
+            stats["optimizer_seconds"] = round(time.perf_counter() - backward_end, 3) if stepped else 0.0
+            stats["micro_batch"] = cfg.rollout_micro_batch
+            print(f"[GRPO] doc {ep.sequential_id} | rollout {stats['rollout_seconds']}s | "
+                  f"old logps {stats.get('old_logps_seconds', 0)}s | reference + backward "
+                  f"{stats['backward_seconds']}s | optimizer {stats['optimizer_seconds']}s | "
+                  f"updated={stepped}", flush=True)
             stats["lr"] = optimizer.param_groups[0]["lr"]
             stats["R"] = _mean_component(members, "R")
             stats["S"] = _mean_component(members, "S")

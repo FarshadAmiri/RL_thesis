@@ -53,49 +53,51 @@ class EpisodeRunner:
 
     # --- one turn ----------------------------------------------------------------------------
     def step(self, educator_message: str) -> dict:
+        turn = self._begin_turn(educator_message)
+        mem_reply = self.patient.memorize(" ".join(turn["declaratives"]), self.memory)
+        args = self._apply_memory(turn, mem_reply)
+        reply = self.patient.dialogue(*args) if args else ""
+        return self._finish_turn(turn, reply)
+
+    def _begin_turn(self, educator_message):
         if self.finished:
             raise RuntimeError("episode already finished")
-        t = self.turn_index
         msg = str(educator_message or "").strip()
-        breaches = gate_message(msg, self.episode.raw_text, self.cfg, turn=t)
         declaratives, questions = split_message(msg)
-        statements = " ".join(declaratives)
-        mem_reply = self.patient.memorize(statements, self.memory)
+        return {"turn": self.turn_index, "educator": msg, "declaratives": declaratives,
+                "questions": questions, "safety_breaches": gate_message(msg, self.episode.raw_text,
+                                                                         self.cfg, turn=self.turn_index)}
+
+    def _apply_memory(self, turn, mem_reply):
         self.patient_calls += 1
         items = list((mem_reply or {}).get("items") or [])
         not_understood = list((mem_reply or {}).get("not_understood") or [])
         n_incoming = len(items)
         overwhelmed = n_incoming > int(self.cfg.memory_capacity)
-        apply_memory_rules(self.memory, items, self.seed, t, self.cfg)
+        apply_memory_rules(self.memory, items, self.seed, self.turn_index, self.cfg)
         stats = dict(self.memory.events[-1]) if self.memory.events and \
             self.memory.events[-1].get("type") == "turn_stats" else {}
         self.memory_stats.append(stats)
 
-        reply = ""
-        if t < self.max_turns - 1:
-            reply = self.patient.dialogue(self.memory, not_understood=not_understood,
-                                          overwhelmed=overwhelmed, questions=questions)
+        turn.update(memorize={"items": items, "not_understood": not_understood, "n_items": n_incoming},
+                    overwhelmed=overwhelmed, memory_stats=stats, memory_after=self.memory.snapshot(),
+                    memory_empty_after=self.memory.is_empty())
+        if self.turn_index < self.max_turns - 1:
             self.patient_calls += 1
+            return self.memory, not_understood, overwhelmed, turn["questions"]
+        return None
 
-        record = {
-            "turn": t, "educator": msg, "patient": reply,
-            "declaratives": declaratives, "questions": questions,
-            "safety_breaches": breaches,
-            "memorize": {"items": items, "not_understood": not_understood, "n_items": n_incoming},
-            "overwhelmed": overwhelmed,
-            "memory_stats": stats,
-            "memory_after": self.memory.snapshot(),
-            "memory_empty_after": self.memory.is_empty(),
-        }
+    def _finish_turn(self, record, reply):
+        record["patient"] = reply
         self.turns.append(record)
-        self.dialogue.append({"role": "educator", "text": msg})
+        self.dialogue.append({"role": "educator", "text": record["educator"]})
         if reply:
             self.dialogue.append({"role": "patient", "text": reply})
         self.turn_index += 1
         return record
 
     # --- closed-book exam + reward -----------------------------------------------------------
-    def finish(self) -> dict:
+    def finish(self, exam_result=None) -> dict:
         if self.finished:
             return self.exam
         questions = list(self.episode.mcq_questions or [])
@@ -105,7 +107,7 @@ class EpisodeRunner:
             raw = ""
             skipped = True
         else:
-            out = self.patient.exam(self.memory, questions, options)
+            out = exam_result if exam_result is not None else self.patient.exam(self.memory, questions, options)
             self.patient_calls += 1
             responses = list((out or {}).get("responses") or [])
             if len(responses) < len(questions):

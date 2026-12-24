@@ -21,7 +21,9 @@ FIELDS = ["timestamp", "step", "epoch", "sequential_id", "doc_id", "R", "S", "E"
           "items_per_turn", "mem_dropped", "mem_degraded", "corrections",
           "zero_item_frac", "question_only_frac", "list_rate", "ngram_rep",
           "advantage", "kl", "clip_frac", "loss", "lr", "skipped", "weights_updated",
-          "proxy", "seconds", "grad_norm", "optimizer_steps", "peak_vram_gib", "safety_rate", "patient_calls", "completion_tokens"]
+          "proxy", "seconds", "grad_norm", "optimizer_steps", "peak_vram_gib", "safety_rate", "patient_calls", "completion_tokens",
+          "micro_batch", "rollout_seconds", "old_logps_seconds", "backward_seconds", "optimizer_seconds",
+          "patient_seconds", "patient_micro_batch"]
 HISTORY_FILE = "episodes_history.jsonl"
 CATS = ("warning", "medicine", "cause", "followup", "home")
 
@@ -120,6 +122,10 @@ def _flat_row(row: dict, updated: bool) -> dict:
         "loss": row.get("loss"), "lr": row.get("lr"), "skipped": int(bool(row.get("skipped"))),
         "weights_updated": int(updated), "proxy": int(bool(row.get("proxy"))),
         "seconds": row.get("seconds"),
+        "micro_batch": row.get("micro_batch"), "rollout_seconds": row.get("rollout_seconds"),
+        "patient_seconds": row.get("patient_seconds"), "patient_micro_batch": row.get("patient_micro_batch"),
+        "old_logps_seconds": row.get("old_logps_seconds"), "backward_seconds": row.get("backward_seconds"),
+        "optimizer_seconds": row.get("optimizer_seconds"),
         "grad_norm": row.get("grad_norm"), "optimizer_steps": row.get("optimizer_steps"),
         "peak_vram_gib": row.get("peak_vram_gib"),
         "safety_rate": row.get("safety_rate"), "patient_calls": row.get("patient_calls"),

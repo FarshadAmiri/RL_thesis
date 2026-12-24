@@ -16,6 +16,7 @@ from .episode import EpisodeRunner
 from .llm import clean_output, generation_kwargs, had_think, render_chat_prompt
 from .patient import make_patient
 from .prompts import educator_prompt
+from .reward import shuffled_options
 
 
 def render_educator_prompt(tokenizer, prompt: str):
@@ -173,7 +174,7 @@ def _pad_batch(tokenizer, prompts, max_prompt_len):
     return ids, attn, lens, max(lens)
 
 
-def _sample_batch(policy, tokenizer, prompts, cfg):
+def _sample_batch(policy, tokenizer, prompts, cfg, *, fixed_length=False):
     """One batched sample across the group; per-row truncation on CUDA OOM mirrors generate_turn."""
     import torch
     device = getattr(policy, "device", "cpu")
@@ -185,6 +186,7 @@ def _sample_batch(policy, tokenizer, prompts, cfg):
         with torch.no_grad():
             return policy.generate(
                 input_ids=ids, attention_mask=attn, max_new_tokens=new_tokens, do_sample=True,
+                min_new_tokens=new_tokens if fixed_length else 0,
                 temperature=max(0.01, cfg.temperature), top_p=cfg.top_p, top_k=0,
                 pad_token_id=tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id,
                 eos_token_id=stops or None, **generation_kwargs(tokenizer))
@@ -211,6 +213,56 @@ def _sample_batch(policy, tokenizer, prompts, cfg):
     return result
 
 
+def _patient_batches(cfg, inputs, generate):
+    import torch
+    results = []
+    while len(results) < len(inputs):
+        size = cfg.patient_micro_batch
+        start = len(results)
+        try:
+            results.extend(generate(inputs[start:start + size]))
+        except torch.cuda.OutOfMemoryError:
+            if size == 1:
+                raise
+            cfg.patient_micro_batch = max(1, size // 2)
+            print(f"[patient] CUDA OOM: retrying with micro-batch {cfg.patient_micro_batch}", flush=True)
+            with torch.cuda.device(cfg.patient_device):
+                torch.cuda.empty_cache()
+    return results
+
+
+def _local_turn(runners, messages, cfg):
+    patient = runners[0].patient
+    turns = [r._begin_turn(message) for r, message in zip(runners, messages)]
+    inputs = [(r.patient, " ".join(t["declaratives"]), r.memory) for r, t in zip(runners, turns)]
+    memories = _patient_batches(cfg, inputs, patient.batch_memorize)
+    args = [r._apply_memory(t, m) for r, t, m in zip(runners, turns, memories)]
+    replies = [""] * len(runners)
+    if args[0] is not None:
+        prompts = [r.patient._dialogue_prompt(*a) for r, a in zip(runners, args)]
+        seed = patient.seed + 31 * runners[0].turn_index + 7
+        raw = _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
+            group, patient.temp_dialogue, 80, seed))
+        replies = [r.patient._dialogue_result(text) for r, text in zip(runners, raw)]
+    for r, t, reply in zip(runners, turns, replies):
+        r._finish_turn(t, reply)
+
+
+def _local_exam(runners, cfg):
+    patient = runners[0].patient
+    active = [r for r in runners if not r.memory.is_empty()]
+    questions = list(runners[0].episode.mcq_questions or [])
+    options, _ = shuffled_options(runners[0].episode)
+    prompts = [r.patient._exam_prompt(r.memory, questions, options) for r in active]
+    raw = _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
+        group, patient.temp_exam, 160, patient.seed))
+    for r, text in zip(active, raw):
+        r.finish(r.patient._exam_result(text, questions))
+    for r in runners:
+        if not r.finished:
+            r.finish()
+
+
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
     """G rollouts of one episode sharing summary/persona/seed, sampled turn-synchronised across the group."""
     from .grpo import group_advantages
@@ -219,6 +271,8 @@ def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
     workers = min(cfg.patient_workers, G) if cfg.patient_backend == "api" else 1
     runners = [EpisodeRunner(episode, patients[i], cfg) for i in range(G)]
     records = [[] for _ in range(G)]
+    batched_patient = cfg.patient_backend == "local" and cfg.patient_micro_batch > 1 and not patient_factory
+    patient_seconds = 0.0
     t0 = time.time()
     was_training = getattr(policy, "training", False)
     if was_training:
@@ -230,17 +284,32 @@ def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
             prompts = [prompt_text(episode, runners[i], turn, cfg) for i in range(G)]
             chunk = max(1, min(G, int(getattr(cfg, "rollout_micro_batch", 1) or 1)))
             samples = []
-            for start in range(0, G, chunk):
-                part = prompts[start:start + chunk]
-                samples.extend(_sample_batch(policy, tokenizer, part, cfg))
-            if pool:
+            while len(samples) < G:
+                start = len(samples)
+                try:
+                    samples.extend(_sample_batch(policy, tokenizer, prompts[start:start + chunk], cfg))
+                except torch.cuda.OutOfMemoryError:
+                    if chunk == 1:
+                        raise
+                    chunk = max(1, chunk // 2)
+                    cfg.rollout_micro_batch = chunk
+                    print(f"[rollout] CUDA OOM: retrying with micro-batch {chunk}", flush=True)
+                    torch.cuda.empty_cache()
+            patient_start = time.perf_counter()
+            if batched_patient:
+                _local_turn(runners, [text for text, _ in samples], cfg)
+            elif pool:
                 list(pool.map(lambda pair: pair[0].step(pair[1][0]), zip(runners, samples)))
             else:
                 for runner, (text, _) in zip(runners, samples):
                     runner.step(text)
+            patient_seconds += time.perf_counter() - patient_start
             for i, (_, record) in enumerate(samples):
                 records[i].append(record | {"turn": turn, "group": i})
-        if pool:
+        patient_start = time.perf_counter()
+        if batched_patient:
+            _local_exam(runners, cfg)
+        elif pool:
             list(pool.map(lambda runner: runner.finish(), runners))
         else:
             for runner in runners:
@@ -259,7 +328,12 @@ def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
                         "reward": res["reward"], "exam": res["exam"], "memory_stats": res["memory_stats"],
                         "dialogue": list(runners[i].dialogue), "patient_calls": res["patient_calls"],
                         "turns_taken": len(res["turns"])})
+    patient_seconds += time.perf_counter() - patient_start
     elapsed = time.time() - t0
+    print(f"[rollout] educator={elapsed - patient_seconds:.2f}s patient={patient_seconds:.2f}s "
+          f"patient_batch={cfg.patient_micro_batch}", flush=True)
+    for member in members:
+        member["patient_seconds"] = round(patient_seconds, 3)
     for m in members:
         rw = m["reward"]
         print("[rollout] doc %s · %d/%d done: S %.3f E %.3f R %.3f | words/turn %.1f | safety %s"

@@ -240,48 +240,55 @@ class _PatientPromptMixin:
         assert not had_think(cleaned), "thinking block leaked into patient output"
         return cleaned
 
+    def _memory_prompt(self, statements, memory):
+        return memorize_prompt(self.age, self.gender, render_memory_text(memory), statements,
+                               getattr(self, "item_max_words", 8))
+
+    def _memory_result(self, raw):
+        raw = self._record(raw)
+        decoded = _extract_json(raw)
+        if isinstance(decoded, dict) and isinstance(decoded.get("items"), list):
+            return parse_memorize(raw, getattr(self, "item_max_words", 8))
+        return None
+
     def memorize(self, statements: str, memory) -> dict:
-        prompt = memorize_prompt(self.age, self.gender, render_memory_text(memory), statements,
-                                 getattr(self, "item_max_words", 8))
-        local = getattr(self, "provider", None) == "local"
-        limits = (384, 512) if local else (180,)
-        for attempt, limit in enumerate(limits, start=1):
-            if attempt > 1:
-                prompt += (
-                    '\nReturn one complete JSON object. Use short phrases and no Markdown. '
-                    'Use double quotes and JSON null. Example structure: '
-                    '{"items":[{"category":"home","text":"rest at home","update_of":null}],'
-                    '"not_understood":[]}. The example is format only. Use only the nurse’s statements.'
-                )
-            options = {"prefix": '{"items":['} if local else {}
-            raw = self._record(self._generate([{"role": "user", "content": prompt}],
-                                              temperature=float(getattr(self, "temp_memorize", 0.0)),
-                                              max_tokens=limit, seed=self.seed, json_mode=True, **options))
-            decoded = _extract_json(raw)
-            if isinstance(decoded, dict) and isinstance(decoded.get("items"), list):
-                return parse_memorize(raw, getattr(self, "item_max_words", 8))
-            if local:
-                print(f"[patient] Invalid memory JSON, attempt {attempt}/{len(limits)}, "
-                      f"chars={len(raw)}, limit={limit}, doc={getattr(self.episode, 'summary_id', '?')}",
-                      flush=True)
-        raise ValueError("Invalid patient memory JSON. No reward was assigned for this dialogue.")
+        if getattr(self, "provider", None) == "local":
+            return self.batch_memorize([(self, statements, memory)])[0]
+        prompt = self._memory_prompt(statements, memory)
+        result = self._memory_result(self._generate([{"role": "user", "content": prompt}],
+                                                    temperature=getattr(self, "temp_memorize", 0.0), max_tokens=180,
+                                                    seed=self.seed, json_mode=True))
+        if result is None:
+            raise ValueError("Invalid patient memory JSON. No reward was assigned for this dialogue.")
+        return result
 
     def dialogue(self, memory, not_understood=None, overwhelmed: bool = False, questions=None) -> str:
-        prompt = dialogue_prompt(self.age, self.gender, render_memory_text(memory), not_understood,
-                                 bool(overwhelmed), questions)
-        raw = self._record(self._generate([{"role": "user", "content": prompt}],
-                                          temperature=float(getattr(self, "temp_dialogue", 0.5)),
-                                          max_tokens=80, seed=(self.seed + len(memory.all_items()) * 31 + 7),
-                                          json_mode=False))
+        prompt = self._dialogue_prompt(memory, not_understood, overwhelmed, questions)
+        raw = self._generate([{"role": "user", "content": prompt}], temperature=getattr(self, "temp_dialogue", 0.5),
+                             max_tokens=80, seed=self.seed + len(memory.all_items()) * 31 + 7)
+        return self._dialogue_result(raw)
+
+    def _dialogue_prompt(self, memory, not_understood, overwhelmed, questions):
+        return dialogue_prompt(self.age, self.gender, render_memory_text(memory), not_understood,
+                               bool(overwhelmed), questions)
+
+    def _dialogue_result(self, raw):
+        raw = self._record(raw)
         text = re.sub(r"\s+", " ", raw).strip()
         sents = split_sentences(text)
         return " ".join(sents[:2]).strip() or "I am not sure."
 
     def exam(self, memory, questions: list, options: list) -> dict:
-        prompt = exam_prompt(self.age, self.gender, render_memory_text(memory), questions, options)
-        raw = self._record(self._generate([{"role": "user", "content": prompt}],
-                                          temperature=float(getattr(self, "temp_exam", 0.0)),
-                                          max_tokens=160, seed=self.seed, json_mode=True))
+        prompt = self._exam_prompt(memory, questions, options)
+        raw = self._generate([{"role": "user", "content": prompt}], temperature=getattr(self, "temp_exam", 0.0),
+                             max_tokens=160, seed=self.seed, json_mode=True)
+        return self._exam_result(raw, questions)
+
+    def _exam_prompt(self, memory, questions, options):
+        return exam_prompt(self.age, self.gender, render_memory_text(memory), questions, options)
+
+    def _exam_result(self, raw, questions):
+        raw = self._record(raw)
         decoded = _extract_json(raw)
         answers = decoded.get("answers") if isinstance(decoded, dict) else None
         # Section 5.6: a missing or invalid answer counts as E for that question.
@@ -580,49 +587,69 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
                 text = text[:i]
         return text.strip()
 
-    def _generate(self, messages, temperature: float, max_tokens: int, seed, json_mode: bool = False,
-                  prefix: str = "") -> str:
+    def batch_memorize(self, inputs):
+        prompts = [patient._memory_prompt(statements, memory) for patient, statements, memory in inputs]
+        results = [None] * len(inputs)
+        pending = list(range(len(inputs)))
+        for limit in (384, 512):
+            if not pending:
+                break
+            if limit == 512:
+                for i in pending:
+                    prompts[i] += ('\nReturn one complete JSON object with "items" and "not_understood". '
+                                   'Use short phrases, double quotes and JSON null. No Markdown. '
+                                   'Use only the nurse’s statements.')
+            replies = self.generate_batch([prompts[i] for i in pending], self.temp_memorize, limit,
+                                          self.seed, prefix='{"items":[')
+            for i, raw in zip(pending, replies):
+                results[i] = inputs[i][0]._memory_result(raw)
+                if results[i] is None:
+                    print(f"[patient] Invalid memory JSON, row={i}, chars={len(raw)}, limit={limit}", flush=True)
+            pending = [i for i in pending if results[i] is None]
+        if pending:
+            raise ValueError("Invalid patient memory JSON. No reward was assigned for this dialogue.")
+        return results
+
+    def _generate(self, messages, temperature, max_tokens, seed, json_mode=False, prefix=""):
+        return self.generate_batch([messages[-1]["content"]], temperature, max_tokens, seed, prefix)[0]
+
+    def generate_batch(self, prompts, temperature, max_tokens, seed, prefix=""):
+        """One shared model call with independent, left-padded patient contexts."""
         import torch
-        blob = json.dumps({"m": messages, "t": temperature, "n": max_tokens, "s": seed, "prefix": prefix}, sort_keys=True)
-        key = hashlib.sha256(blob.encode("utf-8")).hexdigest()
-        if key in self.cache:
-            return self.cache[key]
-        prompt = self._render(messages)
-        # Local generate() has no API response_format. Start the assistant's JSON
-        # object explicitly so Qwen continues the requested structure.
-        prompt += prefix
-        ids = self.tokenizer(prompt, return_tensors="pt", add_special_tokens=False)["input_ids"]
-        if ids.shape[1] > self.max_prompt_tokens:
-            ids = ids[:, -self.max_prompt_tokens:]
-        self.last_prompt_tokens = int(ids.shape[1])
-        ids = ids.to(self.device)
-        gen_kw = {"max_new_tokens": int(max_tokens or self.max_new_tokens), "do_sample": temperature > 0,
+        if not prompts:
+            return []
+        rows = []
+        for prompt in prompts:
+            rendered = self._render([{"role": "user", "content": prompt}]) + prefix
+            tokens = self.tokenizer(rendered, return_tensors="pt", add_special_tokens=False)["input_ids"]
+            rows.append(tokens[0, -self.max_prompt_tokens:])
+        width = max(len(row) for row in rows)
+        self.last_prompt_tokens = width
+        ids = torch.full((len(rows), width), self.tokenizer.pad_token_id, dtype=torch.long)
+        mask = torch.zeros_like(ids)
+        for i, row in enumerate(rows):
+            ids[i, -len(row):] = row
+            mask[i, -len(row):] = 1
+        gen_kw = {"max_new_tokens": max_tokens, "do_sample": temperature > 0,
                   "pad_token_id": self.tokenizer.pad_token_id,
                   "eos_token_id": self._stop_ids or self.tokenizer.eos_token_id,
                   **generation_kwargs(self.tokenizer)}
         if temperature > 0:
             gen_kw.update(temperature=max(0.01, temperature), top_p=self.top_p)
-        with torch.no_grad():
-            try:
-                with torch.cuda.device(self.device) if self.device.type == "cuda" else nullcontext():
-                    # Preserve the educator's RNG stream on cuda:0.
-                    if seed is not None and temperature > 0:
-                        if self.device.type == "cuda":
-                            torch.cuda.manual_seed(int(seed))
-                        else:
-                            torch.random.default_generator.manual_seed(int(seed))
-                    out = self.model_obj.generate(ids, **gen_kw)
-            except torch.cuda.OutOfMemoryError as exc:
-                torch.cuda.empty_cache()
-                raise RuntimeError("CUDA OOM on %s while the patient answered (%d prompt tokens, %d new). "
-                                   "Free the card, drop PATIENT_LOCAL_QUANT to int4, or lower MAX_TOKENS."
-                                   % (self.device, self.last_prompt_tokens, gen_kw["max_new_tokens"])) from exc
-        new = out[0][ids.shape[1]:] if out.dim() == 2 else out.sequences[0][ids.shape[1]:]
-        text = self._cut_at_stop(self.tokenizer.decode(new, skip_special_tokens=True))
-        if prefix and not re.match(r'^\s*\{\s*"items"\s*:', text):
-            text = prefix + text
-        self.cache[key] = text
-        return text
+        with torch.no_grad(), torch.cuda.device(self.device) if self.device.type == "cuda" else nullcontext():
+            if seed is not None and temperature > 0:
+                if self.device.type == "cuda":
+                    torch.cuda.manual_seed(int(seed))
+                else:
+                    torch.random.default_generator.manual_seed(int(seed))
+            out = self.model_obj.generate(ids.to(self.device), attention_mask=mask.to(self.device), **gen_kw)
+        texts = []
+        for row in out[:, width:]:
+            text = self._cut_at_stop(self.tokenizer.decode(row, skip_special_tokens=True))
+            if prefix and not re.match(r'^\s*\{\s*"items"\s*:', text):
+                text = prefix + text
+            texts.append(text)
+        return texts
 
     def memory_gb(self) -> float:
         got = _loaded_vram(self.device)
