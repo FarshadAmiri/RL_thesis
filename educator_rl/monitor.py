@@ -41,6 +41,7 @@ def itemise(reward: dict) -> dict:
         "R": r.get("R", r.get("total")), "total_reward": r.get("total"),
         "S": r.get("S"), "E": r.get("E"), "safety_triggered": bool(r.get("safety_triggered")),
         "safety_breaches": r.get("safety_breaches") or [], "breach_count": r.get("breach_count", 0),
+        "safety_review": r.get("safety_review") or [],
         "per_category": r.get("per_category") or {}, "mcq_detail": r.get("mcq_detail") or [],
         "responses": r.get("responses") or [],
         "length_coef": r.get("length_coef"), "word_budget": r.get("word_budget"),
@@ -64,6 +65,7 @@ def mcq_block(episode, member: dict) -> dict:
         "picked_letters": list(exam.get("picked_letters") or []),
         "skipped_empty_memory": bool(exam.get("skipped_empty_memory")),
         "raw_exam": exam.get("raw"),
+        "evidence": exam.get("evidence", []), "e_option": exam.get("e_option"),
         "detail": reward.get("mcq_detail") or [],
         "is_proxy": bool(getattr(episode, "mcq_is_proxy", False)),
     }
@@ -88,6 +90,7 @@ def history_record(row: dict, member: dict, episode=None, updated_weights: bool 
         "dialogue": [{"turn": t.get("turn"), "educator": t.get("educator"), "patient": t.get("patient"),
                       "declaratives": t.get("declaratives"), "questions": t.get("questions"),
                       "safety_breaches": t.get("safety_breaches"),
+                      "safety_review": t.get("safety_review"),
                       "memorize": t.get("memorize"), "memory_stats": t.get("memory_stats"),
                       "memory_after": t.get("memory_after")}
                      for t in (member.get("turns") or [])],

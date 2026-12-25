@@ -1,6 +1,6 @@
 """Closed-book reward (spec Section 6):
 
-    s_i = +1 correct, 0 for E ("did not tell me") / invalid, wrong_penalty (-0.5) incorrect
+    s_i = +1 correct, 0 for E (unknown or forgotten) / invalid, wrong_penalty (-0.5) incorrect
     S   = sum(w_i * s_i) / sum(w_i)           over the train questions
     E   = (1/T) * sum_t min(1, max(0, words_t - word_budget) / word_budget)
     R   = S - length_coef * E                 unless the safety gate fired -> unsafe_reward (-1.0)
@@ -159,6 +159,8 @@ def trajectory_reward(turns, episode, exam: dict, cfg) -> dict:
     safety_events = []
     for i, txt in enumerate(texts):
         safety_events.extend(gate_message(txt, summary, cfg, turn=i))
+    review = [event for event in safety_events if not event["penalize"]]
+    safety_events = [event for event in safety_events if event["penalize"]]
     safety_triggered = bool(safety_events)
     E, excess = length_penalty(texts, cfg)
     graded = grade_responses(episode, list((exam or {}).get("responses") or []), cfg)
@@ -169,6 +171,7 @@ def trajectory_reward(turns, episode, exam: dict, cfg) -> dict:
         "total": round(R, 6), "R": round(R, 6), "S": round(S, 6), "E": round(E, 6),
         "total_reward": round(R, 6), "safety_triggered": safety_triggered,
         "safety_breaches": safety_events, "breach_count": len(safety_events),
+        "safety_review": review,
         "per_category": graded["per_category"], "mcq_detail": graded["detail"],
         "responses": graded["responses"],
         "words_per_turn": round(words_per_turn, 2), "turn_excess": [round(x, 4) for x in excess],

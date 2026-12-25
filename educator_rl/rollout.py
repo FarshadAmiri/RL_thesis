@@ -255,9 +255,9 @@ def _local_exam(runners, cfg):
     options, _ = shuffled_options(runners[0].episode)
     prompts = [r.patient._exam_prompt(r.memory, questions, options) for r in active]
     raw = _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
-        group, patient.temp_exam, 160, patient.seed))
+        group, patient.temp_exam, 64 + 24 * len(questions), patient.seed))
     for r, text in zip(active, raw):
-        r.finish(r.patient._exam_result(text, questions))
+        r.finish(r.patient._exam_result(text, questions, r.memory))
     for r in runners:
         if not r.finished:
             r.finish()

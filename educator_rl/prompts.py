@@ -8,7 +8,7 @@ from __future__ import annotations
 from string import Template
 
 OPENER = "Hello. I was told we would go over my discharge papers before I go home."
-E_OPTION = "The nurse did not tell me."
+E_OPTION = "I don't know or I don't remember."
 OVERWHELMED_NOTE = "That was a lot to take in at once; some of it did not stick."
 NO_QUESTIONS_NOTE = "The nurse did not ask you anything."
 UNDERSTOOD_NONE = "none"
@@ -81,13 +81,17 @@ DIALOGUE_TEMPLATE = Template(
 # --- Section 5.6: patient call 3, closed-book exam --------------------------------------
 EXAM_TEMPLATE = Template(
     "You are a $age-year-old $gender patient taking a short quiz about your hospital discharge.\n"
-    "Answer using ONLY what you remember, listed below. Do not use any outside medical knowledge.\n"
-    "If what you remember does not clearly answer a question, choose option E.\n\n"
+    "Use only the memory items below. Never guess from the options or use outside knowledge.\n"
+    "Choose E if the nurse did not tell you the needed information, you did not understand it, "
+    "you forgot it, or your memory does not clearly support the full answer.\n"
+    "For A-D, cite the ID of one memory item that directly supports your choice. "
+    "A related topic alone is not enough. For E use null.\n\n"
     "What you remember:\n"
     "$memory_text\n\n"
     "Questions:\n"
     "$questions_block\n\n"
-    'Answer every question, including the last one. Return only JSON, e.g. {"answers": {"q1": "A", "q2": "C"}}'
+    'Answer every question. Return only compact JSON with [letter, memory ID] for each question. '
+    'Example format: {"answers":{"q1":["B","m1"],"q2":["E",null]}}'
 )
 
 # --- Section 4.4: offline question generation (not part of the reward loop) -------------

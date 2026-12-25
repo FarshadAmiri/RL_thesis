@@ -23,6 +23,7 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
+REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "memory_id_required_v2"}
 
 
 def write_json(path, data):
@@ -299,6 +300,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
               "max_completion_len", "max_turns")
     settings_now = {key: getattr(cfg, key) for key in fields}
     settings_now["eval_notes"] = eval_notes
+    settings_now.update(REWARD_RULES)
     history = []
     if prior_settings:
         parent = previous.parent if previous.name == "final_adapter" else previous.parent.parent
@@ -313,6 +315,8 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
             history.append({"run": prior_settings["run_name"], "first_note": prior_settings["start"] + 1,
                             "last_note": start, "settings": prior, "source": "previous run_settings.json"})
     before = history[-1]["settings"] if history else {}
+    if history:
+        before = {"safety": "global_matching_v1", "exam": "letter_only_v1", **before}
     changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
                if key in before and before[key] != value}
     history.append({"run": run_name, "first_note": start + 1, "last_note": start + count,
@@ -400,7 +404,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise RuntimeError("Expected NF4, LoRA and gradient checkpointing.")
     if previous and not info["resumed_from"]:
         raise RuntimeError("Previous adapter was not loaded.")
-    metadata = {"config": asdict(cfg), "model": info, "mode": mode, "run_name": run_name,
+    metadata = {"config": asdict(cfg), "reward_rules": REWARD_RULES, "model": info, "mode": mode, "run_name": run_name,
                 "previous": previous, "start": start, "selected_notes": len(selected),
                 "split_sha256": hashlib.sha256((cfg.rl_data_dir / "pruning_results/p5_clean_split.json").read_bytes()).hexdigest(),
                 "torch": torch.__version__, "gpu": torch.cuda.get_device_name(),

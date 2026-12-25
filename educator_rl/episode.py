@@ -64,9 +64,10 @@ class EpisodeRunner:
             raise RuntimeError("episode already finished")
         msg = str(educator_message or "").strip()
         declaratives, questions = split_message(msg)
+        findings = gate_message(msg, self.episode.raw_text, self.cfg, turn=self.turn_index)
         return {"turn": self.turn_index, "educator": msg, "declaratives": declaratives,
-                "questions": questions, "safety_breaches": gate_message(msg, self.episode.raw_text,
-                                                                         self.cfg, turn=self.turn_index)}
+                "questions": questions, "safety_breaches": [e for e in findings if e["penalize"]],
+                "safety_review": [e for e in findings if not e["penalize"]]}
 
     def _apply_memory(self, turn, mem_reply):
         self.patient_calls += 1
@@ -102,6 +103,7 @@ class EpisodeRunner:
             return self.exam
         questions = list(self.episode.mcq_questions or [])
         options, _gold = shuffled_options(self.episode)
+        out = {}
         if self.memory.is_empty():
             responses = [None] * len(questions)
             raw = ""
@@ -119,6 +121,7 @@ class EpisodeRunner:
             "questions": questions, "options_shuffled": options, "responses": responses,
             "picked_letters": [("E" if r is None or r >= 4 else chr(65 + r)) for r in responses],
             "raw": raw, "skipped_empty_memory": skipped,
+            "evidence": out.get("evidence", []), "e_option": out.get("e_option"),
             "memory_final": self.memory.snapshot(),
             "memory_events": list(self.memory.events),
         }

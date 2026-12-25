@@ -3,7 +3,7 @@
 Every episode makes:
   Call 1 memorize  (temperature 0.0): educator's declarative sentences + current memory -> JSON items + not_understood
   Call 2 dialogue  (temperature 0.5, deterministic seed per episode/turn): memory + questions -> 1-2 natural sentences
-  Call 3 exam      (temperature 0.0): final memory + shuffled questions (A-D + E) -> {"answers": {"q1": "A", ...}}
+  Call 3 exam      (temperature 0.0): final memory + shuffled questions -> {"answers": {"q1": ["A", "m1"]}}
 
 The patient never sees the discharge summary. All memory limits, corruption and grading happen in code
 (`memory.py`, `reward.py`). Three backends share the interface:
@@ -25,7 +25,7 @@ from contextlib import nullcontext
 from .llm import (PROVIDERS, drop_rejected_control, generation_kwargs, had_think, has_unused95, render_messages,
                   strip_think, chat_completion_options)
 from .memory import item_max_words_trim, normalize_category, render_memory_text
-from .prompts import dialogue_prompt, exam_prompt, memorize_prompt, OPENER
+from .prompts import dialogue_prompt, exam_prompt, memorize_prompt, OPENER, E_OPTION
 from .sentences import split_sentences
 
 CATEGORY_HINTS = (
@@ -281,23 +281,30 @@ class _PatientPromptMixin:
     def exam(self, memory, questions: list, options: list) -> dict:
         prompt = self._exam_prompt(memory, questions, options)
         raw = self._generate([{"role": "user", "content": prompt}], temperature=getattr(self, "temp_exam", 0.0),
-                             max_tokens=160, seed=self.seed, json_mode=True)
-        return self._exam_result(raw, questions)
+                             max_tokens=64 + 24 * len(questions), seed=self.seed, json_mode=True)
+        return self._exam_result(raw, questions, memory)
 
     def _exam_prompt(self, memory, questions, options):
         return exam_prompt(self.age, self.gender, render_memory_text(memory), questions, options)
 
-    def _exam_result(self, raw, questions):
+    def _exam_result(self, raw, questions, memory):
         raw = self._record(raw)
         decoded = _extract_json(raw)
         answers = decoded.get("answers") if isinstance(decoded, dict) else None
         # Section 5.6: a missing or invalid answer counts as E for that question.
         answers = {str(k).strip().lower(): v for k, v in answers.items()} if isinstance(answers, dict) else {}
-        responses = []
+        items = {item["id"].lower(): item["text"] for item in memory.all_items()}
+        responses, evidence = [], []
         for i in range(len(questions)):
-            choice = str(answers.get(f"q{i + 1}", "")).strip().upper()
-            responses.append("ABCD".index(choice) if choice in ("A", "B", "C", "D") else None)
-        return {"responses": responses, "raw": raw}
+            entry = answers.get(f"q{i + 1}")
+            pair = isinstance(entry, list) and len(entry) == 2
+            choice = str(entry[0] if pair else entry or "").strip().upper()
+            citation = str(entry[1] or "").strip().lower() if pair else ""
+            valid = choice in ("A", "B", "C", "D") and citation in items
+            responses.append("ABCD".index(choice) if valid else None)
+            evidence.append({"choice": choice, "memory_id": citation or None,
+                             "memory_text": items.get(citation), "accepted": valid})
+        return {"responses": responses, "raw": raw, "evidence": evidence, "e_option": E_OPTION}
 
 
 def _rejects_json_mode(exc) -> bool:

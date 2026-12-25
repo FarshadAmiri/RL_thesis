@@ -1,0 +1,286 @@
+"""Generate a self-contained offline report from an educator_rl logs directory."""
+import argparse
+import csv
+from html import escape
+import json
+from pathlib import Path
+from statistics import mean
+from tempfile import NamedTemporaryFile
+
+CATEGORIES = {"warning": "هشدار", "medicine": "دارو", "cause": "علت بیماری",
+              "followup": "پیگیری", "home": "مراقبت در خانه"}
+
+
+def esc(value):
+    return escape(str(value if value is not None else ""))
+
+
+def number(value):
+    return "—" if value in ("", None) else f"{float(value):.3f}"
+
+
+def read_logs(folder):
+    history = folder / "episodes_history.jsonl"
+    metrics = folder / "rl_metrics_log.csv"
+    groups = {}
+    warnings = []
+    if history.exists():
+        with history.open(encoding="utf-8-sig") as source:
+            for i, line in enumerate(source, 1):
+                if not line.strip():
+                    continue
+                try:
+                    record = json.loads(line)
+                    key = (str(record["step"]), str(record["doc_id"]))
+                except (ValueError, KeyError, TypeError):
+                    warnings.append(f"خط {i} از تاریخچه قابل خواندن نبود.")
+                    continue
+                groups.setdefault(key, {"rows": [], "metrics": {}})["rows"].append(record)
+    if metrics.exists():
+        with metrics.open(encoding="utf-8-sig", newline="") as source:
+            for row in csv.DictReader(source):
+                key = (row["step"], row["doc_id"])
+                groups.setdefault(key, {"rows": [], "metrics": {}})["metrics"] = row
+    if not groups:
+        raise ValueError(f"No training records in {folder}")
+    if not history.exists() or not metrics.exists():
+        warnings.append("یکی از دو فایل تاریخچه یا معیارهای آموزش موجود نیست.")
+    return sorted(groups.items(), key=lambda entry: int(entry[0][0])), warnings
+
+
+def memory_view(memory):
+    items = []
+    for category, entries in memory.items():
+        for item in entries:
+            items.append(f'<li><span>{esc(CATEGORIES.get(category, category))}</span> '
+                         f'<bdi dir="ltr">{esc(item.get("text"))}</bdi></li>')
+    return '<ul class="memory">' + "".join(items) + "</ul>" if items else "حافظه خالی است."
+
+
+def bubble(role, text):
+    return f'<div class="bubble {role}" dir="ltr" lang="en">{esc(text)}</div>'
+
+
+def dialogue_view(record):
+    transcript = record.get("patient_transcript") or []
+    parts = []
+    if transcript and transcript[0].get("role") == "patient":
+        parts.append(bubble("patient", transcript[0].get("text")))
+    for index, turn in enumerate(record.get("dialogue", []), 1):
+        parts.append(f'<div class="turn">نوبت {index}</div>')
+        parts.append(bubble("teacher", turn.get("educator")))
+        for event in turn.get("safety_breaches", []):
+            parts.append(f'<aside>هشدار ایمنی · <bdi dir="ltr">{esc(event.get("sentence"))}</bdi></aside>')
+        for event in turn.get("safety_review", []):
+            parts.append(f'<aside>نیاز به بررسی، بدون جریمه · <bdi dir="ltr">{esc(event.get("sentence"))}</bdi></aside>')
+        if turn.get("patient"):
+            parts.append(bubble("patient", turn["patient"]))
+        stats = turn.get("memory_stats") or {}
+        confused = (turn.get("memorize") or {}).get("not_understood") or []
+        items = memory_view(turn.get("memory_after") or {})
+        parts.append(f'<details class="trace"><summary>حافظهٔ این نوبت · '
+                     f'ثبت {esc(stats.get("kept"))} · حذف {esc(stats.get("dropped"))} · '
+                     f'تغییر {esc(stats.get("degraded"))}</summary>{items}'
+                     f'<bdi dir="ltr">{esc(", ".join(confused))}</bdi></details>')
+    return "".join(parts)
+
+
+def quiz_view(record):
+    quiz = record.get("mcq") or {}
+    questions = quiz.get("detail") or record.get("rewards", {}).get("mcq_detail", [])
+    parts = ['<h3>آزمون بیمار</h3>']
+    if quiz.get("skipped_empty_memory"):
+        parts.append("<aside>آزمون به دلیل خالی بودن حافظه اجرا نشد.</aside>")
+    for index, q in enumerate(questions, 1):
+        picked, gold = q.get("picked"), q.get("gold")
+        status = "درست" if picked == gold else "بی‌پاسخ" if picked == "E" else "غلط"
+        category = CATEGORIES.get(q.get("category"), q.get("category"))
+        parts.append(f'<section class="quiz"><small>{index} · {esc(category)} · وزن {esc(q.get("weight"))}'
+                     f' · {status} · امتیاز {number(q.get("s"))}</small>'
+                     f'<p dir="ltr">{esc(q.get("question"))}</p>')
+        for i, option in enumerate(q.get("options", [])):
+            letter = chr(65 + i)
+            badge = (" ✓ درست" if letter == gold else "") + (" · انتخاب بیمار" if letter == picked else "")
+            style = "right" if letter == gold else "wrong" if letter == picked else ""
+            parts.append(f'<div class="option {style}" dir="ltr">{letter}. {esc(option)}'
+                         f'<bdi dir="rtl">{badge}</bdi></div>')
+        if picked == "E":
+            label = quiz.get("e_option") or "The nurse did not tell me."
+            parts.append(f'<div class="option" dir="ltr">E. {esc(label)}</div>')
+        evidence = quiz.get("evidence") or []
+        if index <= len(evidence):
+            item = evidence[index - 1]
+            if item.get("accepted"):
+                parts.append(f'<small>شاهد حافظه <bdi dir="ltr">{esc(item["memory_id"])} · '
+                             f'{esc(item["memory_text"])}</bdi></small>')
+            elif item.get("choice") != "E":
+                parts.append('<small>پاسخ بدون شناسهٔ معتبر حافظه به E تبدیل شد.</small>')
+        parts.append("</section>")
+    return "".join(parts)
+
+
+def episode_view(record):
+    reward = record.get("rewards") or {}
+    persona = record.get("persona") or {}
+    group = int(record.get("group", 0)) + 1
+    safety = bool(reward.get("safety_triggered"))
+    score = float(reward.get("R") or 0)
+    label = "خطای ایمنی" if safety else "بدون هشدار"
+    gender = {"man": "مرد", "woman": "زن"}.get(persona.get("gender"), "")
+    memory = memory_view(record.get("final_memory") or {})
+    return f'''<details class="episode" data-score="{score}" data-risk="{int(safety)}">
+    <summary><strong>گفت‌وگو {group}</strong><bdi dir="ltr">R {number(score)}</bdi>
+    <bdi dir="ltr">S {number(reward.get("S"))}</bdi><bdi dir="ltr">E {number(reward.get("E"))}</bdi>
+    <span class="risk{int(safety)}">{label}</span></summary>
+    <div class="meta">{gender} {esc(persona.get("age"))} ساله · میانگین کلمات مربی {esc(reward.get("words_per_turn"))}
+    · مزیت گروهی <bdi>{number(record.get("advantage"))}</bdi> · <bdi>{esc(record.get("trajectory_id"))}</bdi></div>
+    <div class="columns"><div class="chat"><h3>مکالمه</h3>{dialogue_view(record)}</div>
+    <div class="analysis"><h3>حافظهٔ نهایی</h3>{memory}{quiz_view(record)}</div></div></details>'''
+
+
+def report(folder):
+    groups, warnings = read_logs(folder)
+    records = [row for _, group in groups for row in group["rows"]]
+    metrics = [g["metrics"] for _, g in groups if g["metrics"]]
+    def average(key):
+        values = [float(m[key]) for m in metrics if m.get(key)]
+        if not values:
+            values = [float(r["rewards"][key]) for r in records if r.get("rewards", {}).get(key) is not None]
+        return mean(values) if values else None
+
+    risk = sum(bool(r.get("rewards", {}).get("safety_triggered")) for r in records)
+    updates = sum(m.get("weights_updated") == "1" for m in metrics)
+    times = [float(m["seconds"]) for m in metrics if m.get("seconds")]
+    duration = f"{sum(times)/3600:.2f} ساعت" if times else "—"
+    cards = [("خلاصه‌ها", len(groups)), ("گفت‌وگوها", len(records)), ("میانگین پاداش R", number(average("R"))),
+             ("نمرهٔ بیمار S", number(average("S"))), ("خطای ایمنی", f"{risk} / {len(records)}"),
+             ("به‌روزرسانی وزن‌ها", updates if metrics else "—"), ("زمان آموزش", duration)]
+    summary = "".join(f'<div><small>{key}</small><strong>{value}</strong></div>' for key, value in cards)
+    charts, sections = [], []
+    for (step, doc), group in groups:
+        rows, metric = group["rows"], group["metrics"]
+        index = int(step) + 1
+        score = metric.get("R")
+        if not score and rows:
+            score = mean(r["rewards"]["R"] for r in rows)
+        value = float(score or 0)
+        height = min(abs(value) * 50, 50)
+        side = "bottom" if value >= 0 else "top"
+        charts.append(f'<a href="#step-{index}" title="{esc(doc)} · R {number(score)}">'
+                      f'<i style="{side}:50%;height:{height:.2f}%" class="{side}"></i><span>{index}</span></a>')
+        times = [("مربی", float(metric["rollout_seconds"]) - float(metric["patient_seconds"])),
+                 ("بیمار", float(metric["patient_seconds"]))] if metric.get("patient_seconds") and metric.get("rollout_seconds") else []
+        if metric.get("backward_seconds"):
+            times.append(("پس‌انتشار", float(metric["backward_seconds"])))
+        breakdown = " · ".join(f"{key} {seconds:.0f} ثانیه" for key, seconds in times)
+        if metric:
+            breakdown += f' · کل {esc(metric.get("seconds"))} ثانیه · KL {number(metric.get("kl"))}'
+        episodes = "".join(episode_view(r) for r in rows) or "<p>مکالمه‌ای ثبت نشده است.</p>"
+        sections.append(f'''<article id="step-{index}">
+        <header><h2>خلاصهٔ {index} <bdi>{esc(doc)}</bdi></h2>
+        <bdi dir="ltr">R {number(score)} · S {number(metric.get("S"))} · E {number(metric.get("E"))}</bdi></header>
+        <div class="meta">{breakdown}</div>{episodes}</article>''')
+    name = folder.parent.name if folder.name == "logs" else folder.name
+    return PAGE.replace("@NAME@", esc(name)).replace("@CARDS@", summary).replace(
+        "@CHART@", "".join(charts)).replace("@WARN@", "".join(f"<aside>{esc(w)}</aside>" for w in warnings)
+        ).replace("@GROUPS@", "".join(sections))
+
+
+PAGE = """<!doctype html>
+<html lang="fa" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>گزارش آموزش · @NAME@</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#152e3d;font:15px/1.8 Tahoma,Arial,sans-serif}
+main{max-width:1220px;margin:auto;padding:28px 20px}h1,h2,h3,p{margin:0}h1{font-size:25px}h2{font-size:18px}h3{font-size:16px;margin-bottom:12px}
+bdi,small{font-variant-numeric:tabular-nums}small,.meta{color:#526a77;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:20px 0}
+.cards div,article,.plot{background:white;border:1px solid #dce5e9;border-radius:14px;padding:15px}
+.cards strong{display:block;font-size:21px;color:#114c55;direction:ltr;text-align:right}
+.plot{padding:18px 22px}.chart{direction:ltr;display:flex;gap:3px;height:135px;margin:15px 0 26px;background:linear-gradient(transparent 49.5%,#b4c6cc 49.5% 50.5%,transparent 50.5%)}
+.chart a{position:relative;flex:1;min-width:16px;text-align:center;text-decoration:none;color:#476071}
+.chart a:hover{background:#edf5f6}.chart i{position:absolute;left:15%;width:70%;border-radius:4px;min-height:2px}
+.bottom{background:#158474}.top{background:#cd625a}.chart span{position:absolute;top:100%;left:0;width:100%;font-size:12px}
+.scroll{overflow-x:auto}.tools,header,summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tools{position:sticky;top:0;padding:14px 0;background:#f3f6f7;z-index:1}
+input,select,button{padding:10px 12px;border:1px solid #cfdbdf;background:white;border-radius:8px;font:inherit;color:inherit}
+input{flex:1;min-width:180px}button,summary{cursor:pointer}button:hover{background:#dcebed}
+article{margin:12px 0;scroll-margin-top:94px}header{justify-content:space-between}
+article h2 bdi{color:#597381;font-weight:400;margin-right:8px}article>.meta{margin:6px 0 13px}
+.episode{border-top:1px solid #e1e9ed}summary{padding:12px 0;list-style:none}summary::-webkit-details-marker{display:none}
+summary:before{content:'‹';color:#20837a;font-size:21px;line-height:1}details[open]>summary:before{transform:rotate(-90deg)}
+.episode summary bdi{min-width:85px}.risk1,.risk0{margin-right:auto;font-size:13px;padding:1px 10px;border-radius:14px}
+.risk1,aside,.wrong{color:#973a33;background:#fff0ee}.risk0,.right{color:#126657;background:#e6f4f0}
+.columns{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-top:16px}
+.chat,.analysis{min-width:0}.bubble{font:16px/1.55 Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:14px;max-width:92%;margin:7px 0}
+.teacher{background:#e5f1fb;margin-right:auto;border-top-left-radius:2px}.patient{background:#e5f5ee;margin-left:auto;border-top-right-radius:2px}
+.bubble:before{font: bold 12px Arial;display:block;margin-bottom:6px;color:#275775}.teacher:before{content:'Educator'}.patient:before{content:'Patient';color:#166553}
+.turn{font-size:12px;color:#607985;text-align:center;margin:10px 0}.trace{font-size:12px;color:#526a77}.trace summary{padding:5px 0}
+aside{padding:10px 12px;border-radius:8px;margin:8px 0}.memory{padding:0;list-style:none;margin:0 0 18px;font:14px/1.7 Arial}
+.memory span{display:inline-block;color:#436778;font-size:12px;margin-left:6px}.quiz{border-top:1px solid #dde7eb;padding:12px 0}
+.quiz p,.option{font:15px/1.5 Arial;overflow-wrap:anywhere}.quiz p{font-weight:bold;margin:6px 0}.option{padding:5px 8px;border-radius:6px}
+.option bdi{float:right;font-size:12px} [hidden]{display:none!important}
+@media(max-width:760px){.columns{grid-template-columns:1fr}main{padding:14px 10px}.tools{position:static}.episode summary{gap:7px}.episode summary bdi{min-width:auto}.risk1,.risk0{margin-right:0}}
+</style>
+<main><h1>گزارش آموزش <bdi>@NAME@</bdi></h1>
+<div class="cards">@CARDS@</div>@WARN@
+<section class="plot"><h2>پاداش هر خلاصه</h2><small>میانگین چهار گفت‌وگو · سبز مثبت، قرمز منفی · برای مشاهدهٔ جزئیات روی ستون بزن</small>
+<div class="scroll"><div class="chart">@CHART@</div></div>
+<small>R پاداش نهایی · S نمرهٔ وزنی آزمون بیمار · E جریمهٔ طول پیش از اعمال ضریب</small></section>
+<div class="tools"><input type="search" id="query" placeholder="جست‌وجوی شناسه، متن مکالمه یا سؤال">
+<select id="filter"><option value="all">همهٔ گفت‌وگوها</option><option value="risk">خطای ایمنی</option>
+<option value="negative">پاداش منفی</option><option value="positive">پاداش مثبت</option></select>
+<button id="toggle">باز کردن همه</button><small id="count"></small></div>
+@GROUPS@
+</main>
+<script>
+const query=document.querySelector('#query'), filter=document.querySelector('#filter'), toggle=document.querySelector('#toggle');
+const articles=[...document.querySelectorAll('article')];
+const episodes=[...document.querySelectorAll('.episode')];
+const searchable=episodes.map(e=>e.closest('article').querySelector('h2').textContent+' '+e.textContent.toLowerCase());
+function update(){
+ const term=query.value.trim().toLowerCase(), mode=filter.value;
+ episodes.forEach((e,i)=>{
+   const match=mode==='all'||(mode==='risk'&&e.dataset.risk==='1')||
+     (mode==='negative'&&Number(e.dataset.score)<0)||(mode==='positive'&&Number(e.dataset.score)>0);
+   e.hidden=!match||!searchable[i].includes(term);
+ });
+ for(const article of articles)article.hidden=!article.querySelector('.episode:not([hidden])')&&!!article.querySelector('.episode');
+ document.querySelector('#count').textContent=episodes.filter(e=>!e.hidden).length+' گفت‌وگو';
+}
+query.oninput=filter.onchange=update;
+toggle.onclick=()=>{
+ const visible=episodes.filter(e=>!e.hidden), open=visible.some(e=>!e.open);
+ visible.forEach(e=>e.open=open);
+ toggle.textContent=open?'بستن همه':'باز کردن همه';
+};
+document.querySelectorAll('.chart a').forEach(a=>a.onclick=()=>{
+ query.value='';filter.value='all';update();
+ document.querySelector(a.hash)?.querySelector('.episode')?.setAttribute('open','');
+});
+update();
+</script></html>"""
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("folder", nargs="?", type=Path, help="logs directory or run directory")
+    args = parser.parse_args()
+    folder = (args.folder or Path(__file__).parent).resolve()
+    if (folder / "logs").is_dir():
+        folder = folder / "logs"
+    if not folder.is_dir():
+        parser.error(f"Missing directory: {folder}")
+    try:
+        page = report(folder)
+    except (ValueError, KeyError, OSError) as exc:
+        parser.error(str(exc))
+    target = folder / "report.html"
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=folder, delete=False) as stream:
+        stream.write(page)
+    Path(stream.name).replace(target)
+    print(target)
+
+
+if __name__ == "__main__":
+    main()
