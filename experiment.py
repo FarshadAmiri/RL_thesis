@@ -325,7 +325,17 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
     if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "patient_check", "evaluate", "test"):
         raise ValueError("Check mode and note counts.")
     if previous:
-        previous = Path(previous).resolve()
+        previous = Path(previous)
+        if re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", str(previous)):
+            inputs = Path("/kaggle/input") if Path("/kaggle/working").is_dir() else ALLOWED_WRITE_ROOT
+            matches = [p for p in inputs.rglob("final_adapter") if p.parent.name == previous.name
+                       and (p / "adapter_config.json").is_file()]
+            if len(matches) != 1:
+                raise ValueError(f"Expected one {previous}/final_adapter in {inputs}, found {len(matches)}. "
+                                 "Attach the previous notebook output or specify the exact path.")
+            previous = matches[0]
+        previous = previous.resolve()
+        print(f"[resume] {previous}", flush=True)
         if not (previous / "adapter_config.json").is_file():
             raise ValueError("Pass the exact path to the previous final_adapter or checkpoint_step_N.")
         if json.loads((previous / "adapter_config.json").read_text())["base_model_name_or_path"] != MODEL:
