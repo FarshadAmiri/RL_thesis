@@ -725,6 +725,13 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
     resume_state = dict(resume_state or {})
     if cfg.resume and (not resume_state.get("optimizer_restored") or not resume_state.get("scheduler_restored")):
         raise RuntimeError("Resume requires a complete optimizer and scheduler checkpoint.")
+    if cfg.resume and cfg.lr_scheduler == "constant" and not cfg.warmup_steps:
+        # Restoring Adam and LambdaLR also restores the previous learning rate.
+        for group in optimizer.param_groups:
+            group["lr"] = group["initial_lr"] = cfg.learning_rate
+        scheduler.base_lrs = [cfg.learning_rate] * len(optimizer.param_groups)
+        scheduler._last_lr = list(scheduler.base_lrs)
+        print(f"[resume] effective learning rate: {optimizer.param_groups[0]['lr']:g}", flush=True)
     start_epoch = int(resume_state.get("epoch") or 0)
     want = resume_state.get("episode_index")
     skip_below = int(want) if want is not None else None

@@ -291,8 +291,37 @@ def evaluate(cfg, model, tok, episodes, label):
     return metrics
 
 
+def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_notes, note):
+    """Keep the chronological settings history alongside each resumable run."""
+    fields = ("learning_rate", "batch_notes", "num_generations", "rollout_micro_batch",
+              "patient_micro_batch", "patient_backend", "patient_local_model", "beta_kl",
+              "length_coef", "word_budget", "unsafe_reward", "wrong_penalty", "data_weights",
+              "max_completion_len", "max_turns")
+    settings_now = {key: getattr(cfg, key) for key in fields}
+    settings_now["eval_notes"] = eval_notes
+    history = []
+    if prior_settings:
+        parent = previous.parent if previous.name == "final_adapter" else previous.parent.parent
+        path = parent / "training_changes.json"
+        if path.is_file():
+            history = json.loads(path.read_text())
+        else:
+            old = prior_settings["config"]
+            prior = {key: old.get(key) for key in fields}
+            manifest = parent / "logs/validation_manifest.json"
+            prior["eval_notes"] = len(json.loads(manifest.read_text())) if manifest.is_file() else None
+            history.append({"run": prior_settings["run_name"], "first_note": prior_settings["start"] + 1,
+                            "last_note": start, "settings": prior, "source": "previous run_settings.json"})
+    before = history[-1]["settings"] if history else {}
+    changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
+               if key in before and before[key] != value}
+    history.append({"run": run_name, "first_note": start + 1, "last_note": start + count,
+                    "previous": previous, "settings": settings_now, "changes": changes, "note": note})
+    write_json(cfg.out_dir / "training_changes.json", history)
+
+
 def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train", precision="auto",
-        backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1):
+        backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1, learning_rate=None, change_note=""):
     if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "patient_check", "evaluate", "test"):
         raise ValueError("Check mode and note counts.")
     if previous:
@@ -311,6 +340,10 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         cfg.rollout_micro_batch = micro_batch
     if batch_notes is not None:
         cfg.batch_notes = batch_notes
+    if learning_rate is not None:
+        if not 0 < learning_rate < 1:
+            raise ValueError("Invalid learning rate.")
+        cfg.learning_rate = learning_rate
     if mode == "patient_check":
         if backend != "local" or previous:
             raise ValueError("Set PATIENT_BACKEND='local' and PREVIOUS=None.")
@@ -330,8 +363,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
                                "See patient_check.json before training.")
     train_set = corpus(cfg, "train")
-    validation = corpus(cfg, "val")[:eval_notes]
+    validation = corpus(cfg, "val")[:eval_notes] if eval_notes else []
     start, step = 0, 0
+    prior_settings = None
     if previous and mode == "train":
         state = json.loads((previous / "training_state.json").read_text())
         start, step = int(state["episode_index"]), int(state["step"])
@@ -346,6 +380,8 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("No training notes remain in this pass.")
     if mode == "train":
         write_manifest(cfg, selected)
+        record_changes(cfg, run_name, previous, prior_settings, start, len(selected), eval_notes, change_note)
+        print(f"[train] {run_name} | summaries {start + 1}–{start + len(selected)} | lr={cfg.learning_rate:g}", flush=True)
     write_manifest(cfg, validation, "validation_manifest.json")
     torch.manual_seed(cfg.seed)
     torch.cuda.reset_peak_memory_stats()
@@ -411,6 +447,8 @@ if __name__ == "__main__":
     parser.add_argument("--notes", type=int, default=25)
     parser.add_argument("--eval-notes", type=int, default=5)
     parser.add_argument("--previous", type=Path)
+    parser.add_argument("--learning-rate", type=float)
+    parser.add_argument("--change-note", default="")
     parser.add_argument("--precision", choices=["auto", "bf16", "fp32"], default="auto")
     parser.add_argument("--backend", choices=["api", "local"], default="api")
     parser.add_argument("--provider", choices=["metis", "openai"])
