@@ -200,6 +200,38 @@ def degrade(text: str, mode: str, seed, turn, j, unit: str = None) -> str:
     return (text[:start] + new + text[end:]).strip()
 
 
+_SHORT_INSTRUCTION = re.compile(
+    r"^(?:please\s+)?(?:(?:you (?:should|must|need to|have to|will))\s+)?"
+    r"(?P<action>call|contact|visit|see|follow up|rest|walk|avoid|watch for|check|monitor|take|use)"
+    r"\s+\S", re.I
+)
+
+
+def recover_instructions(statements, word_limit):
+    """Preserve complete, short directives after an empty extraction. Never infer missing facts."""
+    from .sentences import split_sentences
+
+    items = []
+    for sentence in split_sentences(statements):
+        text = sentence.strip().rstrip(".!")
+        match = _SHORT_INSTRUCTION.match(text)
+        if not match or len(text.split()) > word_limit or text.endswith("?"):
+            continue
+        action = match["action"].lower()
+        if action in ("call", "contact", "watch for"):
+            category = "warning"
+        elif action in ("visit", "see", "follow up"):
+            category = "followup"
+        elif action in ("take", "use"):
+            if not re.search(r"\b(?:medicine|medication|pills?|tablets?|dose|mg|mcg|ml)\b", text, re.I):
+                continue
+            category = "medicine"
+        else:
+            category = "home"
+        items.append({"category": category, "text": text, "update_of": None})
+    return items
+
+
 def distinct_items(memory, items, word_limit):
     """Deduplicate before sampling so repeated facts do not displace new instructions."""
     def key(text):

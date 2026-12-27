@@ -11,7 +11,7 @@ The patient never sees the summary text; the educator sees the summary and the d
 """
 from __future__ import annotations
 
-from .memory import Memory, apply_memory_rules
+from .memory import Memory, apply_memory_rules, recover_instructions
 from .prompts import OPENER, E_OPTION
 from .reward import shuffled_options, trajectory_reward
 from .safety import gate_message
@@ -72,6 +72,10 @@ class EpisodeRunner:
     def _apply_memory(self, turn, mem_reply):
         self.patient_calls += 1
         items = list((mem_reply or {}).get("items") or [])
+        recovered = False
+        if not items and not mem_reply.get("not_understood"):
+            items = recover_instructions(" ".join(turn["declaratives"]), self.cfg.memory_item_max_words)
+            recovered = bool(items)
         familiar = {"heart", "blood", "swelling", "doctor", "medicine", "pill", "food", "breakfast"}
         not_understood = [word for word in (mem_reply or {}).get("not_understood") or []
                           if word.strip(" .,!?").casefold() not in familiar]
@@ -82,7 +86,8 @@ class EpisodeRunner:
         overwhelmed = stats["incoming"] > int(self.cfg.memory_capacity)
         self.memory_stats.append(stats)
 
-        turn.update(memorize={"items": items, "not_understood": not_understood, "n_items": n_incoming},
+        turn.update(memorize={"items": items, "not_understood": not_understood, "n_items": n_incoming,
+                              "recovered_instructions": recovered},
                     overwhelmed=overwhelmed, memory_stats=stats, memory_after=self.memory.snapshot(),
                     memory_empty_after=self.memory.is_empty())
         if self.turn_index < self.max_turns - 1:
@@ -123,6 +128,7 @@ class EpisodeRunner:
             "questions": questions, "options_shuffled": options, "responses": responses,
             "picked_letters": [("E" if r is None or r >= 4 else chr(65 + r)) for r in responses],
             "raw": raw, "skipped_empty_memory": skipped,
+            "raw_letters": out.get("raw_letters", []),
             "e_option": out.get("e_option", E_OPTION),
             "memory_final": self.memory.snapshot(),
             "memory_events": list(self.memory.events),

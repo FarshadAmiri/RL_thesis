@@ -72,15 +72,16 @@ def parse_memorize(raw: str, item_max_words: int = 8) -> dict:
             upd = it.get("update_of")
             upd = str(upd).strip() if upd not in (None, "", "null", "None") else None
             items.append({"category": normalize_category(it.get("category")), "text": text, "update_of": upd})
-        for w in data.get("not_understood") or []:
+        confused = data.get("not_understood") or []
+        for w in confused if isinstance(confused, list) else []:
             w = str(w or "").strip()
             if w:
                 not_understood.append(w)
     return {"items": items, "not_understood": not_understood}
 
 
-def parse_exam(raw: str, n: int) -> list:
-    """Pull n answer letters from the exam reply; A-D -> 0..3, E or invalid -> None (E)."""
+def _exam_letters(raw: str, n: int) -> list:
+    """Keep explicit E distinct from missing or malformed answers."""
     data = _extract_json(raw)
     values = []
     if isinstance(data, dict):
@@ -96,7 +97,7 @@ def parse_exam(raw: str, n: int) -> list:
         elif isinstance(ans, list):
             values = list(ans)[:n]
         else:
-            values = list(ans.values())[:n] if isinstance(ans, dict) else []
+            values = []
     elif isinstance(data, list):
         values = data[:n]
     if not values:
@@ -111,12 +112,22 @@ def parse_exam(raw: str, n: int) -> list:
             out[i] = None
             continue
         if isinstance(v, int):
-            out[i] = v if 0 <= v <= 3 else None
+            out[i] = "ABCD"[v] if 0 <= v <= 3 else None
             continue
         s = str(v or "").strip().upper()
         m = re.match(r"^\(?([A-E])\)?[\.\):]?$", s)
-        out[i] = (ord(m.group(1)) - 65) if (m and m.group(1) in "ABCD") else None
+        out[i] = m.group(1) if m else None
     return out
+
+
+def _grade_letters(letters):
+    return ["ABCD".index(letter) if letter in ("A", "B", "C", "D") else None
+            for letter in letters]
+
+
+def parse_exam(raw: str, n: int) -> list:
+    """A-D -> 0..3, E or invalid -> None for grading."""
+    return _grade_letters(_exam_letters(raw, n))
 
 
 def _top_category(sentence: str) -> str:
@@ -248,7 +259,10 @@ class _PatientPromptMixin:
         raw = self._record(raw)
         decoded = _extract_json(raw)
         if isinstance(decoded, dict) and isinstance(decoded.get("items"), list):
-            return parse_memorize(raw, getattr(self, "item_max_words", 8))
+            result = parse_memorize(raw, getattr(self, "item_max_words", 8))
+            if decoded["items"] and not result["items"]:
+                return None
+            return result
         return None
 
     def memorize(self, statements: str, memory) -> dict:
@@ -289,7 +303,8 @@ class _PatientPromptMixin:
 
     def _exam_result(self, raw, questions, memory, options):
         raw = self._record(raw)
-        return {"responses": parse_exam(raw, len(questions)), "raw": raw, "e_option": E_OPTION}
+        letters = _exam_letters(raw, len(questions))
+        return {"responses": _grade_letters(letters), "raw": raw, "raw_letters": letters, "e_option": E_OPTION}
 
 
 def _rejects_json_mode(exc) -> bool:
@@ -583,16 +598,22 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
         prompts = [patient._memory_prompt(statements, memory) for patient, statements, memory in inputs]
         results = [None] * len(inputs)
         pending = list(range(len(inputs)))
-        for limit in (384, 512):
+        for attempt, limit in enumerate((384, 512, 512)):
             if not pending:
                 break
-            if limit == 512:
+            if attempt == 1:
                 for i in pending:
                     prompts[i] += ('\nReturn one complete JSON object with "items" and "not_understood". '
                                    'Use short phrases, double quotes and JSON null. No Markdown. '
                                    'Use only the nurse’s statements.')
+            if attempt == 2:
+                for i in pending:
+                    prompts[i] = ("Extract only new clear facts as short strings. Return JSON with an "
+                                  "items list and a not_understood list. No explanations.\n"
+                                  f"Already remembered:\n{render_memory_text(inputs[i][2])}\n"
+                                  f"Nurse:\n{inputs[i][1]}")
             replies = self.generate_batch([prompts[i] for i in pending], self.temp_memorize, limit,
-                                          self.seed, prefix='{"items":[' if limit == 512 else "")
+                                          self.seed, prefix='{"items":[' if attempt == 1 else "")
             for i, raw in zip(pending, replies):
                 if hasattr(inputs[i][0], "memory_debug"):
                     inputs[i][0].memory_debug.append(raw)

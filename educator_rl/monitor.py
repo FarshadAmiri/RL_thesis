@@ -65,6 +65,7 @@ def mcq_block(episode, member: dict) -> dict:
         "picked_letters": list(exam.get("picked_letters") or []),
         "skipped_empty_memory": bool(exam.get("skipped_empty_memory")),
         "raw_exam": exam.get("raw"),
+        "raw_letters": exam.get("raw_letters", []),
         "e_option": exam.get("e_option"),
         "detail": reward.get("mcq_detail") or [],
         "is_proxy": bool(getattr(episode, "mcq_is_proxy", False)),

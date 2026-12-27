@@ -117,6 +117,9 @@ def quiz_view(record):
             style += "right" if letter == gold else "unknown" if letter == picked == "E" else "wrong" if letter == picked else ""
             parts.append(f'<div class="option {style}" dir="ltr">{letter}. {esc(option)}'
                          f'<bdi dir="rtl">{badge}</bdi></div>')
+        letters = quiz.get("raw_letters") or []
+        if index <= len(letters) and letters[index - 1] is None:
+            parts.append('<small>پاسخ نامعتبر یا غایب، به‌صورت E امتیازدهی شد.</small>')
         evidence = quiz.get("evidence") or []
         if index <= len(evidence):
             item = evidence[index - 1]
@@ -175,6 +178,10 @@ def report(folder):
         counts = [(label, f"{count} · {count / len(questions):.1%}") for label, count in counts]
         counts.append(("کل پرسش‌ها", len(questions)))
         evidence = [item for row in records for item in row.get("mcq", {}).get("evidence", [])]
+        letters = [letter for row in records for letter in row.get("mcq", {}).get("raw_letters", [])]
+        if letters:
+            counts.append(("انتخاب مستقیم E", letters.count("E")))
+            counts.append(("پاسخ نامعتبر یا غایب", letters.count(None)))
         if evidence:
             counts.append(("انتخاب مستقیم E", sum(item.get("choice") == "E" for item in evidence)))
             counts.append(("تبدیل به E", sum(not item.get("accepted") and item.get("choice") != "E"

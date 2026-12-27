@@ -38,14 +38,8 @@ EDUCATOR_TEMPLATE = Template(
 MEMORIZE_TEMPLATE = Template(
     "You are a $age-year-old $gender patient, an ordinary adult with about an 8th-grade reading level\n"
     "and no medical training. You are leaving the hospital.\n\n"
-    "What you already remember:\n"
-    "$memory_text\n\n"
-    "The nurse just said this to you:\n"
-    '"""\n'
-    "$statements\n"
-    '"""\n\n'
-    "Recall the new instructions and facts in the nurse's words. First identify what to do, "
-    "when, and why. Store each clear point in items, even if you don't know the medical reason.\n"
+    "Record each new fact or instruction in the nurse's words. A short instruction by itself "
+    "is enough. Keep the action and its timing or condition together.\n"
     "- Use one short item per distinct point, at most $item_max_words words.\n"
     "- Put each item in one category: cause, warning, medicine, home, followup.\n"
     "- Keep a medical name with its meaning, e.g. 'Tachycardia means a fast heartbeat'. "
@@ -56,12 +50,12 @@ MEMORIZE_TEMPLATE = Template(
     "- Skip greetings, reassurance, plans to talk and points already remembered.\n"
     "- Keep only what the nurse actually said. Do not add anything from your own knowledge.\n"
     '- If the nurse corrected or added detail to something you already remember, set "update_of" to that item\'s id.\n\n'
-    "Format examples only. Never copy facts from these examples.\n"
-    'Nurse: Walk slowly each morning.\n'
-    '{"items":[{"category":"home","text":"Walk slowly each morning","update_of":null}],"not_understood":[]}\n'
-    'Nurse: Your heart beats too fast. This is called tachycardia.\n'
-    '{"items":[{"category":"cause","text":"Tachycardia means a fast heartbeat","update_of":null}],"not_understood":[]}\n'
-    "Return only JSON for the actual nurse message. Use empty items if there is no new point."
+    "Example only: 'Call the clinic if you feel dizzy.'\n"
+    '{"items":[{"category":"warning","text":"Call the clinic if dizzy","update_of":null}],"not_understood":[]}\n\n'
+    "What you already remember:\n$memory_text\n\n"
+    "New nurse message:\n<nurse>\n$statements\n</nurse>\n"
+    "Return only JSON for this message. If it gives a clear new action, include it in items. "
+    "Use empty items only for no new information."
 )
 
 # --- Section 5.5: patient call 2, dialogue ----------------------------------------------
@@ -92,13 +86,12 @@ EXAM_TEMPLATE = Template(
     "Use A-D when the meaning matches, even with different words. Combine memories if needed. "
     "Use only the listed memories. Never guess. Choose E if the nurse did not tell you, "
     "you forgot, did not understand, or a required detail is missing.\n"
-    "If you remember taking medicine with breakfast, choose the breakfast option. "
-    "If you do not remember the dose, choose E for a dose question.\n\n"
+    "If a question asks for a detail such as a dose, the medicine name alone is insufficient.\n\n"
     "What you remember:\n"
     "$memory_text\n\n"
     "Questions:\n"
     "$questions_block\n\n"
-    'Answer every question. Return only JSON, for example {"answers":{"q1":"B","q2":"E"}}.'
+    'Answer every question using one letter per question. Return only JSON, for example {"answers":{"q1":"B","q2":"E"}}.'
 )
 
 # --- Section 4.4: offline question generation (not part of the reward loop) -------------

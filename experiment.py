@@ -24,7 +24,7 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
 
 MODEL = "google/medgemma-4b-it"
 REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "memory_only_letter_v4",
-                "educator_prompt": "prioritize_discharge_points_v2", "patient_memory": "deduplicate_and_explain_v2"}
+                "educator_prompt": "prioritize_discharge_points_v2", "patient_memory": "short_instruction_recovery_v3"}
 
 
 def write_json(path, data):
@@ -172,6 +172,7 @@ def check_patient(cfg):
     finally:
         rows = [{"message": case[0], "expect_unknown": i >= 4,
                  "memory_raw": r.patient.memory_debug, "memory": r.memory.all_items(),
+                 "recovered": bool(r.turns and r.turns[0]["memorize"]["recovered_instructions"]),
                  "exam": r.exam, "score": r.reward["S"] if r.reward else None}
                 for i, (case, r) in enumerate(zip(cases, runners))]
         write_json(path, {"effective_batch": cfg.patient_micro_batch, "cases": rows})
@@ -179,7 +180,7 @@ def check_patient(cfg):
     for i, row in enumerate(rows, 1):
         exam = row.get("exam") or {}
         print("[patient_check] case", i, "message=", row["message"],
-              "memory=", row["memory"], "memory_raw=", row["memory_raw"],
+              "memory=", row["memory"], "memory_raw=", row["memory_raw"], "recovered=", row["recovered"],
               "raw_exam=", exam.get("raw"),
               "picked=", exam.get("picked_letters"), flush=True)
     return rows
@@ -390,8 +391,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         if sum(row["score"] == 1 for row in controls if not row["expect_unknown"]) < 3:
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
                                "See patient_check.json before training.")
-        if any(row["exam"]["picked_letters"] != ["E"] for row in controls if row["expect_unknown"]):
-            raise RuntimeError("Patient answered a question without a remembered fact. See patient_check.json.")
+        if any(row["exam"]["raw_letters"] != ["E"]
+               for row in controls if row["expect_unknown"]):
+            raise RuntimeError("Patient did not explicitly choose E for missing information. See patient_check.json.")
     train_set = corpus(cfg, "train")
     validation = corpus(cfg, "val")[:eval_notes] if eval_notes else []
     start, step = 0, 0
@@ -403,6 +405,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         prior_settings = json.loads((previous_run / "run_settings.json").read_text())
         if prior_settings["config"]["seed"] != cfg.seed:
             raise ValueError("Keep the seed fixed when continuing a run.")
+        if prior_settings.get("split_sha256") != hashlib.sha256(
+                (cfg.rl_data_dir / "pruning_results/p5_clean_split.json").read_bytes()).hexdigest():
+            raise ValueError("The training split changed since the previous run. Check the corpus before resuming.")
         if state["num_generations"] != cfg.num_generations or state.get("pending_groups", 0):
             raise ValueError("Resume with the same group size from a completed optimizer step.")
     selected = train_set[start:start + notes]
