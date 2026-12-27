@@ -321,6 +321,34 @@ class _PatientPromptMixin:
 
 
 _EQUIVALENTS = {
+    "refractory heart failure": "heart failure",
+    "heart is not pumping well": "heart failure",
+    "heart isn't pumping well": "heart failure",
+    "heart does not pump well": "heart failure",
+    "heart cannot pump well": "heart failure",
+    "heart is not pumping properly": "heart failure",
+    "heart is not pumping enough blood": "heart failure",
+    "heart is not working well": "heart failure",
+    "heart is not working right": "heart failure",
+    "heart isn't working perfectly": "heart failure",
+    "heart not pumping blood well": "heart failure",
+    "heart is tired and weak": "heart failure",
+    "heart not working right": "heart failure",
+    "heart not pumping well": "heart failure",
+    "weak heart": "heart failure", "heart muscle is weak": "heart failure",
+    "racing heartbeat": "fast heartbeat", "heart beats too fast": "fast heartbeat",
+    "heart beating too fast": "fast heartbeat", "rapid heartbeat": "fast heartbeat",
+    "swelling in your legs": "leg swelling", "swelling in the legs": "leg swelling",
+    "fluid build up": "swelling", "fluid build-up": "swelling",
+    "blood pressure in the lungs": "lung pressure", "blood pressure in your lungs": "lung pressure",
+    "pulmonary hypertension": "high lung pressure", "lung pressure is too high": "high lung pressure",
+    "blood pressure in lungs too high": "high lung pressure",
+    "trouble breathing": "breathing", "difficulty breathing": "breathing",
+    "feeling better": "better", "feels better": "better",
+    "too much exercise": "exercise", "avoid strenuous activity": "avoid exercise",
+    "as soon as possible": "right away", "immediately": "right away",
+    "primary care physician": "primary care doctor", "family doctor": "primary care doctor",
+    "follow-up": "follow up", "outpatient clinic": "clinic",
     "hypertrophic obstructive cardiomyopathy": "hocm",
     "flash pulmonary edema": "fluid in lungs", "pulmonary edema": "fluid in lungs",
     "lungs filled with fluid": "fluid in lungs", "fluid in the lungs": "fluid in lungs",
@@ -337,13 +365,11 @@ _EQUIVALENTS = {
     "edema": "swelling", "oedema": "swelling", "heart doctor": "cardiology",
     "cardiologist": "cardiology", "heart specialist": "cardiology",
     "shortness of breath": "breathing", "dyspnea": "breathing", "dyspnoea": "breathing",
-    "heart failure": "heart pumping", "pump": "pumping", "pumps": "pumping",
+    "pump": "pumping", "pumps": "pumping",
     "myocardial infarction": "heart attack", "hypertension": "high blood pressure",
     "daily": "every day", "each day": "every day", "once a day": "every day",
     "twice": "2 times", "morning meal": "breakfast", "physician": "doctor",
-    "emergency department": "emergency room", "heart is not pumping": "heart pumping",
-    "heart cannot pump": "heart pumping", "heart isn't pumping": "heart pumping",
-    "heart is weak": "heart pumping", "heart is not working": "heart pumping",
+    "emergency department": "emergency room", "heart is weak": "heart failure",
     "as prescribed": "as told", "as instructed": "as told", "medications": "medicine",
     "by mouth": "oral", "echo": "echocardiogram",
     "contact": "call", "phone": "call", "medication": "medicine", "tablets": "pill",
@@ -364,7 +390,7 @@ def _exam_terms(text):
     text = re.sub(r"\b(?:a|an) (week|month|day|hour)\b", r"1 \1", text)
     text = re.sub(r"\b(week|month|day|hour)s\b", r"\1", text)
     for phrase, replacement in _EQUIVALENTS.items():
-        text = re.sub(r"\b" + phrase + r"\b", replacement, text)
+        text = re.sub(r"\b" + re.escape(phrase) + r"\b", replacement, text)
     return text
 
 
@@ -387,6 +413,13 @@ def supports_option(option, texts):
         keywords = set(re.findall(r"\w+", part)) - _FILLER
         keywords -= {"mg", "mcg", "ml", "g", "day", "every", "times", "oral"}
         keywords = {word for word in keywords if not word.isdecimal()}
+        # A general organ name cannot support a specific diagnosis on its own.
+        if "heart failure" in part and "heart failure" not in memory:
+            return False
+        if "blood pressure" in part and "blood pressure" not in memory:
+            return False
+        if "heart attack" in part and "heart attack" not in memory:
+            return False
         if keywords and not (keywords & words):
             return False
     return True

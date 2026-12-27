@@ -825,6 +825,18 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["advantage"] = (round(sum(abs(m["advantage"]) for m in kept_m) / len(kept_m), 4)
                                   if kept_m else 0.0)
             stats["patient_calls"] = sum(m["patient_calls"] for m in members)
+            questions = [q for m in members for q in m["reward"]["mcq_detail"]]
+            evidence = [ev for m in members for ev in m["exam"].get("evidence", [])]
+            stats["exam_counts"] = {
+                "questions": len(questions),
+                "correct": sum(q["picked"] == q["gold"] for q in questions),
+                "wrong": sum(q["s"] < 0 for q in questions),
+                "unknown": sum(q["picked"] == "E" for q in questions),
+                "direct_e": sum(ev["choice"] == "E" for ev in evidence),
+                "rejected": sum(not ev["accepted"] and ev["choice"] != "E" for ev in evidence),
+                "all_e_dialogues": sum(all(q["picked"] == "E" for q in m["reward"]["mcq_detail"])
+                                       for m in members),
+            }
             stats["completion_tokens"] = sum(sum(r["completion_mask"]) for m in members for r in m["records"])
             stats["trajectory_ids"] = [m["trajectory_id"] for m in members]
             stats["proxy"] = bool(members[0]["reward"].get("proxy_outcome"))

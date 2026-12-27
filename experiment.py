@@ -450,6 +450,8 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
                "next_training_index": start + len(rows)}
     for k in ("R", "S", "E", "safety_rate", "fkgl", "words_per_turn", "advantage"):
         metrics[k] = mean(x[k] for x in rows)
+    metrics["exam_counts"] = {key: sum(row["exam_counts"][key] for row in rows)
+                              for key in rows[0]["exam_counts"]}
     write_json(cfg.out_dir / "summary.json", metrics)
     if not updates:
         raise RuntimeError("No optimizer update. Review group rewards and safety events before continuing.")
