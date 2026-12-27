@@ -6,7 +6,7 @@ memory:
   p_base: 0.1
   p_step: 0.1
   p_max: 0.5
-  item_max_words: 8
+  item_max_words: 12
 reward:
   wrong_penalty: -0.5
   length_coef: 0.3

@@ -4,7 +4,7 @@ The patient LLM only proposes items (`{"items": [{"category","text","update_of"}
 Everything that makes the memory limited is code here:
 
 * capacity: at most `capacity` of one turn's incoming items survive, chosen by a seed-based permutation, so
-  listing many points in one turn does not help (repetition and corrections consume capacity too);
+  listing many points in one turn does not help (exact repeats are removed before sampling);
 * corruption: `p(n) = min(p_max, p_base + p_step * (n - 1))` for each kept item that carries a degradable
   token (time of day, frequency, dose number + unit, count number + unit); `forget` deletes the token+unit,
   `mistake` substitutes it per the spec table;
@@ -33,7 +33,7 @@ def normalize_category(cat) -> str:
 
 
 def item_max_words_trim(text: str, max_words: int = 8) -> str:
-    """Keep the item short (spec: at most about 8 words); code enforces the ceiling."""
+    """Keep the item short (spec: configured word limit); code enforces the ceiling."""
     words = str(text or "").strip().split()
     return " ".join(words[:max(1, int(max_words))]).strip()
 
@@ -200,15 +200,32 @@ def degrade(text: str, mode: str, seed, turn, j, unit: str = None) -> str:
     return (text[:start] + new + text[end:]).strip()
 
 
+def distinct_items(memory, items, word_limit):
+    """Deduplicate before sampling so repeated facts do not displace new instructions."""
+    def key(text):
+        return tuple(re.findall(r"\w+(?:\.\d+)?", text.casefold()))
+
+    seen = {key(item["text"]) for item in memory.all_items()}
+    for item in items or []:
+        if not isinstance(item, dict):
+            continue
+        text = item_max_words_trim(item.get("text"), word_limit)
+        words = key(text)
+        if words and words not in seen:
+            seen.add(words)
+            yield {**item, "text": text}
+
+
 def apply_memory_rules(memory: Memory, items: list, seed, turn, cfg) -> Memory:
     """Spec 5.4 pseudocode: cap incoming items, corrupt kept ones with p(n), upsert into memory."""
-    items = [it for it in (items or []) if isinstance(it, dict) and str(it.get("text") or "").strip()]
+    original_count = len(items or [])
+    items = list(distinct_items(memory, items, cfg.memory_item_max_words))
     n = len(items)
     order = sorted(range(n), key=lambda i: u01(seed, turn, i, "cap"))
     kept = [items[i] for i in order[:max(1, int(cfg.memory_capacity))]]
     dropped = max(0, n - len(kept))
     p = min(cfg.memory_p_max, cfg.memory_p_base + cfg.memory_p_step * max(0, n - 1)) if n else 0.0
-    stats = {"incoming": n, "kept": len(kept), "dropped": dropped, "p": round(p, 4),
+    stats = {"incoming": n, "duplicates": original_count - n, "kept": len(kept), "dropped": dropped, "p": round(p, 4),
              "degraded": 0, "degrade_modes": [], "corrections": 0}
     for j, it in enumerate(kept):
         entry = dict(it)

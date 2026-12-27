@@ -53,6 +53,7 @@ def memory_view(memory):
     for category, entries in memory.items():
         for item in entries:
             items.append(f'<li><span>{esc(CATEGORIES.get(category, category))}</span> '
+                         f'<bdi dir="ltr">{esc(item.get("id"))}</bdi> '
                          f'<bdi dir="ltr">{esc(item.get("text"))}</bdi></li>')
     return '<ul class="memory">' + "".join(items) + "</ul>" if items else "حافظه خالی است."
 
@@ -78,43 +79,57 @@ def dialogue_view(record):
         stats = turn.get("memory_stats") or {}
         confused = (turn.get("memorize") or {}).get("not_understood") or []
         items = memory_view(turn.get("memory_after") or {})
+        duplicates = f' · تکراری {stats["duplicates"]}' if stats.get("duplicates") else ""
         parts.append(f'<details class="trace"><summary>حافظهٔ این نوبت · '
                      f'ثبت {esc(stats.get("kept"))} · حذف {esc(stats.get("dropped"))} · '
-                     f'تغییر {esc(stats.get("degraded"))}</summary>{items}'
+                     f'تغییر {esc(stats.get("degraded"))}{duplicates}</summary>{items}'
                      f'<bdi dir="ltr">{esc(", ".join(confused))}</bdi></details>')
     return "".join(parts)
+
+
+def quiz_counts(questions):
+    correct = sum(q.get("picked") == q.get("gold") for q in questions)
+    unknown = sum(q.get("picked") == "E" for q in questions)
+    return correct, len(questions) - correct - unknown, unknown
 
 
 def quiz_view(record):
     quiz = record.get("mcq") or {}
     questions = quiz.get("detail") or record.get("rewards", {}).get("mcq_detail", [])
-    parts = ['<h3>آزمون بیمار</h3>']
+    correct, wrong, unknown = quiz_counts(questions)
+    parts = [f'<h3>آزمون بیمار · {correct} درست · {wrong} غلط · {unknown} نمی‌دانم</h3>']
     if quiz.get("skipped_empty_memory"):
         parts.append("<aside>آزمون به دلیل خالی بودن حافظه اجرا نشد.</aside>")
     for index, q in enumerate(questions, 1):
         picked, gold = q.get("picked"), q.get("gold")
-        status = "درست" if picked == gold else "بی‌پاسخ" if picked == "E" else "غلط"
+        status = "درست" if picked == gold else "نمی‌دانم" if picked == "E" else "غلط"
         category = CATEGORIES.get(q.get("category"), q.get("category"))
         parts.append(f'<section class="quiz"><small>{index} · {esc(category)} · وزن {esc(q.get("weight"))}'
                      f' · {status} · امتیاز {number(q.get("s"))}</small>'
+                     f'<div class="answer">پاسخ بیمار <bdi>{esc(picked)}</bdi> · '
+                     f'کلید آزمون <bdi>{esc(gold)}</bdi></div>'
                      f'<p dir="ltr">{esc(q.get("question"))}</p>')
-        for i, option in enumerate(q.get("options", [])):
+        options = [*q.get("options", []), quiz.get("e_option") or "The nurse did not tell me."]
+        for i, option in enumerate(options):
             letter = chr(65 + i)
-            badge = (" ✓ درست" if letter == gold else "") + (" · انتخاب بیمار" if letter == picked else "")
-            style = "right" if letter == gold else "wrong" if letter == picked else ""
+            badge = ("✓ کلید آزمون" if letter == gold else "") + (" · انتخاب بیمار" if letter == picked else "")
+            style = "selected " if letter == picked else ""
+            style += "right" if letter == gold else "unknown" if letter == picked == "E" else "wrong" if letter == picked else ""
             parts.append(f'<div class="option {style}" dir="ltr">{letter}. {esc(option)}'
                          f'<bdi dir="rtl">{badge}</bdi></div>')
-        if picked == "E":
-            label = quiz.get("e_option") or "The nurse did not tell me."
-            parts.append(f'<div class="option" dir="ltr">E. {esc(label)}</div>')
         evidence = quiz.get("evidence") or []
         if index <= len(evidence):
             item = evidence[index - 1]
             if item.get("accepted"):
                 parts.append(f'<small>شاهد حافظه <bdi dir="ltr">{esc(item["memory_id"])} · '
                              f'{esc(item["memory_text"])}</bdi></small>')
-            elif item.get("choice") != "E":
-                parts.append('<small>پاسخ بدون شناسهٔ معتبر حافظه به E تبدیل شد.</small>')
+            elif item.get("choice") == "E":
+                parts.append('<small>بیمار خودش گزینهٔ E را انتخاب کرد.</small>')
+            else:
+                reason = {"unsupported": "شاهد ناکافی", "invalid_id": "شناسهٔ نامعتبر",
+                          "invalid_answer": "پاسخ نامعتبر"}.get(item.get("reason"), "شاهد نامعتبر")
+                parts.append(f'<small>پاسخ اولیه <bdi>{esc(item.get("choice"))}</bdi> · {reason} · ثبت شده به‌صورت E '
+                             f'<bdi dir="ltr">{esc(item.get("memory_text"))}</bdi></small>')
         parts.append("</section>")
     return "".join(parts)
 
@@ -152,10 +167,24 @@ def report(folder):
     updates = sum(m.get("weights_updated") == "1" for m in metrics)
     times = [float(m["seconds"]) for m in metrics if m.get("seconds")]
     duration = f"{sum(times)/3600:.2f} ساعت" if times else "—"
+    questions = [q for row in records for q in (row.get("mcq", {}).get("detail") or
+                                                 row.get("rewards", {}).get("mcq_detail", []))]
+    correct, wrong, unknown = quiz_counts(questions)
+    if questions:
+        counts = [("پاسخ درست", correct), ("پاسخ غلط", wrong), ("نمی‌دانم (E)", unknown)]
+        counts = [(label, f"{count} · {count / len(questions):.1%}") for label, count in counts]
+        counts.append(("کل پرسش‌ها", len(questions)))
+        evidence = [item for row in records for item in row.get("mcq", {}).get("evidence", [])]
+        if evidence:
+            counts.append(("انتخاب مستقیم E", sum(item.get("choice") == "E" for item in evidence)))
+            counts.append(("تبدیل به E", sum(not item.get("accepted") and item.get("choice") != "E"
+                                              for item in evidence)))
+    else:
+        counts = []
     cards = [("خلاصه‌ها", len(groups)), ("گفت‌وگوها", len(records)), ("میانگین پاداش R", number(average("R"))),
              ("نمرهٔ بیمار S", number(average("S"))), ("خطای ایمنی", f"{risk} / {len(records)}"),
              ("به‌روزرسانی وزن‌ها", updates if metrics else "—"), ("زمان آموزش", duration)]
-    summary = "".join(f'<div><small>{key}</small><strong>{value}</strong></div>' for key, value in cards)
+    summary = "".join(f'<div><small>{key}</small><strong>{value}</strong></div>' for key, value in cards + counts)
     charts, sections = [], []
     for (step, doc), group in groups:
         rows, metric = group["rows"], group["metrics"]
@@ -219,14 +248,16 @@ summary:before{content:'‹';color:#20837a;font-size:21px;line-height:1}details[
 aside{padding:10px 12px;border-radius:8px;margin:8px 0}.memory{padding:0;list-style:none;margin:0 0 18px;font:14px/1.7 Arial}
 .memory span{display:inline-block;color:#436778;font-size:12px;margin-left:6px}.quiz{border-top:1px solid #dde7eb;padding:12px 0}
 .quiz p,.option{font:15px/1.5 Arial;overflow-wrap:anywhere}.quiz p{font-weight:bold;margin:6px 0}.option{padding:5px 8px;border-radius:6px}
-.option bdi{float:right;font-size:12px} [hidden]{display:none!important}
+.option bdi{float:right;font-size:12px}.answer{font-weight:bold;color:#174e77}
+.selected{outline:2px solid #32648a;font-weight:bold}.unknown{background:#e5f1fb;color:#174e77}
+[hidden]{display:none!important}
 @media(max-width:760px){.columns{grid-template-columns:1fr}main{padding:14px 10px}.tools{position:static}.episode summary{gap:7px}.episode summary bdi{min-width:auto}.risk1,.risk0{margin-right:0}}
 </style>
 <main><h1>گزارش آموزش <bdi>@NAME@</bdi></h1>
 <div class="cards">@CARDS@</div>@WARN@
 <section class="plot"><h2>پاداش هر خلاصه</h2><small>میانگین چهار گفت‌وگو · سبز مثبت، قرمز منفی · برای مشاهدهٔ جزئیات روی ستون بزن</small>
 <div class="scroll"><div class="chart">@CHART@</div></div>
-<small>R پاداش نهایی · S نمرهٔ وزنی آزمون بیمار · E جریمهٔ طول پیش از اعمال ضریب</small></section>
+<small>R پاداش نهایی · S نمرهٔ وزنی بیمار · E در کنار پاداش یعنی جریمهٔ طول. در آزمون، گزینهٔ E یعنی نمی‌دانم.</small></section>
 <div class="tools"><input type="search" id="query" placeholder="جست‌وجوی شناسه، متن مکالمه یا سؤال">
 <select id="filter"><option value="all">همهٔ گفت‌وگوها</option><option value="risk">خطای ایمنی</option>
 <option value="negative">پاداش منفی</option><option value="positive">پاداش مثبت</option></select>

@@ -16,7 +16,7 @@ from .memory import u01
 from .safety import gate_message
 from .sentences import word_count
 
-E_INDEX = 4            # option E ("The nurse did not tell me.") is always the fifth option
+E_INDEX = 4            # option E (unknown or forgotten) is always the fifth option
 N_MCQ_OPTIONS = 4      # A-D; E is appended by code
 
 

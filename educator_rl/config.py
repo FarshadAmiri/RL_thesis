@@ -129,7 +129,7 @@ class Config:
     memory_p_base: float = 0.1
     memory_p_step: float = 0.1
     memory_p_max: float = 0.5
-    memory_item_max_words: int = 8
+    memory_item_max_words: int = 12
 
     # --- reward ---------------------------------------------------------------
     wrong_penalty: float = -0.5                            # s_i for an incorrect answer

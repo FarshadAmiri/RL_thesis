@@ -24,10 +24,14 @@ EDUCATOR_TEMPLATE = Template(
     "</discharge_summary>\n\n"
     "Help the patient understand and remember what they need to know after going home.\n"
     "You have $T turns in total. This is turn $t.\n"
+    "Teach one important point right now, starting in turn one. Across the $T turns cover "
+    "the reason for admission, medicines, urgent warning signs, follow-up and home care when stated. "
+    "Prioritize what the patient must do. Teach one or two points at a time in about 60 words. "
+    "Explain unfamiliar names in plain words. Address unresolved confusion briefly and move on.\n"
     "Speak the way you would in person: warm, short plain sentences, no bullet points, no headings.\n"
     "Use only facts that are in the summary. If something is not in the summary, tell the patient to ask their "
     "doctor.\n"
-    "Write only your next message to the patient."
+    "Write only your next message to the patient. Never write the patient's reply or role labels."
 )
 
 # --- Section 5.3: patient call 1, memorize ---------------------------------------------
@@ -44,19 +48,20 @@ MEMORIZE_TEMPLATE = Template(
     "when, and why. Store each clear point in items, even if you don't know the medical reason.\n"
     "- Use one short item per distinct point, at most $item_max_words words.\n"
     "- Put each item in one category: cause, warning, medicine, home, followup.\n"
-    "- Keep an illness or medicine name only with its purpose or an action.\n"
-    "- Put only unexplained specialist terms in not_understood. Everyday actions, meals, times, "
-    "common symptoms and the words doctor and medicine are familiar. Keep any clear action even "
-    "if a different term is confusing. Use [] for not_understood if nothing is confusing.\n"
+    "- Keep a medical name with its meaning, e.g. 'Tachycardia means a fast heartbeat'. "
+    "Keep medicine names with instructions, doses and timing when given.\n"
+    "- A plain explanation or analogy can make an unfamiliar name clear. Do not flag a name "
+    "if you understood its meaning. Only flag unexplained terms that block understanding. "
+    "Heart, blood, swelling, doctor and medicine are familiar. Use [] when clear.\n"
+    "- Skip greetings, reassurance, plans to talk and points already remembered.\n"
     "- Keep only what the nurse actually said. Do not add anything from your own knowledge.\n"
-    '- If the nurse repeated or corrected something you already remember, set "update_of" to that item\'s id.\n\n'
+    '- If the nurse corrected or added detail to something you already remember, set "update_of" to that item\'s id.\n\n'
     "Format examples only. Never copy facts from these examples.\n"
     'Nurse: Walk slowly each morning.\n'
     '{"items":[{"category":"home","text":"Walk slowly each morning","update_of":null}],"not_understood":[]}\n'
-    'Nurse: You have tachycardia. Keep a record of your pulse.\n'
-    '{"items":[{"category":"home","text":"Keep a record of my pulse","update_of":null}],"not_understood":["tachycardia"]}\n'
-    "Return only JSON for the actual nurse message above. Use empty items only if it contains "
-    "no understandable point."
+    'Nurse: Your heart beats too fast. This is called tachycardia.\n'
+    '{"items":[{"category":"cause","text":"Tachycardia means a fast heartbeat","update_of":null}],"not_understood":[]}\n'
+    "Return only JSON for the actual nurse message. Use empty items if there is no new point."
 )
 
 # --- Section 5.5: patient call 2, dialogue ----------------------------------------------
@@ -73,7 +78,9 @@ DIALOGUE_TEMPLATE = Template(
     "- You know only what is in your memory. Do not use outside medical knowledge.\n"
     "- If you are asked to repeat something, say it exactly as you remember it, even if you are not sure.\n"
     "  If you do not remember it, say so.\n"
-    "- If a word confused you, say which one.\n"
+    "- Ask about a listed confusing word only if its meaning is still unclear. "
+    "Otherwise acknowledge what you understood or ask about the next step.\n"
+    "- Do not repeat the nurse's question or mention unread papers or missing questions.\n"
     "- Never teach or advise the nurse.\n"
     "Write only your reply."
 )
@@ -81,17 +88,19 @@ DIALOGUE_TEMPLATE = Template(
 # --- Section 5.6: patient call 3, closed-book exam --------------------------------------
 EXAM_TEMPLATE = Template(
     "You are a $age-year-old $gender patient taking a short quiz about your hospital discharge.\n"
-    "Use only the memory items below. Never guess from the options or use outside knowledge.\n"
-    "Choose E if the nurse did not tell you the needed information, you did not understand it, "
-    "you forgot it, or your memory does not clearly support the full answer.\n"
-    "For A-D, cite the ID of one memory item that directly supports your choice. "
-    "A related topic alone is not enough. For E use null.\n\n"
+    "Read each question, find the relevant memory, then choose the matching option. "
+    "Use A-D when the meaning matches, even with different words. Combine memories if needed. "
+    "Use only the listed memories. Never guess. Choose E if the nurse did not tell you, "
+    "you forgot, did not understand, or a required detail is missing.\n"
+    "Example only: h1 says 'Rest at home', h2 says 'Walk slowly'. "
+    "For what to do, B) rest and take slow walks is supported by h1+h2. "
+    "For when to take a pill, choose E because no timing is remembered.\n\n"
     "What you remember:\n"
     "$memory_text\n\n"
     "Questions:\n"
     "$questions_block\n\n"
-    'Answer every question. Return only compact JSON with [letter, memory ID] for each question. '
-    'Example format: {"answers":{"q1":["B","m1"],"q2":["E",null]}}'
+    'Return only JSON. For each answer cite supporting IDs joined by +, or null for E. '
+    'Example format: {"answers":{"q1":["B","h1+h2"],"q2":["E",null]}}'
 )
 
 # --- Section 4.4: offline question generation (not part of the reward loop) -------------

@@ -281,13 +281,13 @@ class _PatientPromptMixin:
     def exam(self, memory, questions: list, options: list) -> dict:
         prompt = self._exam_prompt(memory, questions, options)
         raw = self._generate([{"role": "user", "content": prompt}], temperature=getattr(self, "temp_exam", 0.0),
-                             max_tokens=64 + 24 * len(questions), seed=self.seed, json_mode=True)
-        return self._exam_result(raw, questions, memory)
+                             max_tokens=64 + 32 * len(questions), seed=self.seed, json_mode=True)
+        return self._exam_result(raw, questions, memory, options)
 
     def _exam_prompt(self, memory, questions, options):
         return exam_prompt(self.age, self.gender, render_memory_text(memory), questions, options)
 
-    def _exam_result(self, raw, questions, memory):
+    def _exam_result(self, raw, questions, memory, options):
         raw = self._record(raw)
         decoded = _extract_json(raw)
         answers = decoded.get("answers") if isinstance(decoded, dict) else None
@@ -299,12 +299,97 @@ class _PatientPromptMixin:
             entry = answers.get(f"q{i + 1}")
             pair = isinstance(entry, list) and len(entry) == 2
             choice = str(entry[0] if pair else entry or "").strip().upper()
-            citation = str(entry[1] or "").strip().lower() if pair else ""
-            valid = choice in ("A", "B", "C", "D") and citation in items
+            citation = entry[1] if pair else None
+            if isinstance(citation, list):
+                citation = "+".join(str(value) for value in citation)
+            ids = [part.strip().lower() for part in re.split(r"[+,]", str(citation or "")) if part.strip()]
+            texts = [items[key] for key in ids if key in items]
+            reason = None
+            if choice == "E":
+                reason = "abstained"
+            elif choice not in ("A", "B", "C", "D"):
+                reason = "invalid_answer"
+            elif not ids or len(texts) != len(ids):
+                reason = "invalid_id"
+            elif not supports_option(options[i]["ABCD".index(choice)], texts):
+                reason = "unsupported"
+            valid = reason is None
             responses.append("ABCD".index(choice) if valid else None)
-            evidence.append({"choice": choice, "memory_id": citation or None,
-                             "memory_text": items.get(citation), "accepted": valid})
+            evidence.append({"choice": choice, "memory_id": "+".join(ids) or None,
+                             "memory_text": " · ".join(texts) or None, "accepted": valid, "reason": reason})
         return {"responses": responses, "raw": raw, "evidence": evidence, "e_option": E_OPTION}
+
+
+_EQUIVALENTS = {
+    "hypertrophic obstructive cardiomyopathy": "hocm",
+    "flash pulmonary edema": "fluid in lungs", "pulmonary edema": "fluid in lungs",
+    "lungs filled with fluid": "fluid in lungs", "fluid in the lungs": "fluid in lungs",
+    "peripartum cardiomyopathy": "heart problem from pregnancy",
+    "mitral regurgitation": "leaky valve", "peripheral artery disease": "blocked arteries",
+    "tachycardia": "fast heartbeat", "heart was racing": "fast heartbeat",
+    "improvement": "better", "improved": "better", "physical activity": "exercise",
+    "cardiac": "heart", "evaluation": "check", "healthcare provider": "doctor",
+    "promptly": "right away", "as soon as": "right away", "report": "tell",
+    "immunosuppressive therapy": "medicine to stop rejection", "rejecting": "rejection",
+    "abdominal pain": "stomach ache", "tummy ache": "stomach ache",
+    "short of breath": "breathing", "breathless": "breathing",
+    "fluid retention": "swelling", "fluid buildup": "swelling", "swollen": "swelling",
+    "edema": "swelling", "oedema": "swelling", "heart doctor": "cardiology",
+    "cardiologist": "cardiology", "heart specialist": "cardiology",
+    "shortness of breath": "breathing", "dyspnea": "breathing", "dyspnoea": "breathing",
+    "heart failure": "heart pumping", "pump": "pumping", "pumps": "pumping",
+    "myocardial infarction": "heart attack", "hypertension": "high blood pressure",
+    "daily": "every day", "each day": "every day", "once a day": "every day",
+    "twice": "2 times", "morning meal": "breakfast", "physician": "doctor",
+    "emergency department": "emergency room", "heart is not pumping": "heart pumping",
+    "heart cannot pump": "heart pumping", "heart isn't pumping": "heart pumping",
+    "heart is weak": "heart pumping", "heart is not working": "heart pumping",
+    "as prescribed": "as told", "as instructed": "as told", "medications": "medicine",
+    "by mouth": "oral", "echo": "echocardiogram",
+    "contact": "call", "phone": "call", "medication": "medicine", "tablets": "pill",
+    "tablet": "pill", "pills": "pill", "walks": "walk", "walking": "walk",
+}
+_FILLER = set("a an the to of for in on by your my you with is was are as at it from after before "
+              "should must need have take taking get go see do be and or only this that if "
+              "check monitor watch keep follow up regularly home discharge".split())
+
+
+def _exam_terms(text):
+    from .safety import normalize_terms
+    text = normalize_terms(text)
+    text = re.sub(r"(?<=\d)(?=mg|mcg|ml|g\b)", " ", text)
+    text = re.sub(r"\b(mg|mcg|ml|g)\s*/\s*day\b", r"\1 every day", text)
+    text = re.sub(r"\b(?:once|1 time) (?:a|per) day\b", "every day", text)
+    text = re.sub(r"\b(?:twice|2 times) (?:a|per) day\b", "2 times every day", text)
+    text = re.sub(r"\b(?:a|an) (week|month|day|hour)\b", r"1 \1", text)
+    text = re.sub(r"\b(week|month|day|hour)s\b", r"\1", text)
+    for phrase, replacement in _EQUIVALENTS.items():
+        text = re.sub(r"\b" + phrase + r"\b", replacement, text)
+    return text
+
+
+def supports_option(option, texts):
+    """Reject missing numbers and unsupported answer components using cited memory only."""
+    answer = _exam_terms(option)
+    memory = _exam_terms(" ".join(texts))
+    words = set(re.findall(r"\w+", memory))
+    if "not" not in answer.split() and re.search(r"\bnot (?:take|use|start)\b", memory):
+        return False
+    amounts = r"\b\d+(?:\.\d+)?(?:\s*(?:mg|mcg|ml|g|pill|hour|day|week|month|times?)s?)?\b"
+    if not set(re.findall(amounts, answer)).issubset(re.findall(amounts, memory)):
+        return False
+    if "2 times" in memory and "2 times" not in answer and re.search(r"\bonce\b", option, re.I):
+        return False
+    for timing in ("before", "after", "every day", "morning", "evening", "night", "bedtime", "next week"):
+        if re.search(r"\b" + timing + r"\b", answer) and not re.search(r"\b" + timing + r"\b", memory):
+            return False
+    for part in re.split(r"\b(?:and|plus|with)\b|[,;]", answer):
+        keywords = set(re.findall(r"\w+", part)) - _FILLER
+        keywords -= {"mg", "mcg", "ml", "g", "day", "every", "times", "oral"}
+        keywords = {word for word in keywords if not word.isdecimal()}
+        if keywords and not (keywords & words):
+            return False
+    return True
 
 
 def _rejects_json_mode(exc) -> bool:

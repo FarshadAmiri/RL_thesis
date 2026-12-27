@@ -23,7 +23,8 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
-REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "memory_id_required_v2"}
+REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "grounded_multi_id_v3",
+                "educator_prompt": "prioritize_discharge_points_v2", "patient_memory": "deduplicate_and_explain_v2"}
 
 
 def write_json(path, data):
@@ -152,6 +153,10 @@ def check_patient(cfg):
          ["Rest at home", "Run outside", "Go to work", "Go shopping"], "home"),
         ("Visit your doctor next week.", "When is your visit?",
          ["Next week", "Tomorrow", "Next year", "In a month"], "followup"),
+        ("Take your medicine with breakfast.", "How many pills should you take?",
+         ["One pill", "Two pills", "Three pills", "Four pills"], "medicine"),
+        ("Watch for leg swelling.", "Which doctor should you visit?",
+         ["A cardiologist", "A surgeon", "A dentist", "A dermatologist"], "followup"),
     ]
     runners = []
     for i, (message, question, options, category) in enumerate(cases):
@@ -165,9 +170,10 @@ def check_patient(cfg):
         _local_turn(runners, [case[0] for case in cases], cfg)
         _local_exam(runners, cfg)
     finally:
-        rows = [{"message": case[0], "memory_raw": r.patient.memory_debug, "memory": r.memory.all_items(),
+        rows = [{"message": case[0], "expect_unknown": i >= 4,
+                 "memory_raw": r.patient.memory_debug, "memory": r.memory.all_items(),
                  "exam": r.exam, "score": r.reward["S"] if r.reward else None}
-                for case, r in zip(cases, runners)]
+                for i, (case, r) in enumerate(zip(cases, runners))]
         write_json(path, {"effective_batch": cfg.patient_micro_batch, "cases": rows})
     print("[patient_check]", [row["score"] for row in rows], flush=True)
     return rows
@@ -297,7 +303,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
     fields = ("learning_rate", "batch_notes", "num_generations", "rollout_micro_batch",
               "patient_micro_batch", "patient_backend", "patient_local_model", "beta_kl",
               "length_coef", "word_budget", "unsafe_reward", "wrong_penalty", "data_weights",
-              "max_completion_len", "max_turns")
+              "max_completion_len", "max_turns", "memory_item_max_words")
     settings_now = {key: getattr(cfg, key) for key in fields}
     settings_now["eval_notes"] = eval_notes
     settings_now.update(REWARD_RULES)
@@ -316,7 +322,9 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
                             "last_note": start, "settings": prior, "source": "previous run_settings.json"})
     before = history[-1]["settings"] if history else {}
     if history:
-        before = {"safety": "global_matching_v1", "exam": "letter_only_v1", **before}
+        before = {"safety": "global_matching_v1", "exam": "letter_only_v1",
+                  "educator_prompt": "v1", "patient_memory": "v1",
+                  "memory_item_max_words": prior_settings["config"]["memory_item_max_words"], **before}
     changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
                if key in before and before[key] != value}
     history.append({"run": run_name, "first_note": start + 1, "last_note": start + count,
@@ -373,9 +381,11 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("Continuation requires the previous optimizer state.")
     if mode == "train" and backend == "local":
         controls = check_patient(cfg)
-        if sum(row["score"] == 1 for row in controls) < 3:
+        if sum(row["score"] == 1 for row in controls if not row["expect_unknown"]) < 3:
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
                                "See patient_check.json before training.")
+        if any(row["exam"]["picked_letters"] != ["E"] for row in controls if row["expect_unknown"]):
+            raise RuntimeError("Patient answered a question without a remembered fact. See patient_check.json.")
     train_set = corpus(cfg, "train")
     validation = corpus(cfg, "val")[:eval_notes] if eval_notes else []
     start, step = 0, 0
