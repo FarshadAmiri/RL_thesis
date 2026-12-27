@@ -826,14 +826,11 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
                                   if kept_m else 0.0)
             stats["patient_calls"] = sum(m["patient_calls"] for m in members)
             questions = [q for m in members for q in m["reward"]["mcq_detail"]]
-            evidence = [ev for m in members for ev in m["exam"].get("evidence", [])]
             stats["exam_counts"] = {
                 "questions": len(questions),
                 "correct": sum(q["picked"] == q["gold"] for q in questions),
                 "wrong": sum(q["s"] < 0 for q in questions),
                 "unknown": sum(q["picked"] == "E" for q in questions),
-                "direct_e": sum(ev["choice"] == "E" for ev in evidence),
-                "rejected": sum(not ev["accepted"] and ev["choice"] != "E" for ev in evidence),
                 "all_e_dialogues": sum(all(q["picked"] == "E" for q in m["reward"]["mcq_detail"])
                                        for m in members),
             }

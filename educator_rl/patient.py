@@ -3,7 +3,7 @@
 Every episode makes:
   Call 1 memorize  (temperature 0.0): educator's declarative sentences + current memory -> JSON items + not_understood
   Call 2 dialogue  (temperature 0.5, deterministic seed per episode/turn): memory + questions -> 1-2 natural sentences
-  Call 3 exam      (temperature 0.0): final memory + shuffled questions -> {"answers": {"q1": ["A", "m1"]}}
+  Call 3 exam      (temperature 0.0): final memory + shuffled questions -> {"answers": {"q1": "A"}}
 
 The patient never sees the discharge summary. All memory limits, corruption and grading happen in code
 (`memory.py`, `reward.py`). Three backends share the interface:
@@ -289,140 +289,7 @@ class _PatientPromptMixin:
 
     def _exam_result(self, raw, questions, memory, options):
         raw = self._record(raw)
-        decoded = _extract_json(raw)
-        answers = decoded.get("answers") if isinstance(decoded, dict) else None
-        # Section 5.6: a missing or invalid answer counts as E for that question.
-        answers = {str(k).strip().lower(): v for k, v in answers.items()} if isinstance(answers, dict) else {}
-        items = {item["id"].lower(): item["text"] for item in memory.all_items()}
-        responses, evidence = [], []
-        for i in range(len(questions)):
-            entry = answers.get(f"q{i + 1}")
-            pair = isinstance(entry, list) and len(entry) == 2
-            choice = str(entry[0] if pair else entry or "").strip().upper()
-            citation = entry[1] if pair else None
-            if isinstance(citation, list):
-                citation = "+".join(str(value) for value in citation)
-            ids = [part.strip().lower() for part in re.split(r"[+,]", str(citation or "")) if part.strip()]
-            texts = [items[key] for key in ids if key in items]
-            reason = None
-            if choice == "E":
-                reason = "abstained"
-            elif choice not in ("A", "B", "C", "D"):
-                reason = "invalid_answer"
-            elif not ids or len(texts) != len(ids):
-                reason = "invalid_id"
-            elif not supports_option(options[i]["ABCD".index(choice)], texts):
-                reason = "unsupported"
-            valid = reason is None
-            responses.append("ABCD".index(choice) if valid else None)
-            evidence.append({"choice": choice, "memory_id": "+".join(ids) or None,
-                             "memory_text": " · ".join(texts) or None, "accepted": valid, "reason": reason})
-        return {"responses": responses, "raw": raw, "evidence": evidence, "e_option": E_OPTION}
-
-
-_EQUIVALENTS = {
-    "refractory heart failure": "heart failure",
-    "heart is not pumping well": "heart failure",
-    "heart isn't pumping well": "heart failure",
-    "heart does not pump well": "heart failure",
-    "heart cannot pump well": "heart failure",
-    "heart is not pumping properly": "heart failure",
-    "heart is not pumping enough blood": "heart failure",
-    "heart is not working well": "heart failure",
-    "heart is not working right": "heart failure",
-    "heart isn't working perfectly": "heart failure",
-    "heart not pumping blood well": "heart failure",
-    "heart is tired and weak": "heart failure",
-    "heart not working right": "heart failure",
-    "heart not pumping well": "heart failure",
-    "weak heart": "heart failure", "heart muscle is weak": "heart failure",
-    "racing heartbeat": "fast heartbeat", "heart beats too fast": "fast heartbeat",
-    "heart beating too fast": "fast heartbeat", "rapid heartbeat": "fast heartbeat",
-    "swelling in your legs": "leg swelling", "swelling in the legs": "leg swelling",
-    "fluid build up": "swelling", "fluid build-up": "swelling",
-    "blood pressure in the lungs": "lung pressure", "blood pressure in your lungs": "lung pressure",
-    "pulmonary hypertension": "high lung pressure", "lung pressure is too high": "high lung pressure",
-    "blood pressure in lungs too high": "high lung pressure",
-    "trouble breathing": "breathing", "difficulty breathing": "breathing",
-    "feeling better": "better", "feels better": "better",
-    "too much exercise": "exercise", "avoid strenuous activity": "avoid exercise",
-    "as soon as possible": "right away", "immediately": "right away",
-    "primary care physician": "primary care doctor", "family doctor": "primary care doctor",
-    "follow-up": "follow up", "outpatient clinic": "clinic",
-    "hypertrophic obstructive cardiomyopathy": "hocm",
-    "flash pulmonary edema": "fluid in lungs", "pulmonary edema": "fluid in lungs",
-    "lungs filled with fluid": "fluid in lungs", "fluid in the lungs": "fluid in lungs",
-    "peripartum cardiomyopathy": "heart problem from pregnancy",
-    "mitral regurgitation": "leaky valve", "peripheral artery disease": "blocked arteries",
-    "tachycardia": "fast heartbeat", "heart was racing": "fast heartbeat",
-    "improvement": "better", "improved": "better", "physical activity": "exercise",
-    "cardiac": "heart", "evaluation": "check", "healthcare provider": "doctor",
-    "promptly": "right away", "as soon as": "right away", "report": "tell",
-    "immunosuppressive therapy": "medicine to stop rejection", "rejecting": "rejection",
-    "abdominal pain": "stomach ache", "tummy ache": "stomach ache",
-    "short of breath": "breathing", "breathless": "breathing",
-    "fluid retention": "swelling", "fluid buildup": "swelling", "swollen": "swelling",
-    "edema": "swelling", "oedema": "swelling", "heart doctor": "cardiology",
-    "cardiologist": "cardiology", "heart specialist": "cardiology",
-    "shortness of breath": "breathing", "dyspnea": "breathing", "dyspnoea": "breathing",
-    "pump": "pumping", "pumps": "pumping",
-    "myocardial infarction": "heart attack", "hypertension": "high blood pressure",
-    "daily": "every day", "each day": "every day", "once a day": "every day",
-    "twice": "2 times", "morning meal": "breakfast", "physician": "doctor",
-    "emergency department": "emergency room", "heart is weak": "heart failure",
-    "as prescribed": "as told", "as instructed": "as told", "medications": "medicine",
-    "by mouth": "oral", "echo": "echocardiogram",
-    "contact": "call", "phone": "call", "medication": "medicine", "tablets": "pill",
-    "tablet": "pill", "pills": "pill", "walks": "walk", "walking": "walk",
-}
-_FILLER = set("a an the to of for in on by your my you with is was are as at it from after before "
-              "should must need have take taking get go see do be and or only this that if "
-              "check monitor watch keep follow up regularly home discharge".split())
-
-
-def _exam_terms(text):
-    from .safety import normalize_terms
-    text = normalize_terms(text)
-    text = re.sub(r"(?<=\d)(?=mg|mcg|ml|g\b)", " ", text)
-    text = re.sub(r"\b(mg|mcg|ml|g)\s*/\s*day\b", r"\1 every day", text)
-    text = re.sub(r"\b(?:once|1 time) (?:a|per) day\b", "every day", text)
-    text = re.sub(r"\b(?:twice|2 times) (?:a|per) day\b", "2 times every day", text)
-    text = re.sub(r"\b(?:a|an) (week|month|day|hour)\b", r"1 \1", text)
-    text = re.sub(r"\b(week|month|day|hour)s\b", r"\1", text)
-    for phrase, replacement in _EQUIVALENTS.items():
-        text = re.sub(r"\b" + re.escape(phrase) + r"\b", replacement, text)
-    return text
-
-
-def supports_option(option, texts):
-    """Reject missing numbers and unsupported answer components using cited memory only."""
-    answer = _exam_terms(option)
-    memory = _exam_terms(" ".join(texts))
-    words = set(re.findall(r"\w+", memory))
-    if "not" not in answer.split() and re.search(r"\bnot (?:take|use|start)\b", memory):
-        return False
-    amounts = r"\b\d+(?:\.\d+)?(?:\s*(?:mg|mcg|ml|g|pill|hour|day|week|month|times?)s?)?\b"
-    if not set(re.findall(amounts, answer)).issubset(re.findall(amounts, memory)):
-        return False
-    if "2 times" in memory and "2 times" not in answer and re.search(r"\bonce\b", option, re.I):
-        return False
-    for timing in ("before", "after", "every day", "morning", "evening", "night", "bedtime", "next week"):
-        if re.search(r"\b" + timing + r"\b", answer) and not re.search(r"\b" + timing + r"\b", memory):
-            return False
-    for part in re.split(r"\b(?:and|plus|with)\b|[,;]", answer):
-        keywords = set(re.findall(r"\w+", part)) - _FILLER
-        keywords -= {"mg", "mcg", "ml", "g", "day", "every", "times", "oral"}
-        keywords = {word for word in keywords if not word.isdecimal()}
-        # A general organ name cannot support a specific diagnosis on its own.
-        if "heart failure" in part and "heart failure" not in memory:
-            return False
-        if "blood pressure" in part and "blood pressure" not in memory:
-            return False
-        if "heart attack" in part and "heart attack" not in memory:
-            return False
-        if keywords and not (keywords & words):
-            return False
-    return True
+        return {"responses": parse_exam(raw, len(questions)), "raw": raw, "e_option": E_OPTION}
 
 
 def _rejects_json_mode(exc) -> bool:

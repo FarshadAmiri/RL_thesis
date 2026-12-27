@@ -123,7 +123,7 @@ class EpisodeRunner:
             "questions": questions, "options_shuffled": options, "responses": responses,
             "picked_letters": [("E" if r is None or r >= 4 else chr(65 + r)) for r in responses],
             "raw": raw, "skipped_empty_memory": skipped,
-            "evidence": out.get("evidence", []), "e_option": out.get("e_option", E_OPTION),
+            "e_option": out.get("e_option", E_OPTION),
             "memory_final": self.memory.snapshot(),
             "memory_events": list(self.memory.events),
         }

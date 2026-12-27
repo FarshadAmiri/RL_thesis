@@ -23,7 +23,7 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
-REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "grounded_multi_id_v3",
+REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "memory_only_letter_v4",
                 "educator_prompt": "prioritize_discharge_points_v2", "patient_memory": "deduplicate_and_explain_v2"}
 
 
@@ -176,6 +176,12 @@ def check_patient(cfg):
                 for i, (case, r) in enumerate(zip(cases, runners))]
         write_json(path, {"effective_batch": cfg.patient_micro_batch, "cases": rows})
     print("[patient_check]", [row["score"] for row in rows], flush=True)
+    for i, row in enumerate(rows, 1):
+        exam = row.get("exam") or {}
+        print("[patient_check] case", i, "message=", row["message"],
+              "memory=", row["memory"], "memory_raw=", row["memory_raw"],
+              "raw_exam=", exam.get("raw"),
+              "picked=", exam.get("picked_letters"), flush=True)
     return rows
 
 

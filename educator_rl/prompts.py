@@ -92,18 +92,13 @@ EXAM_TEMPLATE = Template(
     "Use A-D when the meaning matches, even with different words. Combine memories if needed. "
     "Use only the listed memories. Never guess. Choose E if the nurse did not tell you, "
     "you forgot, did not understand, or a required detail is missing.\n"
-    "Example only: h1 says 'Rest at home', h2 says 'Walk slowly'. "
-    "For what to do, B) rest and take slow walks is supported by h1+h2. "
-    "For when to take a pill, choose E because no timing is remembered. "
-    "If m1 says 'Take the pill with breakfast', choose the breakfast option and cite m1. "
-    "Check each question separately. Cite all needed details in your chosen option. "
-    "If only the drug name is remembered, that supports a name alone, but not a dose.\n\n"
+    "If you remember taking medicine with breakfast, choose the breakfast option. "
+    "If you do not remember the dose, choose E for a dose question.\n\n"
     "What you remember:\n"
     "$memory_text\n\n"
     "Questions:\n"
     "$questions_block\n\n"
-    'Return only JSON. For each answer cite supporting IDs joined by +, or null for E. '
-    'Example format: {"answers":{"q1":["B","h1+h2"],"q2":["E",null]}}'
+    'Answer every question. Return only JSON, for example {"answers":{"q1":"B","q2":"E"}}.'
 )
 
 # --- Section 4.4: offline question generation (not part of the reward loop) -------------
