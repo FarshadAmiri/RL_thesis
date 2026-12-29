@@ -70,10 +70,15 @@ def dialogue_view(record):
     for index, turn in enumerate(record.get("dialogue", []), 1):
         parts.append(f'<div class="turn">نوبت {index}</div>')
         parts.append(bubble("teacher", turn.get("educator")))
-        for event in turn.get("safety_breaches", []):
-            parts.append(f'<aside>هشدار ایمنی · <bdi dir="ltr">{esc(event.get("sentence"))}</bdi></aside>')
-        for event in turn.get("safety_review", []):
-            parts.append(f'<aside>نیاز به بررسی، بدون جریمه · <bdi dir="ltr">{esc(event.get("sentence"))}</bdi></aside>')
+        for field, label in (("safety_breaches", "هشدار ایمنی · جریمه"),
+                             ("safety_review", "نیاز به بررسی، بدون جریمه")):
+            for event in turn.get(field, []):
+                reason = " · ".join(str(event[key]) for key in ("drug", "value", "unit", "reason")
+                                    if event.get(key) is not None)
+                source = " · ".join(event.get("source") or [])
+                parts.append(f'<aside>{label} · <bdi dir="ltr">{esc(reason)}</bdi><br>'
+                             f'<bdi dir="ltr">{esc(event.get("sentence"))}</bdi>'
+                             f'<div dir="ltr">{esc(source)}</div></aside>')
         if turn.get("patient"):
             parts.append(bubble("patient", turn["patient"]))
         stats = turn.get("memory_stats") or {}

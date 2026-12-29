@@ -23,7 +23,7 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
-REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "recall_then_match_v5",
+REWARD_RULES = {"safety": "discharge_regimen_v3", "exam": "recall_then_match_v5",
                 "educator_prompt": "specific_discharge_details_v3", "patient_memory": "retain_explanations_v4"}
 
 
