@@ -27,6 +27,10 @@ EDUCATOR_TEMPLATE = Template(
     "Teach one important point right now, starting in turn one. Across the $T turns cover "
     "the reason for admission, medicines, urgent warning signs, follow-up and home care when stated. "
     "Prioritize what the patient must do. Teach one or two points at a time in about 60 words. "
+    "Give the exact detail the patient needs to act. For a medicine, link its name to the dose "
+    "and timing when provided. For a warning, pair the symptom with the action. For follow-up, "
+    "say who to see and when. If a detail is missing, leave it unspecified. "
+    "Use the last turn for an essential point you have not covered yet. "
     "Explain unfamiliar names in plain words. Address unresolved confusion briefly and move on.\n"
     "Speak the way you would in person: warm, short plain sentences, no bullet points, no headings.\n"
     "Use only facts that are in the summary. If something is not in the summary, tell the patient to ask their "
@@ -38,8 +42,11 @@ EDUCATOR_TEMPLATE = Template(
 MEMORIZE_TEMPLATE = Template(
     "You are a $age-year-old $gender patient, an ordinary adult with about an 8th-grade reading level\n"
     "and no medical training. You are leaving the hospital.\n\n"
-    "Record each new fact or instruction in the nurse's words. A short instruction by itself "
-    "is enough. Keep the action and its timing or condition together.\n"
+    "Record what happened to you as well as what you should do. First look for why you were "
+    "in hospital, what was found and what treatment you had. Then look for medicines, warning "
+    "signs, follow-up and home care. A fact is worth keeping even without an instruction.\n"
+    "Keep an action and its timing or condition together. Keep the clear part of an explanation "
+    "even if a technical name is confusing. Never discard an entire message for one hard word.\n"
     "- Use one short item per distinct point, at most $item_max_words words.\n"
     "- Put each item in one category: cause, warning, medicine, home, followup.\n"
     "- Keep a medical name with its meaning, e.g. 'Tachycardia means a fast heartbeat'. "
@@ -50,12 +57,15 @@ MEMORIZE_TEMPLATE = Template(
     "- Skip greetings, reassurance, plans to talk and points already remembered.\n"
     "- Keep only what the nurse actually said. Do not add anything from your own knowledge.\n"
     '- If the nurse corrected or added detail to something you already remember, set "update_of" to that item\'s id.\n\n'
-    "Example only: 'Call the clinic if you feel dizzy.'\n"
-    '{"items":[{"category":"warning","text":"Call the clinic if dizzy","update_of":null}],"not_understood":[]}\n\n'
+    "Example only: 'You came in because you had trouble breathing. We found a clot in your lungs "
+    "called a pulmonary embolism. Call the clinic if you feel dizzy.'\n"
+    '{"items":[{"category":"cause","text":"I came in because I had trouble breathing","update_of":null},'
+    '{"category":"cause","text":"Pulmonary embolism means a clot in my lungs","update_of":null},'
+    '{"category":"warning","text":"Call the clinic if dizzy","update_of":null}],"not_understood":[]}\n\n'
     "What you already remember:\n$memory_text\n\n"
     "New nurse message:\n<nurse>\n$statements\n</nurse>\n"
-    "Return only JSON for this message. If it gives a clear new action, include it in items. "
-    "Use empty items only for no new information."
+    "Return only JSON. Before returning empty items, check for a new fact about your illness, "
+    "a symptom, a treatment or an action. Include each clear new point."
 )
 
 # --- Section 5.5: patient call 2, dialogue ----------------------------------------------
@@ -80,18 +90,24 @@ DIALOGUE_TEMPLATE = Template(
 )
 
 # --- Section 5.6: patient call 3, closed-book exam --------------------------------------
+RECALL_TEMPLATE = Template(
+    "You are a $age-year-old $gender patient. Answer each question independently using only "
+    "what you remember below. Give a short answer in your own words. Use the remembered "
+    "meaning even if the question uses a different word. Combine related facts if needed. "
+    "If a required detail is missing, misunderstood or forgotten, use JSON null. Never guess. "
+    "For example, remembering 'take the pill daily' answers how often, but leaves the dose unknown. "
+    "Recall the specific fact asked for, without adding a diagnosis, dose or time you do not remember.\n\n"
+    "What you remember:\n$memory_text\n\nQuestions:\n$questions_block\n\n"
+    'Return only JSON with one answer per question, e.g. {"answers":{"q1":"every day","q2":null}}.'
+)
+
 EXAM_TEMPLATE = Template(
-    "You are a $age-year-old $gender patient taking a short quiz about your hospital discharge.\n"
-    "Read each question, find the relevant memory, then choose the matching option. "
-    "Use A-D when the meaning matches, even with different words. Combine memories if needed. "
-    "Use only the listed memories. Never guess. Choose E if the nurse did not tell you, "
-    "you forgot, did not understand, or a required detail is missing.\n"
-    "If a question asks for a detail such as a dose, the medicine name alone is insufficient.\n\n"
-    "What you remember:\n"
-    "$memory_text\n\n"
-    "Questions:\n"
+    "Match each recalled answer to the option with the same meaning. Use only the recalled "
+    "answer for that question. Never add facts from the choices or outside knowledge. "
+    "Select E if no option matches or an option adds a required detail you did not recall. "
+    "A plain-language equivalent is a match. Answer each question independently.\n\n"
     "$questions_block\n\n"
-    'Answer every question using one letter per question. Return only JSON, for example {"answers":{"q1":"B","q2":"E"}}.'
+    'Return only JSON with one letter per question, e.g. {"answers":{"q1":"B","q2":"E"}}.'
 )
 
 # --- Section 4.4: offline question generation (not part of the reward loop) -------------
@@ -147,12 +163,14 @@ def dialogue_prompt(age, gender, memory_text: str, not_understood=None, overwhel
                                         questions_block=qblock)
 
 
-def exam_questions_block(questions: list, options: list) -> str:
+def exam_questions_block(questions: list, options: list, recalled=None) -> str:
     """Numbered questions with A-D options plus E) always last (spec 5.6 / 4.3)."""
     blocks = []
     for i, q in enumerate(questions or []):
         opts = list(options[i] if i < len(options) else [])
         lines = ["Q%d: %s" % (i + 1, _clean(q))]
+        if recalled is not None:
+            lines.append(f"Recalled answer: {recalled[i]}")
         for j, opt in enumerate(opts[:4]):
             lines.append("  %s) %s" % (chr(65 + j), _clean(opt)))
         if len(opts) < 4:
@@ -163,6 +181,24 @@ def exam_questions_block(questions: list, options: list) -> str:
     return "\n\n".join(blocks)
 
 
+def recall_prompt(age, gender, memory_text: str, questions: list) -> str:
+    block = "\n".join(f"Q{i}: {_clean(q)}" for i, q in enumerate(questions, 1))
+    return RECALL_TEMPLATE.substitute(age=age, gender=gender, memory_text=memory_text or "(empty)",
+                                      questions_block=block)
+
+
 def exam_prompt(age, gender, memory_text: str, questions: list, options: list) -> str:
-    return EXAM_TEMPLATE.substitute(age=age, gender=gender, memory_text=memory_text or "(empty)",
-                                    questions_block=exam_questions_block(questions, options))
+    """Single-pass baseline used by runs 012–014 for offline comparisons."""
+    return (f"You are a {age}-year-old {gender} patient taking a short quiz about your hospital discharge.\n"
+            "Read each question, find the relevant memory, then choose the matching option. "
+            "Use A-D when the meaning matches, even with different words. Combine memories if needed. "
+            "Use only the listed memories. Never guess. Choose E if the nurse did not tell you, "
+            "you forgot, did not understand, or a required detail is missing.\n"
+            "If a question asks for a detail such as a dose, the medicine name alone is insufficient.\n\n"
+            f"What you remember:\n{memory_text or '(empty)'}\n\nQuestions:\n"
+            f"{exam_questions_block(questions, options)}\n\n"
+            'Answer every question using one letter per question. Return only JSON, for example {"answers":{"q1":"B","q2":"E"}}.')
+
+
+def match_prompt(questions, options, recalled):
+    return EXAM_TEMPLATE.substitute(questions_block=exam_questions_block(questions, options, recalled))

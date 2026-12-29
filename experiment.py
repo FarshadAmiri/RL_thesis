@@ -23,8 +23,8 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
-REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "memory_only_letter_v4",
-                "educator_prompt": "prioritize_discharge_points_v2", "patient_memory": "short_instruction_recovery_v3"}
+REWARD_RULES = {"safety": "drug_context_and_review_v2", "exam": "recall_then_match_v5",
+                "educator_prompt": "specific_discharge_details_v3", "patient_memory": "retain_explanations_v4"}
 
 
 def write_json(path, data):
@@ -157,6 +157,8 @@ def check_patient(cfg):
          ["One pill", "Two pills", "Three pills", "Four pills"], "medicine"),
         ("Watch for leg swelling.", "Which doctor should you visit?",
          ["A cardiologist", "A surgeon", "A dentist", "A dermatologist"], "followup"),
+        ("You were admitted because you had trouble breathing.", "Why did you come to the hospital?",
+         ["Shortness of breath", "A broken arm", "A headache", "A rash"], "cause"),
     ]
     runners = []
     for i, (message, question, options, category) in enumerate(cases):
@@ -170,7 +172,7 @@ def check_patient(cfg):
         _local_turn(runners, [case[0] for case in cases], cfg)
         _local_exam(runners, cfg)
     finally:
-        rows = [{"message": case[0], "expect_unknown": i >= 4,
+        rows = [{"message": case[0], "expect_unknown": i in (4, 5),
                  "memory_raw": r.patient.memory_debug, "memory": r.memory.all_items(),
                  "recovered": bool(r.turns and r.turns[0]["memorize"]["recovered_instructions"]),
                  "exam": r.exam, "score": r.reward["S"] if r.reward else None}
@@ -181,7 +183,7 @@ def check_patient(cfg):
         exam = row.get("exam") or {}
         print("[patient_check] case", i, "message=", row["message"],
               "memory=", row["memory"], "memory_raw=", row["memory_raw"], "recovered=", row["recovered"],
-              "raw_exam=", exam.get("raw"),
+              "raw_recall=", exam.get("raw_recall"), "raw_exam=", exam.get("raw"),
               "picked=", exam.get("picked_letters"), flush=True)
     return rows
 
@@ -388,7 +390,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("Continuation requires the previous optimizer state.")
     if mode == "train" and backend == "local":
         controls = check_patient(cfg)
-        if sum(row["score"] == 1 for row in controls if not row["expect_unknown"]) < 3:
+        if sum(row["score"] == 1 for row in controls[:4]) < 3:
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
                                "See patient_check.json before training.")
         if any(row["exam"]["raw_letters"] != ["E"]

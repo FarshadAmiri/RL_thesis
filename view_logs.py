@@ -118,6 +118,13 @@ def quiz_view(record):
             parts.append(f'<div class="option {style}" dir="ltr">{letter}. {esc(option)}'
                          f'<bdi dir="rtl">{badge}</bdi></div>')
         letters = quiz.get("raw_letters") or []
+        recalled = quiz.get("recalled") or []
+        if index <= len(recalled) and index - 1 not in quiz.get("recall_invalid", []):
+            answer = recalled[index - 1]
+            if answer:
+                parts.append(f'<small>یادآوری پیش از دیدن گزینه‌ها · <bdi dir="ltr">{esc(answer)}</bdi></small>')
+            else:
+                parts.append('<small>بیمار پیش از دیدن گزینه‌ها پاسخ را به یاد نیاورد.</small>')
         if index <= len(letters) and letters[index - 1] is None:
             parts.append('<small>پاسخ نامعتبر یا غایب، به‌صورت E امتیازدهی شد.</small>')
         evidence = quiz.get("evidence") or []
@@ -180,7 +187,11 @@ def report(folder):
         evidence = [item for row in records for item in row.get("mcq", {}).get("evidence", [])]
         letters = [letter for row in records for letter in row.get("mcq", {}).get("raw_letters", [])]
         if letters:
-            counts.append(("انتخاب مستقیم E", letters.count("E")))
+            unknown_recall = sum(answer is None and i not in row["mcq"].get("recall_invalid", [])
+                                 for row in records for i, answer in enumerate(row.get("mcq", {}).get("recalled", [])))
+            if any(row.get("mcq", {}).get("recalled") for row in records):
+                counts.append(("نامعلوم پیش از گزینه‌ها", unknown_recall))
+            counts.append(("انتخاب مستقیم E", letters.count("E") - unknown_recall))
             counts.append(("پاسخ نامعتبر یا غایب", letters.count(None)))
         if evidence:
             counts.append(("انتخاب مستقیم E", sum(item.get("choice") == "E" for item in evidence)))

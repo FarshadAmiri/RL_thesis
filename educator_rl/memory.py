@@ -207,13 +207,25 @@ _SHORT_INSTRUCTION = re.compile(
 )
 
 
+_ADMISSION_REASON = re.compile(
+    r"^(?:you (?:were admitted|came in|came to (?:the )?hospital) (?:because(?: of)?|for|with|due to)"
+    r"|the reason you were admitted was)\s+(?P<reason>.+)$", re.I
+)
+
+
 def recover_instructions(statements, word_limit):
-    """Preserve complete, short directives after an empty extraction. Never infer missing facts."""
+    """Preserve short, explicit facts after empty extraction. Never infer missing details."""
     from .sentences import split_sentences
 
     items = []
     for sentence in split_sentences(statements):
         text = sentence.strip().rstrip(".!")
+        cause = _ADMISSION_REASON.match(text)
+        if cause:
+            reason = cause["reason"]
+            if len(text.split()) <= word_limit and not re.search(r"\b(?:this|that|it|something)\b", reason, re.I):
+                items.append({"category": "cause", "text": text, "update_of": None})
+            continue
         match = _SHORT_INSTRUCTION.match(text)
         if not match or len(text.split()) > word_limit or text.endswith("?"):
             continue

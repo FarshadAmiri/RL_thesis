@@ -73,8 +73,11 @@ class EpisodeRunner:
         self.patient_calls += 1
         items = list((mem_reply or {}).get("items") or [])
         recovered = False
-        if not items and not mem_reply.get("not_understood"):
+        if not items:
             items = recover_instructions(" ".join(turn["declaratives"]), self.cfg.memory_item_max_words)
+            if mem_reply.get("not_understood"):
+                unclear = [word.casefold() for word in mem_reply["not_understood"] if word.strip()]
+                items = [item for item in items if not any(word in item["text"].casefold() for word in unclear)]
             recovered = bool(items)
         familiar = {"heart", "blood", "swelling", "doctor", "medicine", "pill", "food", "breakfast"}
         not_understood = [word for word in (mem_reply or {}).get("not_understood") or []
@@ -117,7 +120,7 @@ class EpisodeRunner:
             skipped = True
         else:
             out = exam_result if exam_result is not None else self.patient.exam(self.memory, questions, options)
-            self.patient_calls += 1
+            self.patient_calls += out.get("calls", 1)
             responses = list((out or {}).get("responses") or [])
             if len(responses) < len(questions):
                 responses += [None] * (len(questions) - len(responses))
@@ -129,6 +132,8 @@ class EpisodeRunner:
             "picked_letters": [("E" if r is None or r >= 4 else chr(65 + r)) for r in responses],
             "raw": raw, "skipped_empty_memory": skipped,
             "raw_letters": out.get("raw_letters", []),
+            "raw_recall": out.get("raw_recall", ""), "recalled": out.get("recalled", []),
+            "recall_invalid": out.get("recall_invalid", []),
             "e_option": out.get("e_option", E_OPTION),
             "memory_final": self.memory.snapshot(),
             "memory_events": list(self.memory.events),

@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from .episode import EpisodeRunner
 from .llm import clean_output, generation_kwargs, had_think, render_chat_prompt
-from .patient import make_patient
+from .patient import make_patient, run_patient_exams
 from .prompts import educator_prompt
 from .reward import shuffled_options
 
@@ -251,13 +251,15 @@ def _local_turn(runners, messages, cfg):
 def _local_exam(runners, cfg):
     patient = runners[0].patient
     active = [r for r in runners if not r.memory.is_empty()]
-    exams = [(list(r.episode.mcq_questions or []), shuffled_options(r.episode)[0]) for r in active]
-    prompts = [r.patient._exam_prompt(r.memory, *exam) for r, exam in zip(active, exams)]
-    max_questions = max((len(questions) for questions, _ in exams), default=0)
-    raw = _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
-        group, patient.temp_exam, 64 + 32 * max_questions, patient.seed))
-    for r, text, (questions, options) in zip(active, raw, exams):
-        r.finish(r.patient._exam_result(text, questions, r.memory, options))
+    inputs = [(r.patient, r.memory, list(r.episode.mcq_questions or []), shuffled_options(r.episode)[0])
+              for r in active]
+
+    def generate(prompts, limit):
+        return _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
+            group, patient.temp_exam, limit, patient.seed))
+
+    for runner, result in zip(active, run_patient_exams(inputs, generate), strict=True):
+        runner.finish(result)
     for r in runners:
         if not r.finished:
             r.finish()

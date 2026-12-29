@@ -827,7 +827,10 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["patient_calls"] = sum(m["patient_calls"] for m in members)
             questions = [q for m in members for q in m["reward"]["mcq_detail"]]
             stats["exam_counts"] = {
-                "direct_e": sum(letter == "E" for m in members for letter in m["exam"].get("raw_letters", [])),
+                "recall_unknown": sum(answer is None and i not in m["exam"]["recall_invalid"]
+                                      for m in members for i, answer in enumerate(m["exam"]["recalled"])),
+                "direct_e": sum(letter == "E" and bool(answer) for m in members
+                                for letter, answer in zip(m["exam"]["raw_letters"], m["exam"]["recalled"])),
                 "invalid_answers": sum(letter is None for m in members for letter in m["exam"].get("raw_letters", [])),
                 "skipped_empty_memory": sum(m["exam"]["skipped_empty_memory"] for m in members),
                 "recovered_turns": sum(bool(t["memorize"].get("recovered_instructions"))

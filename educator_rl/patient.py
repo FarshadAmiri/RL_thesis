@@ -3,7 +3,7 @@
 Every episode makes:
   Call 1 memorize  (temperature 0.0): educator's declarative sentences + current memory -> JSON items + not_understood
   Call 2 dialogue  (temperature 0.5, deterministic seed per episode/turn): memory + questions -> 1-2 natural sentences
-  Call 3 exam      (temperature 0.0): final memory + shuffled questions -> {"answers": {"q1": "A"}}
+  Exam (temperature 0.0): recall without options, then match recalled answers to shuffled choices
 
 The patient never sees the discharge summary. All memory limits, corruption and grading happen in code
 (`memory.py`, `reward.py`). Three backends share the interface:
@@ -25,7 +25,7 @@ from contextlib import nullcontext
 from .llm import (PROVIDERS, drop_rejected_control, generation_kwargs, had_think, has_unused95, render_messages,
                   strip_think, chat_completion_options)
 from .memory import item_max_words_trim, normalize_category, render_memory_text
-from .prompts import dialogue_prompt, exam_prompt, memorize_prompt, OPENER, E_OPTION
+from .prompts import dialogue_prompt, recall_prompt, match_prompt, memorize_prompt, OPENER, E_OPTION
 from .sentences import split_sentences
 
 CATEGORY_HINTS = (
@@ -78,6 +78,58 @@ def parse_memorize(raw: str, item_max_words: int = 8) -> dict:
             if w:
                 not_understood.append(w)
     return {"items": items, "not_understood": not_understood}
+
+
+def _read_recall(raw, count):
+    """Distinguish a deliberate null from a missing or malformed answer."""
+    data = _extract_json(raw)
+    answers = data.get("answers") if isinstance(data, dict) else None
+    answers = {str(k).strip().lower(): v for k, v in answers.items()} if isinstance(answers, dict) else {}
+    recalled, missing = [], []
+    for i in range(count):
+        key = f"q{i + 1}"
+        value = answers.get(key)
+        if key not in answers or (value is not None and not isinstance(value, str)):
+            missing.append(i)
+            recalled.append(None)
+            continue
+        text = (value or "").strip()
+        if text.casefold().rstrip(".") in {"", "e", "unknown", "null", "i don't know", "i don't remember"}:
+            text = ""
+        recalled.append(text or None)
+    return recalled, missing
+
+
+def run_patient_exams(inputs, generate):
+    """Run both stages for a batch. Keep original question indices for grading and logging."""
+    if not inputs:
+        return []
+    prompts = [recall_prompt(p.age, p.gender, render_memory_text(memory), questions)
+               for p, memory, questions, _ in inputs]
+    raw_recall = generate(prompts, 64 + 36 * max(len(q) for _, _, q, _ in inputs))
+    results, matches, pending = [], [], []
+    for (patient, _, questions, options), raw in zip(inputs, raw_recall, strict=True):
+        raw = patient._record(raw)
+        recalled, missing = _read_recall(raw, len(questions))
+        letters = [None if i in missing else "E" for i in range(len(questions))]
+        result = {"raw_recall": raw, "recalled": recalled, "recall_invalid": missing,
+                  "raw": "", "raw_letters": letters, "e_option": E_OPTION, "calls": 1}
+        results.append(result)
+        indices = [i for i, answer in enumerate(recalled) if answer]
+        if indices:
+            matches.append(match_prompt([questions[i] for i in indices], [options[i] for i in indices],
+                                        [recalled[i] for i in indices]))
+            pending.append((patient, result, indices))
+    if pending:
+        raw_matches = generate(matches, 48 + 16 * max(len(indices) for _, _, indices in pending))
+        for (patient, result, indices), raw in zip(pending, raw_matches, strict=True):
+            result["raw"] = patient._record(raw)
+            result["calls"] += 1
+            for i, letter in zip(indices, _exam_letters(result["raw"], len(indices))):
+                result["raw_letters"][i] = letter
+    for result in results:
+        result["responses"] = _grade_letters(result["raw_letters"])
+    return results
 
 
 def _exam_letters(raw: str, n: int) -> list:
@@ -139,7 +191,7 @@ def _top_category(sentence: str) -> str:
 
 
 class PatientAgent:
-    """Shared state: persona, episode seed and the opener; subclasses implement the three calls."""
+    """Shared state: persona, episode seed and the opener."""
 
     def __init__(self, seed: int = 0):
         self.seed = int(seed)
@@ -237,7 +289,7 @@ class MockPatient(PatientAgent):
 
 
 class _PatientPromptMixin:
-    """Shared 3-call prompting for live backends; subclasses implement `_generate`."""
+    """Shared prompting for live backends; subclasses implement `_generate`."""
 
     def _generate(self, messages, temperature: float, max_tokens: int, seed, json_mode: bool = False) -> str:
         raise NotImplementedError
@@ -293,18 +345,12 @@ class _PatientPromptMixin:
         return " ".join(sents[:2]).strip() or "I am not sure."
 
     def exam(self, memory, questions: list, options: list) -> dict:
-        prompt = self._exam_prompt(memory, questions, options)
-        raw = self._generate([{"role": "user", "content": prompt}], temperature=getattr(self, "temp_exam", 0.0),
-                             max_tokens=64 + 32 * len(questions), seed=self.seed, json_mode=True)
-        return self._exam_result(raw, questions, memory, options)
+        def generate(prompts, limit):
+            return [self._generate([{"role": "user", "content": prompt}],
+                                   temperature=getattr(self, "temp_exam", 0.0),
+                                   max_tokens=limit, seed=self.seed, json_mode=True) for prompt in prompts]
 
-    def _exam_prompt(self, memory, questions, options):
-        return exam_prompt(self.age, self.gender, render_memory_text(memory), questions, options)
-
-    def _exam_result(self, raw, questions, memory, options):
-        raw = self._record(raw)
-        letters = _exam_letters(raw, len(questions))
-        return {"responses": _grade_letters(letters), "raw": raw, "raw_letters": letters, "e_option": E_OPTION}
+        return run_patient_exams([(self, memory, questions, options)], generate)[0]
 
 
 def _rejects_json_mode(exc) -> bool:
