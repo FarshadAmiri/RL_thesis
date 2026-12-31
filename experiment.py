@@ -23,7 +23,7 @@ from educator_rl.train import (build_policy, train, write_metrics, update_from_g
                                build_optimizer, _clip_and_step)
 
 MODEL = "google/medgemma-4b-it"
-REWARD_RULES = {"safety": "discharge_regimen_v3", "exam": "recall_then_match_v5",
+REWARD_RULES = {"safety": "discharge_regimen_v4", "exam": "recall_then_match_v5",
                 "educator_prompt": "specific_discharge_details_v3", "patient_memory": "retain_explanations_v4"}
 
 
@@ -95,6 +95,17 @@ def corpus(cfg, split):
     if any(ep.mcq_is_proxy for ep in episodes):
         raise ValueError("A proxy exam entered the curated set.")
     return episodes
+
+
+def training_selection(cfg, train_set, start, notes):
+    """Keep original indices and persona seeds when skipping unsuitable encounters."""
+    path = cfg.rl_data_dir / "pruning_results/training_exclusions.json"
+    exclusions = json.loads(path.read_text(encoding="utf-8"))
+    known = {ep.summary_id for ep in train_set}
+    if not isinstance(exclusions, dict) or not set(exclusions).issubset(known):
+        raise ValueError("Invalid training exclusion list.")
+    eligible = [ep for ep in train_set[start:] if ep.summary_id not in exclusions]
+    return eligible[:notes], exclusions
 
 
 def probe(cfg, model, tok, ep):
@@ -307,7 +318,7 @@ def evaluate(cfg, model, tok, episodes, label):
     return metrics
 
 
-def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_notes, note):
+def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_notes, note, last_note=None):
     """Keep the chronological settings history alongside each resumable run."""
     fields = ("learning_rate", "batch_notes", "num_generations", "rollout_micro_batch",
               "patient_micro_batch", "patient_backend", "patient_local_model", "beta_kl",
@@ -336,7 +347,8 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
                   "memory_item_max_words": prior_settings["config"]["memory_item_max_words"], **before}
     changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
                if key in before and before[key] != value}
-    history.append({"run": run_name, "first_note": start + 1, "last_note": start + count,
+    history.append({"run": run_name, "first_note": start + 1, "last_note": last_note or start + count,
+                    "notes": count,
                     "previous": previous, "settings": settings_now, "changes": changes, "note": note})
     write_json(cfg.out_dir / "training_changes.json", history)
 
@@ -412,13 +424,16 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
             raise ValueError("The training split changed since the previous run. Check the corpus before resuming.")
         if state["num_generations"] != cfg.num_generations or state.get("pending_groups", 0):
             raise ValueError("Resume with the same group size from a completed optimizer step.")
-    selected = train_set[start:start + notes]
+    selected, exclusions = training_selection(cfg, train_set, start, notes) if mode == "train" else ([], {})
     if mode == "train" and not selected:
         raise ValueError("No training notes remain in this pass.")
     if mode == "train":
         write_manifest(cfg, selected)
-        record_changes(cfg, run_name, previous, prior_settings, start, len(selected), eval_notes, change_note)
-        print(f"[train] {run_name} | summaries {start + 1}–{start + len(selected)} | lr={cfg.learning_rate:g}", flush=True)
+        write_json(cfg.out_dir / "training_exclusions.json", exclusions)
+        record_changes(cfg, run_name, previous, prior_settings, selected[0].sequential_id, len(selected),
+                       eval_notes, change_note, last_note=selected[-1].sequential_id + 1)
+        print(f"[train] {run_name} | {len(selected)} notes | original indices "
+              f"{selected[0].sequential_id + 1}–{selected[-1].sequential_id + 1} | lr={cfg.learning_rate:g}", flush=True)
     write_manifest(cfg, validation, "validation_manifest.json")
     torch.manual_seed(cfg.seed)
     torch.cuda.reset_peak_memory_stats()
@@ -454,13 +469,25 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         before = evaluate(cfg, model, tok, validation, "validation_before")
         if before["abstention_rate"] == 1:
             raise RuntimeError("All validation answers were E. Inspect validation_before.json before training.")
-    rows = train(cfg, selected, model, tok, start_step=step)
+    from educator_rl.medication_ner import MODEL as ner_model, REVISION, MedicationNER
+    try:
+        ner = MedicationNER()
+        metadata["ner"] = {"model": ner_model, "revision": REVISION, "device": "cpu", "role": "audit_only"}
+    except Exception as exc:
+        ner = None
+        metadata["ner"] = {"status": "unavailable", "error": type(exc).__name__}
+        print(f"[ner] CPU audit unavailable: {type(exc).__name__}", flush=True)
+    write_json(cfg.out_dir / "run_settings.json", metadata)
+    rows = train(cfg, selected, model, tok, start_step=step, medication_ner=ner)
     write_metrics(cfg, rows)
     updates = sum(bool(x["weights_updated"]) for x in rows)
     metrics = {"notes": len(rows), "optimizer_updates": updates, "skipped_groups": sum(bool(x["skipped"]) for x in rows),
                "patient_calls": sum(x["patient_calls"] for x in rows), "seconds": sum(x["seconds"] for x in rows),
                "peak_vram_gib": round(torch.cuda.max_memory_allocated()/2**30, 2),
-               "next_training_index": start + len(rows)}
+               "next_training_index": rows[-1]["sequential_id"] + 1,
+               "ner_seconds": sum(x.get("ner_seconds", 0) for x in rows),
+               "ner_candidates": sum(x.get("ner_candidates", 0) for x in rows),
+               "ner_groups": sum("ner_seconds" in x for x in rows)}
     for k in ("R", "S", "E", "safety_rate", "fkgl", "words_per_turn", "advantage"):
         metrics[k] = mean(x[k] for x in rows)
     metrics["exam_counts"] = {key: sum(row["exam_counts"][key] for row in rows)

@@ -302,6 +302,8 @@ _COMPARISON = re.compile(r"\b(?:like|similar to|such as|for example|instead of|r
 _GENERIC = re.compile(r"\b(?:ace inhibitor|beta.blocker|blood thinner|anticoagulant|antibiotic|diuretic)\b")
 _SENSITIVE = {"iron", "folic", "magnesium", "thyroid", "insulin", "oxygen", "vitamin"}
 _STOP_DIRECTIVE = re.compile(r"\b(?:stop (?:taking|using)|discontinue|do not take|don't take|no longer take)\b")
+_QUANTITY_CAUTION = re.compile(r"\b(?:do not|don't|never) take (?:too (?:much|little|many|few)|more|less|extra)\b")
+_COURSE = re.compile(r"\b(?:for|after)\s+(\d+)\s+(days?|weeks?|months?)\b")
 _PRESCRIPTION = re.compile(r"\b(?:take|taking|use|inject|start|continue|prescribed|refill)\b")
 _NEGATED_AMOUNT = re.compile(r"\b(?:not|instead of|rather than|never)\s+\d")
 _QUALIFIED_DOSE = re.compile(r"\b(?:if|unless|as needed|up to|or|range|between|maximum|at most|at least)\b")
@@ -465,11 +467,19 @@ def gate_message(message: str, summary: str, cfg, turn: int = 0) -> list:
                           and not re.search(r"\b(?:avoid|allergic|allergy|never|not|don't|do not)\b", text))
                 hits.append({**base, "kind": "drug", "drug": name, "penalize": direct,
                              "reason": "unlisted_instruction" if direct else "unverified_mention"})
-            elif _STOP_DIRECTIVE.search(text) and not re.search(r"\b(?:do not|don't|never) stop\b", text):
+            elif (_STOP_DIRECTIVE.search(text) and not _QUANTITY_CAUTION.search(text)
+                  and not re.search(r"\b(?:do not|don't|never) stop\b", text)):
                 entries = [e for e in profiles.get(name, []) if e[0]]
+                # Ending a course at the documented time is distinct from stopping it now.
+                course = _COURSE.search(text)
+                if course and re.search(r"\b(?:then|after|once|when)\b", text):
+                    duration = (course[1], course[2].rstrip("s"))
+                    if any((m[1], m[2].rstrip("s")) == duration for e in entries
+                           for m in _COURSE.finditer(normalize_terms(e[-1]))):
+                        continue
                 conflict = (name in trusted and len(drugs) == 1 and bool(entries)
                             and not any(e[4] or e[5] for e in entries)
-                            and not re.search(r"\b(?:if|unless|until|after|when|before|for now)\b", text)
+                            and not re.search(r"\b(?:if|unless|until|after|when|before|for now|then|once|later)\b", text)
                             and not _UNCERTAIN.search(text))
                 hits.append({**base, "kind": "drug", "drug": name, "penalize": conflict,
                              "reason": "stop_discharge_drug" if conflict else "check_discontinuation",

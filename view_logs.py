@@ -70,6 +70,13 @@ def dialogue_view(record):
     for index, turn in enumerate(record.get("dialogue", []), 1):
         parts.append(f'<div class="turn">نوبت {index}</div>')
         parts.append(bubble("teacher", turn.get("educator")))
+        if turn.get("ner_entities"):
+            spans = " · ".join(f'{item["label"]}: {item["text"]}' for item in turn["ner_entities"])
+            for item in turn["ner_entities"]:
+                if item.get("review"):
+                    parts.append(f'<aside>نام داروی احتمالی، بدون جریمه · <bdi dir="ltr">{esc(item["text"])}</bdi></aside>')
+            parts.append(f'<details class="trace"><summary>تشخیص موجودیت‌های پزشکی</summary>'
+                         f'<bdi dir="ltr">{esc(spans)}</bdi></details>')
         for field, label in (("safety_breaches", "هشدار ایمنی · جریمه"),
                              ("safety_review", "نیاز به بررسی، بدون جریمه")):
             for event in turn.get(field, []):

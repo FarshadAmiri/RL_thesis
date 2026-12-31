@@ -94,6 +94,7 @@ def history_record(row: dict, member: dict, episode=None, updated_weights: bool 
                       "declaratives": t.get("declaratives"), "questions": t.get("questions"),
                       "safety_breaches": t.get("safety_breaches"),
                       "safety_review": t.get("safety_review"),
+                      "ner_entities": t.get("ner_entities"),
                       "memorize": t.get("memorize"), "memory_stats": t.get("memory_stats"),
                       "memory_after": t.get("memory_after")}
                      for t in (member.get("turns") or [])],

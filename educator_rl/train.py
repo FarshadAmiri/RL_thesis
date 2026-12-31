@@ -709,7 +709,8 @@ def _memory_group_stats(members) -> dict:
 
 
 def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: int = 0,
-          log_dialogues: bool = True, resume_state: dict = None, save_every_minutes: float = None):
+          log_dialogues: bool = True, resume_state: dict = None, save_every_minutes: float = None,
+          medication_ner=None):
     """Episode loop: G rollouts per summary, gradients accumulated over `batch_notes` summaries per step."""
     import torch
     from .monitor import log_step
@@ -846,6 +847,15 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["trajectory_ids"] = [m["trajectory_id"] for m in members]
             stats["proxy"] = bool(members[0]["reward"].get("proxy_outcome"))
             stats.update(_memory_group_stats(members))
+            if medication_ner is not None:
+                try:
+                    stats["ner_seconds"] = medication_ner.annotate(members, ep.raw_text, cfg)
+                    stats["ner_candidates"] = sum(bool(span.get("review")) for m in members
+                                                  for t in m["turns"] for span in t["ner_entities"])
+                except Exception as exc:
+                    stats["ner_error"] = type(exc).__name__
+                    print(f"[ner] Audit disabled: {type(exc).__name__}", flush=True)
+                    medication_ner = None
             stats["seconds"] = round(time.time() - t0, 2)
             stats["grad_norm"] = scaler_stats.get("grad_norm") if stepped else None
             stats["optimizer_steps"] = scaler_stats.get("steps", 0)
