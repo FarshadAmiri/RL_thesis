@@ -18,6 +18,7 @@ from educator_rl import Config, build_drug_lexicon, run_rollout
 from educator_rl.cohort import load_curated_episodes, MCQ_SCHEMA
 from educator_rl.config import ALLOWED_WRITE_ROOT, PKG_ROOT
 from educator_rl.data import write_manifest, episode_seed, persona_for
+from educator_rl.gpu_log import GPUTrace
 from educator_rl.rollout import chat_text, generate_turn, _record_tokens, _sample_batch
 from educator_rl.train import (build_policy, train, write_metrics, update_from_group, compute_old_logps, reuse_policy_logps,
                                build_optimizer, _clip_and_step)
@@ -400,7 +401,16 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("The final test requires a trained adapter.")
     if mode == "train" and previous and not (previous / "optimizer_state.pt").is_file():
         raise ValueError("Continuation requires the previous optimizer state.")
+    if mode == "train":
+        with GPUTrace(cfg, torch.cuda) as trace:
+            return _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trace)
+    return _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, None)
+
+
+def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trace):
+    backend = cfg.patient_backend
     if mode == "train" and backend == "local":
+        trace.phase("patient_check")
         controls = check_patient(cfg)
         if sum(row["score"] == 1 for row in controls[:4]) < 3:
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
@@ -436,7 +446,10 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
               f"{selected[0].sequential_id + 1}–{selected[-1].sequential_id + 1} | lr={cfg.learning_rate:g}", flush=True)
     write_manifest(cfg, validation, "validation_manifest.json")
     torch.manual_seed(cfg.seed)
-    torch.cuda.reset_peak_memory_stats()
+    if trace:
+        trace.phase("model_loading")
+    else:
+        torch.cuda.reset_peak_memory_stats()
     model, tok, info = build_policy(cfg)
     if not info["lora"] or not info["quantized"] or not info["gradient_checkpointing"]:
         raise RuntimeError("Expected NF4, LoRA and gradient checkpointing.")
@@ -466,6 +479,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         evaluate(cfg, model, tok, subset, mode)
         return cfg.out_dir
     if validation:
+        trace.phase("validation_before")
         before = evaluate(cfg, model, tok, validation, "validation_before")
         if before["abstention_rate"] == 1:
             raise RuntimeError("All validation answers were E. Inspect validation_before.json before training.")
@@ -478,7 +492,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         metadata["ner"] = {"status": "unavailable", "error": type(exc).__name__}
         print(f"[ner] CPU audit unavailable: {type(exc).__name__}", flush=True)
     write_json(cfg.out_dir / "run_settings.json", metadata)
+    trace.phase("training")
     rows = train(cfg, selected, model, tok, start_step=step, medication_ner=ner)
+    trace.phase("training_complete")
     write_metrics(cfg, rows)
     updates = sum(bool(x["weights_updated"]) for x in rows)
     metrics = {"notes": len(rows), "optimizer_updates": updates, "skipped_groups": sum(bool(x["skipped"]) for x in rows),
@@ -496,6 +512,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
     if not updates:
         raise RuntimeError("No optimizer update. Review group rewards and safety events before continuing.")
     if validation:
+        trace.phase("validation_after")
         after = evaluate(cfg, model, tok, validation, "validation_after")
         metrics["validation_delta"] = {k: after[k] - before[k] for k in ("S", "R", "E", "safety_triggered", "fkgl")}
         write_json(cfg.out_dir / "summary.json", metrics)
