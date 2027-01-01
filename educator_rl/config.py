@@ -165,6 +165,7 @@ class Config:
     inner_epochs: int = 1                                  # one on-policy update per rollout
     advantage_std_norm: bool = False                       # A_i = R_i - mean(R_group)
     turn_credit_beta: float = 0.0                          # Weight of snapshot-based credit, local patient only
+    safety_credit_rule: str = field(default="turn_local_v1", init=False)
     packed_update: bool = False                            # Share prompt prefixes across turns during training
     skip_group_if_range_below: float = 0.02                # skip group when max(R)-min(R) < 0.02
     adv_eps: float = 1e-8

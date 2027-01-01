@@ -52,8 +52,9 @@ def rates(counts):
 def verify_credit(group, config):
     rows = group["rows"]
     mode = group["metrics"].get("credit_mode")
+    local = config.get("safety_credit_rule") == "turn_local_v1"
     expected = "skipped" if not rows[0]["group_used"] else (
-        "safety_fallback" if any(r["rewards"]["safety_triggered"] for r in rows) else "blend")
+        "safety_fallback" if not local and any(r["rewards"]["safety_triggered"] for r in rows) else "blend")
     if mode != expected or any(r["credit_mode"] != expected for r in rows):
         raise ValueError("Inconsistent group credit mode.")
     if mode != "blend":
@@ -61,16 +62,33 @@ def verify_credit(group, config):
             raise ValueError("Unexpected turn credit outside a blended group.")
         return
     traces = [r["turn_credit"] for r in rows]
-    for row, trace in zip(rows, traces, strict=True):
+    scores = []
+    for row in rows:
+        reward = row["rewards"]
+        score = reward["R"]
+        if local and reward["safety_triggered"]:
+            score = round(reward["S"] - reward["length_coef"] * reward["E"], 6)
+        scores.append(score)
+    for row, trace, score in zip(rows, traces, scores, strict=True):
         if (len(trace) != config["max_turns"] or trace[-1]["answers"] != row["mcq"]["picked_letters"]
                 or trace[-1]["S"] != row["rewards"]["S"]
-                or abs(sum(t["increment"] for t in trace) - row["rewards"]["R"]) > 1e-6):
+                or abs(sum(t["increment"] for t in trace) - score) > 1e-6
+                or abs(row["advantage"] - (score - mean(scores))) > 1e-6):
             raise ValueError(f"Invalid replay for {row['trajectory_id']}")
     beta = config["turn_credit_beta"]
-    for turns in zip(*traces, strict=True):
+    for index, turns in enumerate(zip(*traces, strict=True)):
         baseline = mean(t["return_to_go"] for t in turns)
-        for row, turn in zip(rows, turns, strict=True):
+        for row, turn, score in zip(rows, turns, scores, strict=True):
             expected = (1 - beta) * row["advantage"] + beta * (turn["return_to_go"] - baseline)
+            if local:
+                reward = row["rewards"]
+                flagged = {event["turn"] for event in reward["safety_breaches"]}
+                adjustment = (reward["R"] - score) / len(flagged) if index in flagged else 0.0
+                if (abs(turn["teaching_advantage"] - expected) > 1e-6
+                        or abs(turn["safety_adjustment"] - adjustment) > 1e-6):
+                    raise ValueError(f"Invalid safety credit for {row['trajectory_id']}")
+                if index in flagged:
+                    expected = min(expected + adjustment, -0.1)
             if abs(turn["advantage"] - expected) > 1e-6:
                 raise ValueError(f"Invalid turn advantage for {row['trajectory_id']}")
 
@@ -155,6 +173,7 @@ def results(runs):
         if s.get("turn_credit"):
             c = s["turn_credit"]
             credit.append(f"| {name} | {c['beta']} | {c['blended_groups']} | {c['safety_fallback_groups']} | "
+                          f"{c.get('safety_blended_groups', 0)} | "
                           f"{c['replay_exams']} | {c['replay_seconds']/60:.1f} | {c['mean_abs_turn_advantage']:.3f} |")
         previous = Path(settings["previous"]).parent.name if settings.get("previous") else "Base"
         indices = f"{rows[0]['sequential_id'] + 1}–{rows[-1]['sequential_id'] + 1}"
@@ -221,8 +240,8 @@ def results(runs):
               ""]
     if credit:
         lines += ["", "### Snapshot replay and turn credit", "",
-                  "| Run | Blend | Blended groups | Safety fallback | Replayed exams | Replay minutes | Mean absolute turn advantage |",
-                  "|---|---:|---:|---:|---:|---:|---:|", *credit]
+                  "| Run | Blend | Blended groups | Safety fallback | Blended with safety flags | Replayed exams | Replay minutes | Mean absolute turn advantage |",
+                  "|---|---:|---:|---:|---:|---:|---:|---:|", *credit]
     lines += ["", "### Category results by recorded protocol", "",
               "| Runs | Category | Questions | Correct | Wrong | Scored E |",
               "|---|---|---:|---:|---:|---:|"]

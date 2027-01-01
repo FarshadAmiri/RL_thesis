@@ -328,6 +328,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
     settings_now = {key: getattr(cfg, key) for key in fields}
     settings_now["eval_notes"] = eval_notes
     settings_now["turn_credit_beta"] = cfg.turn_credit_beta
+    settings_now["safety_credit_rule"] = cfg.safety_credit_rule if cfg.turn_credit_beta else "episode"
     settings_now["packed_update"] = cfg.packed_update
     settings_now.update(REWARD_RULES)
     history = []
@@ -346,6 +347,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
     before = history[-1]["settings"] if history else {}
     if history:
         before = {"turn_credit_beta": 0.0, "packed_update": False, **before}
+        before.setdefault("safety_credit_rule", "group_fallback" if before["turn_credit_beta"] else "episode")
     if history:
         before = {"safety": "global_matching_v1", "exam": "letter_only_v1",
                   "educator_prompt": "v1", "patient_memory": "v1",
@@ -353,9 +355,10 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
     changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
                if key in before and before[key] != value}
     if "turn_credit_beta" in changes:
-        description = (f"Snapshot replay blend beta={cfg.turn_credit_beta:g}. Retain episode credit for "
-                       "safety-flagged groups and keep the original reward and skip rule.")
+        description = f"Turn credit beta={cfg.turn_credit_beta:g}."
         note = f"{description} {note}".strip()
+    if cfg.turn_credit_beta and "safety_credit_rule" in changes:
+        note = f"Apply the safety adjustment only to flagged turns after blending. {note}".strip()
     history.append({"run": run_name, "first_note": start + 1, "last_note": last_note or start + count,
                     "notes": count,
                     "previous": previous, "settings": settings_now, "changes": changes, "note": note})
@@ -511,7 +514,9 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         metrics["turn_credit"] = {
             "beta": cfg.turn_credit_beta,
             "blended_groups": sum(x["credit_mode"] == "blend" for x in rows),
-            "safety_fallback_groups": sum(x["credit_mode"] == "safety_fallback" for x in rows),
+            "safety_credit_rule": cfg.safety_credit_rule,
+            "safety_fallback_groups": 0,
+            "safety_blended_groups": sum(x["credit_mode"] == "blend" and x["safety_triggered"] for x in rows),
             "replay_seconds": sum(x["replay_seconds"] for x in rows),
             "replay_exams": sum(x["replay_exams"] for x in rows),
             "replay_calls": sum(x["replay_calls"] for x in rows),

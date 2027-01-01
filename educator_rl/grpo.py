@@ -33,8 +33,15 @@ def group_advantages(rewards, eps: float = 1e-8, skip_group_if_range_below: floa
     return adv, True
 
 
+def teaching_reward(reward):
+    """Keep the safety override out of the group baselines and returns to go."""
+    if not reward["safety_triggered"]:
+        return reward["R"]
+    return round(reward["S"] - reward["length_coef"] * reward["E"], 6)
+
+
 def blend_turn_credit(members, snapshots, cfg):
-    """Assign per-turn advantages to a kept, safety-clear group using its recorded final rewards."""
+    """Blend teaching credit first, then apply safety only to the responsible turns."""
     turns = cfg.max_turns
     traces = []
     for member, exams in zip(members, snapshots, strict=True):
@@ -48,7 +55,8 @@ def blend_turn_credit(members, snapshots, cfg):
             previous = exam["S"]
             trace.append({**exam, "delta_S": change, "increment": change - cfg.length_coef * excess / turns})
         # The logged excess is rounded to four decimals and the final reward to six.
-        residual = reward["R"] - math.fsum(t["increment"] for t in trace)
+        task_reward = teaching_reward(reward)
+        residual = task_reward - math.fsum(t["increment"] for t in trace)
         if abs(residual) > cfg.length_coef * 0.00005 + 0.000001:
             raise ValueError("Turn increments disagree with the final reward.")
         trace[-1]["increment"] += residual
@@ -63,8 +71,18 @@ def blend_turn_credit(members, snapshots, cfg):
         baseline = statistics.fmean(trace[turn]["return_to_go"] for trace in traces)
         for member, trace in zip(members, traces, strict=True):
             item = trace[turn]
-            item["advantage"] = (1 - beta) * member["advantage"] + beta * (item["return_to_go"] - baseline)
+            item["teaching_advantage"] = (1 - beta) * member["advantage"] + beta * (item["return_to_go"] - baseline)
     for member, trace in zip(members, traces, strict=True):
+        reward = member["reward"]
+        flagged = {event["turn"] for event in reward["safety_breaches"]}
+        if bool(flagged) != reward["safety_triggered"] or any(not 0 <= t < turns for t in flagged):
+            raise ValueError("Invalid safety turn attribution.")
+        adjustment = (reward["R"] - teaching_reward(reward)) / len(flagged) if flagged else 0.0
+        for index, item in enumerate(trace):
+            item["safety_adjustment"] = adjustment if index in flagged else 0.0
+            advantage = item["teaching_advantage"] + item["safety_adjustment"]
+            # A strong quiz result must never reinforce an unsafe instruction.
+            item["advantage"] = min(advantage, -0.1) if index in flagged else advantage
         member["turn_credit"] = trace
 
 

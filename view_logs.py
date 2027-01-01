@@ -90,10 +90,12 @@ def dialogue_view(record):
         if index <= len(credit):
             item = credit[index - 1]
             answers = " · ".join(item["answers"])
+            safety = (f' · A₀ {number(item["teaching_advantage"])} · Δsafe {number(item["safety_adjustment"])}'
+                      if item.get("safety_adjustment") else "")
             parts.append(f'<div class="meta">آزمون حافظه و مزیت نوبت <bdi dir="ltr">'
                          f'S {number(item["S"])} · ΔS {number(item["delta_S"])} · '
                          f'r {number(item["increment"])} · G {number(item["return_to_go"])} · '
-                         f'A {number(item["advantage"])} · {esc(answers)}</bdi></div>')
+                         f'A {number(item["advantage"])}{safety} · {esc(answers)}</bdi></div>')
         parts.append(bubble("teacher", turn.get("educator")))
         if turn.get("ner_entities"):
             spans = " · ".join(f'{item["label"]}: {item["text"]}' for item in turn["ner_entities"])

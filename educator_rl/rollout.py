@@ -313,10 +313,14 @@ def _replay_snapshots(runners, members, cfg):
 
 
 def _assign_credit(runners, members, cfg):
-    from .grpo import group_advantages
+    from .grpo import group_advantages, teaching_reward
 
-    advs, keep = group_advantages([m["reward"]["R"] for m in members], eps=cfg.adv_eps,
-                                 skip_group_if_range_below=cfg.skip_group_if_range_below,
+    rewards = [m["reward"] for m in members]
+    scores = [teaching_reward(r) if cfg.turn_credit_beta else r["R"] for r in rewards]
+    # Even a uniform group can carry a local safety signal.
+    has_local_penalty = cfg.turn_credit_beta and any(r["safety_triggered"] for r in rewards)
+    advs, keep = group_advantages(scores, eps=cfg.adv_eps,
+                                 skip_group_if_range_below=None if has_local_penalty else cfg.skip_group_if_range_below,
                                  advantage_std_norm=cfg.advantage_std_norm)
     for m, a in zip(members, advs, strict=True):
         m["advantage"] = a
@@ -326,8 +330,6 @@ def _assign_credit(runners, members, cfg):
         return stats
     if not keep:
         stats["credit_mode"] = "skipped"
-    elif any(m["reward"]["safety_triggered"] for m in members):
-        stats["credit_mode"] = "safety_fallback"
     else:
         started = time.perf_counter()
         exams, calls = _replay_snapshots(runners, members, cfg)

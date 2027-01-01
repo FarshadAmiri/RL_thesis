@@ -28,6 +28,8 @@ A 105-word turn exceeds the budget by 35 words. Its excess is 35 ÷ 70 = 0.5. If
 
 Group Relative Policy Optimization (GRPO) compares four conversations about the same summary. It favors replies from conversations that scored above the group average.
 
-Both methods start from the same model. Ordinary GRPO uses the whole conversation’s reward for every turn. The blend replays the quiz on saved memories and gives equal weight to the whole conversation and the reward remaining from each turn onward. A safety flag restores ordinary GRPO for the group.
+Ordinary GRPO uses the whole conversation’s reward for every turn. The blended method replays the quiz on saved memories. It gives equal weight to how well the conversation went overall and how much the patient learned from each turn onward, relative to the other three conversations.
+
+In run 021, a safety flag switched the group back to ordinary GRPO. Starting with run 022, all four conversations keep the blend. The tutor receives the safety penalty only on the turns that contain unsafe advice. For example, if the teaching score was 0.77, the adjustment is −1.77 to bring the reported reward to −1. If two turns triggered the flag, each gets half. The training signal for each flagged turn stays negative.
 
 The scores measure simulated recall. Real patient understanding and safety need separate evaluation.
