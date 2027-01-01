@@ -1,6 +1,6 @@
 episode:
   turns: 5
-  word_budget: 60
+  word_budget: 70
 memory:
   capacity: 3
   p_base: 0.1
@@ -23,6 +23,7 @@ tutor:
   temperature: 1.0
   top_p: 1.0
 grpo:
+  turn_credit_beta: 0.5
   group_size: 4
   batch_notes: 1
   rollout_micro_batch: 1

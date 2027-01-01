@@ -5,7 +5,7 @@ seed. Each turn's prompts are sampled in chunks of `rollout_micro_batch` (defaul
 keeping the group turn-synchronised. Each educator turn is stored as one teacher-forcing record: prompt =
 educator prompt + dialogue so far, completion = the educator message.
 `completion_mask` is 1 only on completion tokens, so patient replies and prompt tokens never receive gradient;
-every educator token in every turn of trajectory i later gets the same trajectory-level advantage A_i.
+each turn receives either the trajectory advantage or a blend with its remaining return.
 """
 from __future__ import annotations
 
@@ -16,7 +16,8 @@ from .episode import EpisodeRunner
 from .llm import clean_output, generation_kwargs, had_think, render_chat_prompt
 from .patient import make_patient, run_patient_exams
 from .prompts import educator_prompt
-from .reward import shuffled_options
+from .reward import grade_responses, shuffled_options
+from .memory import render_memory_text
 
 
 def render_educator_prompt(tokenizer, prompt: str):
@@ -36,7 +37,8 @@ def prompt_text(episode, runner, turn: int, cfg) -> str:
     """Educator prompt (spec 7.1) followed by the dialogue so far and an answer cue."""
     prof = getattr(episode, "patient_profile", None) or {}
     summary = (getattr(episode, "raw_text", "") or "")[:int(cfg.max_summary_chars) or None]
-    head = educator_prompt(prof.get("age", 65), prof.get("gender", "man"), summary, int(cfg.max_turns), turn)
+    head = educator_prompt(prof.get("age", 65), prof.get("gender", "man"), summary, int(cfg.max_turns), turn,
+                           word_budget=cfg.word_budget)
     history = runner.history_text() if hasattr(runner, "history_text") else \
         "\n".join(("Patient: %s" % m["text"]) if m.get("role") == "patient" else ("You: %s" % m["text"])
                   for m in runner.dialogue)
@@ -57,7 +59,7 @@ def chat_text(episode, turns, raw_summary: str = None, turn: int = None, cfg=Non
         if t.get("patient"):
             r.dialogue.append({"role": "patient", "text": t["patient"]})
     from types import SimpleNamespace
-    c = cfg or SimpleNamespace(max_turns=5, max_summary_chars=2600)
+    c = cfg or SimpleNamespace(max_turns=5, max_summary_chars=2600, word_budget=70)
     return prompt_text(episode, r, len(turns or []) if turn is None else turn, c)
 
 
@@ -248,26 +250,96 @@ def _local_turn(runners, messages, cfg):
         r._finish_turn(t, reply)
 
 
-def _local_exam(runners, cfg):
-    patient = runners[0].patient
-    active = [r for r in runners if not r.memory.is_empty()]
-    inputs = [(r.patient, r.memory, list(r.episode.mcq_questions or []), shuffled_options(r.episode)[0])
-              for r in active]
+def _batch_exams(inputs, cfg):
+    if not inputs:
+        return []
+    patient = inputs[0][0]
 
     def generate(prompts, limit):
         return _patient_batches(cfg, prompts, lambda group: patient.generate_batch(
             group, patient.temp_exam, limit, patient.seed))
 
-    for runner, result in zip(active, run_patient_exams(inputs, generate), strict=True):
+    return run_patient_exams(inputs, generate)
+
+
+def _local_exam(runners, cfg):
+    active = [r for r in runners if not r.memory.is_empty()]
+    inputs = [(r.patient, r.memory, list(r.episode.mcq_questions or []), shuffled_options(r.episode)[0])
+              for r in active]
+
+    for runner, result in zip(active, _batch_exams(inputs, cfg), strict=True):
         runner.finish(result)
     for r in runners:
         if not r.finished:
             r.finish()
 
 
+def _replay_snapshots(runners, members, cfg):
+    """Queue changed memories together. Each group shares the same quiz, persona and option order."""
+    from .grpo import blend_turn_credit
+
+    inputs, pending, traces = [], [], []
+    for runner, member in zip(runners, members, strict=True):
+        exam = member["exam"]
+        trace = []
+        previous = None
+        for turn in member["turns"][:-1]:
+            memory = turn["memory_after"]
+            text = render_memory_text(memory)
+            if not text:
+                item = {"source": "empty", "S": 0.0, "answers": ["E"] * len(exam["questions"])}
+            elif text == previous:
+                item = {"source": "unchanged"}
+            else:
+                item = {"source": "replay"}
+                inputs.append((runner.patient, memory, exam["questions"], exam["options_shuffled"]))
+                pending.append((runner, item))
+            trace.append(item)
+            previous = text
+        trace.append({"source": "final", "S": member["reward"]["S"], "answers": exam["picked_letters"]})
+        traces.append(trace)
+
+    calls = 0
+    for (runner, item), result in zip(pending, _batch_exams(inputs, cfg), strict=True):
+        grade = grade_responses(runner.episode, result["responses"], cfg)
+        item.update(S=grade["S"], answers=grade["responses"])
+        calls += result["calls"]
+    for trace in traces:
+        for i, item in enumerate(trace):
+            if item["source"] == "unchanged":
+                item.update(S=trace[i - 1]["S"], answers=trace[i - 1]["answers"])
+    blend_turn_credit(members, traces, cfg)
+    return len(inputs), calls
+
+
+def _assign_credit(runners, members, cfg):
+    from .grpo import group_advantages
+
+    advs, keep = group_advantages([m["reward"]["R"] for m in members], eps=cfg.adv_eps,
+                                 skip_group_if_range_below=cfg.skip_group_if_range_below,
+                                 advantage_std_norm=cfg.advantage_std_norm)
+    for m, a in zip(members, advs, strict=True):
+        m["advantage"] = a
+        m["keep"] = keep
+    stats = {"credit_mode": "episode", "replay_seconds": 0.0, "replay_exams": 0, "replay_calls": 0}
+    if not cfg.turn_credit_beta:
+        return stats
+    if not keep:
+        stats["credit_mode"] = "skipped"
+    elif any(m["reward"]["safety_triggered"] for m in members):
+        stats["credit_mode"] = "safety_fallback"
+    else:
+        started = time.perf_counter()
+        exams, calls = _replay_snapshots(runners, members, cfg)
+        stats.update(credit_mode="blend", replay_seconds=round(time.perf_counter() - started, 3),
+                     replay_exams=exams, replay_calls=calls)
+    print(f"[credit] {stats['credit_mode']} | {stats['replay_exams']} snapshots | "
+          f"{stats['replay_seconds']:.2f}s", flush=True)
+    return stats
+
+
 def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
     """G rollouts of one episode sharing summary/persona/seed, sampled turn-synchronised across the group."""
-    from .grpo import group_advantages
     seq, G = getattr(episode, "sequential_id", "?"), int(cfg.num_generations)
     patients = [patient_factory() if patient_factory else make_patient(cfg) for _ in range(G)]
     workers = min(cfg.patient_workers, G) if cfg.patient_backend == "api" else 1
@@ -330,22 +402,18 @@ def run_group(policy, tokenizer, episode, cfg, patient_factory=None):
                         "reward": res["reward"], "exam": res["exam"], "memory_stats": res["memory_stats"],
                         "dialogue": list(runners[i].dialogue), "patient_calls": res["patient_calls"],
                         "turns_taken": len(res["turns"])})
+    credit = _assign_credit(runners, members, cfg)
     patient_seconds += time.perf_counter() - patient_start
     elapsed = time.time() - t0
     print(f"[rollout] educator={elapsed - patient_seconds:.2f}s patient={patient_seconds:.2f}s "
           f"patient_batch={cfg.patient_micro_batch}", flush=True)
     for member in members:
         member["patient_seconds"] = round(patient_seconds, 3)
+        member.update(credit)
     for m in members:
         rw = m["reward"]
         print("[rollout] doc %s · %d/%d done: S %.3f E %.3f R %.3f | words/turn %.1f | safety %s"
               % (seq, m["group"] + 1, G, rw["S"], rw["E"], rw["R"], rw["words_per_turn"],
                  "TRIGGERED" if rw["safety_triggered"] else "ok"), flush=True)
     print("[rollout] doc %s · group done in %.0fs" % (seq, elapsed), flush=True)
-    advs, keep = group_advantages([m["reward"]["R"] for m in members], eps=cfg.adv_eps,
-                                 skip_group_if_range_below=cfg.skip_group_if_range_below,
-                                 advantage_std_norm=cfg.advantage_std_norm)
-    for m, a in zip(members, advs):
-        m["advantage"] = a
-        m["keep"] = keep
     return members

@@ -122,7 +122,7 @@ class Config:
 
     # --- episode --------------------------------------------------------------
     max_turns: int = 5                                     # T
-    word_budget: int = 60                                  # words per educator turn before E charges
+    word_budget: int = 70                                  # words per educator turn before E charges
 
     # --- memory ---------------------------------------------------------------
     memory_capacity: int = 3                               # K items surviving per incoming message
@@ -164,6 +164,7 @@ class Config:
     top_p: float = 0.95
     inner_epochs: int = 1                                  # one on-policy update per rollout
     advantage_std_norm: bool = False                       # A_i = R_i - mean(R_group)
+    turn_credit_beta: float = 0.0                          # Weight of snapshot-based credit, local patient only
     skip_group_if_range_below: float = 0.02                # skip group when max(R)-min(R) < 0.02
     adv_eps: float = 1e-8
     eval_greedy: bool = True
@@ -242,6 +243,11 @@ class Config:
             raise ValueError("wrong_penalty must be <= 0 (incorrect answers must not be rewarded)")
         if self.skip_group_if_range_below < 0:
             raise ValueError("skip_group_if_range_below must be >= 0")
+        if not 0 <= self.turn_credit_beta <= 1:
+            raise ValueError("turn_credit_beta must be between 0 and 1.")
+        if self.turn_credit_beta and (self.patient_backend != "local" or self.patient_temp_exam != 0
+                                      or self.advantage_std_norm):
+            raise ValueError("Turn credit requires a local patient, greedy exams and mean-centered advantages.")
         if self.safety_allowlist:
             self.safety_allowlist = tuple(str(x) for x in self.safety_allowlist)
         self.data_weights = {str(k): float(v) for k, v in (self.data_weights or {}).items()}

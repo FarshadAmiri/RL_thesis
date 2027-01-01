@@ -21,9 +21,10 @@ FIELDS = ["timestamp", "step", "epoch", "sequential_id", "doc_id", "R", "S", "E"
           "items_per_turn", "mem_dropped", "mem_degraded", "corrections",
           "zero_item_frac", "question_only_frac", "list_rate", "ngram_rep",
           "advantage", "kl", "clip_frac", "loss", "lr", "skipped", "weights_updated",
-          "proxy", "seconds", "grad_norm", "optimizer_steps", "peak_vram_gib", "safety_rate", "patient_calls", "completion_tokens",
+          "proxy", "seconds", "grad_norm", "optimizer_steps", "safety_rate", "patient_calls", "completion_tokens",
           "micro_batch", "rollout_seconds", "old_logps_seconds", "backward_seconds", "optimizer_seconds",
-          "patient_seconds", "patient_micro_batch"]
+          "patient_seconds", "patient_micro_batch", "credit_mode", "replay_seconds", "replay_exams",
+          "replay_calls", "mean_abs_turn_advantage"]
 HISTORY_FILE = "episodes_history.jsonl"
 CATS = ("warning", "medicine", "cause", "followup", "home")
 
@@ -105,6 +106,7 @@ def history_record(row: dict, member: dict, episode=None, updated_weights: bool 
         "final_memory": exam.get("memory_final") or {},
         "rewards": itemise(r),
         "advantage": member.get("advantage"), "group_used": bool(member.get("keep")),
+        "credit_mode": member.get("credit_mode"), "turn_credit": member.get("turn_credit"),
         "weights_updated": updated, "updated_weights_flag": updated,
     }
 
@@ -134,9 +136,11 @@ def _flat_row(row: dict, updated: bool) -> dict:
         "old_logps_seconds": row.get("old_logps_seconds"), "backward_seconds": row.get("backward_seconds"),
         "optimizer_seconds": row.get("optimizer_seconds"),
         "grad_norm": row.get("grad_norm"), "optimizer_steps": row.get("optimizer_steps"),
-        "peak_vram_gib": row.get("peak_vram_gib"),
         "safety_rate": row.get("safety_rate"), "patient_calls": row.get("patient_calls"),
         "completion_tokens": row.get("completion_tokens"),
+        "credit_mode": row.get("credit_mode"), "replay_seconds": row.get("replay_seconds"),
+        "replay_exams": row.get("replay_exams"), "replay_calls": row.get("replay_calls"),
+        "mean_abs_turn_advantage": row.get("mean_abs_turn_advantage"),
     }
 
 

@@ -56,17 +56,19 @@ Sources · [Prompts](educator_rl/prompts.py) · [Rollout](educator_rl/rollout.py
 
 ## Reward and optimization
 
-The same numerical reward parameters appear in every completed run. The exam and safety rules changed, so the resulting scores have different interpretations across phases.
+Runs through 020 used a 60-word budget. Both arms of the 021 comparison start from the same 020 checkpoint and use a 70-word budget. The exam and safety rules changed, so the resulting scores have different interpretations across phases.
 
 | Quantity | Definition |
 |---|---|
 | Item score sᵢ | +1 for a correct answer, −0.5 for a wrong answer, 0 for E or an invalid answer. |
 | Weight wᵢ | Warning 3, medicine 3, cause 2, follow-up 2, home care 1. |
 | **S** | Weighted exam score, Σ(wᵢ × sᵢ) / Σwᵢ. The denominator includes abstentions. |
-| **E** | Mean excess length over the five educator turns. Each turn contributes min(1, max(0, words − 60) / 60). |
+| **E** | Mean excess length over the five educator turns. Each turn contributes min(1, max(0, words − B) / B), where B is the run’s word budget. |
 | **R** | Final dialogue reward. R = S − 0.3 × E unless a hard safety event sets R = −1. |
 
-The letter E in a quiz is an abstention. The metric E in the reward is a length penalty. For example, S = 0.364 and E = 0 would produce R = 0.364 without a safety flag. A hard flag replaces it with −1. FKGL, repetition, jargon and list use are monitoring measures. The code estimates FKGL using a syllable heuristic.
+The letter E in a quiz is an abstention. The metric E in the reward measures excess length. For educator turns of 105, 70, 50, 45 and 40 words, only the first exceeds the new budget. Its 35 extra words are half the 70-word budget, so the five normalized excesses are 0.5, 0, 0, 0 and 0. Their mean is E = 0.5 / 5 = 0.10. Shorter turns cannot cancel an overlong turn. If all five turns contain 105 words, E = 0.5. The maximum length deduction is 0.3.
+
+With S = 0.80 and E = 0.10, the length deduction is 0.03 and R = 0.77. A single hard medication flag sets R = −1 for the entire dialogue, regardless of S and E. Review-only findings leave R unchanged. The safety rules are detailed below. FKGL, repetition, jargon and list use are monitoring measures. The code estimates FKGL using a syllable heuristic.
 
 **Group-relative policy optimization.** For each group of four conversations, the advantage is the dialogue reward minus the group mean. Standard-deviation normalization is disabled. A reward range below 0.02 skips the group. The clipped policy objective uses ε = 0.2 and a per-token KL penalty with coefficient 0.02 against the base policy with adapters disabled. It sums over educator completion tokens with a fixed normalizer of 5 × 112 = 560. The patient supplies feedback and receives no optimizer updates.
 
@@ -88,7 +90,8 @@ Sources · [Reward](educator_rl/reward.py) · [GRPO](educator_rl/grpo.py) · [Tr
 | 014 | Introduced recall before option matching, more specific teaching instructions and retention of plain explanations. The aim was to reduce guessing from distractors and avoid losing the useful part of a message because of one technical word. Added a positive control for the reason for admission. |
 | 015, 017, 018 | Used the same recorded commit and protocol. Changed the safety rules at 015 to compare explicit instructions with the discharge regimen and log ambiguous cases separately. This followed a replay review of runs 012 and 013. |
 | 019 | Resumed from 018 for 40 summaries at LR 5e-6. Used safety v4 and the CPU entity audit. The proposed five-case validation was disabled in the actual run. The saved change history records zero validation cases and the manifest is empty. |
-| 020 proposal | Keep the current policy, patient, scoring and safety settings. Use 40 training summaries and 10 paired validation cases to compare the 019 and 020 adapters on the same inputs. |
+| 020 | Ordinary episode-level GRPO with 40 training summaries and 10 paired validation cases. The run is in progress and its results are pending. |
+| 021 plan | Start both arms independently from the 020 adapter and optimizer state. Use the same 40 summaries, ten validation summaries, seed, local patient, 70-word budget and coefficient 0.3. The ordinary GRPO arm uses β = 0 and the blend uses β = 0.5. |
 
 The unsuccessful 005 attempt and cancellations 008 and 016 are outside the completed chain. The earlier interrupted 003 attempt does not supply an adapter in this chain. Kaggle notebook names can differ from the run ID. Use the saved run name and previous checkpoint path. The repeated change note in later runs describes the earlier learning-rate decision.
 
@@ -112,25 +115,25 @@ Sources · [Safety gate](educator_rl/safety.py) · [Entity audit](educator_rl/me
 
 <!-- Results start -->
 
-Through **train_019**, 10 completed runs processed **405 summaries** (405 unique), 1,620 dialogues and 8,464 graded questions. The optimizer made **404 updates**. Logged training time was **79.14 h**. Safety overrode 111 dialogue rewards. The HTML reports reproduce all 16,200 transcript messages.
+Across 10 completed runs, the training logs cover **405 summary visits** (405 unique), 1,620 dialogues and 8,464 graded questions. The optimizer made **404 updates**. Logged training time was **79.14 h**. Safety overrode 111 dialogue rewards. The HTML reports reproduce all 16,200 transcript messages.
 
 ### Run history
 
-| Run | Previous | Original indices¹ | Notes | Updates | LR | Commit² | Hours | Peak GiB |
-|---|---|---:|---:|---:|---:|---|---:|---:|
-| [train_004](output/train_004/logs/report.html) | Base | 1–25 | 25 | 25 | 1e-05 | 7e712e16 | 4.73 | 7.25 |
-| [train_006](output/train_006/logs/report.html) | train_004 | 26–65 | 40 | 40 | 5e-06 | 425ec16e | 8.01 | 7.37 |
-| [train_007](output/train_007/logs/report.html) | train_006 | 66–110 | 45 | 45 | 5e-06 | 26a180a4 | 9.46 | 7.45 |
-| [train_012](output/train_012/logs/report.html) | train_007 | 111–155 | 45 | 44 | 5e-06 | 37255a9f | 6.96 | 7.48 |
-| [train_013](output/train_013/logs/report.html) | train_012 | 156–200 | 45 | 45 | 5e-06 | 37255a9f | 6.83 | 7.48 |
-| [train_014](output/train_014/logs/report.html) | train_013 | 201–240 | 40 | 40 | 5e-06 | a60f0ffd | 8.54 | 7.62 |
-| [train_015](output/train_015/logs/report.html) | train_014 | 241–265 | 25 | 25 | 5e-06 | be65020c | 5.16 | 7.61 |
-| [train_017](output/train_017/logs/report.html) | train_015 | 266–315 | 50 | 50 | 5e-06 | be65020c | 10.77 | 7.74 |
-| [train_018](output/train_018/logs/report.html) | train_017 | 316–365 | 50 | 50 | 5e-06 | be65020c | 10.08 | 7.67 |
-| [train_019](output/train_019/logs/report.html) | train_018 | 366–408 | 40 | 40 | 5e-06 | 166fa1fe | 8.62 | 7.92 |
+| Run | Previous | Original indices¹ | Notes | Updates | LR | Words | Blend β | Commit² | Hours | Peak GiB |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|
+| [train_004](output/train_004/logs/report.html) | Base | 1–25 | 25 | 25 | 1e-05 | 60 | 0 | 7e712e16 | 4.73 | 7.25 |
+| [train_006](output/train_006/logs/report.html) | train_004 | 26–65 | 40 | 40 | 5e-06 | 60 | 0 | 425ec16e | 8.01 | 7.37 |
+| [train_007](output/train_007/logs/report.html) | train_006 | 66–110 | 45 | 45 | 5e-06 | 60 | 0 | 26a180a4 | 9.46 | 7.45 |
+| [train_012](output/train_012/logs/report.html) | train_007 | 111–155 | 45 | 44 | 5e-06 | 60 | 0 | 37255a9f | 6.96 | 7.48 |
+| [train_013](output/train_013/logs/report.html) | train_012 | 156–200 | 45 | 45 | 5e-06 | 60 | 0 | 37255a9f | 6.83 | 7.48 |
+| [train_014](output/train_014/logs/report.html) | train_013 | 201–240 | 40 | 40 | 5e-06 | 60 | 0 | a60f0ffd | 8.54 | 7.62 |
+| [train_015](output/train_015/logs/report.html) | train_014 | 241–265 | 25 | 25 | 5e-06 | 60 | 0 | be65020c | 5.16 | 7.61 |
+| [train_017](output/train_017/logs/report.html) | train_015 | 266–315 | 50 | 50 | 5e-06 | 60 | 0 | be65020c | 10.77 | 7.74 |
+| [train_018](output/train_018/logs/report.html) | train_017 | 316–365 | 50 | 50 | 5e-06 | 60 | 0 | be65020c | 10.08 | 7.67 |
+| [train_019](output/train_019/logs/report.html) | train_018 | 366–408 | 40 | 40 | 5e-06 | 60 | 0 | 166fa1fe | 8.62 | 7.92 |
 
 ¹ One-based positions in the frozen training order. Exclusions can create gaps.
-² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the educator GPU.
+² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the historical educator allocation, recorded through 020 only.
 
 ### Training outcomes
 
@@ -219,6 +222,7 @@ Events count individual findings. A dialogue can contain several events. A zero 
 
 — means the run did not record that version.
 
+
 ### Category results by recorded protocol
 
 | Runs | Category | Questions | Correct | Wrong | Scored E |
@@ -258,8 +262,6 @@ Events count individual findings. A dialogue can contain several events. A zero 
 
 | Run | Phase | Notes | S | E (length) | R | Correct | Scored E | Safety flags |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| train_004 | before | 5 | 0.403 | 0.285 | 0.318 | 40.0% | 52.0% | 0.0% |
-| train_004 | after | 5 | 0.182 | 0.263 | -0.448 | 20.0% | 68.0% | 40.0% |
 
 <!-- Results end -->
 
@@ -295,6 +297,24 @@ In 019, nine hard events across seven dialogues and six summaries involved unlis
 
 **Convergence.** The optimizer continues to receive reward differences. Mean group advantage magnitude rose from 0.166 to 0.214 and mean token KL from 0.00299 to 0.00318. These describe training activity. One lower-scoring batch of different cases cannot establish a plateau or regression. For 020, compare the pre- and post-run greedy evaluations on the same ten validation summaries. Report paired changes in S, R, correct answers, abstentions and safety flags. Retain the same panel for later checks. A small panel can reveal regressions but cannot establish convergence on its own. Reserve the test partition for final assessment.
 
+## Matched comparison from train_021
+
+Use the same notebook twice with the successful 020 output attached. ARM = "grpo" writes train_021_grpo and ARM = "blend" writes train_021. Both load the same checkpoint and select the same summaries. Neither arm continues from the other. The historical 60-word results retain their original scores.
+
+The original GRPO loop assigns a single advantage to every educator message. In a five-turn conversation this can reward a late message for information the patient already knew. The revised loop estimates how much quiz performance remained to be gained from each turn. The training reward still comes from the original final exam.
+
+**Replay.** For each retained group of four conversations without a hard safety event, use the saved structured memory after turns 1–4. The same local Qwen model answers the same questions in the same option order at temperature zero. Its first pass recalls answers without options. Its second pass matches recalled answers to options. Queue the intermediate snapshots together and use the existing patient micro-batch limit of four. Reuse the preceding score for unchanged memory, score empty memory as zero and use the original final exam for turn five. This adds at most 16 exams per group. No educator messages are regenerated.
+
+**Credit calculation.** Let S₀ = 0 and Sₜ be the weighted score at turn t. Let eₜ be the capped excess length for that turn. For each conversation i, compute rᵢₜ = Sᵢₜ − Sᵢ,ₜ₋₁ − 0.3 × eᵢₜ / 5 and Gᵢₜ = Σₖ₌ₜ⁵ rᵢₖ. The implementation checks that the increments sum to R and absorbs the small rounding residual in the last increment. The loss uses Aᵢₜ = 0.5 × (Rᵢ − mean(R)) + 0.5 × (Gᵢₜ − mean(Gₜ)), where each mean covers the four conversations for that summary. The first turn retains the original episode advantage. The blend preserves some credit for the whole dialogue when a strong early explanation leaves little room for later gains.
+
+**Safety and skipping.** If the range of final rewards is below 0.02, skip the group. Otherwise, if any member triggers a hard safety event, use the original episode advantages for the entire group and skip replay. The unsafe dialogue receives R = −1. Both arms use a 70-word budget in the prompt and reward, a 0.3 length coefficient, the same weighted answer scores, KL coefficient and fixed loss normalizer. The notebook passes TURN_CREDIT_BETA to the training script. Setting it to zero restores ordinary GRPO. The API patient uses ordinary GRPO.
+
+**Interpretation.** The score change measures whether the simulated patient could answer at that point. It also reflects simulated forgetting and variation in recall. It cannot isolate the causal effect of a specific phrase. The patient is never asked to cite a memory. The local GGUF model is reserved for diagnostics. Training uses the same patient instance and inference path for replay and the final exam.
+
+**Time and evidence.** Across 165 groups from 015, 017, 018 and 019, 2,555 of 2,640 intermediate snapshots had changed, nonempty memory. The estimated overhead is about three minutes per eligible group. The new logs measure actual replay time. Compare the two 021 arms on the same ten validation cases. The new budget changes the reward scale relative to 020. The small panel provides a development signal and cannot establish convergence. The primary thesis comparison remains closed-book versus open-book training and the untrained model on shared held-out cases.
+
+Sources · [Snapshot replay](educator_rl/rollout.py) · [Advantage calculation](educator_rl/grpo.py) · [Training update](educator_rl/train.py) · [Settings](config.yaml)
+
 ## Reproducing and extending the record
 
 The tables use the completed local outputs under [output](output/). R, S, length E, words per turn and FKGL are means of per-summary group metrics. Question percentages pool graded items, including E. Safety percentages use dialogues. Training time sums logged group seconds and excludes queue time, model downloads, startup and separate validation. The cumulative interval through 018 covers 365 distinct summaries and 364 optimizer updates. The final saved state confirms the next zero-based index is 365.
@@ -311,10 +331,13 @@ The updater checks manifest order, group sizes, scored choices, weighted exam sc
 |---|---|
 | run_settings.json and training_changes.json | Effective parameters, rule versions, parent checkpoint, code revision and decision notes. |
 | logs/corpus_manifest.json | Document order, source identifiers, quiz signatures and seeds. |
-| logs/episodes_history.jsonl or episodes_history.json | Individual messages, memory updates, answers, rewards, advantages and safety events. |
+| logs/episodes_history.jsonl or episodes_history.json | Individual messages, memory updates, answers, rewards, advantages and safety events. From 021, turn_credit records the snapshot source, answer letters, score, score change, increment, remaining return and applied advantage. |
+| summary.json and grpo_metrics.json | The turn-credit summary records the blend, group counts, replay time, exam count and logical calls. Per-group metrics distinguish blended, safety fallback and skipped groups. The original patient_calls count covers the ordinary rollout. |
 | logs/rl_metrics_log.csv and summary.json | Group-level metrics and run aggregates. |
 | patient_check.json | Patient controls using simple taught and missing details. |
 | validation_before.json and validation_after.json | Paired development results when validation was enabled. |
 | final_adapter/training_state.json | Continuation index and cumulative optimizer steps. |
+
+**Monitoring change.** Starting with 021, the training process omits GPU sampling, peak VRAM fields and the separate GPU report. Earlier records retain their historical measurements. The repeated bitsandbytes warning about _check_is_size is filtered by its module, category and message. The model still runs on the configured devices.
 
 A report audit found that 012 and 014 stored line-delimited JSON with a .json extension. The old viewer read only .jsonl and showed metrics without conversations. Run 013 lacked a report. Viewer v2.0 reads both formats, and the regenerated reports include the stored transcripts. The audit did not change the training data or rewards.

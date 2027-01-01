@@ -489,14 +489,6 @@ def _stop_ids(tokenizer) -> list:
     return sorted(set(ids))
 
 
-def _loaded_vram(device):
-    import torch
-    if not torch.cuda.is_available() or str(device).startswith("cpu"):
-        return None
-    i = torch.device(device).index or 0
-    return (round(torch.cuda.memory_allocated(i) / 1e9, 2), round(torch.cuda.memory_reserved(i) / 1e9, 2))
-
-
 def _local_support(model_id: str) -> dict:
     import json as _json
     from pathlib import Path
@@ -712,14 +704,10 @@ class LocalPatient(_PatientPromptMixin, PatientAgent):
             texts.append(text)
         return texts
 
-    def memory_gb(self) -> float:
-        got = _loaded_vram(self.device)
-        return 0.0 if got is None else got[0]
-
     def describe(self) -> dict:
         return {"backend": "local", "model": self.model, "device": str(self.device), "quant": self.quant,
                 "class": self.model_class, "thinking": self.thinking, "stop_ids": len(self._stop_ids),
-                "max_new_tokens": self.max_new_tokens, "allocated_gb": self.memory_gb()}
+                "max_new_tokens": self.max_new_tokens}
 
 
 def make_patient(cfg) -> PatientAgent:
@@ -804,8 +792,7 @@ def _local_health(cfg) -> tuple:
         p = make_patient(cfg)
     except Exception as exc:                                    # noqa: BLE001 - report the cause, do not crash
         return False, lines + ["patient could not load: %s" % str(exc)[:400]]
-    lines.append("loaded as %s on %s (%s), %.2f GB allocated"
-                 % (p.model_class, p.device, p.quant, p.memory_gb()))
+    lines.append("loaded as %s on %s (%s)" % (p.model_class, p.device, p.quant))
     lines.append("chat template: %s | thinking: %s | stop ids: %d | max_new_tokens: %d"
                  % ("present" if p._template else "absent, so replies fall back to role-tagged turns",
                     p.thinking, len(p._stop_ids), p.max_new_tokens))
@@ -815,14 +802,4 @@ def _local_health(cfg) -> tuple:
         lines.append("generation: %r from %d prompt tokens" % ((reply or "empty")[:40], p.last_prompt_tokens))
     except Exception as exc:                                    # noqa: BLE001
         return False, lines + ["generation failed: %s: %s" % (type(exc).__name__, str(exc)[:300])]
-    for i in range(max(n, 0)):
-        got = _loaded_vram("cuda:%d" % i)
-        if got:
-            tag = "  <- patient" if i == idx else ("  <- educator" if i == 0 else "")
-            lines.append("cuda:%d allocated %.2f GB / reserved %.2f GB%s" % (i, got[0], got[1], tag))
-    if n and idx not in (None, 0):
-        edu = _loaded_vram("cuda:0") or (0.0, 0.0)
-        lines.append("isolation: cuda:0 holds %.2f GB before the educator loads - %s"
-                     % (edu[0], "clean, the patient stayed on its own card" if edu[0] < 0.05
-                        else "something leaked onto the educator's card, check for device_map='auto'"))
     return True, lines

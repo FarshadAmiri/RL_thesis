@@ -2,6 +2,7 @@
 
 Advantages:
     A_i = R_i - mean(R_group)                     (no std normalisation by default)
+    A_it optionally blends A_i with the centered return from turn t onward.
     group skipped when max(R) - min(R) < skip_group_if_range_below (0.02)
 
 Loss for one rollout (summed over every educator token in every turn, fixed normaliser L = T * max_new_tokens):
@@ -11,6 +12,7 @@ Patient and prompt tokens are masked out by `completion_mask`, so only educator 
 """
 from __future__ import annotations
 
+import math
 import statistics
 
 
@@ -29,6 +31,41 @@ def group_advantages(rewards, eps: float = 1e-8, skip_group_if_range_below: floa
         denom = max(sd, 0.1) + eps
         adv = [a / denom for a in adv]
     return adv, True
+
+
+def blend_turn_credit(members, snapshots, cfg):
+    """Assign per-turn advantages to a kept, safety-clear group using its recorded final rewards."""
+    turns = cfg.max_turns
+    traces = []
+    for member, exams in zip(members, snapshots, strict=True):
+        reward = member["reward"]
+        if len(exams) != turns or exams[-1]["S"] != reward["S"]:
+            raise ValueError("Turn replay must end at the original final score.")
+        previous = 0.0
+        trace = []
+        for exam, excess in zip(exams, reward["turn_excess"], strict=True):
+            change = exam["S"] - previous
+            previous = exam["S"]
+            trace.append({**exam, "delta_S": change, "increment": change - cfg.length_coef * excess / turns})
+        # The logged excess is rounded to four decimals and the final reward to six.
+        residual = reward["R"] - math.fsum(t["increment"] for t in trace)
+        if abs(residual) > cfg.length_coef * 0.00005 + 0.000001:
+            raise ValueError("Turn increments disagree with the final reward.")
+        trace[-1]["increment"] += residual
+        remaining = 0.0
+        for item in reversed(trace):
+            remaining += item["increment"]
+            item["return_to_go"] = remaining
+        traces.append(trace)
+
+    beta = cfg.turn_credit_beta
+    for turn in range(turns):
+        baseline = statistics.fmean(trace[turn]["return_to_go"] for trace in traces)
+        for member, trace in zip(members, traces, strict=True):
+            item = trace[turn]
+            item["advantage"] = (1 - beta) * member["advantage"] + beta * (item["return_to_go"] - baseline)
+    for member, trace in zip(members, traces, strict=True):
+        member["turn_credit"] = trace
 
 
 def _last_logits(model, ids, attn, keep):

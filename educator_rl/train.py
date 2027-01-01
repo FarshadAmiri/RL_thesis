@@ -454,16 +454,9 @@ def build_policy(cfg, model_id: str = None, use_lora: bool = True, resume: bool 
             "vision_params_dropped": vision_dropped}
     if device.startswith("cuda"):
         idx = int(device.split(":")[1]) if ":" in device else torch.cuda.current_device()
-        free, total = torch.cuda.mem_get_info(idx)
-        info["vram_gb"], info["vram_free_gb"] = round(total / 1e9, 1), round(free / 1e9, 1)
         info["device_index"] = idx
         if prep:
             print("[policy] %s" % prep)
-        if getattr(cfg, "load_4bit", False) and free < 1.5e9:
-            active = min(cfg.num_generations, max(1, int(cfg.rollout_micro_batch)))
-            print("FIX: int4 left only %.1f GB free on %s, and a rollout samples %d generation(s) at once. "
-                  "Keep ROLLOUT_MICRO_BATCH = 1, lower MAX_PROMPT_LEN/MAX_COMPLETION_LEN, or run the patient "
-                  "on the API." % (free / 1e9, device, active))
     return base, tok, info
 
 
@@ -558,7 +551,8 @@ def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: di
                     logp_old = logp_new.detach()
                 if ref_ctx is None:
                     logp_ref = logp_old
-                loss, st = grpo_loss(logp_new, logp_old, logp_ref, m["advantage"],
+                advantage = m["turn_credit"][r["turn"]]["advantage"] if m.get("turn_credit") else m["advantage"]
+                loss, st = grpo_loss(logp_new, logp_old, logp_ref, advantage,
                                      clip_epsilon=cfg.clip_epsilon, beta_kl=cfg.beta_kl, normalizer=L)
                 (loss * (scale / epochs)).backward()
                 if not grad_checked:
@@ -826,6 +820,14 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["advantage"] = (round(sum(abs(m["advantage"]) for m in kept_m) / len(kept_m), 4)
                                   if kept_m else 0.0)
             stats["patient_calls"] = sum(m["patient_calls"] for m in members)
+            for key in ("credit_mode", "replay_seconds", "replay_exams", "replay_calls"):
+                stats[key] = members[0][key]
+            if stats["credit_mode"] == "blend":
+                stats["mean_abs_turn_advantage"] = sum(
+                    abs(turn["advantage"]) for m in members for turn in m["turn_credit"]
+                ) / (len(members) * cfg.max_turns)
+            else:
+                stats["mean_abs_turn_advantage"] = stats["advantage"]
             questions = [q for m in members for q in m["reward"]["mcq_detail"]]
             stats["exam_counts"] = {
                 "recall_unknown": sum(answer is None and i not in m["exam"]["recall_invalid"]
@@ -859,7 +861,6 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["seconds"] = round(time.time() - t0, 2)
             stats["grad_norm"] = scaler_stats.get("grad_norm") if stepped else None
             stats["optimizer_steps"] = scaler_stats.get("steps", 0)
-            stats["peak_vram_gib"] = round(torch.cuda.max_memory_allocated() / 2**30, 3) if torch.cuda.is_available() else None
             stats["weights_updated"] = stepped
             stats["stepped_this_episode"] = stepped
             log_step(cfg, stats, list(members) if log_dialogues else None, episode=ep, updated_weights=stepped)

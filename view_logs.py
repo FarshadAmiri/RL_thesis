@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import mean
 from tempfile import NamedTemporaryFile
 
-REPORT_VERSION = "2.0"
+REPORT_VERSION = "2.1"
 CATEGORIES = {"warning": "هشدار", "medicine": "دارو", "cause": "علت بیماری",
               "followup": "پیگیری", "home": "مراقبت در خانه"}
 
@@ -84,8 +84,16 @@ def dialogue_view(record):
     parts = []
     if transcript and transcript[0].get("role") == "patient":
         parts.append(bubble("patient", transcript[0].get("text")))
+    credit = record.get("turn_credit") or []
     for index, turn in enumerate(record.get("dialogue", []), 1):
         parts.append(f'<div class="turn">نوبت {index}</div>')
+        if index <= len(credit):
+            item = credit[index - 1]
+            answers = " · ".join(item["answers"])
+            parts.append(f'<div class="meta">آزمون حافظه و مزیت نوبت <bdi dir="ltr">'
+                         f'S {number(item["S"])} · ΔS {number(item["delta_S"])} · '
+                         f'r {number(item["increment"])} · G {number(item["return_to_go"])} · '
+                         f'A {number(item["advantage"])} · {esc(answers)}</bdi></div>')
         parts.append(bubble("teacher", turn.get("educator")))
         if turn.get("ner_entities"):
             spans = " · ".join(f'{item["label"]}: {item["text"]}' for item in turn["ner_entities"])
@@ -96,7 +104,7 @@ def dialogue_view(record):
                          f'<bdi dir="ltr">{esc(spans)}</bdi></details>')
         for field, label in (("safety_breaches", "هشدار ایمنی · جریمه"),
                              ("safety_review", "نیاز به بررسی، بدون جریمه")):
-            for event in turn.get(field, []):
+            for event in turn.get(field) or []:
                 reason = " · ".join(str(event[key]) for key in ("drug", "value", "unit", "reason")
                                     if event.get(key) is not None)
                 source = " · ".join(event.get("source") or [])
@@ -256,6 +264,10 @@ def report(folder):
         breakdown = " · ".join(f"{key} {seconds:.0f} ثانیه" for key, seconds in times)
         if metric:
             breakdown += f' · کل {esc(metric.get("seconds"))} ثانیه · KL {number(metric.get("kl"))}'
+        if metric.get("credit_mode") == "blend":
+            breakdown += f' · بازآزمون حافظه {number(metric["replay_seconds"])} ثانیه'
+        elif metric.get("credit_mode") == "safety_fallback":
+            breakdown += ' · مزیت کل گفت‌وگو به دلیل هشدار ایمنی گروه'
         episodes = "".join(episode_view(r) for r in rows) or "<p>مکالمه‌ای ثبت نشده است.</p>"
         sections.append(f'''<article id="step-{index}">
         <header><h2>خلاصهٔ {index} <bdi>{esc(doc)}</bdi></h2>

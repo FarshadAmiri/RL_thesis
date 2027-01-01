@@ -26,7 +26,7 @@ EDUCATOR_TEMPLATE = Template(
     "You have $T turns in total. This is turn $t.\n"
     "Teach one important point right now, starting in turn one. Across the $T turns cover "
     "the reason for admission, medicines, urgent warning signs, follow-up and home care when stated. "
-    "Prioritize what the patient must do. Teach one or two points at a time in about 60 words. "
+    "Prioritize what the patient must do. Teach one or two points at a time in about $word_budget words. "
     "Give the exact detail the patient needs to act. For a medicine, link its name to the dose "
     "and timing when provided. For a warning, pair the symptom with the action. For follow-up, "
     "say who to see and when. If a detail is missing, leave it unspecified. "
@@ -141,10 +141,10 @@ def _clean(value) -> str:
     return str(value if value is not None else "").strip()
 
 
-def educator_prompt(age, gender, summary: str, max_turns: int, turn: int) -> str:
+def educator_prompt(age, gender, summary: str, max_turns: int, turn: int, word_budget: int = 70) -> str:
     """Turn numbers in the prompt are 1-based (`This is turn 1` .. `turn 5`)."""
     return EDUCATOR_TEMPLATE.substitute(age=age, gender=gender, summary=_clean(summary),
-                                        T=max_turns, t=turn + 1)
+                                        T=max_turns, t=turn + 1, word_budget=word_budget)
 
 
 def memorize_prompt(age, gender, memory_text: str, statements: str, item_max_words: int = 8) -> str:

@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 from statistics import mean
 from time import perf_counter
+import warnings
 
 import torch
 import yaml
@@ -18,7 +19,6 @@ from educator_rl import Config, build_drug_lexicon, run_rollout
 from educator_rl.cohort import load_curated_episodes, MCQ_SCHEMA
 from educator_rl.config import ALLOWED_WRITE_ROOT, PKG_ROOT
 from educator_rl.data import write_manifest, episode_seed, persona_for
-from educator_rl.gpu_log import GPUTrace
 from educator_rl.rollout import chat_text, generate_turn, _record_tokens, _sample_batch
 from educator_rl.train import (build_policy, train, write_metrics, update_from_group, compute_old_logps, reuse_policy_logps,
                                build_optimizer, _clip_and_step)
@@ -34,7 +34,8 @@ def write_json(path, data):
     tmp.replace(path)
 
 
-def settings(run_name, previous=None, backend="api", precision="auto", provider=None, reward=None):
+def settings(run_name, previous=None, backend="api", precision="auto", provider=None, reward=None,
+             turn_credit_beta=None):
     if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", run_name):
         raise ValueError("Use a short run name such as run_001.")
     root = ALLOWED_WRITE_ROOT / run_name
@@ -42,6 +43,8 @@ def settings(run_name, previous=None, backend="api", precision="auto", provider=
         raise FileExistsError(f"Run already exists: {root}. Use a fresh name.")
     data = yaml.safe_load((PKG_ROOT / "config.yaml").read_text(encoding="utf-8"))
     g, m, r, p, t = (data[key] for key in ("grpo", "memory", "reward", "patient", "tutor"))
+    if turn_credit_beta is None:
+        turn_credit_beta = g.get("turn_credit_beta", 0.0)
     if reward:
         if set(reward) - (r.keys() | {"word_budget"}):
             raise ValueError("Unknown reward parameter.")
@@ -60,8 +63,7 @@ def settings(run_name, previous=None, backend="api", precision="auto", provider=
     fp32 = precision == "fp32" or (precision == "auto" and major < 8)
     if not fp32 and major < 8:
         raise RuntimeError("BF16 needs Ampere or newer. Use auto for the T4 FP32 path.")
-    free, total = torch.cuda.mem_get_info()
-    print(f"{torch.cuda.get_device_name()} CC {major}.{minor} | {free/2**30:.2f}/{total/2**30:.2f} GiB free")
+    print(f"{torch.cuda.get_device_name()} CC {major}.{minor}")
     print("NF4 | compute", "FP32 (experimental on T4)" if fp32 else "BF16")
     return Config(educator_model_id=MODEL, device="cuda:0", load_4bit=True, offload_vision=True,
                   bf16=not fp32, fp32_compute=fp32, out_dir=root, rl_data_dir=PKG_ROOT / "RL_data",
@@ -76,6 +78,7 @@ def settings(run_name, previous=None, backend="api", precision="auto", provider=
                   num_generations=g["group_size"], batch_notes=g["batch_notes"],
                   rollout_micro_batch=g["rollout_micro_batch"], learning_rate=g["learning_rate"],
                   beta_kl=g["kl_beta"], clip_epsilon=g["clip_eps"],
+                  turn_credit_beta=turn_credit_beta if backend == "local" else 0.0,
                   skip_group_if_range_below=g["skip_group_if_range_below"],
                   lora_r=g["lora_r"], lora_alpha=g["lora_alpha"], lora_dropout=0.0,
                   lora_target_modules=("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"),
@@ -133,7 +136,7 @@ def probe(cfg, model, tok, ep):
     model.zero_grad(set_to_none=True)
     torch.cuda.synchronize()
     stats = {"doc_id": ep.summary_id, "prompt_tokens": len(pids), "generated_tokens": len(ids),
-             "decode_seconds": round(decode_seconds, 2), "peak_vram_gib": round(torch.cuda.max_memory_allocated()/2**30, 2),
+             "decode_seconds": round(decode_seconds, 2),
              "loss": result["loss"], "reply": reply}
     if cfg.patient_backend == "local":
         from educator_rl.memory import Memory
@@ -217,7 +220,6 @@ def benchmark_patient(cfg, episode):
         runners = [EpisodeRunner(episode, make_patient(cfg), cfg) for _ in messages]
         device = runners[0].patient.device
         torch.cuda.empty_cache()
-        torch.cuda.reset_peak_memory_stats(device)
         torch.cuda.synchronize(device)
         started = perf_counter()
         _local_turn(runners, messages, cfg)
@@ -225,7 +227,7 @@ def benchmark_patient(cfg, episode):
         torch.cuda.synchronize(device)
         seconds = perf_counter() - started
         row = {"micro_batch": size, "effective_batch": cfg.patient_micro_batch,
-               "seconds": round(seconds, 3), "peak_gib": round(torch.cuda.max_memory_allocated(device)/2**30, 2),
+               "seconds": round(seconds, 3),
                "exams": sum(not r.exam["skipped_empty_memory"] for r in runners)}
         results.append(row)
         print("[benchmark] patient", row, flush=True)
@@ -241,7 +243,6 @@ def benchmark(cfg, model, tok, episode):
     records = None
     for size in (1, 2, 4):
         torch.cuda.empty_cache()
-        torch.cuda.reset_peak_memory_stats()
         torch.manual_seed(cfg.seed)
         try:
             if size == 1:
@@ -264,8 +265,7 @@ def benchmark(cfg, model, tok, episode):
         if tokens != 4 * cfg.max_completion_len:
             raise RuntimeError("Unequal generation workload. Check stop tokens.")
         row = {"micro_batch": size, "seconds": round(seconds, 3), "tokens": tokens,
-               "speedup": round(results[0]["seconds"] / seconds, 2) if results else 1.0,
-               "peak_gib": round(torch.cuda.max_memory_allocated() / 2**30, 2)}
+               "speedup": round(results[0]["seconds"] / seconds, 2) if results else 1.0}
         results.append(row)
         print("[benchmark]", row, flush=True)
         write_json(cfg.out_dir / "benchmark.json", {"generation": results})
@@ -274,7 +274,6 @@ def benchmark(cfg, model, tok, episode):
     model.train()
     optimizer = build_optimizer(model, cfg)
     torch.cuda.empty_cache()
-    torch.cuda.reset_peak_memory_stats()
     times = {}
     operations = [
         ("reference_and_backward", lambda: update_from_group(model, tok, members, cfg, optimizer)),
@@ -290,8 +289,8 @@ def benchmark(cfg, model, tok, episode):
         operation()
         torch.cuda.synchronize()
         times[label] = round(perf_counter() - started, 3)
-    report = {"generation": results, "update_seconds": times, "prompt_tokens": records[0]["attention_mask"].count(1) - cfg.max_completion_len,
-              "update_peak_gib": round(torch.cuda.max_memory_allocated() / 2**30, 2)}
+    report = {"generation": results, "update_seconds": times,
+              "prompt_tokens": records[0]["attention_mask"].count(1) - cfg.max_completion_len}
     write_json(cfg.out_dir / "benchmark.json", report)
     print("[benchmark] synthetic update", times, flush=True)
     if cfg.patient_backend == "local":
@@ -327,6 +326,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
               "max_completion_len", "max_turns", "memory_item_max_words")
     settings_now = {key: getattr(cfg, key) for key in fields}
     settings_now["eval_notes"] = eval_notes
+    settings_now["turn_credit_beta"] = cfg.turn_credit_beta
     settings_now.update(REWARD_RULES)
     history = []
     if prior_settings:
@@ -343,11 +343,17 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
                             "last_note": start, "settings": prior, "source": "previous run_settings.json"})
     before = history[-1]["settings"] if history else {}
     if history:
+        before = {"turn_credit_beta": 0.0, **before}
+    if history:
         before = {"safety": "global_matching_v1", "exam": "letter_only_v1",
                   "educator_prompt": "v1", "patient_memory": "v1",
                   "memory_item_max_words": prior_settings["config"]["memory_item_max_words"], **before}
     changes = {key: {"from": before.get(key), "to": value} for key, value in settings_now.items()
                if key in before and before[key] != value}
+    if "turn_credit_beta" in changes:
+        description = (f"Snapshot replay blend beta={cfg.turn_credit_beta:g}. Retain episode credit for "
+                       "safety-flagged groups and keep the original reward and skip rule.")
+        note = f"{description} {note}".strip()
     history.append({"run": run_name, "first_note": start + 1, "last_note": last_note or start + count,
                     "notes": count,
                     "previous": previous, "settings": settings_now, "changes": changes, "note": note})
@@ -355,7 +361,12 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
 
 
 def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train", precision="auto",
-        backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1, learning_rate=None, change_note=""):
+        backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1,
+        learning_rate=None, change_note="", turn_credit_beta=None):
+    warnings.filterwarnings(
+        "ignore", category=FutureWarning, module=r"^bitsandbytes\.backends\.cuda\.ops$",
+        message=r"^_check_is_size will be removed in a future PyTorch release\b",
+    )
     if notes < 1 or eval_notes < 0 or mode not in ("train", "probe", "benchmark", "patient_check", "evaluate", "test"):
         raise ValueError("Check mode and note counts.")
     if previous:
@@ -376,7 +387,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
             raise ValueError("This adapter belongs to a different base model.")
     if mode == "benchmark" and previous:
         raise ValueError("Benchmark uses a disposable base model. Set PREVIOUS=None.")
-    cfg = settings(run_name, previous, backend, precision, provider, reward)
+    cfg = settings(run_name, previous, backend, precision, provider, reward, turn_credit_beta)
     if patient_micro_batch not in (1, 2, 4):
         raise ValueError("patient_micro_batch must be 1, 2 or 4")
     cfg.patient_micro_batch = patient_micro_batch
@@ -401,16 +412,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
         raise ValueError("The final test requires a trained adapter.")
     if mode == "train" and previous and not (previous / "optimizer_state.pt").is_file():
         raise ValueError("Continuation requires the previous optimizer state.")
-    if mode == "train":
-        with GPUTrace(cfg, torch.cuda) as trace:
-            return _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trace)
-    return _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, None)
-
-
-def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trace):
-    backend = cfg.patient_backend
     if mode == "train" and backend == "local":
-        trace.phase("patient_check")
         controls = check_patient(cfg)
         if sum(row["score"] == 1 for row in controls[:4]) < 3:
             raise RuntimeError("Patient check failed: fewer than 3/4 simple instructions answered correctly. "
@@ -446,10 +448,6 @@ def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trac
               f"{selected[0].sequential_id + 1}–{selected[-1].sequential_id + 1} | lr={cfg.learning_rate:g}", flush=True)
     write_manifest(cfg, validation, "validation_manifest.json")
     torch.manual_seed(cfg.seed)
-    if trace:
-        trace.phase("model_loading")
-    else:
-        torch.cuda.reset_peak_memory_stats()
     model, tok, info = build_policy(cfg)
     if not info["lora"] or not info["quantized"] or not info["gradient_checkpointing"]:
         raise RuntimeError("Expected NF4, LoRA and gradient checkpointing.")
@@ -479,7 +477,6 @@ def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trac
         evaluate(cfg, model, tok, subset, mode)
         return cfg.out_dir
     if validation:
-        trace.phase("validation_before")
         before = evaluate(cfg, model, tok, validation, "validation_before")
         if before["abstention_rate"] == 1:
             raise RuntimeError("All validation answers were E. Inspect validation_before.json before training.")
@@ -492,14 +489,11 @@ def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trac
         metadata["ner"] = {"status": "unavailable", "error": type(exc).__name__}
         print(f"[ner] CPU audit unavailable: {type(exc).__name__}", flush=True)
     write_json(cfg.out_dir / "run_settings.json", metadata)
-    trace.phase("training")
     rows = train(cfg, selected, model, tok, start_step=step, medication_ner=ner)
-    trace.phase("training_complete")
     write_metrics(cfg, rows)
     updates = sum(bool(x["weights_updated"]) for x in rows)
     metrics = {"notes": len(rows), "optimizer_updates": updates, "skipped_groups": sum(bool(x["skipped"]) for x in rows),
                "patient_calls": sum(x["patient_calls"] for x in rows), "seconds": sum(x["seconds"] for x in rows),
-               "peak_vram_gib": round(torch.cuda.max_memory_allocated()/2**30, 2),
                "next_training_index": rows[-1]["sequential_id"] + 1,
                "ner_seconds": sum(x.get("ner_seconds", 0) for x in rows),
                "ner_candidates": sum(x.get("ner_candidates", 0) for x in rows),
@@ -508,11 +502,20 @@ def _execute(cfg, mode, run_name, previous, notes, eval_notes, change_note, trac
         metrics[k] = mean(x[k] for x in rows)
     metrics["exam_counts"] = {key: sum(row["exam_counts"][key] for row in rows)
                               for key in rows[0]["exam_counts"]}
+    if cfg.turn_credit_beta:
+        metrics["turn_credit"] = {
+            "beta": cfg.turn_credit_beta,
+            "blended_groups": sum(x["credit_mode"] == "blend" for x in rows),
+            "safety_fallback_groups": sum(x["credit_mode"] == "safety_fallback" for x in rows),
+            "replay_seconds": sum(x["replay_seconds"] for x in rows),
+            "replay_exams": sum(x["replay_exams"] for x in rows),
+            "replay_calls": sum(x["replay_calls"] for x in rows),
+            "mean_abs_turn_advantage": mean(x["mean_abs_turn_advantage"] for x in rows),
+        }
     write_json(cfg.out_dir / "summary.json", metrics)
     if not updates:
         raise RuntimeError("No optimizer update. Review group rewards and safety events before continuing.")
     if validation:
-        trace.phase("validation_after")
         after = evaluate(cfg, model, tok, validation, "validation_after")
         metrics["validation_delta"] = {k: after[k] - before[k] for k in ("S", "R", "E", "safety_triggered", "fkgl")}
         write_json(cfg.out_dir / "summary.json", metrics)
@@ -531,6 +534,7 @@ if __name__ == "__main__":
     parser.add_argument("--eval-notes", type=int, default=5)
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--learning-rate", type=float)
+    parser.add_argument("--turn-credit-beta", type=float)
     parser.add_argument("--change-note", default="")
     parser.add_argument("--precision", choices=["auto", "bf16", "fp32"], default="auto")
     parser.add_argument("--backend", choices=["api", "local"], default="api")

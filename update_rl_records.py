@@ -49,6 +49,32 @@ def rates(counts):
                                          for k in ("correct", "wrong", "E"))
 
 
+def verify_credit(group, config):
+    rows = group["rows"]
+    mode = group["metrics"].get("credit_mode")
+    expected = "skipped" if not rows[0]["group_used"] else (
+        "safety_fallback" if any(r["rewards"]["safety_triggered"] for r in rows) else "blend")
+    if mode != expected or any(r["credit_mode"] != expected for r in rows):
+        raise ValueError("Inconsistent group credit mode.")
+    if mode != "blend":
+        if any(r.get("turn_credit") for r in rows):
+            raise ValueError("Unexpected turn credit outside a blended group.")
+        return
+    traces = [r["turn_credit"] for r in rows]
+    for row, trace in zip(rows, traces, strict=True):
+        if (len(trace) != config["max_turns"] or trace[-1]["answers"] != row["mcq"]["picked_letters"]
+                or trace[-1]["S"] != row["rewards"]["S"]
+                or abs(sum(t["increment"] for t in trace) - row["rewards"]["R"]) > 1e-6):
+            raise ValueError(f"Invalid replay for {row['trajectory_id']}")
+    beta = config["turn_credit_beta"]
+    for turns in zip(*traces, strict=True):
+        baseline = mean(t["return_to_go"] for t in turns)
+        for row, turn in zip(rows, turns, strict=True):
+            expected = (1 - beta) * row["advantage"] + beta * (turn["return_to_go"] - baseline)
+            if abs(turn["advantage"] - expected) > 1e-6:
+                raise ValueError(f"Invalid turn advantage for {row['trajectory_id']}")
+
+
 def audit(run):
     folder = run / "logs"
     groups, warnings = view_logs.read_logs(folder)
@@ -59,6 +85,9 @@ def audit(run):
     if (warnings or ids != [key[1] for key, _ in groups] or len(ids) != summary["notes"]
             or any(len(group["rows"]) != config["num_generations"] for _, group in groups)):
         raise ValueError(f"{run.name}: inconsistent history, manifest or metrics.")
+    if config.get("turn_credit_beta"):
+        for _, group in groups:
+            verify_credit(group, config)
     for row in records:
         reward = row["rewards"]
         quiz = row["mcq"]
@@ -91,14 +120,14 @@ def results(runs):
     updates = sum(s["optimizer_updates"] for _, s, *_ in runs)
     flags = sum(r["rewards"]["safety_triggered"] for r in all_rows)
     messages = sum(len(r["patient_transcript"]) for r in all_rows)
-    lines = [f"Through **{runs[-1][0]['run_name']}**, {len(runs)} completed runs processed "
-             f"**{len(ids)} summaries** ({len(set(ids))} unique), {len(all_rows):,} dialogues and "
+    lines = [f"Across {len(runs)} completed runs, the training logs cover "
+             f"**{len(ids)} summary visits** ({len(set(ids))} unique), {len(all_rows):,} dialogues and "
              f"{questions:,} graded questions. The optimizer made **{updates} updates**. "
              f"Logged training time was **{hours:.2f} h**. Safety overrode {flags} dialogue rewards. "
              f"The HTML reports reproduce all {messages:,} transcript messages.",
              "", "### Run history", "",
-             "| Run | Previous | Original indices¹ | Notes | Updates | LR | Commit² | Hours | Peak GiB |",
-             "|---|---|---:|---:|---:|---:|---|---:|---:|"]
+             "| Run | Previous | Original indices¹ | Notes | Updates | LR | Words | Blend β | Commit² | Hours | Peak GiB |",
+             "|---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|"]
     scores = ["### Training outcomes", "",
               "| Run | Dialogues | S | E (length) | R | Safety flags | Words/turn | FKGL |",
               "|---|---:|---:|---:|---:|---:|---:|---:|"]
@@ -117,17 +146,26 @@ def results(runs):
     ner = ["### CPU entity audit", "",
            "| Run | Groups audited | Spans | Review candidates | CPU seconds | Share of logged time |",
            "|---|---:|---:|---:|---:|---:|"]
+    credit = []
     categories = defaultdict(list)
     validations = []
     links = []
     for settings, s, rows, docs, snapshot in runs:
         name = settings["run_name"]
+        if s.get("turn_credit"):
+            c = s["turn_credit"]
+            credit.append(f"| {name} | {c['beta']} | {c['blended_groups']} | {c['safety_fallback_groups']} | "
+                          f"{c['replay_exams']} | {c['replay_seconds']/60:.1f} | {c['mean_abs_turn_advantage']:.3f} |")
         previous = Path(settings["previous"]).parent.name if settings.get("previous") else "Base"
         indices = f"{rows[0]['sequential_id'] + 1}–{rows[-1]['sequential_id'] + 1}"
         label = f"[{name}](output/{name}/logs/report.html)"
         commit = (settings.get("git_commit") or "—")[:8]
+        peak = f"{s['peak_vram_gib']:.2f}" if s.get("peak_vram_gib") is not None else "—"
+        cfg = settings["config"]
+        beta = cfg.get("turn_credit_beta", 0.0)
         lines.append(f"| {label} | {previous} | {indices} | {len(docs)} | {s['optimizer_updates']} | "
-                     f"{settings['config']['learning_rate']:.0e} | {commit} | {s['seconds']/3600:.2f} | {s['peak_vram_gib']:.2f} |")
+                     f"{cfg['learning_rate']:.0e} | {cfg['word_budget']} | {beta:g} | {commit} | "
+                     f"{s['seconds']/3600:.2f} | {peak} |")
         risk = sum(row["rewards"]["safety_triggered"] for row in rows)
         scores.append(f"| {name} | {len(rows)} | {s['S']:.3f} | {s['E']:.3f} | {s['R']:.3f} | "
                       f"{risk} ({risk/len(rows):.1%}) | {s['words_per_turn']:.1f} | {s['fkgl']:.2f} |")
@@ -153,7 +191,7 @@ def results(runs):
         rules = settings.get("reward_rules", {})
         versions = [rules.get(k, "—") for k in ("safety", "exam", "educator_prompt", "patient_memory")]
         changes.append(f"| {name} | " + " | ".join(versions) + " |")
-        categories[tuple(versions)].append((name[-3:], rows))
+        categories[(*versions, cfg["word_budget"], beta)].append((name.removeprefix("train_"), rows))
         links.append(f'<tr><td><a href="{name}/logs/report.html">{name}</a></td><td>{len(docs)}</td>'
                      f'<td>{len(rows)}</td><td>{sum(outcomes(rows).values())}</td><td>{s["R"]:.3f}</td>'
                      f'<td><a href="{name}/logs/{snapshot}">{snapshot}</a></td></tr>')
@@ -173,14 +211,19 @@ def results(runs):
              '<th>Offline generator</th></tr>' + "".join(links) + '</table></html>')
     (OUTPUT / "reports.html").write_text(index, encoding="utf-8")
     lines += ["", "¹ One-based positions in the frozen training order. Exclusions can create gaps.",
-              "² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the educator GPU.",
+              "² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the historical educator allocation, recorded through 020 only.",
               "", *scores, "", *quizzes, "", *abstentions, "",
               "The evidence-ID protocol also converted unsupported or invalid choices to E. "
               "A dash indicates missing or inapplicable detail. Skipped items count every question in an empty-memory exam.",
               "", *safety, "", "Events count individual findings. A dialogue can contain several events. "
               "A zero review count can reflect an older logging format.",
               "", *ner, "", *changes, "", "— means the run did not record that version.",
-              "", "### Category results by recorded protocol", "",
+              ""]
+    if credit:
+        lines += ["", "### Snapshot replay and turn credit", "",
+                  "| Run | Blend | Blended groups | Safety fallback | Replayed exams | Replay minutes | Mean absolute turn advantage |",
+                  "|---|---:|---:|---:|---:|---:|---:|", *credit]
+    lines += ["", "### Category results by recorded protocol", "",
               "| Runs | Category | Questions | Correct | Wrong | Scored E |",
               "|---|---|---:|---:|---:|---:|"]
     for protocol_runs in categories.values():
