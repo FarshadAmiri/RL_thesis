@@ -315,6 +315,47 @@ The original GRPO loop assigns a single advantage to every educator message. In 
 
 Sources · [Snapshot replay](educator_rl/rollout.py) · [Advantage calculation](educator_rl/grpo.py) · [Training update](educator_rl/train.py) · [Settings](config.yaml)
 
+## Packed educator updates
+
+**Baseline verification.** The Kaggle output downloaded from farshada1/rl-nb-02 contained train_019. Its saved train.py matches Git commit 166fa1fe by SHA-256. All 40 groups recorded 20 loss records, one optimizer update and no separate old-policy pass. In that run, the combined reference and backward phase averaged 316.10 seconds and the optimizer phase averaged 0.06 seconds. Peak educator allocation reached 7.92 GiB across the run. The latter is a high-water mark including rollout and model loading. It cannot isolate update memory. The later pre-blend revision d768c82 retains the same update loop. The blend revision df71d44 selects a turn advantage inside that loop. The current live notebook version was unavailable for direct inspection.
+
+The original 019 prompt template and archived conversations give an estimated 25,935 prompt tokens per group. The original metrics record 1,580.45 completion tokens per group. Together these give about 27,516 input positions per policy or reference pass across the group. Sharing the common prefix and omitting the final unscored hidden state on each branch reduces that estimate to 15,296. Token counts exclude activation recomputation, autoregressive rollout and patient replay. The archived text lacks the original token IDs, so the prompt and packed counts are estimates.
+
+Sources · [Kaggle notebook](https://www.kaggle.com/code/farshada1/rl-nb-02) · [Baseline training loop](https://github.com/FarshadAmiri/RL_thesis/blob/166fa1fe8806af3e5c8a173a1c20e79987fe70e4/educator_rl/train.py#L548-L563) · [Turn-level update](https://github.com/FarshadAmiri/RL_thesis/blob/df71d44f00bfc5733290275e01b9d9bfc5a6f1da/educator_rl/train.py#L541-L558)
+
+The original training loop performs one policy forward, one reference forward and one backward pass per educator turn for both credit schemes. A group of four five-turn conversations therefore uses 20 of each pass before one optimizer step. With one inner epoch and no dropout, the current policy log probabilities are detached and reused as the old log probabilities. The reference pass disables the adapter. Gradient checkpointing also recomputes activations during backward.
+
+Each prompt includes the current turn number before the history and a turn-specific cue after it. A flat transcript cannot reproduce all five input contexts. The optional packed path shares the exact token prefix of the five prompts, then isolates each remaining suffix with a causal branch mask. Gemma 3 uses the original position IDs on each branch, including its 1,024-token sliding window. Only positions predicting original educator completion tokens reach the language-model head. The final completion token is a target and needs no hidden state. Shared prefix states remain differentiable.
+
+Each conversation uses one policy forward, one reference forward and one backward pass. The code slices the log probabilities by turn and sums the five original clipped GRPO losses before backward. Each turn retains its own advantage, old-policy ratio, reference KL and fixed denominator of 560. The group scaling and optimizer cadence stay fixed. The rollout, quiz replay and safety logic are independent of packing.
+
+**Matched three-way benchmark.** The original 019 update function, the unpacked turn-credit function from df71d44 and the current packed path ran on the same six groups of reconstructed 019 records, taken at zero-based indices 0, 5, 11, 15, 22 and 32. The local six-layer, 1,024-wide NF4 model used the same weights throughout. The original loop received the logged conversation advantages. Both turn-level paths received identical synthetic turn advantages to isolate the optimizer cost. Each mode had one warm-up, followed by six timed groups with rotating order. Measurements include reference scoring, policy scoring and backward, with no optimizer step or patient replay.
+
+| Update | Mean seconds per group | Maximum allocated GiB | Policy / reference / backward passes |
+|---|---:|---:|---:|
+| Conversation credit | 6.863 | 1.644 | 20 / 20 / 20 |
+| Unpacked turn credit | 6.794 | 1.648 | 20 / 20 / 20 |
+| Packed turn credit | 4.996 | 2.725 | 4 / 4 / 4 |
+
+The two unpacked timings differed by 1%, within the observed timing variation. Packing saved 27.2% against the conversation-credit baseline and added 1.08 GiB in peak allocation. The two turn-level paths agreed within 2.4 × 10⁻¹¹ on mean loss and 5.4 × 10⁻⁹ on individual gradient entries. These are proxy measurements on the RTX 3060 Ti. The four-minute reference update would project to approximately 175 seconds with the same relative savings.
+
+**Earlier local benchmark.** The 160 archived dialogues from 019 were retokenized using the current prompt, the cached MedGemma tokenizer and the saved replies, with a 112-token completion limit. The mean number of sequence positions per conversation fell from 6,875 to 3,825. These are reconstructed inputs, since the archive saved text and no original token IDs. Dense attention still covers a larger square matrix, so token savings alone overestimate the speedup.
+
+The following measurements include the reference pass, policy pass and backward computation. Tests used a local RTX 3060 Ti, PyTorch 2.10.0, Transformers 4.57.6, PEFT 0.18.1, random six-layer Gemma 3 models with NF4 projections, FP32 compute, a 262,208-token vocabulary, rank-8 LoRA and gradient checkpointing. Each pair used identical inputs and weights, with one warm-up per mode and alternating execution order. No optimizer step was taken. The local cache contains the tokenizer and configuration but lacks the full MedGemma weights.
+
+| Hidden size | Conversations | Per-turn update | Packed update | Time saved | Peak allocated VRAM |
+|---:|---:|---:|---:|---:|---:|
+| 1,024 | 8 | 1.635 s | 1.296 s | 20.8% | 1.68 → 2.71 GiB |
+| 2,560 | 4 | 6.024 s | 4.147 s | 31.2% | 3.77 → 4.65 GiB |
+
+The wider test used the first four conversations of 019 and the smaller test used conversations 1–4, 45, 56, 71 and 100. The wider test's maximum absolute log-probability difference on the first conversation was 0.000028. The largest absolute gradient difference across its four conversations was 0.000000016. A separate small-model check covered non-unit ratios, clipping, nonzero KL, different positive and negative turn advantages and gradient agreement. Changing the final branch did not affect earlier branches.
+
+At four minutes for updates in a 13-minute group, applying the measured 21–31% savings to the update alone would save about 50–75 seconds. This is a projection. The full 34-layer MedGemma on a Kaggle T4 has different throughput and memory limits.
+
+**Activation.** Set PACKED_UPDATE = True in the notebook or use --packed-update. The default is off. Packing requires Gemma 3 with causal SDPA, deterministic single-epoch updates and one summary per optimizer step. Unsupported inputs use per-turn processing. If the packed update runs out of GPU memory, the loop clears partial gradients and retries the original group per turn without truncating the prompts. The per-group log reports packed_conversations, normally four when active. The run summary totals this field.
+
+Sources · [Packed masks and scoring](educator_rl/grpo.py) · [Optimizer](educator_rl/train.py) · [Notebook](rl_educator_grpo_training.ipynb)
+
 ## Reproducing and extending the record
 
 The tables use the completed local outputs under [output](output/). R, S, length E, words per turn and FKGL are means of per-summary group metrics. Question percentages pool graded items, including E. Safety percentages use dialogues. Training time sums logged group seconds and excludes queue time, model downloads, startup and separate validation. The cumulative interval through 018 covers 365 distinct summaries and 364 optimizer updates. The final saved state confirms the next zero-based index is 365.

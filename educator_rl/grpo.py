@@ -100,6 +100,69 @@ def token_logprobs(model, input_ids, attention_mask, completion_mask):
     return sel if sel.numel() else tok_lp.new_zeros(1)
 
 
+def pack_conversation(records, device, sliding_window):
+    """Share only the exact common prompt prefix. Each remaining suffix is a separate causal branch."""
+    import os
+    import torch
+
+    prompts, completions = [], []
+    for record in records:
+        ids = record["input_ids"]
+        mask = record["completion_mask"]
+        if not mask or not mask[-1] or not all(record["attention_mask"]):
+            return None
+        start = mask.index(1)
+        if (not start or len(mask) != len(ids) or len(record["attention_mask"]) != len(ids)
+                or not all(mask[start:])):
+            return None
+        prompts.append(ids[:start])
+        completions.append(ids[start:])
+    prefix = os.path.commonprefix(prompts)
+    shared = len(prefix)
+    if not shared or len(records) < 2:
+        return None
+
+    tokens = list(prefix)
+    positions = list(range(shared))
+    branches = [0] * shared
+    predictors, targets, lengths = [], [], []
+    for branch, (prompt, reply) in enumerate(zip(prompts, completions, strict=True), 1):
+        # The final reply token is a target only. Its hidden state predicts nothing we score.
+        suffix = prompt[shared:] + reply[:-1]
+        tokens.extend(suffix)
+        positions.extend(range(shared, shared + len(suffix)))
+        branches.extend([branch] * len(suffix))
+        predictors.extend(range(len(tokens) - len(reply), len(tokens)))
+        targets.extend(reply)
+        lengths.append(len(reply))
+    if len(tokens) >= sum(len(r["input_ids"]) for r in records):
+        return None
+
+    pos = torch.tensor(positions, device=device, dtype=torch.long)
+    branch = torch.tensor(branches, device=device, dtype=torch.long)
+    distance = pos[:, None] - pos[None, :]
+    causal = (distance >= 0) & ((branch[None, :] == 0) | (branch[:, None] == branch[None, :]))
+    masks = {"full_attention": causal[None, None],
+             "sliding_attention": (causal & (distance < sliding_window))[None, None]}
+    return {"input_ids": torch.tensor(tokens, device=device, dtype=torch.long)[None, :],
+            "position_ids": pos[None, :], "attention_mask": masks,
+            "logits_to_keep": torch.tensor(predictors, device=device, dtype=torch.long),
+            "targets": torch.tensor(targets, device=device, dtype=torch.long), "lengths": lengths}
+
+
+def packed_logprobs(model, packed):
+    """One differentiable forward, with the original next-token targets for each turn."""
+    import torch
+
+    logits = model(input_ids=packed["input_ids"], attention_mask=packed["attention_mask"],
+                   position_ids=packed["position_ids"], logits_to_keep=packed["logits_to_keep"],
+                   use_cache=False).logits[0]
+    if logits.shape[0] != packed["targets"].numel():
+        raise ValueError("The model did not return the requested token positions.")
+    logp = torch.log_softmax(logits.float(), dim=-1)
+    return logp.gather(-1, packed["targets"][:, None]).squeeze(-1).split(packed["lengths"])
+
+
 def per_token_kl(logp_new, logp_ref):
     """k3 estimator of KL(pi_new || pi_ref): exp(d) - d - 1, with d = logp_ref - logp_new."""
     import torch

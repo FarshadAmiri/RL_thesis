@@ -79,6 +79,7 @@ def settings(run_name, previous=None, backend="api", precision="auto", provider=
                   rollout_micro_batch=g["rollout_micro_batch"], learning_rate=g["learning_rate"],
                   beta_kl=g["kl_beta"], clip_epsilon=g["clip_eps"],
                   turn_credit_beta=turn_credit_beta if backend == "local" else 0.0,
+                  packed_update=g.get("packed_update", False),
                   skip_group_if_range_below=g["skip_group_if_range_below"],
                   lora_r=g["lora_r"], lora_alpha=g["lora_alpha"], lora_dropout=0.0,
                   lora_target_modules=("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"),
@@ -327,6 +328,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
     settings_now = {key: getattr(cfg, key) for key in fields}
     settings_now["eval_notes"] = eval_notes
     settings_now["turn_credit_beta"] = cfg.turn_credit_beta
+    settings_now["packed_update"] = cfg.packed_update
     settings_now.update(REWARD_RULES)
     history = []
     if prior_settings:
@@ -343,7 +345,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
                             "last_note": start, "settings": prior, "source": "previous run_settings.json"})
     before = history[-1]["settings"] if history else {}
     if history:
-        before = {"turn_credit_beta": 0.0, **before}
+        before = {"turn_credit_beta": 0.0, "packed_update": False, **before}
     if history:
         before = {"safety": "global_matching_v1", "exam": "letter_only_v1",
                   "educator_prompt": "v1", "patient_memory": "v1",
@@ -362,7 +364,7 @@ def record_changes(cfg, run_name, previous, prior_settings, start, count, eval_n
 
 def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train", precision="auto",
         backend="api", provider=None, reward=None, micro_batch=None, batch_notes=None, patient_micro_batch=1,
-        learning_rate=None, change_note="", turn_credit_beta=None):
+        learning_rate=None, change_note="", turn_credit_beta=None, packed_update=None):
     warnings.filterwarnings(
         "ignore", category=FutureWarning, module=r"^bitsandbytes\.backends\.cuda\.ops$",
         message=r"^_check_is_size will be removed in a future PyTorch release\b",
@@ -388,6 +390,8 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
     if mode == "benchmark" and previous:
         raise ValueError("Benchmark uses a disposable base model. Set PREVIOUS=None.")
     cfg = settings(run_name, previous, backend, precision, provider, reward, turn_credit_beta)
+    if packed_update is not None:
+        cfg.packed_update = packed_update
     if patient_micro_batch not in (1, 2, 4):
         raise ValueError("patient_micro_batch must be 1, 2 or 4")
     cfg.patient_micro_batch = patient_micro_batch
@@ -493,6 +497,7 @@ def run(run_name="run_001", notes=25, previous=None, eval_notes=5, mode="train",
     write_metrics(cfg, rows)
     updates = sum(bool(x["weights_updated"]) for x in rows)
     metrics = {"notes": len(rows), "optimizer_updates": updates, "skipped_groups": sum(bool(x["skipped"]) for x in rows),
+               "packed_conversations": sum(x.get("packed_conversations", 0) for x in rows),
                "patient_calls": sum(x["patient_calls"] for x in rows), "seconds": sum(x["seconds"] for x in rows),
                "next_training_index": rows[-1]["sequential_id"] + 1,
                "ner_seconds": sum(x.get("ner_seconds", 0) for x in rows),
@@ -535,6 +540,7 @@ if __name__ == "__main__":
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--learning-rate", type=float)
     parser.add_argument("--turn-credit-beta", type=float)
+    parser.add_argument("--packed-update", action=argparse.BooleanOptionalAction, default=None)
     parser.add_argument("--change-note", default="")
     parser.add_argument("--precision", choices=["auto", "bf16", "fp32"], default="auto")
     parser.add_argument("--backend", choices=["api", "local"], default="api")

@@ -12,7 +12,7 @@ import time
 from pathlib import Path
 
 from .config import assert_writable, dtype_kw, MIN_TRANSFORMERS  # noqa: F401
-from .grpo import grpo_loss, token_logprobs
+from .grpo import grpo_loss, pack_conversation, packed_logprobs, token_logprobs
 from .rollout import run_group
 
 
@@ -517,6 +517,20 @@ def reuse_policy_logps(model, cfg):
             not getattr(model.config, "attention_dropout", 0))
 
 
+def _update_sequences(model, tok, member, cfg, device, use_packing):
+    """Yield one sequence per conversation when possible, otherwise the original turn records."""
+    records = member["records"]
+    if use_packing:
+        text = model.config.get_text_config()
+        packed = pack_conversation(records, device, text.sliding_window)
+        if packed is not None:
+            yield records, lambda: packed_logprobs(model, packed)
+            return
+    for record in records:
+        inputs = _tensors(tok, record, device)
+        yield [record], lambda: (token_logprobs(model, *inputs),)
+
+
 def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: dict = None) -> dict:
     """Accumulate gradients for one summary's group (no optimizer step; the loop steps after B summaries).
 
@@ -538,23 +552,37 @@ def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: di
     L = float(cfg.loss_normalizer)
     totals = {"loss": 0.0, "kl": 0.0, "clip_frac": 0.0, "surrogate": 0.0, "n": 0}
     grad_checked = False
+    packed_count = 0
+    use_packing = (getattr(cfg, "packed_update", False) and cfg.batch_notes == 1
+                   and getattr(model.config, "model_type", None) in ("gemma3", "gemma3_text")
+                   and reuse_policy_logps(model, cfg))
+    if use_packing:
+        text = model.config.get_text_config()
+        use_packing = (not getattr(text, "use_bidirectional_attention", False)
+                       and getattr(text, "_attn_implementation", None) == "sdpa")
     for _inner in range(epochs):
         for m in usable:
-            for r in m["records"]:
-                ids, attn, mask = _tensors(tok, r, device)
-                logp_old = torch.tensor(r["logp_old"], dtype=torch.float32, device=device) if "logp_old" in r else None
+            for records, score in _update_sequences(model, tok, m, cfg, device, use_packing):
+                packed_count += int(len(records) > 1)
                 if ref_ctx is not None:
                     with ref_ctx(), torch.no_grad():
-                        logp_ref = token_logprobs(model, ids, attn, mask)
-                logp_new = token_logprobs(model, ids, attn, mask)
-                if logp_old is None:
-                    logp_old = logp_new.detach()
-                if ref_ctx is None:
-                    logp_ref = logp_old
-                advantage = m["turn_credit"][r["turn"]]["advantage"] if m.get("turn_credit") else m["advantage"]
-                loss, st = grpo_loss(logp_new, logp_old, logp_ref, advantage,
-                                     clip_epsilon=cfg.clip_epsilon, beta_kl=cfg.beta_kl, normalizer=L)
-                (loss * (scale / epochs)).backward()
+                        reference = score()
+                current = score()
+                losses = []
+                for i, (r, logp_new) in enumerate(zip(records, current, strict=True)):
+                    logp_old = (torch.tensor(r["logp_old"], dtype=torch.float32, device=device)
+                                if "logp_old" in r else logp_new.detach())
+                    logp_ref = reference[i] if ref_ctx is not None else logp_old
+                    advantage = m["turn_credit"][r["turn"]]["advantage"] if m.get("turn_credit") else m["advantage"]
+                    loss, st = grpo_loss(logp_new, logp_old, logp_ref, advantage,
+                                         clip_epsilon=cfg.clip_epsilon, beta_kl=cfg.beta_kl, normalizer=L)
+                    losses.append(loss)
+                    totals["loss"] += float(loss.detach())
+                    totals["kl"] += st["kl"]
+                    totals["clip_frac"] += st["clip_frac"]
+                    totals["surrogate"] += st["surrogate"]
+                    totals["n"] += 1
+                (sum(losses) * (scale / epochs)).backward()
                 if not grad_checked:
                     if not any(p.grad is not None and float(p.grad.abs().sum()) > 0
                                for p in model.parameters() if p.requires_grad):
@@ -563,15 +591,10 @@ def update_from_group(model, tok, members, cfg, optimizer=None, scaler_stats: di
                             "modules are not on the forward path. Switch to an educator whose projections peft "
                             "can adapt, or set LOAD_4BIT=False / a different peft release.")
                     grad_checked = True
-                totals["loss"] += float(loss.detach())
-                totals["kl"] += st["kl"]
-                totals["clip_frac"] += st["clip_frac"]
-                totals["surrogate"] += st["surrogate"]
-                totals["n"] += 1
     n = max(1, totals["n"])
     return {"skipped": False, "loss": totals["loss"] / n, "kl": totals["kl"] / n,
             "clip_frac": totals["clip_frac"] / n, "surrogate": totals["surrogate"] / n,
-            "records": totals["n"],
+            "records": totals["n"], "packed_conversations": packed_count,
             "advantage": float(sum(m["advantage"] for m in usable) / len(usable)),
             "rewards": [m["reward"]["R"] for m in members],
             "proxy": bool(members[0]["reward"].get("proxy_outcome"))}
@@ -758,6 +781,7 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             stats["rollout_seconds"] = round(time.time() - t0, 3)
             stats["patient_seconds"] = members[0]["patient_seconds"]
             stats["patient_micro_batch"] = cfg.patient_micro_batch
+            retry_unpacked = False
             try:
                 if any(m.get("keep") for m in members) and not reuse_policy_logps(model, cfg):
                     compute_old_logps(model, tok, members, cfg)
@@ -765,21 +789,32 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
                 stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))
             except torch.cuda.OutOfMemoryError as exc:
                 optimizer.zero_grad(set_to_none=True)
-                pending = 0
-                if torch.cuda.is_available():
-                    torch.cuda.empty_cache()
-                if not cfg.max_prompt_len:
-                    raise
-                _truncate_prompts(members, 512)
-                try:
-                    compute_old_logps(model, tok, members, cfg)
-                    stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))
-                    stats["oom_retry"] = "retried with the last 512 prompt tokens (%s)" % str(exc)[:120]
-                except torch.cuda.OutOfMemoryError as exc2:
-                    optimizer.zero_grad(set_to_none=True)
+                if cfg.packed_update and cfg.batch_notes == 1:
+                    # The packed pass may have contributed partial gradients. Retry the full group
+                    # with the original inputs and no context shortening, after releasing its graph.
+                    retry_unpacked = True
+                    cfg.packed_update = False
+                    stats["oom_retry"] = "packed update exceeded VRAM, retried per turn"
+                    print("[GRPO] Packed update exceeded VRAM. Switching to per-turn updates.", flush=True)
+                else:
+                    pending = 0
+                    if not cfg.max_prompt_len:
+                        raise
                     if torch.cuda.is_available():
                         torch.cuda.empty_cache()
-                    stats.update({"skipped": True, "oom": "%s" % str(exc2)[:200]})
+                    _truncate_prompts(members, 512)
+                    try:
+                        compute_old_logps(model, tok, members, cfg)
+                        stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))
+                        stats["oom_retry"] = "retried with the last 512 prompt tokens (%s)" % str(exc)[:120]
+                    except torch.cuda.OutOfMemoryError as exc2:
+                        optimizer.zero_grad(set_to_none=True)
+                        if torch.cuda.is_available():
+                            torch.cuda.empty_cache()
+                        stats.update({"skipped": True, "oom": "%s" % str(exc2)[:200]})
+            if retry_unpacked:
+                torch.cuda.empty_cache()
+                stats.update(update_from_group(model, tok, members, cfg, optimizer, scaler_stats))
             backward_end = time.perf_counter()
             stats["backward_seconds"] = round(backward_end - rollout_end - stats.get("old_logps_seconds", 0), 3)
             stepped = False
@@ -794,7 +829,7 @@ def train(cfg, episodes, model, tok, on_log=None, epochs: int = 1, start_step: i
             print(f"[GRPO] doc {ep.sequential_id} | rollout {stats['rollout_seconds']}s | "
                   f"old logps {stats.get('old_logps_seconds', 0)}s | reference + backward "
                   f"{stats['backward_seconds']}s | optimizer {stats['optimizer_seconds']}s | "
-                  f"updated={stepped}", flush=True)
+                  f"packed={stats.get('packed_conversations', 0)} | updated={stepped}", flush=True)
             stats["lr"] = optimizer.param_groups[0]["lr"]
             stats["R"] = _mean_component(members, "R")
             stats["S"] = _mean_component(members, "S")

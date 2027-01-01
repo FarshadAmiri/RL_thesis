@@ -23,6 +23,7 @@ tutor:
   temperature: 1.0
   top_p: 1.0
 grpo:
+  packed_update: false
   turn_credit_beta: 0.5
   group_size: 4
   batch_notes: 1

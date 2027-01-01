@@ -24,7 +24,7 @@ FIELDS = ["timestamp", "step", "epoch", "sequential_id", "doc_id", "R", "S", "E"
           "proxy", "seconds", "grad_norm", "optimizer_steps", "safety_rate", "patient_calls", "completion_tokens",
           "micro_batch", "rollout_seconds", "old_logps_seconds", "backward_seconds", "optimizer_seconds",
           "patient_seconds", "patient_micro_batch", "credit_mode", "replay_seconds", "replay_exams",
-          "replay_calls", "mean_abs_turn_advantage"]
+          "replay_calls", "mean_abs_turn_advantage", "packed_conversations"]
 HISTORY_FILE = "episodes_history.jsonl"
 CATS = ("warning", "medicine", "cause", "followup", "home")
 
@@ -141,6 +141,7 @@ def _flat_row(row: dict, updated: bool) -> dict:
         "credit_mode": row.get("credit_mode"), "replay_seconds": row.get("replay_seconds"),
         "replay_exams": row.get("replay_exams"), "replay_calls": row.get("replay_calls"),
         "mean_abs_turn_advantage": row.get("mean_abs_turn_advantage"),
+        "packed_conversations": row.get("packed_conversations", 0),
     }
 
 
