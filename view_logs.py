@@ -7,6 +7,7 @@ from pathlib import Path
 from statistics import mean
 from tempfile import NamedTemporaryFile
 
+REPORT_VERSION = "2.0"
 CATEGORIES = {"warning": "هشدار", "medicine": "دارو", "cause": "علت بیماری",
               "followup": "پیگیری", "home": "مراقبت در خانه"}
 
@@ -19,32 +20,45 @@ def number(value):
     return "—" if value in ("", None) else f"{float(value):.3f}"
 
 
+def log_file(folder, *names):
+    for name in names:
+        path = folder / name
+        if path.is_file():
+            return path
+    # Some downloaded files retain a signed URL query after the extension.
+    matches = [p for p in folder.iterdir() if p.name.partition("?")[0] in names and p.is_file()]
+    if len(matches) > 1:
+        raise ValueError(f"Ambiguous log files in {folder}. Keep one canonical copy of {names[0]}.")
+    return matches[0] if matches else None
+
+
 def read_logs(folder):
-    history = folder / "episodes_history.jsonl"
-    metrics = folder / "rl_metrics_log.csv"
+    history = log_file(folder, "episodes_history.jsonl", "episodes_history.json")
+    metrics = log_file(folder, "rl_metrics_log.csv")
     groups = {}
     warnings = []
-    if history.exists():
-        with history.open(encoding="utf-8-sig") as source:
-            for i, line in enumerate(source, 1):
-                if not line.strip():
-                    continue
-                try:
-                    record = json.loads(line)
-                    key = (str(record["step"]), str(record["doc_id"]))
-                except (ValueError, KeyError, TypeError):
-                    warnings.append(f"خط {i} از تاریخچه قابل خواندن نبود.")
-                    continue
-                groups.setdefault(key, {"rows": [], "metrics": {}})["rows"].append(record)
-    if metrics.exists():
+    if not history:
+        raise ValueError(f"Missing episode history in {folder}. A metrics CSV alone cannot show conversations.")
+    content = history.read_text(encoding="utf-8-sig").strip()
+    # The .json downloads in runs 012 and 014 contain one JSON object per line.
+    if content.startswith("["):
+        records = json.loads(content)
+    else:
+        records = [json.loads(line) for line in content.split("\n") if line.strip()]
+    if not records:
+        raise ValueError(f"Empty episode history in {history}")
+    for record in records:
+        key = (str(record["step"]), str(record["doc_id"]))
+        if not record.get("dialogue") and not record.get("patient_transcript"):
+            raise ValueError(f"Missing conversation for step {key[0]}, document {key[1]}")
+        groups.setdefault(key, {"rows": [], "metrics": {}})["rows"].append(record)
+    if metrics:
         with metrics.open(encoding="utf-8-sig", newline="") as source:
             for row in csv.DictReader(source):
                 key = (row["step"], row["doc_id"])
                 groups.setdefault(key, {"rows": [], "metrics": {}})["metrics"] = row
-    if not groups:
-        raise ValueError(f"No training records in {folder}")
-    if not history.exists() or not metrics.exists():
-        warnings.append("یکی از دو فایل تاریخچه یا معیارهای آموزش موجود نیست.")
+    if any(not g["rows"] or not g["metrics"] for g in groups.values()):
+        warnings.append("تاریخچهٔ مکالمات و معیارهای آموزش برای همهٔ خلاصه‌ها هم‌پوشانی ندارند.")
     return sorted(groups.items(), key=lambda entry: int(entry[0][0])), warnings
 
 
@@ -64,6 +78,9 @@ def bubble(role, text):
 
 def dialogue_view(record):
     transcript = record.get("patient_transcript") or []
+    if not record.get("dialogue"):
+        return "".join(bubble("patient" if t["role"] == "patient" else "teacher", t["text"])
+                       for t in transcript)
     parts = []
     if transcript and transcript[0].get("role") == "patient":
         parts.append(bubble("patient", transcript[0].get("text")))
@@ -203,12 +220,17 @@ def report(folder):
                                  for row in records for i, answer in enumerate(row.get("mcq", {}).get("recalled", [])))
             if any(row.get("mcq", {}).get("recalled") for row in records):
                 counts.append(("نامعلوم پیش از گزینه‌ها", unknown_recall))
-            counts.append(("انتخاب مستقیم E", letters.count("E") - unknown_recall))
+            counts.append(("انتخاب مستقیم E", sum(
+                letter == "E" and (not row["mcq"].get("recalled") or bool(row["mcq"]["recalled"][i]))
+                for row in records for i, letter in enumerate(row.get("mcq", {}).get("raw_letters", [])))))
             counts.append(("پاسخ نامعتبر یا غایب", letters.count(None)))
         if evidence:
             counts.append(("انتخاب مستقیم E", sum(item.get("choice") == "E" for item in evidence)))
             counts.append(("تبدیل به E", sum(not item.get("accepted") and item.get("choice") != "E"
                                               for item in evidence)))
+        skipped = sum(row.get("mcq", {}).get("skipped_empty_memory", False) for row in records)
+        if skipped:
+            counts.append(("آزمون اجرا نشده", skipped))
     else:
         counts = []
     cards = [("خلاصه‌ها", len(groups)), ("گفت‌وگوها", len(records)), ("میانگین پاداش R", number(average("R"))),
@@ -240,7 +262,7 @@ def report(folder):
         <bdi dir="ltr">R {number(score)} · S {number(metric.get("S"))} · E {number(metric.get("E"))}</bdi></header>
         <div class="meta">{breakdown}</div>{episodes}</article>''')
     name = folder.parent.name if folder.name == "logs" else folder.name
-    return PAGE.replace("@NAME@", esc(name)).replace("@CARDS@", summary).replace(
+    return PAGE.replace("@VERSION@", REPORT_VERSION).replace("@NAME@", esc(name)).replace("@CARDS@", summary).replace(
         "@CHART@", "".join(charts)).replace("@WARN@", "".join(f"<aside>{esc(w)}</aside>" for w in warnings)
         ).replace("@GROUPS@", "".join(sections))
 
@@ -284,6 +306,7 @@ aside{padding:10px 12px;border-radius:8px;margin:8px 0}.memory{padding:0;list-st
 @media(max-width:760px){.columns{grid-template-columns:1fr}main{padding:14px 10px}.tools{position:static}.episode summary{gap:7px}.episode summary bdi{min-width:auto}.risk1,.risk0{margin-right:0}}
 </style>
 <main><h1>گزارش آموزش <bdi>@NAME@</bdi></h1>
+<small dir="ltr">view_logs v@VERSION@</small>
 <div class="cards">@CARDS@</div>@WARN@
 <section class="plot"><h2>پاداش هر خلاصه</h2><small>میانگین چهار گفت‌وگو · سبز مثبت، قرمز منفی · برای مشاهدهٔ جزئیات روی ستون بزن</small>
 <div class="scroll"><div class="chart">@CHART@</div></div>
@@ -323,6 +346,15 @@ update();
 </script></html>"""
 
 
+def write_report(folder):
+    page = report(folder)
+    target = folder / "report.html"
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=folder, delete=False) as stream:
+        stream.write(page)
+    Path(stream.name).replace(target)
+    return target
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", nargs="?", type=Path, help="logs directory or run directory")
@@ -333,14 +365,9 @@ def main():
     if not folder.is_dir():
         parser.error(f"Missing directory: {folder}")
     try:
-        page = report(folder)
-    except (ValueError, KeyError, OSError) as exc:
+        print(write_report(folder))
+    except (ValueError, KeyError, OSError, TypeError) as exc:
         parser.error(str(exc))
-    target = folder / "report.html"
-    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=folder, delete=False) as stream:
-        stream.write(page)
-    Path(stream.name).replace(target)
-    print(target)
 
 
 if __name__ == "__main__":

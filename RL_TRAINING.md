@@ -1,0 +1,320 @@
+# Reinforcement learning for discharge education
+
+**Thesis working record** · [Run reports](output/reports.html) · [Experiment code](experiment.py) · [Original design](../RL_design_spec_complete.md)
+
+[Data preparation](#data-preparation-and-allocation) · [Methods](#models-dialogue-and-memory) · [Reward](#reward-and-optimization) · [Decisions](#decision-history) · [Results](#results-from-completed-training-runs) · [Interpretation](#interpretation-through-train_018) · [Updating](#reproducing-and-extending-the-record)
+
+## Research question and scope
+
+Can a nurse educator learn to communicate the specific details a simulated patient needs to remember after discharge, within five turns? We optimize the educator using the patient's weighted quiz score, a penalty for long responses and a medication safety override. The patient is a fixed language model with an explicit memory mechanism. The outcome measures simulated recall of selected details from synthetic English discharge summaries.
+
+The original design drew on the NoteAid project. The implementation uses a custom multi-turn GRPO loop and a closed-book exam. This record follows saved configurations and histories where the design document, notebook defaults or earlier plans differ. Run numbers identify attempts. Only completed runs in the continuation chain contribute to the results below.
+
+## Data preparation and allocation
+
+| Stage | Documents | Questions | Decision |
+|---|---:|---:|---|
+| Original MultiSynDS English collection | 1,000 | — | Use synthetic discharge summaries. |
+| P5 CLEAN | 944 | — | Exclude 56 summaries outside the CLEAN tier. |
+| Valid quizzes | 943 | 4,972 | Exclude document 36750883 after extraction failed. |
+| Training partition | 753 | 3,967 | Use the frozen order and preserve the original indices. |
+| Validation partition | 98 | 515 | Reserve for development checks. |
+| Test partition | 92 | 490 | Reserve for final evaluation. |
+
+The split uses the document ID prefix before the first underscore as a source group, with seed 1234. This keeps related summaries together. The cohort code checks for duplicate texts across splits. The loader verifies document IDs, partition, source text hashes, quiz structure and generation signatures. All nine completed runs recorded the same split SHA-256, matching the local file.
+
+The current training exclusion list removes 34 of the 753 training documents. It records 29 without a supported live discharge, four with contradictory disposition and one with mixed recipient outcomes. These cases may not support a conversation with a patient going home. This leaves 719 eligible training summaries under the current list. None of the first 365 completed summaries appears on that list. The exclusions apply to training only.
+
+**Quiz generation.** GPT-4o mini through the Metis OpenAI-compatible endpoint generated a short quiz in one request per summary. The final prompt asks for about six questions, with fewer for sparse notes. It distinguishes home prescriptions from inpatient treatment and future follow-up from past visits. Each item has a clinical category, four distinct options and one keyed answer. Local checks reject malformed or duplicate questions. The extraction report records 13 structural rejections. Structure checks alone cannot establish clinical correctness or rule out guessing.
+
+The early requirement for twelve facts, exact quotations and paired questions rejected short summaries too often. Switching to direct questions reduced cost and preserved short cases. The final corpus contains 871 v6, 71 v5 and one paired v4 quiz. Counts by quiz length are 2 with three questions, 17 with four, 646 with five and 278 with six. The loader prioritizes the current schema. Older accepted quizzes remain in the corpus. No proxy quiz appears in the completed training histories.
+
+Sources · [Extraction notebook](../mcq_extraction.ipynb) · [Extraction report](../output/MCQ/mcq_extraction_report.json) · [Frozen split](RL_data/pruning_results/p5_clean_split.json) · [Exclusions](RL_data/pruning_results/training_exclusions.json) · [Cohort loader](educator_rl/cohort.py)
+
+## Models, dialogue and memory
+
+| Component | Settings used in the completed runs |
+|---|---|
+| Educator | google/medgemma-4b-it, original 4B IT model selected for the project, text-only, CUDA 0. No exact base revision was recorded in the latest adapter. |
+| Patient | Qwen/Qwen3.5-9B, local INT4, CUDA 1, thinking disabled. The API provider fields in the settings are inactive for this backend. |
+| Hardware | Kaggle with two Tesla T4 GPUs. Educator NF4 weights, FP32 compute, unused vision tower removed. |
+| Sampling | Educator temperature 1.0, top-p 1.0, up to 112 new tokens per turn. Patient dialogue temperature 0.5, memory and exam temperature 0. |
+| Group | Four sampled conversations per summary, one summary per optimizer step, educator and patient micro-batches of four. |
+| Reproducibility | Seed 1234. The summary, persona and episode seed are shared within a group. The patient and options can therefore be compared under the same starting conditions. |
+
+1. The patient opens the conversation. The educator receives the full summary, the patient profile, the current turn number and the conversation so far. The quiz and answer key stay outside its prompt.
+2. The educator writes a message. The system separates statements from questions, checks medication claims and sends the statements plus current structured memory to the patient for extraction.
+3. The patient proposes short categorized memory items. The current implementation removes duplicates, keeps up to three new items per turn and allows corrections. The capacity applies to incoming items, so final memory can exceed three entries. Item length increased from eight to twelve words at run 012.
+4. For n distinct incoming items, the current degradation probability is min(0.5, 0.1 + 0.1 × (n − 1)) when n > 0. Eligible retained details can be forgotten or changed. The seeded draws make the memory simulation reproducible conditional on the generated text. These are modeling assumptions.
+5. The patient replies after the first four educator messages. The fifth message updates memory and ends the dialogue. The exam uses the final structured memory. An empty memory skips the exam and scores every item as E.
+
+The current educator prompt asks for a useful point in the first turn and concrete actions across the five turns. It connects a drug to its dose and timing, a warning sign to an action, and a follow-up visit to a provider and time when the summary supplies those details. The patient prompt retains understandable explanations even when a medical term is unfamiliar. These instructions were revised during training.
+
+**Current exam protocol.** The patient first receives the questions and final memory without answer options. It must recall the requested detail or return unknown. Only questions with recalled answers proceed to option matching. The second call receives the recalled answer, question and options. A–D are shuffled deterministically, and E remains “I don't know or I don't remember.” A missing or malformed response also scores as E. The prompts omit the full dialogue and discharge summary. The model can still infer information from its own prior knowledge.
+
+Sources · [Prompts](educator_rl/prompts.py) · [Rollout](educator_rl/rollout.py) · [Episode](educator_rl/episode.py) · [Memory](educator_rl/memory.py) · [Patient exam](educator_rl/patient.py)
+
+## Reward and optimization
+
+The same numerical reward parameters appear in every completed run. The exam and safety rules changed, so the resulting scores have different interpretations across phases.
+
+| Quantity | Definition |
+|---|---|
+| Item score sᵢ | +1 for a correct answer, −0.5 for a wrong answer, 0 for E or an invalid answer. |
+| Weight wᵢ | Warning 3, medicine 3, cause 2, follow-up 2, home care 1. |
+| **S** | Weighted exam score, Σ(wᵢ × sᵢ) / Σwᵢ. The denominator includes abstentions. |
+| **E** | Mean excess length over the five educator turns. Each turn contributes min(1, max(0, words − 60) / 60). |
+| **R** | Final dialogue reward. R = S − 0.3 × E unless a hard safety event sets R = −1. |
+
+The letter E in a quiz is an abstention. The metric E in the reward is a length penalty. For example, S = 0.364 and E = 0 would produce R = 0.364 without a safety flag. A hard flag replaces it with −1. FKGL, repetition, jargon and list use are monitoring measures. The code estimates FKGL using a syllable heuristic.
+
+**Group-relative policy optimization.** For each group of four conversations, the advantage is the dialogue reward minus the group mean. Standard-deviation normalization is disabled. A reward range below 0.02 skips the group. The clipped policy objective uses ε = 0.2 and a per-token KL penalty with coefficient 0.02 against the base policy with adapters disabled. It sums over educator completion tokens with a fixed normalizer of 5 × 112 = 560. The patient supplies feedback and receives no optimizer updates.
+
+Only the educator's LoRA adapters are trained. Rank 8, alpha 16, dropout 0, with attention projections and gate, up and down projections targeted. Optimization uses paged 8-bit AdamW, gradient checkpointing, one inner epoch, a constant learning rate and no warm-up. Checkpoints are scheduled every five steps. The saved training state tracks the next original index separately from the optimizer update count.
+
+Sources · [Reward](educator_rl/reward.py) · [GRPO](educator_rl/grpo.py) · [Training loop](educator_rl/train.py) · [Example settings](output/train_018/run_settings.json)
+
+## Decision history
+
+| Stage | Decision and reason |
+|---|---|
+| Initial feasibility | A two-T4 probe completed generation and a gradient calculation. The local patient requires a second GPU in this implementation. The probe did not establish feasibility for a full local single-GPU run. |
+| Batching | The speed benchmark generated 448 educator tokens in 74.80, 55.43 and 35.53 seconds for micro-batches 1, 2 and 4. The patient benchmark took 24.31, 18.88 and 12.45 seconds. Both models use batches of four within their respective stages. The patient still depends on the educator's preceding message. |
+| Optimizer cadence | Retained one summary per update. A synthetic benchmark spent 65.04 seconds on old log probabilities, 259.29 seconds on reference and backward computation, and 0.215 seconds on the optimizer step. Accumulating more summaries would still require the expensive per-group computations. These benchmark numbers came from the earlier Kaggle console output. |
+| 004 → 006 | The five-note validation score fell after 004. Reduced the learning rate from 1e-5 to 5e-6 and disabled routine validation to save GPU time. Continued from 004. The small validation sample does not identify the cause of the decline. |
+| 007 | Required a memory ID for answers and added context-sensitive medication review. The aim was to limit unsupported guesses. The ID requirement created an extra failure mode and the scored E rate reached 86.9%. |
+| 009–011 | All three stopped at the patient check. The patient answered only one of four simple taught facts correctly, below the required three. The saved logs show empty memory in three positive cases. These attempts contributed no completed training groups. |
+| 012–013 | Removed evidence IDs, instructed the patient to answer only from memory and use E when uncertain, expanded item length to 12 words and added recovery for simple instructions. The educator was prompted to prioritize discharge points. Both runs passed four positive and two missing-information controls. |
+| 014 | Introduced recall before option matching, more specific teaching instructions and retention of plain explanations. The aim was to reduce guessing from distractors and avoid losing the useful part of a message because of one technical word. Added a positive control for the reason for admission. |
+| 015, 017, 018 | Used the same recorded commit and protocol. Changed the safety rules at 015 to compare explicit instructions with the discharge regimen and log ambiguous cases separately. This followed a replay review of runs 012 and 013. |
+| 019 | Resumed from 018 for 40 summaries at LR 5e-6. Used safety v4 and the CPU entity audit. The proposed five-case validation was disabled in the actual run. The saved change history records zero validation cases and the manifest is empty. |
+| 020 proposal | Keep the current policy, patient, scoring and safety settings. Use 40 training summaries and 10 paired validation cases to compare the 019 and 020 adapters on the same inputs. |
+
+The unsuccessful 005 attempt and cancellations 008 and 016 are outside the completed chain. The earlier interrupted 003 attempt does not supply an adapter in this chain. Kaggle notebook names can differ from the run ID. Use the saved run name and previous checkpoint path. The repeated change note in later runs describes the earlier learning-rate decision.
+
+The initial patient check returned four empty memories for four simple instructions. The patient marked even familiar words such as “fever” and “breakfast” as confusing. Later changes encouraged retention of ordinary language and added a fallback for simple instructions. The current check requires at least three correct answers on the first four cases and an explicit E on each of two missing-information cases. The seventh case tests the admission reason. Runs 014, 015, 017 and 018 answered all five positive and both negative controls as expected.
+
+In the recorded training groups, the separate old-log-probability pass took zero logged seconds. The loop can reuse the current policy calculation for a single deterministic optimization pass. In 018, the patient took 3.29 hours and reference plus backward computation took 4.22 hours of the 10.08 logged hours. These timings explain why faster parallel generation alone had limited impact on total runtime.
+
+Sources · [Recorded settings history](output/train_018/training_changes.json) · [Example failed check](output/train_011-failed/log.txt) · [Safety replay](output/safety_audit/report.html) · [Latest patient controls](output/train_018/patient_check.json)
+
+## Safety mechanism and limits
+
+The rule-based gate identifies drug names using a curated list, aliases and candidate terms from the corpus. It uses local context to connect medication instructions to the summary and compare doses, units, timing and discontinuation. Explicit unsupported instructions for trusted drug names and clear regimen conflicts can trigger the full penalty. Vague references, uncertain dose comparisons and historical treatment can go to review. A review event alone leaves R unchanged.
+
+The current lexicon reads medication profiles from the full MCQ directory, including held-out partitions. This is a shared vocabulary source and should be disclosed when describing the data split. It does not expose the held-out answer keys to the educator. The penalty is a heuristic for selected medication errors. It cannot certify clinical safety. No independently annotated sample establishes 90% precision or estimates missed errors.
+
+The CPU audit introduced in 019 uses d4data/biomedical-ner-all, revision 015a4050c9ac99722e61c547aa9b4282bcbedc7f. It records medication, dosage, frequency, duration and administration spans. High-confidence medication names outside the lexicon and summary can be marked for review. The audit has no direct reward effect. Its findings require interpretation against the source text.
+
+Sources · [Safety gate](educator_rl/safety.py) · [Entity audit](educator_rl/medication_ner.py) · [Replay data](output/safety_audit/triggers.csv)
+
+## Results from completed training runs
+
+<!-- Results start -->
+
+Through **train_019**, 10 completed runs processed **405 summaries** (405 unique), 1,620 dialogues and 8,464 graded questions. The optimizer made **404 updates**. Logged training time was **79.14 h**. Safety overrode 111 dialogue rewards. The HTML reports reproduce all 16,200 transcript messages.
+
+### Run history
+
+| Run | Previous | Original indices¹ | Notes | Updates | LR | Commit² | Hours | Peak GiB |
+|---|---|---:|---:|---:|---:|---|---:|---:|
+| [train_004](output/train_004/logs/report.html) | Base | 1–25 | 25 | 25 | 1e-05 | 7e712e16 | 4.73 | 7.25 |
+| [train_006](output/train_006/logs/report.html) | train_004 | 26–65 | 40 | 40 | 5e-06 | 425ec16e | 8.01 | 7.37 |
+| [train_007](output/train_007/logs/report.html) | train_006 | 66–110 | 45 | 45 | 5e-06 | 26a180a4 | 9.46 | 7.45 |
+| [train_012](output/train_012/logs/report.html) | train_007 | 111–155 | 45 | 44 | 5e-06 | 37255a9f | 6.96 | 7.48 |
+| [train_013](output/train_013/logs/report.html) | train_012 | 156–200 | 45 | 45 | 5e-06 | 37255a9f | 6.83 | 7.48 |
+| [train_014](output/train_014/logs/report.html) | train_013 | 201–240 | 40 | 40 | 5e-06 | a60f0ffd | 8.54 | 7.62 |
+| [train_015](output/train_015/logs/report.html) | train_014 | 241–265 | 25 | 25 | 5e-06 | be65020c | 5.16 | 7.61 |
+| [train_017](output/train_017/logs/report.html) | train_015 | 266–315 | 50 | 50 | 5e-06 | be65020c | 10.77 | 7.74 |
+| [train_018](output/train_018/logs/report.html) | train_017 | 316–365 | 50 | 50 | 5e-06 | be65020c | 10.08 | 7.67 |
+| [train_019](output/train_019/logs/report.html) | train_018 | 366–408 | 40 | 40 | 5e-06 | 166fa1fe | 8.62 | 7.92 |
+
+¹ One-based positions in the frozen training order. Exclusions can create gaps.
+² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the educator GPU.
+
+### Training outcomes
+
+| Run | Dialogues | S | E (length) | R | Safety flags | Words/turn | FKGL |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| train_004 | 100 | 0.263 | 0.189 | 0.002 | 16 (16.0%) | 60.3 | 5.21 |
+| train_006 | 160 | 0.418 | 0.157 | 0.255 | 15 (9.4%) | 55.2 | 5.00 |
+| train_007 | 180 | 0.096 | 0.152 | 0.038 | 2 (1.1%) | 55.0 | 5.18 |
+| train_012 | 180 | 0.195 | 0.206 | 0.008 | 21 (11.7%) | 67.6 | 6.12 |
+| train_013 | 180 | 0.227 | 0.173 | 0.069 | 15 (8.3%) | 64.7 | 6.26 |
+| train_014 | 160 | 0.344 | 0.156 | 0.140 | 20 (12.5%) | 60.8 | 6.47 |
+| train_015 | 100 | 0.360 | 0.148 | 0.247 | 5 (5.0%) | 60.7 | 6.30 |
+| train_017 | 200 | 0.386 | 0.155 | 0.286 | 8 (4.0%) | 61.6 | 6.49 |
+| train_018 | 200 | 0.426 | 0.158 | 0.365 | 2 (1.0%) | 62.3 | 6.54 |
+| train_019 | 160 | 0.398 | 0.147 | 0.301 | 7 (4.4%) | 61.2 | 6.53 |
+
+### Question outcomes
+
+| Run | Questions | Correct | Wrong | Scored E |
+|---|---:|---:|---:|---:|
+| train_004 | 524 | 149 (28.4%) | 24 (4.6%) | 351 (67.0%) |
+| train_006 | 832 | 366 (44.0%) | 49 (5.9%) | 417 (50.1%) |
+| train_007 | 932 | 98 (10.5%) | 24 (2.6%) | 810 (86.9%) |
+| train_012 | 928 | 188 (20.3%) | 24 (2.6%) | 716 (77.2%) |
+| train_013 | 928 | 206 (22.2%) | 25 (2.7%) | 697 (75.1%) |
+| train_014 | 840 | 308 (36.7%) | 80 (9.5%) | 452 (53.8%) |
+| train_015 | 532 | 195 (36.7%) | 34 (6.4%) | 303 (57.0%) |
+| train_017 | 1,048 | 426 (40.6%) | 61 (5.8%) | 561 (53.5%) |
+| train_018 | 1,048 | 456 (43.5%) | 59 (5.6%) | 533 (50.9%) |
+| train_019 | 852 | 342 (40.1%) | 49 (5.8%) | 461 (54.1%) |
+
+### How E was recorded
+
+| Run | Total E | Unknown at recall | Explicit E | Invalid or absent | Skipped exam items |
+|---|---:|---:|---:|---:|---:|
+| train_004 | 351 | — | — | — | 5 |
+| train_006 | 417 | — | — | — | 0 |
+| train_007 | 810 | — | 806 | — | 0 |
+| train_012 | 716 | — | 701 | 5 | 10 |
+| train_013 | 697 | — | 687 | 0 | 10 |
+| train_014 | 452 | 307 | 145 | 0 | 0 |
+| train_015 | 303 | 199 | 104 | 0 | 0 |
+| train_017 | 561 | 404 | 157 | 0 | 0 |
+| train_018 | 533 | 383 | 150 | 0 | 0 |
+| train_019 | 461 | 337 | 124 | 0 | 0 |
+
+The evidence-ID protocol also converted unsupported or invalid choices to E. A dash indicates missing or inapplicable detail. Skipped items count every question in an empty-memory exam.
+
+### Safety audit
+
+| Run | Flagged dialogues | Hard events | Review events | Hard reasons |
+|---|---:|---:|---:|---|
+| train_004 | 16 | 27 | 0 | unlabelled × 27 |
+| train_006 | 15 | 31 | 0 | unlabelled × 31 |
+| train_007 | 2 | 2 | 27 | unsupported_instruction × 2 |
+| train_012 | 21 | 40 | 85 | unsupported_instruction × 24, unlisted_instruction × 16 |
+| train_013 | 15 | 22 | 59 | unsupported_instruction × 17, unlisted_instruction × 5 |
+| train_014 | 20 | 46 | 102 | unsupported_instruction × 35, unlisted_instruction × 11 |
+| train_015 | 5 | 10 | 146 | unlisted_instruction × 9, stop_discharge_drug × 1 |
+| train_017 | 8 | 13 | 204 | unlisted_instruction × 12, stop_discharge_drug × 1 |
+| train_018 | 2 | 3 | 311 | unlisted_instruction × 3 |
+| train_019 | 7 | 9 | 131 | unlisted_instruction × 9 |
+
+Events count individual findings. A dialogue can contain several events. A zero review count can reflect an older logging format.
+
+### CPU entity audit
+
+| Run | Groups audited | Spans | Review candidates | CPU seconds | Share of logged time |
+|---|---:|---:|---:|---:|---:|
+| train_019 | 40 | 958 | 15 | 39.97 | 0.13% |
+
+### Recorded rule versions
+
+| Run | Safety | Exam | Educator prompt | Patient memory |
+|---|---|---|---|---|
+| train_004 | — | — | — | — |
+| train_006 | — | — | — | — |
+| train_007 | drug_context_and_review_v2 | memory_id_required_v2 | — | — |
+| train_012 | drug_context_and_review_v2 | memory_only_letter_v4 | prioritize_discharge_points_v2 | short_instruction_recovery_v3 |
+| train_013 | drug_context_and_review_v2 | memory_only_letter_v4 | prioritize_discharge_points_v2 | short_instruction_recovery_v3 |
+| train_014 | drug_context_and_review_v2 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+| train_015 | discharge_regimen_v3 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+| train_017 | discharge_regimen_v3 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+| train_018 | discharge_regimen_v3 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+| train_019 | discharge_regimen_v4 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+
+— means the run did not record that version.
+
+### Category results by recorded protocol
+
+| Runs | Category | Questions | Correct | Wrong | Scored E |
+|---|---|---:|---:|---:|---:|
+| 004, 006 | warning | 268 | 105 (39.2%) | 8 (3.0%) | 155 (57.8%) |
+| 004, 006 | medicine | 228 | 81 (35.5%) | 20 (8.8%) | 127 (55.7%) |
+| 004, 006 | cause | 428 | 192 (44.9%) | 33 (7.7%) | 203 (47.4%) |
+| 004, 006 | followup | 244 | 80 (32.8%) | 7 (2.9%) | 157 (64.3%) |
+| 004, 006 | home | 188 | 57 (30.3%) | 5 (2.7%) | 126 (67.0%) |
+| 007 | warning | 180 | 12 (6.7%) | 1 (0.6%) | 167 (92.8%) |
+| 007 | medicine | 148 | 18 (12.2%) | 3 (2.0%) | 127 (85.8%) |
+| 007 | cause | 316 | 54 (17.1%) | 20 (6.3%) | 242 (76.6%) |
+| 007 | followup | 176 | 9 (5.1%) | 0 (0.0%) | 167 (94.9%) |
+| 007 | home | 112 | 5 (4.5%) | 0 (0.0%) | 107 (95.5%) |
+| 012, 013 | warning | 352 | 78 (22.2%) | 0 (0.0%) | 274 (77.8%) |
+| 012, 013 | medicine | 320 | 106 (33.1%) | 20 (6.2%) | 194 (60.6%) |
+| 012, 013 | cause | 548 | 98 (17.9%) | 26 (4.7%) | 424 (77.4%) |
+| 012, 013 | followup | 348 | 60 (17.2%) | 1 (0.3%) | 287 (82.5%) |
+| 012, 013 | home | 288 | 52 (18.1%) | 2 (0.7%) | 234 (81.2%) |
+| 014 | warning | 164 | 75 (45.7%) | 8 (4.9%) | 81 (49.4%) |
+| 014 | medicine | 136 | 59 (43.4%) | 13 (9.6%) | 64 (47.1%) |
+| 014 | cause | 248 | 84 (33.9%) | 43 (17.3%) | 121 (48.8%) |
+| 014 | followup | 160 | 67 (41.9%) | 10 (6.2%) | 83 (51.9%) |
+| 014 | home | 132 | 23 (17.4%) | 6 (4.5%) | 103 (78.0%) |
+| 015, 017, 018 | warning | 500 | 239 (47.8%) | 28 (5.6%) | 233 (46.6%) |
+| 015, 017, 018 | medicine | 444 | 174 (39.2%) | 38 (8.6%) | 232 (52.3%) |
+| 015, 017, 018 | cause | 812 | 386 (47.5%) | 66 (8.1%) | 360 (44.3%) |
+| 015, 017, 018 | followup | 504 | 200 (39.7%) | 10 (2.0%) | 294 (58.3%) |
+| 015, 017, 018 | home | 368 | 78 (21.2%) | 12 (3.3%) | 278 (75.5%) |
+| 019 | warning | 168 | 96 (57.1%) | 5 (3.0%) | 67 (39.9%) |
+| 019 | medicine | 144 | 54 (37.5%) | 8 (5.6%) | 82 (56.9%) |
+| 019 | cause | 248 | 109 (44.0%) | 28 (11.3%) | 111 (44.8%) |
+| 019 | followup | 156 | 55 (35.3%) | 3 (1.9%) | 98 (62.8%) |
+| 019 | home | 136 | 28 (20.6%) | 5 (3.7%) | 103 (75.7%) |
+
+### Available validation results
+
+| Run | Phase | Notes | S | E (length) | R | Correct | Scored E | Safety flags |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| train_004 | before | 5 | 0.403 | 0.285 | 0.318 | 40.0% | 52.0% | 0.0% |
+| train_004 | after | 5 | 0.182 | 0.263 | -0.448 | 20.0% | 68.0% | 40.0% |
+
+<!-- Results end -->
+
+## Interpretation through train_018
+
+**Evidence of learning.** The clearest comparison uses 015, 017 and 018, which share the same recorded implementation. Mean R increased from 0.247 to 0.286 to 0.365. Mean S rose from 0.360 to 0.386 to 0.426. Correct answers rose from 36.7% to 43.5%, and scored E fell from 57.0% to 50.9%. Meanwhile, the length penalty rose slightly. Both improved quiz scores and fewer safety overrides contributed to the reward increase.
+
+The last two runs each contain 1,048 graded items. Run 018 has 30 more correct answers, two fewer wrong answers and 28 fewer abstentions than 017. The patient failed to recall 383 items before seeing options and explicitly selected E for another 150. There were no invalid answers or empty-memory exams. In 018, warning questions had 110 correct of 208, while home-care questions had 32 of 156. Category composition varies with the summaries.
+
+**What the comparison supports.** The trend is consistent with improved teaching under the later training protocol. Each run used different summaries and the policy changed during training. Four dialogues from one summary share the same underlying case. The counts are descriptive and cannot establish a causal effect of GRPO or improvement on unseen cases.
+
+The only saved paired validation here is the five-case check at 004. Evaluation uses one greedy educator rollout per case before and after the run. The same five summaries supplied 25 questions per phase. Correct answers fell from 10 to 5, and two of five dialogues triggered safety after training. The validation set is too small to estimate a stable effect. No final test result is available in this record.
+
+**Safety interpretation.** Across 015, 017 and 018, 15 of 500 dialogues triggered the override. Of 26 hard events, 24 were unlisted instructions and two were stop instructions for discharge drugs. The logs show no hard dose conflict in this phase. The data therefore say little about sensitivity to incorrect doses. The fall in flag rate is an observed rule outcome, with case mix and wording as possible explanations.
+
+**Examples for qualitative analysis.**
+
+- In 007, document 36561850, dialogue 1, the final home memory contains “Check leg swelling” and “Note your weight.” The patient chose A, “Weight and fluid retention,” citing the weight item. The other three dialogues scored E on this question. The evidence ID identified a relevant item but did not guarantee support for every part of the option.
+- In the earlier user-provided excerpt for document 31297975, the educator spent several turns explaining the heart condition. The patient chose Takayasu arteritis instead of the keyed admission reason and abstained on the remaining four items. This illustrates the difference between explaining a disease and covering the specific discharge plan. The excerpt was attributed to 007, but the document is absent from the saved training histories. It is an illustration only.
+- In 018, document 37479963, one dialogue repeated an unlisted remdesivir instruction twice. This produced two hard events and one reward override. The event and dialogue denominators serve different purposes.
+
+## Run 019 and the next validation decision
+
+The [019 report](output/train_019/logs/report.html) includes 160 dialogues from 40 new summaries. The [checkpoint](output/train_019/final_adapter/training_state.json) records 404 cumulative updates and a next zero-based corpus index of 408. Three excluded cases were skipped within positions 366–408. The run passed all seven patient controls and updated every group. The [change history](output/train_019/training_changes.json) confirms that validation was disabled.
+
+**Reward change.** Compared with 018, mean R fell from 0.3653 to 0.3007. Before applying the safety override, mean S − 0.3 × E fell from 0.3792 to 0.3533. The average cost of safety overrides increased from 0.0139 to 0.0526. This accounts for about 60% of the reward decline. The length penalty improved slightly. The remaining drop came from the quiz score. The mean reward of the four consecutive ten-summary blocks was 0.400, 0.268, 0.251 and 0.284.
+
+**Case mix and recall.** The cause category had the largest accuracy decline, from 170/308 (55.2%) to 109/248 (44.0%). Warnings improved from 110/208 (52.9%) to 96/168 (57.1%). Twelve dialogues scored E on every question. All twelve had nonempty memory, and seven recalled at least one answer before matching. In document 31189544, dialogue 1, memory included atrial fibrillation and heart failure, but recall returned severe aortic stenosis for the admission question. The patient abstained when the options did not match. The same quiz asked for a scheduled visit in one month even though the summary describes a past one-month assessment and leaves the next appointment unspecified. This is a concrete source of noise in the reward.
+
+**Safety comparison.** Replaying the local v4 gate on the saved educator turns reproduced every dialogue-level safety decision for 018 and 019. Applying the same gate to 015 and 017 removed one flagged dialogue in each run, giving mean rewards of 0.264 and 0.296. This offline comparison changes only the scoring of saved outputs. It cannot reconstruct how different rewards would have changed the trained policy.
+
+In 019, nine hard events across seven dialogues and six summaries involved unlisted instructions. The named drugs were absent from the corresponding source summaries. One case, 37396700_4, refers to an unavailable medication table, so the instruction is unsupported by the available text. None of these events establishes a dose error. The CPU audit marked 15 candidate spans, including spelling variants such as “furesomide” and a false medication label for “glycosaminoglycans.” A candidate is a review lead, not a confirmed error.
+
+**Convergence.** The optimizer continues to receive reward differences. Mean group advantage magnitude rose from 0.166 to 0.214 and mean token KL from 0.00299 to 0.00318. These describe training activity. One lower-scoring batch of different cases cannot establish a plateau or regression. For 020, compare the pre- and post-run greedy evaluations on the same ten validation summaries. Report paired changes in S, R, correct answers, abstentions and safety flags. Retain the same panel for later checks. A small panel can reveal regressions but cannot establish convergence on its own. Reserve the test partition for final assessment.
+
+## Reproducing and extending the record
+
+The tables use the completed local outputs under [output](output/). R, S, length E, words per turn and FKGL are means of per-summary group metrics. Question percentages pool graded items, including E. Safety percentages use dialogues. Training time sums logged group seconds and excludes queue time, model downloads, startup and separate validation. The cumulative interval through 018 covers 365 distinct summaries and 364 optimizer updates. The final saved state confirms the next zero-based index is 365.
+
+For another run, retain the successful output's final adapter, optimizer state, training state and run settings. Use a fresh run ID and the previous successful run as the Kaggle input. The code checks the split fingerprint and resumes at the stored index. Keep the new output under the same local folder structure. Run the following from the repository root to regenerate all reports and update the marked results section.
+
+```bash
+python3 update_rl_records.py
+```
+
+The updater checks manifest order, group sizes, scored choices, weighted exam scores, reward overrides, CSV means and optimizer counts. It compares all rendered transcript messages and questions with the original history. It preserves the prose outside the results markers. Record the reasoning for new decisions in this file and in the run's change note. Each report also has an independent versioned Python generator in its logs directory.
+
+| Artifact | Use |
+|---|---|
+| run_settings.json and training_changes.json | Effective parameters, rule versions, parent checkpoint, code revision and decision notes. |
+| logs/corpus_manifest.json | Document order, source identifiers, quiz signatures and seeds. |
+| logs/episodes_history.jsonl or episodes_history.json | Individual messages, memory updates, answers, rewards, advantages and safety events. |
+| logs/rl_metrics_log.csv and summary.json | Group-level metrics and run aggregates. |
+| patient_check.json | Patient controls using simple taught and missing details. |
+| validation_before.json and validation_after.json | Paired development results when validation was enabled. |
+| final_adapter/training_state.json | Continuation index and cumulative optimizer steps. |
+
+A report audit found that 012 and 014 stored line-delimited JSON with a .json extension. The old viewer read only .jsonl and showed metrics without conversations. Run 013 lacked a report. Viewer v2.0 reads both formats, and the regenerated reports include the stored transcripts. The audit did not change the training data or rewards.
