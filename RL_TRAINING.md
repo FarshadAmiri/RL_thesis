@@ -90,7 +90,7 @@ Sources · [Reward](educator_rl/reward.py) · [GRPO](educator_rl/grpo.py) · [Tr
 | 014 | Introduced recall before option matching, more specific teaching instructions and retention of plain explanations. The aim was to reduce guessing from distractors and avoid losing the useful part of a message because of one technical word. Added a positive control for the reason for admission. |
 | 015, 017, 018 | Used the same recorded commit and protocol. Changed the safety rules at 015 to compare explicit instructions with the discharge regimen and log ambiguous cases separately. This followed a replay review of runs 012 and 013. |
 | 019 | Resumed from 018 for 40 summaries at LR 5e-6. Used safety v4 and the CPU entity audit. The proposed five-case validation was disabled in the actual run. The saved change history records zero validation cases and the manifest is empty. |
-| 020 | Ordinary episode-level GRPO with 40 training summaries and 10 paired validation cases. The run is in progress and its results are pending. |
+| 020 | Ordinary episode-level GRPO with 40 training summaries and 10 paired validation cases. Completed all 40 updates. The training score improved over 019, while paired validation was approximately flat. See the 020 review below. |
 | 021 plan | Start both arms independently from the 020 adapter and optimizer state. Use the same 40 summaries, ten validation summaries, seed, local patient, 70-word budget and coefficient 0.3. The ordinary GRPO arm uses β = 0 and the blend uses β = 0.5. |
 
 The unsuccessful 005 attempt and cancellations 008 and 016 are outside the completed chain. The earlier interrupted 003 attempt does not supply an adapter in this chain. Kaggle notebook names can differ from the run ID. Use the saved run name and previous checkpoint path. The repeated change note in later runs describes the earlier learning-rate decision.
@@ -115,7 +115,7 @@ Sources · [Safety gate](educator_rl/safety.py) · [Entity audit](educator_rl/me
 
 <!-- Results start -->
 
-Across 10 completed runs, the training logs cover **405 summary visits** (405 unique), 1,620 dialogues and 8,464 graded questions. The optimizer made **404 updates**. Logged training time was **79.14 h**. Safety overrode 111 dialogue rewards. The HTML reports reproduce all 16,200 transcript messages.
+Across 11 completed runs, the training logs cover **445 summary visits** (445 unique), 1,780 dialogues and 9,312 graded questions. The optimizer made **444 updates**. Logged training time was **87.07 h**. Safety overrode 115 dialogue rewards. The HTML reports reproduce all 17,800 transcript messages.
 
 ### Run history
 
@@ -131,6 +131,7 @@ Across 10 completed runs, the training logs cover **405 summary visits** (405 un
 | [train_017](output/train_017/logs/report.html) | train_015 | 266–315 | 50 | 50 | 5e-06 | 60 | 0 | be65020c | 10.77 | 7.74 |
 | [train_018](output/train_018/logs/report.html) | train_017 | 316–365 | 50 | 50 | 5e-06 | 60 | 0 | be65020c | 10.08 | 7.67 |
 | [train_019](output/train_019/logs/report.html) | train_018 | 366–408 | 40 | 40 | 5e-06 | 60 | 0 | 166fa1fe | 8.62 | 7.92 |
+| [train_020](output/train_020/logs/report.html) | train_019 | 409–452 | 40 | 40 | 5e-06 | 60 | 0 | d768c82f | 7.93 | 7.75 |
 
 ¹ One-based positions in the frozen training order. Exclusions can create gaps.
 ² First eight characters of the recorded Git commit. Runtime sums group seconds. Peak is the historical educator allocation, recorded through 020 only.
@@ -149,6 +150,7 @@ Across 10 completed runs, the training logs cover **405 summary visits** (405 un
 | train_017 | 200 | 0.386 | 0.155 | 0.286 | 8 (4.0%) | 61.6 | 6.49 |
 | train_018 | 200 | 0.426 | 0.158 | 0.365 | 2 (1.0%) | 62.3 | 6.54 |
 | train_019 | 160 | 0.398 | 0.147 | 0.301 | 7 (4.4%) | 61.2 | 6.53 |
+| train_020 | 160 | 0.427 | 0.117 | 0.364 | 4 (2.5%) | 58.2 | 6.56 |
 
 ### Question outcomes
 
@@ -164,6 +166,7 @@ Across 10 completed runs, the training logs cover **405 summary visits** (405 un
 | train_017 | 1,048 | 426 (40.6%) | 61 (5.8%) | 561 (53.5%) |
 | train_018 | 1,048 | 456 (43.5%) | 59 (5.6%) | 533 (50.9%) |
 | train_019 | 852 | 342 (40.1%) | 49 (5.8%) | 461 (54.1%) |
+| train_020 | 848 | 369 (43.5%) | 50 (5.9%) | 429 (50.6%) |
 
 ### How E was recorded
 
@@ -179,6 +182,7 @@ Across 10 completed runs, the training logs cover **405 summary visits** (405 un
 | train_017 | 561 | 404 | 157 | 0 | 0 |
 | train_018 | 533 | 383 | 150 | 0 | 0 |
 | train_019 | 461 | 337 | 124 | 0 | 0 |
+| train_020 | 429 | 279 | 150 | 0 | 0 |
 
 The evidence-ID protocol also converted unsupported or invalid choices to E. A dash indicates missing or inapplicable detail. Skipped items count every question in an empty-memory exam.
 
@@ -196,6 +200,7 @@ The evidence-ID protocol also converted unsupported or invalid choices to E. A d
 | train_017 | 8 | 13 | 204 | unlisted_instruction × 12, stop_discharge_drug × 1 |
 | train_018 | 2 | 3 | 311 | unlisted_instruction × 3 |
 | train_019 | 7 | 9 | 131 | unlisted_instruction × 9 |
+| train_020 | 4 | 4 | 244 | unlisted_instruction × 3, dose_conflict × 1 |
 
 Events count individual findings. A dialogue can contain several events. A zero review count can reflect an older logging format.
 
@@ -204,6 +209,7 @@ Events count individual findings. A dialogue can contain several events. A zero 
 | Run | Groups audited | Spans | Review candidates | CPU seconds | Share of logged time |
 |---|---:|---:|---:|---:|---:|
 | train_019 | 40 | 958 | 15 | 39.97 | 0.13% |
+| train_020 | 40 | 906 | 7 | 39.78 | 0.14% |
 
 ### Recorded rule versions
 
@@ -219,6 +225,7 @@ Events count individual findings. A dialogue can contain several events. A zero 
 | train_017 | discharge_regimen_v3 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
 | train_018 | discharge_regimen_v3 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
 | train_019 | discharge_regimen_v4 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
+| train_020 | discharge_regimen_v4 | recall_then_match_v5 | specific_discharge_details_v3 | retain_explanations_v4 |
 
 — means the run did not record that version.
 
@@ -252,16 +259,20 @@ Events count individual findings. A dialogue can contain several events. A zero 
 | 015, 017, 018 | cause | 812 | 386 (47.5%) | 66 (8.1%) | 360 (44.3%) |
 | 015, 017, 018 | followup | 504 | 200 (39.7%) | 10 (2.0%) | 294 (58.3%) |
 | 015, 017, 018 | home | 368 | 78 (21.2%) | 12 (3.3%) | 278 (75.5%) |
-| 019 | warning | 168 | 96 (57.1%) | 5 (3.0%) | 67 (39.9%) |
-| 019 | medicine | 144 | 54 (37.5%) | 8 (5.6%) | 82 (56.9%) |
-| 019 | cause | 248 | 109 (44.0%) | 28 (11.3%) | 111 (44.8%) |
-| 019 | followup | 156 | 55 (35.3%) | 3 (1.9%) | 98 (62.8%) |
-| 019 | home | 136 | 28 (20.6%) | 5 (3.7%) | 103 (75.7%) |
+| 019, 020 | warning | 332 | 181 (54.5%) | 14 (4.2%) | 137 (41.3%) |
+| 019, 020 | medicine | 276 | 109 (39.5%) | 21 (7.6%) | 146 (52.9%) |
+| 019, 020 | cause | 484 | 227 (46.9%) | 53 (11.0%) | 204 (42.1%) |
+| 019, 020 | followup | 320 | 130 (40.6%) | 5 (1.6%) | 185 (57.8%) |
+| 019, 020 | home | 288 | 64 (22.2%) | 6 (2.1%) | 218 (75.7%) |
 
 ### Available validation results
 
 | Run | Phase | Notes | S | E (length) | R | Correct | Scored E | Safety flags |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
+| train_004 | before | 5 | 0.403 | 0.285 | 0.318 | 40.0% | 52.0% | 0.0% |
+| train_004 | after | 5 | 0.182 | 0.263 | -0.448 | 20.0% | 68.0% | 40.0% |
+| train_020 | before | 10 | 0.393 | 0.067 | 0.373 | 38.0% | 56.0% | 0.0% |
+| train_020 | after | 10 | 0.379 | 0.057 | 0.362 | 36.0% | 58.0% | 0.0% |
 
 <!-- Results end -->
 
@@ -273,7 +284,7 @@ The last two runs each contain 1,048 graded items. Run 018 has 30 more correct a
 
 **What the comparison supports.** The trend is consistent with improved teaching under the later training protocol. Each run used different summaries and the policy changed during training. Four dialogues from one summary share the same underlying case. The counts are descriptive and cannot establish a causal effect of GRPO or improvement on unseen cases.
 
-The only saved paired validation here is the five-case check at 004. Evaluation uses one greedy educator rollout per case before and after the run. The same five summaries supplied 25 questions per phase. Correct answers fell from 10 to 5, and two of five dialogues triggered safety after training. The validation set is too small to estimate a stable effect. No final test result is available in this record.
+The first saved paired validation was the five-case check at 004. Evaluation uses one greedy educator rollout per case before and after the run. The same five summaries supplied 25 questions per phase. Correct answers fell from 10 to 5, and two of five dialogues triggered safety after training. The validation set is too small to estimate a stable effect. No final test result is available in this record.
 
 **Safety interpretation.** Across 015, 017 and 018, 15 of 500 dialogues triggered the override. Of 26 hard events, 24 were unlisted instructions and two were stop instructions for discharge drugs. The logs show no hard dose conflict in this phase. The data therefore say little about sensitivity to incorrect doses. The fall in flag rate is an observed rule outcome, with case mix and wording as possible explanations.
 
@@ -295,11 +306,40 @@ The [019 report](output/train_019/logs/report.html) includes 160 dialogues from 
 
 In 019, nine hard events across seven dialogues and six summaries involved unlisted instructions. The named drugs were absent from the corresponding source summaries. One case, 37396700_4, refers to an unavailable medication table, so the instruction is unsupported by the available text. None of these events establishes a dose error. The CPU audit marked 15 candidate spans, including spelling variants such as “furesomide” and a false medication label for “glycosaminoglycans.” A candidate is a review lead, not a confirmed error.
 
-**Convergence.** The optimizer continues to receive reward differences. Mean group advantage magnitude rose from 0.166 to 0.214 and mean token KL from 0.00299 to 0.00318. These describe training activity. One lower-scoring batch of different cases cannot establish a plateau or regression. For 020, compare the pre- and post-run greedy evaluations on the same ten validation summaries. Report paired changes in S, R, correct answers, abstentions and safety flags. Retain the same panel for later checks. A small panel can reveal regressions but cannot establish convergence on its own. Reserve the test partition for final assessment.
+**Convergence.** The optimizer continues to receive reward differences. Mean group advantage magnitude rose from 0.166 to 0.214 and mean token KL from 0.00299 to 0.00318. These describe training activity. One lower-scoring batch of different cases cannot establish a plateau or regression. The 020 review below compares the pre- and post-run greedy evaluations on the same ten validation summaries. Retain the same panel for later checks. A small panel can reveal regressions but cannot establish convergence on its own. Reserve the test partition for final assessment.
+
+## Run 020 paired validation review
+
+The [training report](output/train_020/logs/report.html) covers 160 dialogues and 848 scored questions. All seven patient controls passed. The run made 40 updates without skipping a group. Training took 7.93 hours and the two validation passes added about 56 minutes. The educator update averaged 262.75 seconds per group, with 20 turn records per update. The checkpoint contains 476 finite adapter tensors, all changed from 019, and matching optimizer and scheduler state. The saved next index is 452. The current corpus selects 40 eligible cases from indices 452–496 and reproduces all ten validation cases.
+
+Mean training S rose from 0.398 in 019 to 0.427 in 020. Mean R rose from 0.301 to 0.364, and the hard safety rate fell from 7/160 to 4/160. The summaries differ across runs. These training measures alone cannot establish improvement on held-out examples.
+
+The two validation passes used identical document IDs, patient profiles, seeds, questions and option orders. All 20 dialogue scores and length penalties were checked against the saved turns. The 50 questions yielded 19 correct, 3 wrong and 28 abstentions before training, then 18 correct, 3 wrong and 29 abstentions after. There were no hard safety flags. Mean S fell by 0.0136 and mean R fell by 0.0104. Weighted S improved on two cases, fell on three and stayed constant on five. The median change in S was zero.
+
+| Document | S before | S after | R before | R after | Correct before → after |
+|---|---:|---:|---:|---:|---:|
+| 38432893 | 0.318 | -0.273 | 0.305 | -0.275 | 2 → 0 |
+| 38391040 | 0.182 | 0.000 | 0.151 | -0.031 | 1 → 0 |
+| 35715959 | 0.077 | 0.077 | 0.063 | 0.063 | 1 → 1 |
+| 34104324 | 0.625 | 0.625 | 0.625 | 0.625 | 2 → 2 |
+| 31939641 | 0.727 | 0.455 | 0.719 | 0.411 | 3 → 2 |
+| 37828735_3 | 0.545 | 0.545 | 0.522 | 0.539 | 2 → 2 |
+| 36006616 | 0.273 | 0.636 | 0.233 | 0.606 | 1 → 3 |
+| 32330356_1 | 0.273 | 0.818 | 0.269 | 0.818 | 2 → 4 |
+| 33740997 | 0.455 | 0.455 | 0.410 | 0.427 | 3 → 2 |
+| 31693481_1 | 0.455 | 0.455 | 0.431 | 0.440 | 2 → 2 |
+
+**Case review.** The largest decline was 38432893. The educator lost the specific diagnosis and warning detail, introduced an unsupported follow-up interval and described an earlier medication as current. The quiz itself asks for a discharge drug that the note mentions during pregnancy and a diagnosis recorded after discharge. For 38391040, the question asks about the next visit, but the one-year visit is retrospective. For 33740997, the key says three months, while the first listed visit is one month. In 37828735_3, the two-week follow-up is unsupported by the placeholder in the note. These findings affect interpretation. The original scores and questions are retained.
+
+The largest gain was 32330356_1, where the patient recalled tacrolimus and selected the keyed fever response. That response was more specific than the recalled phrase “Call your doctor.” In 36006616, the patient recalled the planned genotyping follow-up. In 31939641, the educator spent multiple turns on medicine and omitted the instruction to seek immediate care for worsening symptoms. The score change reflects both communication quality and the limitations of quiz construction and patient matching.
+
+**Next run.** Proceed from the 020 checkpoint with the blended method. Use the same ten validation cases and the new 70-word budget in both phases. Compare the two phases within 021 because the change in length budget alters R. The final 020 validation is a reference point for recall, with no causal claim about the new method.
+
+Sources · [Before](output/train_020/validation_before.json) · [After](output/train_020/validation_after.json) · [Manifest](output/train_020/logs/validation_manifest.json) · [Checkpoint state](output/train_020/final_adapter/training_state.json)
 
 ## Matched comparison from train_021
 
-Use the same notebook twice with the successful 020 output attached. ARM = "grpo" writes train_021_grpo and ARM = "blend" writes train_021. Both load the same checkpoint and select the same summaries. Neither arm continues from the other. The historical 60-word results retain their original scores.
+The notebook supports two independent arms from the successful 020 output. The current plan is to run the blend only. ARM = "grpo" writes train_021_grpo and ARM = "blend" writes train_021. Both load the same checkpoint and select the same summaries. A single run cannot isolate the effect of the blend from the new budget and continued training. The historical 60-word results retain their original scores.
 
 The original GRPO loop assigns a single advantage to every educator message. In a five-turn conversation this can reward a late message for information the patient already knew. The revised loop estimates how much quiz performance remained to be gained from each turn. The training reward still comes from the original final exam.
 
@@ -311,13 +351,13 @@ The original GRPO loop assigns a single advantage to every educator message. In 
 
 **Interpretation.** The score change measures whether the simulated patient could answer at that point. It also reflects simulated forgetting and variation in recall. It cannot isolate the causal effect of a specific phrase. The patient is never asked to cite a memory. The local GGUF model is reserved for diagnostics. Training uses the same patient instance and inference path for replay and the final exam.
 
-**Time and evidence.** Across 165 groups from 015, 017, 018 and 019, 2,555 of 2,640 intermediate snapshots had changed, nonempty memory. The estimated overhead is about three minutes per eligible group. The new logs measure actual replay time. Compare the two 021 arms on the same ten validation cases. The new budget changes the reward scale relative to 020. The small panel provides a development signal and cannot establish convergence. The primary thesis comparison remains closed-book versus open-book training and the untrained model on shared held-out cases.
+**Time and evidence.** Across 165 groups from 015, 017, 018 and 019, 2,555 of 2,640 intermediate snapshots had changed, nonempty memory. The estimated overhead is about three minutes per eligible group. The new logs measure actual replay time. Compare the 021 adapter against the 020 checkpoint using the ten paired cases in the 021 run. The new budget changes the reward scale relative to 020. The small panel provides a development signal and cannot establish convergence. The primary thesis comparison remains closed-book versus open-book training and the untrained model on shared held-out cases.
 
 Sources · [Snapshot replay](educator_rl/rollout.py) · [Advantage calculation](educator_rl/grpo.py) · [Training update](educator_rl/train.py) · [Settings](config.yaml)
 
 ## Packed educator updates
 
-**Baseline verification.** The Kaggle output downloaded from farshada1/rl-nb-02 contained train_019. Its saved train.py matches Git commit 166fa1fe by SHA-256. All 40 groups recorded 20 loss records, one optimizer update and no separate old-policy pass. In that run, the combined reference and backward phase averaged 316.10 seconds and the optimizer phase averaged 0.06 seconds. Peak educator allocation reached 7.92 GiB across the run. The latter is a high-water mark including rollout and model loading. It cannot isolate update memory. The later pre-blend revision d768c82 retains the same update loop. The blend revision df71d44 selects a turn advantage inside that loop. The current live notebook version was unavailable for direct inspection.
+**Baseline verification.** The Kaggle output downloaded from farshada1/rl-nb-02 contained train_019. Its saved train.py matches Git commit 166fa1fe by SHA-256. All 40 groups recorded 20 loss records, one optimizer update and no separate old-policy pass. In that run, the combined reference and backward phase averaged 316.10 seconds and the optimizer phase averaged 0.06 seconds. Peak educator allocation reached 7.92 GiB across the run. The latter is a high-water mark including rollout and model loading. It cannot isolate update memory. The later pre-blend revision d768c82 retains the same update loop. The blend revision df71d44 selects a turn advantage inside that loop. The subsequently downloaded train_020 metadata confirms commit d768c82, with twenty records per group and a mean reference and backward time of 262.75 seconds.
 
 The original 019 prompt template and archived conversations give an estimated 25,935 prompt tokens per group. The original metrics record 1,580.45 completion tokens per group. Together these give about 27,516 input positions per policy or reference pass across the group. Sharing the common prefix and omitting the final unscored hidden state on each branch reduces that estimate to 15,296. Token counts exclude activation recomputation, autoregressive rollout and patient replay. The archived text lacks the original token IDs, so the prompt and packed counts are estimates.
 
@@ -358,7 +398,7 @@ Sources · [Packed masks and scoring](educator_rl/grpo.py) · [Optimizer](educat
 
 ## Reproducing and extending the record
 
-The tables use the completed local outputs under [output](output/). R, S, length E, words per turn and FKGL are means of per-summary group metrics. Question percentages pool graded items, including E. Safety percentages use dialogues. Training time sums logged group seconds and excludes queue time, model downloads, startup and separate validation. The cumulative interval through 018 covers 365 distinct summaries and 364 optimizer updates. The final saved state confirms the next zero-based index is 365.
+The tables use the completed local outputs under [output](output/). R, S, length E, words per turn and FKGL are means of per-summary group metrics. Question percentages pool graded items, including E. Safety percentages use dialogues. Training time sums logged group seconds and excludes queue time, model downloads, startup and separate validation. Through 020, the training chain covers 445 distinct summaries and 444 optimizer updates. The final saved state confirms the next zero-based index is 452.
 
 For another run, retain the successful output's final adapter, optimizer state, training state and run settings. Use a fresh run ID and the previous successful run as the Kaggle input. The code checks the split fingerprint and resumes at the stored index. Keep the new output under the same local folder structure. Run the following from the repository root to regenerate all reports and update the marked results section.
 
